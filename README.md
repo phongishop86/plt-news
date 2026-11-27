@@ -27,6 +27,7 @@ sang **file âm thanh tạo sẵn** bằng Google Cloud TTS (miễn phí tới 4
 tự/tháng) hoặc FPT.AI, rồi thay phần đọc bằng phát file MP3.
 
 ## Nội dung
-Tin demo nằm trong mảng `NEWS` ở cuối `index.html` (mỗi tin có 4 bản ngôn ngữ và
-link nguồn thật). Khi chạy thật, sinh mảng này tự động mỗi sáng từ bản tin công
-nghệ (thu thập → dịch → đăng).
+Tin nằm trong `news.json` (mỗi tin có 4 bản ngôn ngữ và link nguồn thật).
+Một tác vụ Claude theo lịch cập nhật file này mỗi sáng: thêm tin mới, bỏ tin cũ,
+chạy `python3 scripts/validate_news.py` rồi commit lên `main`.
+Sửa giao diện thì sửa `index.html`; thêm/bớt tin thì chỉ sửa `news.json`.

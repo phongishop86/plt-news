@@ -255,25 +255,25 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
         foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen to this", feedAll:"All topics",
         foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听这条", feedAll:"全部栏目",
         foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
         foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
@@ -291,132 +291,11 @@ button{font-family:inherit}
     social:{vi:"Mạng xã hội", en:"Social media", zh:"社交媒体", ko:"소셜미디어"}
   };
 
-  var NEWS = [
-    {cat:"tech", d:"18/11/2026", source:"The Neuron", url:"https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/",
-     t:{vi:"OpenAI ra mắt hai mô hình GPT-6.2 Astra và Sol", en:"OpenAI releases two models: GPT-6.2 Astra and Sol", zh:"OpenAI 发布两款新模型 GPT-6.2 Astra 和 Sol", ko:"OpenAI, 새 모델 GPT-6.2 Astra와 Sol 공개"},
-     s:{vi:"OpenAI vừa ra hai mô hình GPT-6.2 Astra và Sol, nhắm vào công việc chuyên môn, đồng thời giảm chi phí tính toán khi xử lý các tác vụ phức tạp.",
-        en:"OpenAI has released GPT-6.2 Astra and Sol, two models aimed at professional work that also cut the computing cost of complex tasks.",
-        zh:"OpenAI 发布了 GPT-6.2 Astra 和 Sol 两款模型，面向专业工作，同时降低处理复杂任务的计算成本。",
-        ko:"OpenAI가 전문 업무를 겨냥한 두 모델 GPT-6.2 Astra와 Sol을 공개했습니다. 복잡한 작업의 연산 비용도 줄였습니다."}},
-    {cat:"tech", d:"05/11/2026", source:"Gizmochina", url:"https://www.gizmochina.com/?p=762314",
-     t:{vi:"Motorola Signature 27 ra mắt, hứa cập nhật hệ điều hành 7 năm", en:"Motorola Signature 27 launches with seven years of OS upgrades", zh:"摩托罗拉 Signature 27 发布，承诺七年系统升级", ko:"모토로라 시그니처 27 출시, 7년 OS 업데이트 약속"},
-     s:{vi:"Motorola ra mắt điện thoại cao cấp Signature 27 từ ngày 5 tháng 11, nổi bật với loa Bang và Olufsen, hệ thống tản nhiệt mới và cam kết bảy năm nâng cấp hệ điều hành.",
-        en:"Motorola launched its premium Signature 27 phone on November 5, featuring Bang and Olufsen audio, a new cooling system and a promise of seven years of OS upgrades.",
-        zh:"摩托罗拉于11月5日推出高端手机 Signature 27，主打 Bang and Olufsen 音效、全新散热系统，并承诺七年系统升级。",
-        ko:"모토로라가 11월 5일 프리미엄 스마트폰 시그니처 27을 출시했습니다. 뱅앤올룹슨 오디오, 새로운 냉각 시스템, 7년간의 운영체제 업그레이드가 특징입니다."}},
-    {cat:"tech", d:"10/11/2026", source:"SGGP", url:"https://www.sggp.org.vn/san-pham-cong-nghe/",
-     t:{vi:"Kaspersky phát hiện tấn công mạng dùng AI và mã hóa hậu lượng tử", en:"Kaspersky uncovers cyberattacks using AI and post-quantum encryption", zh:"卡巴斯基发现利用 AI 和后量子加密的网络攻击", ko:"카스퍼스키, AI와 양자내성 암호를 쓰는 사이버 공격 발견"},
-     s:{vi:"Hãng bảo mật Kaspersky cho biết đã phát hiện một chiến dịch tấn công mạng sử dụng trí tuệ nhân tạo kết hợp mã hóa hậu lượng tử, cho thấy tin tặc đang áp dụng công nghệ mới rất nhanh.",
-        en:"Security firm Kaspersky says it has found a cyberattack campaign that combines artificial intelligence with post-quantum encryption, showing how quickly attackers adopt new technology.",
-        zh:"安全公司卡巴斯基表示，发现了一场结合人工智能与后量子加密的网络攻击活动，显示黑客正在迅速采用新技术。",
-        ko:"보안 기업 카스퍼스키는 인공지능과 양자내성 암호를 결합한 사이버 공격 캠페인을 발견했다고 밝혔습니다. 해커들이 새 기술을 매우 빠르게 도입하고 있음을 보여 줍니다."}},
-    {cat:"news", d:"19/11/2026", source:"Mekong ASEAN", url:"https://mekongasean.vn/thiet-bi-wi-fi-cua-vnpt-co-the-nghe-hieu-tieng-viet-dieu-khien-giong-noi-62022.html",
-     t:{vi:"VNPT và Qualcomm giới thiệu thiết bị Wi-Fi 8 hiểu tiếng Việt", en:"VNPT and Qualcomm unveil a Wi-Fi 8 gateway that understands Vietnamese", zh:"VNPT 与高通推出能听懂越南语的 Wi-Fi 8 网关", ko:"VNPT와 퀄컴, 베트남어를 알아듣는 와이파이 8 기기 공개"},
-     s:{vi:"Ngày 19 tháng 11, VNPT và Qualcomm giới thiệu bản thử nghiệm VNPT AI Gateway Wi-Fi 8, thiết bị Internet tại nhà tích hợp AI, có thể nghe hiểu và điều khiển bằng giọng nói tiếng Việt.",
-        en:"On November 19, VNPT and Qualcomm showed a trial version of the VNPT AI Gateway Wi-Fi 8, a home internet device with built-in AI that understands Vietnamese voice commands.",
-        zh:"11月19日，VNPT 与高通展示了 VNPT AI Gateway Wi-Fi 8 试用版，这是一款内置 AI 的家用上网设备，能听懂越南语语音指令。",
-        ko:"11월 19일 VNPT와 퀄컴이 VNPT AI 게이트웨이 와이파이 8 시험판을 선보였습니다. AI를 내장한 가정용 인터넷 기기로, 베트남어 음성 명령을 이해합니다."}},
-    {cat:"news", d:"14/11/2026", source:"CafeF", url:"https://cafef.vn/cong-nghe-14-11-facebook-xoa-trang-ca-nhan-phu-tu-thang-12-188261114080134307.chn",
-     t:{vi:"Jensen Huang rời ghế CEO, vốn hóa NVIDIA mất 1.600 tỷ đô", en:"Jensen Huang steps down as CEO; NVIDIA loses $1.6 trillion in value", zh:"黄仁勋卸任 CEO，英伟达市值蒸发1.6万亿美元", ko:"젠슨 황 CEO 사임, 엔비디아 시가총액 1조6천억 달러 증발"},
-     s:{vi:"Vốn hóa của NVIDIA giảm khoảng 1.600 tỷ đô la Mỹ từ ngày 2 tháng 10 đến ngày 12 tháng 11. Ông Jensen Huang đã từ chức CEO vào ngày 12 tháng 11.",
-        en:"NVIDIA's market value fell by about 1.6 trillion US dollars between October 2 and November 12. Jensen Huang resigned as CEO on November 12.",
-        zh:"从10月2日到11月12日，英伟达市值下跌约1.6万亿美元。黄仁勋已于11月12日辞去首席执行官职务。",
-        ko:"엔비디아의 시가총액이 10월 2일부터 11월 12일까지 약 1조6천억 달러 줄었습니다. 젠슨 황은 11월 12일 CEO직에서 사임했습니다."}},
-    {cat:"news", d:"10/11/2026", source:"SGGP", url:"https://www.sggp.org.vn/thitruong-chinhsach/",
-     t:{vi:"Việt Nam và Nhật Bản tài trợ 11 dự án bán dẫn gần 500 tỷ đồng", en:"Vietnam and Japan fund 11 chip research projects worth nearly 500 billion dong", zh:"越日资助11个半导体研究项目，总额近5000亿越南盾", ko:"베트남·일본, 약 5천억 동 규모 반도체 연구 11건 지원"},
-     s:{vi:"Thuộc chương trình NEXUS, Việt Nam và Nhật Bản tài trợ 11 dự án hợp tác nghiên cứu bán dẫn với tổng giá trị gần 500 tỷ đồng.",
-        en:"Under the NEXUS program, Vietnam and Japan are funding 11 joint semiconductor research projects worth nearly 500 billion dong in total.",
-        zh:"在 NEXUS 计划下，越南和日本共同资助11个半导体合作研究项目，总额近5000亿越南盾。",
-        ko:"NEXUS 프로그램에 따라 베트남과 일본이 총 5천억 동 가까운 규모의 반도체 공동 연구 과제 11건을 지원합니다."}},
-    {cat:"news", d:"19/11/2026", source:"Mekong ASEAN", url:"https://mekongasean.vn/thiet-bi-wi-fi-cua-vnpt-co-the-nghe-hieu-tieng-viet-dieu-khien-giong-noi-62022.html",
-     t:{vi:"Tuần lễ Khoa học Công nghệ VinFuture 2026 diễn ra từ 2 đến 8 tháng 12", en:"VinFuture 2026 Science and Technology Week runs December 2 to 8", zh:"2026 VinFuture 科技周将于12月2日至8日举行", ko:"빈퓨처 2026 과학기술 주간, 12월 2~8일 개최"},
-     s:{vi:"Tuần lễ Khoa học Công nghệ VinFuture 2026 sẽ diễn ra từ ngày 2 đến ngày 8 tháng 12 với chủ đề Khoa học khai mở, Kiến tạo phồn vinh.",
-        en:"The VinFuture 2026 Science and Technology Week will take place from December 2 to 8, themed around science that opens doors and builds prosperity.",
-        zh:"2026 VinFuture 科技周将于12月2日至8日举行，主题是以科学开拓未来、创造繁荣。",
-        ko:"빈퓨처 2026 과학기술 주간이 12월 2일부터 8일까지 열립니다. 주제는 과학으로 길을 열고 번영을 만든다는 것입니다."}},
-    {cat:"social", d:"14/11/2026", source:"CafeF", url:"https://cafef.vn/cong-nghe-14-11-facebook-xoa-trang-ca-nhan-phu-tu-thang-12-188261114080134307.chn",
-     t:{vi:"Facebook sắp xóa trang cá nhân phụ từ tháng 12", en:"Facebook will remove secondary profiles from December", zh:"Facebook 将于12月起删除副个人主页", ko:"페이스북, 12월부터 보조 프로필 삭제"},
-     s:{vi:"Facebook sẽ xóa các trang cá nhân phụ từ tháng 12. Người dùng nên tải dữ liệu quan trọng, chuyển quyền quản trị nhóm sang hồ sơ chính, và cảnh giác với tin nhắn giả danh Meta đòi mật khẩu hoặc mã OTP.",
-        en:"Facebook will remove secondary profiles starting in December. Users should download important data, move group admin rights to their main profile, and watch out for fake Meta messages asking for passwords or OTP codes.",
-        zh:"Facebook 将从12月起删除副个人主页。用户应下载重要数据，把群组管理权转到主账号，并警惕冒充 Meta 索要密码或验证码的消息。",
-        ko:"페이스북이 12월부터 보조 프로필을 삭제합니다. 중요한 데이터를 내려받고 그룹 관리자 권한을 기본 프로필로 옮기며, 비밀번호나 OTP를 요구하는 가짜 메타 메시지를 조심해야 합니다."}},
-    {cat:"social", source:"VnReview", url:"https://vnreview.vn/threads/meta-cam-tiet-quang-cao-lien-quan-toi-tiktok-tai-viet-nam-va-my-khong-viec-gi-phai-tiep-tay-cho-doi-thu.93275/",
-     t:{vi:"Meta cấm quảng cáo liên quan TikTok tại 7 nước, có Việt Nam", en:"Meta bans TikTok-related ads in seven countries, including Vietnam", zh:"Meta 在包括越南在内的7个国家禁止 TikTok 相关广告", ko:"메타, 베트남 포함 7개국서 틱톡 관련 광고 금지"},
-     s:{vi:"Meta ban hành lệnh cấm quảng cáo đối với ByteDance và TikTok trên Facebook và Instagram tại 7 thị trường gồm Mỹ, Canada, Ai Cập, Indonesia, Nhật Bản, Thái Lan và Việt Nam.",
-        en:"Meta has banned ads from ByteDance and TikTok on Facebook and Instagram in seven markets: the US, Canada, Egypt, Indonesia, Japan, Thailand and Vietnam.",
-        zh:"Meta 禁止字节跳动和 TikTok 在 Facebook 和 Instagram 上投放广告，涉及美国、加拿大、埃及、印度尼西亚、日本、泰国和越南七个市场。",
-        ko:"메타가 미국, 캐나다, 이집트, 인도네시아, 일본, 태국, 베트남 등 7개 시장에서 페이스북과 인스타그램의 바이트댄스·틱톡 광고를 금지했습니다."}},
-    {cat:"trend", d:"13/11/2026", source:"MarketingProfs", url:"https://www.marketingprofs.com/opinions/2026/56258/ai-update-november-13-2026-ai-news-and-views-from-the-past-week",
-     t:{vi:"ChatGPT mở hồ sơ doanh nghiệp, cho thương hiệu tự xác minh", en:"ChatGPT opens business profiles that brands can claim and verify", zh:"ChatGPT 推出企业主页，品牌可认领并验证", ko:"ChatGPT, 브랜드가 인증할 수 있는 기업 프로필 도입"},
-     s:{vi:"OpenAI thử nghiệm khu vực dành cho doanh nghiệp trong ChatGPT: doanh nghiệp có thể nhận và xác minh thông tin của mình, xem số liệu mức độ hiển thị và tạo trợ lý AI riêng cho thương hiệu.",
-        en:"OpenAI is testing a business hub in ChatGPT where organizations can claim and verify their presence, see visibility metrics and set up brand AI agents.",
-        zh:"OpenAI 正在测试 ChatGPT 企业中心，企业可认领并验证自己的信息、查看曝光数据，并设置品牌专属 AI 助手。",
-        ko:"OpenAI가 ChatGPT 안에 기업 허브를 시험 운영합니다. 기업은 자사 정보를 인증하고 노출 지표를 확인하며 브랜드 전용 AI 에이전트를 만들 수 있습니다."}},
-    {cat:"trend", d:"06/11/2026", source:"MarketingProfs", url:"https://www.marketingprofs.com/opinions/2026/56257/ai-update-november-6-2026-ai-news-and-views-from-the-past-week",
-     t:{vi:"Lượt tìm kiếm trên ChatGPT đã bằng một phần năm Google", en:"ChatGPT search volume reaches one-fifth of Google's", zh:"ChatGPT 搜索量已达谷歌的五分之一", ko:"ChatGPT 검색량, 구글의 5분의 1 수준 도달"},
-     s:{vi:"Theo OpenAI, lượng tìm kiếm trên ChatGPT đã đạt khoảng một phần năm so với Google, cho thấy người dùng ngày càng hỏi AI thay vì gõ tìm kiếm truyền thống.",
-        en:"According to OpenAI, ChatGPT search volume has reached about one-fifth of Google's, a sign that more people now ask AI instead of using traditional search.",
-        zh:"据 OpenAI 称，ChatGPT 的搜索量已达到谷歌的约五分之一，说明越来越多的人选择询问 AI 而不是传统搜索。",
-        ko:"OpenAI에 따르면 ChatGPT 검색량이 구글의 약 5분의 1에 이르렀습니다. 기존 검색 대신 AI에게 묻는 사람이 늘고 있다는 뜻입니다."}},
-    {cat:"trend", d:"12/11/2026", source:"AIToolly", url:"https://aitoolly.com/ai-news/2026-11-12",
-     t:{vi:"United Airlines chặn trợ lý AI cá nhân đặt vé máy bay", en:"United Airlines blocks personal AI assistants from booking flights", zh:"美联航禁止个人 AI 助手代订机票", ko:"유나이티드항공, 개인 AI 비서의 항공권 예약 차단"},
-     s:{vi:"Hãng hàng không United Airlines chặn các trợ lý AI cá nhân tự đặt vé vì lo ngại quyền riêng tư và quy định pháp lý, cho thấy doanh nghiệp đang lúng túng khi AI tự thao tác thay người dùng.",
-        en:"United Airlines is blocking personal AI assistants from booking flights over privacy and regulatory concerns, showing how companies are struggling with AI tools acting on users' behalf.",
-        zh:"美联航出于隐私和监管考虑，禁止个人 AI 助手自动订票，显示企业在面对代替用户操作的 AI 工具时仍在摸索。",
-        ko:"유나이티드항공이 개인정보와 규제 우려로 개인 AI 비서의 항공권 예약을 막았습니다. 사용자를 대신해 움직이는 AI 도구에 기업들이 아직 고심하고 있음을 보여 줍니다."}},
-    {cat:"tech", d:"11/2026", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-     t:{vi:"OpenAI ra mắt Images 2.6, tạo ảnh nhanh hơn 50%", en:"OpenAI launches Images 2.6, generating pictures 50% faster", zh:"OpenAI 发布 Images 2.6，生成图像速度提升约50%", ko:"OpenAI, 이미지 생성 50% 빨라진 Images 2.6 공개"},
-     s:{vi:"OpenAI vừa ra công cụ tạo ảnh Images 2.6, tạo ảnh nhanh hơn khoảng 50 phần trăm, thêm tính năng xuất ảnh động GIF, xuất file SVG và chỉnh sửa ảnh theo vùng được đánh dấu.",
-        en:"OpenAI has released its Images 2.6 image generator, which creates images about 50 percent faster and adds animated GIF export, SVG export, and editing by marked region.",
-        zh:"OpenAI 推出图像生成工具 Images 2.6，生成速度提升约百分之五十，并新增动态 GIF 导出、SVG 导出以及按标记区域编辑的功能。",
-        ko:"OpenAI가 이미지 생성 도구 Images 2.6을 공개했습니다. 생성 속도가 약 50퍼센트 빨라졌고 움직이는 GIF 내보내기, SVG 내보내기, 표시한 영역 편집 기능이 추가되었습니다."}},
-    {cat:"tech", d:"11/2026", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-     t:{vi:"Kling 4.0 làm được clip dài tới 30 giây", en:"Kling 4.0 can create clips up to 30 seconds long", zh:"可灵 4.0 可生成长达30秒的视频", ko:"클링 4.0, 최대 30초 길이 영상 제작 가능"},
-     s:{vi:"Công cụ video AI Kling 4.0 của Kuaishou cho phép tạo clip dài tới 30 giây và điều khiển tới 10 khung hình chính, mở ra nhiều khả năng dựng video sản phẩm bằng AI.",
-        en:"Kuaishou's Kling 4.0 AI video tool can generate clips up to 30 seconds long and control up to 10 keyframes, opening new ways to build product videos with AI.",
-        zh:"快手的 AI 视频工具可灵 4.0 可以生成长达30秒的视频，并可控制多达10个关键帧，为用 AI 制作产品视频带来更多可能。",
-        ko:"콰이쇼우의 AI 영상 도구 클링 4.0은 최대 30초 길이의 영상을 만들 수 있고 최대 10개의 키프레임을 제어할 수 있어, AI로 제품 영상을 만드는 데 더 많은 가능성을 엽니다."}},
-    {cat:"tech", d:"11/2026", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-     t:{vi:"FLUX 3 Max biến ảnh tĩnh thành video trong vài giây", en:"FLUX 3 Max turns still images into video in seconds", zh:"FLUX 3 Max 数秒内将静态图片变成视频", ko:"FLUX 3 Max, 정지 이미지를 몇 초 만에 영상으로"},
-     s:{vi:"Mô hình FLUX 3 Max có thể biến ảnh tĩnh thành video rất nhanh, theo nhà phát triển chỉ mất khoảng 12 giây cho một clip 10 giây.",
-        en:"The FLUX 3 Max model can turn a still image into video very quickly, taking only about 12 seconds for a 10-second clip according to its developer.",
-        zh:"FLUX 3 Max 模型可以非常快速地将静态图片转换为视频，据开发者称，制作一段10秒的视频只需约12秒。",
-        ko:"FLUX 3 Max 모델은 정지 이미지를 매우 빠르게 영상으로 바꿀 수 있으며, 개발사에 따르면 10초짜리 영상을 만드는 데 약 12초밖에 걸리지 않습니다."}},
-    {cat:"news", d:"26/11/2026", source:"VnExpress", url:"https://vnexpress.net/viettel-bat-dau-cung-cap-internet-ve-tinh-starlink-5149233.html",
-     t:{vi:"Viettel bắt đầu cung cấp Internet vệ tinh Starlink toàn quốc", en:"Viettel begins offering Starlink satellite internet nationwide", zh:"Viettel 开始在越南全国提供星链卫星互联网", ko:"비엣텔, 베트남 전국에 스타링크 위성 인터넷 제공 시작"},
-     s:{vi:"Từ ngày 26 tháng 11, Viettel bắt đầu bán Internet vệ tinh Starlink trên toàn quốc, với thiết bị từ 9,3 triệu đồng và gói cước từ 1,59 triệu đồng mỗi tháng, tốc độ trên 400 megabit mỗi giây.",
-        en:"From November 26, Viettel began selling Starlink satellite internet across Vietnam, with equipment from 9.3 million dong and plans from 1.59 million dong per month at speeds above 400 megabits per second.",
-        zh:"从11月26日起，Viettel 开始在越南全国销售星链卫星互联网，设备价格从930万越南盾起，套餐每月从159万越南盾起，速度超过每秒400兆比特。",
-        ko:"11월 26일부터 비엣텔이 베트남 전국에서 스타링크 위성 인터넷 판매를 시작했습니다. 장비는 930만 동부터, 요금제는 월 159만 동부터이며 속도는 초당 400메가비트 이상입니다."}},
-    {cat:"news", d:"26/11/2026", source:"GenK", url:"https://genk.vn/anthropic-va-openai-chan-chung-cat-du-lieu-lam-ai-trung-quoc-khon-don-cong-suc-khai-thac-tang-gap-10-lan-nguy-co-tut-hau-voi-my-den-9-thang-165261126205444579.chn",
-     t:{vi:"Anthropic và OpenAI chặn khai thác dữ liệu, AI Trung Quốc gặp khó", en:"Anthropic and OpenAI curb data extraction, challenging Chinese AI", zh:"Anthropic 与 OpenAI 封堵数据蒸馏，中国 AI 承压", ko:"앤트로픽과 OpenAI, 데이터 추출 차단으로 중국 AI 압박"},
-     s:{vi:"Anthropic và OpenAI siết chặt việc khai thác dữ liệu hàng loạt từ mô hình của họ, khiến các công ty AI Trung Quốc tốn công hơn và khoảng cách với Mỹ có thể nới rộng.",
-        en:"Anthropic and OpenAI have tightened measures against mass data extraction from their models, making it harder for Chinese AI firms and potentially widening the gap with the US.",
-        zh:"Anthropic 和 OpenAI 加强了防止从其模型大规模提取数据的措施，使中国 AI 公司更加吃力，与美国的差距可能进一步拉大。",
-        ko:"앤트로픽과 OpenAI가 자사 모델에서 대량으로 데이터를 추출하는 것을 막는 조치를 강화하면서, 중국 AI 기업들이 더 어려움을 겪고 미국과의 격차가 더 벌어질 수 있습니다."}},
-    {cat:"news", d:"25/11/2026", source:"GenK", url:"https://genk.vn/trieu-tien-bat-ngo-trinh-lang-chatbot-ai-rieng-mang-ten-suoi-nguon-tri-tue-165261125153020929.chn",
-     t:{vi:"Triều Tiên trình làng chatbot AI riêng tên Suối Nguồn Trí Tuệ", en:"North Korea unveils its own AI chatbot, 'Fountain of Wisdom'", zh:"朝鲜推出自研 AI 聊天机器人“智慧之泉”", ko:"북한, 자체 AI 챗봇 '지혜의 샘' 공개"},
-     s:{vi:"Triều Tiên lần đầu giới thiệu một chatbot AI do nhà nước phát triển, giao diện giống ChatGPT nhưng bị giới hạn chặt về chủ đề được hỏi.",
-        en:"North Korea has for the first time introduced a state-developed AI chatbot with an interface similar to ChatGPT, but with tightly restricted topics.",
-        zh:"朝鲜首次推出由国家开发的 AI 聊天机器人，界面类似 ChatGPT，但可询问的话题受到严格限制。",
-        ko:"북한이 국가가 개발한 AI 챗봇을 처음으로 공개했습니다. 인터페이스는 ChatGPT와 비슷하지만 질문할 수 있는 주제가 엄격히 제한됩니다."}},
-    {cat:"trend", d:"18/11/2026", source:"Dân Trí", url:"https://dantri.com.vn/cong-nghe/ban-khuon-mat-cho-ai-dong-phim-nguoi-that-co-the-nhan-toi-700-usd-20261118141411375.htm",
-     t:{vi:"Cho AI thuê khuôn mặt đóng phim, người thật nhận tới 700 đô", en:"Renting your face to AI films can pay up to $700", zh:"把脸租给 AI 拍电影，真人每次最高可得700美元", ko:"AI 영화에 얼굴 빌려주면 한 번에 최대 700달러"},
-     s:{vi:"Một xu hướng mới đang nổi: người thật cấp phép khuôn mặt cho các công ty làm phim bằng AI, và có thể nhận tới 700 đô la Mỹ cho mỗi lần sử dụng.",
-        en:"A new trend is emerging: real people license their faces to AI film companies and can earn up to 700 US dollars each time their face is used.",
-        zh:"一种新趋势正在兴起：真人把自己的脸授权给用 AI 制作电影的公司，每次使用最高可获得700美元。",
-        ko:"새로운 트렌드가 떠오르고 있습니다. 실제 사람이 AI 영화 제작사에 자신의 얼굴 사용을 허가하고, 얼굴이 사용될 때마다 최대 700달러를 받을 수 있습니다."}},
-    {cat:"social", source:"AccessTrade", url:"https://accesstrade.vn/san-pham-hot-trend/",
-     t:{vi:"Video ngắn tiếp tục thống trị mạng xã hội năm 2026", en:"Short-form video keeps dominating social media in 2026", zh:"2026年短视频继续主导社交媒体", ko:"2026년에도 숏폼 영상이 소셜미디어를 주도"},
-     s:{vi:"Các báo cáo xu hướng cho thấy video ngắn trên TikTok, Reels và Shorts tiếp tục thống trị mạng xã hội năm 2026, và chọn đúng ngách sản phẩm là cách ra đơn affiliate dễ nhất.",
-        en:"Trend reports show that short videos on TikTok, Reels and Shorts continue to dominate social media in 2026, and picking the right product niche is the easiest way to earn affiliate sales.",
-        zh:"趋势报告显示，TikTok、Reels 和 Shorts 上的短视频在2026年继续主导社交媒体，而选对产品细分领域是最容易带来联盟销售的方式。",
-        ko:"트렌드 보고서에 따르면 틱톡, 릴스, 쇼츠의 숏폼 영상이 2026년에도 소셜미디어를 주도하고 있으며, 알맞은 제품 틈새를 고르는 것이 제휴 판매를 올리는 가장 쉬운 방법입니다."}}
-  ];
+  var NEWS = []; // loaded from news.json
 
   // Newest first; undated items go last
   function dkey(d){ if(!d) return 0; var p=d.split("/").map(Number); return p.length===3?p[2]*10000+p[1]*100+p[0]:p[1]*10000+p[0]*100; }
-  NEWS=NEWS.map(function(n,i){return {n:n,i:i};}).sort(function(a,b){ return dkey(b.n.d)-dkey(a.n.d)||a.i-b.i; }).map(function(x){return x.n;});
+  function sortNews(list){ return list.map(function(n,i){return {n:n,i:i};}).sort(function(a,b){ return dkey(b.n.d)-dkey(a.n.d)||a.i-b.i; }).map(function(x){return x.n;}); }
 
   var state = { lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
   var synth = window.speechSynthesis;
@@ -463,7 +342,10 @@ button{font-family:inherit}
     if(voices.length && !list.length){ showNote(u().noVoice); } else { hideNote(); }
   }
   function showNote(m){ el.note.textContent=m; el.note.hidden=false; }
-  function hideNote(){ el.note.hidden=true; }
+  function hideNote(){ el.note.hidden=true; tipShown=false; }
+  var tipShown=false;
+  function showTip(soft){ if(soft&&tipShown) return; showNote(u().tip); tipShown=true; }
+  function hideNoteIfTip(){ /* keep tip visible on iOS: speaking may still be muted by the silent switch */ if(tipShown&&!IOS) hideNote(); }
 
   function filtered(){ return NEWS.map(function(n,i){return {n:n,i:i};}).filter(function(x){ return state.cat==="all"||x.n.cat===state.cat; }); }
 
@@ -516,7 +398,7 @@ button{font-family:inherit}
     document.documentElement.setAttribute("lang", LANGS[state.lang].htmlLang);
     el.brandTag.textContent=u().tag; el.sideTitle.textContent=u().side;
     el.lblVoice.textContent=u().voice; el.lblSpeed.textContent=u().speed;
-    el.gF.textContent=u().female; el.gM.textContent=u().male; el.foot.textContent=u().foot;
+    el.gF.textContent=u().female; el.gM.textContent=u().male; el.foot.textContent=(state.updated?u().upd+": "+state.updated+" · ":"")+u().foot;
   }
   function setLang(k){
     state.lang=k; renderFlags(); applyLangUI(); renderSide(); updateVoiceNote();
@@ -533,16 +415,11 @@ button{font-family:inherit}
       if(p) out.push(p); });
     return out;
   }
-  // iOS/Android need the first speak() inside a tap; this silent utterance unlocks audio
-  var unlocked=false;
-  function unlock(){
-    if(unlocked||!ttsOK) return; unlocked=true;
-    try{ var w=new SpeechSynthesisUtterance(" "); w.volume=0; w.lang=LANGS[state.lang].code; synth.speak(w); }catch(e){}
-  }
+  var IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  var watchdog=null;
   var token=0;
   function playAt(i){
     if(!ttsOK){ updateVoiceNote(); return; }
-    unlock();
     if(!state.queue.length) state.queue=filtered().map(function(q){return q.i;});
     state.index=i; state.playing=true;
     var my=++token;
@@ -555,12 +432,14 @@ button{font-family:inherit}
       var utt=new SpeechSynthesisUtterance(list[k]);
       utt.lang=LANGS[state.lang].code; utt.rate=state.rate;
       if(v) utt.voice=v;
+      utt.onstart=function(){ clearTimeout(watchdog); hideNoteIfTip(); };
       utt.onend=function(){ if(my===token){ k++; say(); } };
       utt.onerror=function(ev){ if(my!==token) return; if(ev&&(ev.error==="interrupted"||ev.error==="canceled")) return; k++; say(); };
-      try{ synth.resume(); synth.speak(utt); }catch(e){ updateVoiceNote(); }
+      try{ synth.speak(utt); }catch(e){ updateVoiceNote(); }
+      if(k===0){ clearTimeout(watchdog); watchdog=setTimeout(function(){ if(my===token&&state.playing&&!synth.speaking){ showTip(); } else if(my===token&&state.playing&&IOS){ showTip(true); } },3000); }
     }
     // Chrome Android drops a speak() issued right after cancel(); wait a moment if something was playing
-    if(busy){ setTimeout(say,120); } else { say(); }
+    if(busy&&!IOS){ setTimeout(say,120); } else { say(); }
     reflect();
   }
   function next(auto){
@@ -616,6 +495,10 @@ button{font-family:inherit}
 
   renderFlags(); applyLangUI(); renderSide(); renderFeed(); reflect();
   if(!ttsOK) updateVoiceNote();
+  fetch("news.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+    NEWS=sortNews(j.items||[]); state.updated=j.updated||"";
+    applyLangUI(); renderSide(); reflect();
+  }).catch(function(){ el.feedHead.textContent="⚠ news.json"; });
 })();
 </script>
 </body>
