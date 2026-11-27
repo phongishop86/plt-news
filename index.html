@@ -261,25 +261,25 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
         foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen to this", feedAll:"All topics",
         foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听这条", feedAll:"全部栏目",
         foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
         foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
@@ -343,13 +343,14 @@ button{font-family:inherit}
   function renderVoiceSel(){
     var sel=el.voiceSel, list=voicesFor(state.lang).slice().sort(function(a,b){ return quality(b)-quality(a)||a.name.localeCompare(b.name); });
     sel.innerHTML=""; var o=document.createElement("option"); o.value=""; o.textContent=u().auto+" ("+(state.gender==="male"?u().male:u().female)+")"; sel.appendChild(o);
+    var od=document.createElement("option"); od.value="__default__"; od.textContent=u().sysdef; sel.appendChild(od);
     list.forEach(function(v){ var op=document.createElement("option"); op.value=v.name; op.textContent=niceName(v)+(v.localService===false?" ☁":""); sel.appendChild(op); });
-    var cur=prefs[state.lang]||""; if(cur&&!list.some(function(v){return v.name===cur;})) cur="";
+    var cur=prefs[state.lang]||""; if(cur&&cur!=="__default__"&&!list.some(function(v){return v.name===cur;})) cur="";
     sel.value=cur; sel.hidden=!list.length; el.lblPick.hidden=!list.length;
   }
   function pickVoice(langKey,gender){
     var list=voicesFor(langKey); if(!list.length) return null;
-    var chosen=prefs[langKey]; if(chosen){ var c=list.filter(function(v){return v.name===chosen;}); if(c.length) return c[0]; }
+    var chosen=prefs[langKey]; if(chosen==="__default__") return null; if(chosen){ var c=list.filter(function(v){return v.name===chosen;}); if(c.length) return c[0]; }
     var best=list.filter(function(v){return quality(v)>=3;}); if(best.length>1) list=best.concat(list.filter(function(v){return quality(v)<3;}));
     var want=gender==="male"?MALE_HINT:FEMALE_HINT, avoid=gender==="male"?FEMALE_HINT:MALE_HINT;
     var hit=list.filter(function(v){return want.test(v.name);}); if(hit.length) return hit[0];
