@@ -3,6 +3,150 @@
  "items": [
   {
    "cat": "tech",
+   "d": "27/11/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/chia-tay-hoan-toan-ma-nguon-android-cua-my-he-dieu-hanh-tu-viet-cua-huawei-chinh-thuc-can-moc-100-trieu-thiet-bi-165261127082339634.chn",
+   "t": {
+    "vi": "Hệ điều hành HarmonyOS của Huawei vượt mốc 100 triệu thiết bị",
+    "en": "Huawei's HarmonyOS passes 100 million devices",
+    "zh": "华为鸿蒙系统设备数突破一亿台",
+    "ko": "화웨이 하모니OS, 기기 1억 대 돌파"
+   },
+   "s": {
+    "vi": "Huawei cho biết HarmonyOS đã chạy trên hơn một trăm triệu điện thoại, máy tính bảng và máy tính. Từ phiên bản 5, hệ điều hành này không còn dùng mã nguồn Android và đã có hơn bốn trăm sáu mươi nghìn ứng dụng.",
+    "en": "Huawei says HarmonyOS now runs on more than one hundred million phones, tablets and PCs. Since version five it no longer uses Android code, and it now offers over four hundred sixty thousand apps.",
+    "zh": "华为表示，鸿蒙系统已运行在超过一亿台手机、平板和电脑上。从第五版起，该系统不再使用安卓代码，目前已有超过四十六万款应用和服务。",
+    "ko": "화웨이는 하모니OS가 1억 대가 넘는 스마트폰, 태블릿, PC에서 쓰이고 있다고 밝혔습니다. 5버전부터는 안드로이드 코드를 쓰지 않으며, 앱과 서비스는 46만 개가 넘습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "27/11/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/lg-cong-bo-co-cau-to-chuc-moi-va-tap-trung-vao-mang-robot-ai-165261127163049152.chn",
+   "t": {
+    "vi": "LG tái cơ cấu, dồn sức cho robot và AI",
+    "en": "LG reorganizes to focus on robots and AI",
+    "zh": "LG 调整组织架构，聚焦机器人与人工智能",
+    "ko": "LG전자, 조직 개편으로 로봇·AI에 집중"
+   },
+   "s": {
+    "vi": "LG Electronics công bố bộ máy mới cho năm 2027 với bốn mươi bốn lãnh đạo được bổ nhiệm. Hãng lập thêm đơn vị làm hệ thống làm mát cho trung tâm dữ liệu AI và đơn vị công nghệ xe hơi.",
+    "en": "LG Electronics announced its 2027 leadership lineup with forty-four executive appointments. It also created new units for AI data center cooling and vehicle technology.",
+    "zh": "LG电子公布了2027年的新管理架构，共任命四十四名高管，并新设人工智能数据中心冷却部门和汽车技术部门。",
+    "ko": "LG전자가 2027년 조직 개편을 발표하며 임원 44명을 선임했습니다. AI 데이터센터 냉각과 차량 기술을 맡을 새 조직도 만들었습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "27/11/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/nvidia-chan-don-hang-chip-toi-4-nuoc-dong-nam-a-165261127075013802.chn",
+   "t": {
+    "vi": "Nvidia tạm dừng giao máy chủ chip AI tới 4 nước Đông Nam Á",
+    "en": "Nvidia pauses AI server shipments to four Southeast Asian countries",
+    "zh": "英伟达暂停向东南亚四国发货AI服务器",
+    "ko": "엔비디아, 동남아 4개국에 AI 서버 출하 일시 중단"
+   },
+   "s": {
+    "vi": "Nvidia đề nghị các đối tác tạm ngừng giao máy chủ dùng chip của hãng tới Malaysia, Singapore, Thái Lan và Indonesia. Lý do là quy định xuất khẩu mới của Mỹ yêu cầu giấy phép cho một số chip AI cao cấp vào khu vực.",
+    "en": "Nvidia has asked partners to pause shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new US export rules requiring licences for some advanced AI chips sent to the region.",
+    "zh": "英伟达要求合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发货搭载其芯片的服务器，原因是美国新出口规定要求部分高端AI芯片进入该地区须获许可。",
+    "ko": "엔비디아가 협력사에 말레이시아, 싱가포르, 태국, 인도네시아로의 자사 칩 탑재 서버 출하를 멈춰 달라고 요청했습니다. 일부 고급 AI 칩에 허가를 요구하는 미국의 새 수출 규정 때문입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/11/2026",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/canh-bao-nguy-co-gia-tang-cac-cuoc-tan-cong-mang-su-dung-ai-dip-black-friday-post1150999.vnp",
+   "t": {
+    "vi": "Cảnh báo tấn công mạng dùng AI tăng mạnh dịp Black Friday",
+    "en": "Warning of more AI-powered cyberattacks around Black Friday",
+    "zh": "黑色星期五期间AI网络攻击风险上升",
+    "ko": "블랙프라이데이 맞아 AI 활용 사이버 공격 경고"
+   },
+   "s": {
+    "vi": "Các chuyên gia bảo hiểm an ninh mạng cảnh báo AI đang giúp tin tặc tấn công nhanh và nguy hiểm hơn trong mùa mua sắm. Nhà bán lẻ dễ bị ảnh hưởng qua các dịch vụ bên thứ ba như thanh toán và điện toán đám mây.",
+    "en": "Cyber insurance experts warn that AI is making attacks faster and more damaging during the shopping season. Retailers are exposed through third-party services such as payments and cloud platforms.",
+    "zh": "网络保险专家警告，在购物旺季，人工智能让网络攻击更快、破坏更大。零售商容易通过支付和云服务等第三方服务受到波及。",
+    "ko": "사이버 보험 전문가들은 쇼핑 시즌에 AI가 공격을 더 빠르고 위험하게 만든다고 경고했습니다. 소매업체는 결제나 클라우드 같은 외부 서비스를 통해 피해를 입을 수 있습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "27/11/2026",
+   "source": "VTV",
+   "url": "https://vtv.vn/black-friday-2026-pho-xa-giam-nhiet-suc-mua-dich-chuyen-len-san-so-100261127192055258.htm",
+   "t": {
+    "vi": "Black Friday 2026: phố mua sắm vắng, sức mua chuyển lên sàn số",
+    "en": "Black Friday 2026: quieter streets as shoppers move online",
+    "zh": "2026年黑色星期五：街头降温，购物转向线上",
+    "ko": "2026 블랙프라이데이: 거리는 한산, 소비는 온라인으로"
+   },
+   "s": {
+    "vi": "Tại Thành phố Hồ Chí Minh, cửa hàng giảm giá tới bảy mươi phần trăm nhưng lượng khách chỉ nhích nhẹ, trong khi mua sắm trên sàn số tăng. Khảo sát của Kantar cho thấy bảy mươi chín phần trăm người Việt định chi nhiều hơn cho dịp cuối năm và Tết.",
+    "en": "In Ho Chi Minh City, stores offered up to seventy percent off but foot traffic barely rose, while online shopping grew. A Kantar survey found seventy-nine percent of Vietnamese plan to spend more for year-end and Tet.",
+    "zh": "在胡志明市，商店折扣高达七折以上，但客流仅小幅增加，网购则在增长。凯度调查显示，百分之七十九的越南人计划在年底和春节期间增加消费。",
+    "ko": "호찌민시 매장들은 최대 70% 할인을 내걸었지만 손님은 조금 늘었을 뿐이고, 온라인 쇼핑은 늘었습니다. 칸타 조사에 따르면 베트남인의 79%가 연말과 설에 지출을 늘릴 계획입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "27/11/2026",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-adobe-adbe-forecasting-47-181250702.html",
+   "t": {
+    "vi": "Adobe dự báo doanh số online tuần Cyber Week đạt 47,5 tỷ đô",
+    "en": "Adobe forecasts 47.5 billion dollars in Cyber Week online sales",
+    "zh": "Adobe预测网络周线上销售额达475亿美元",
+    "ko": "어도비, 사이버 위크 온라인 매출 475억 달러 전망"
+   },
+   "s": {
+    "vi": "Adobe dự báo người mua trên toàn cầu sẽ chi khoảng bốn mươi bảy tỷ rưỡi đô la mua sắm trực tuyến từ Lễ Tạ ơn đến Cyber Monday. Hãng cho rằng công cụ AI đang ảnh hưởng tới cách nhà bán lẻ định giá, cá nhân hóa và khuyến mãi.",
+    "en": "Adobe expects shoppers worldwide to spend about forty-seven and a half billion dollars online from Thanksgiving through Cyber Monday. It says AI tools are shaping how retailers set prices, personalize and run promotions.",
+    "zh": "Adobe预计，从感恩节到网络星期一，全球消费者线上消费约四百七十五亿美元。该公司认为，人工智能工具正在影响零售商的定价、个性化和促销方式。",
+    "ko": "어도비는 추수감사절부터 사이버 먼데이까지 전 세계 온라인 소비가 약 475억 달러에 이를 것으로 내다봤습니다. AI 도구가 소매업체의 가격 책정, 개인화, 판촉 방식에 영향을 주고 있다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/11/2026",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/11/27/germany-and-austria-push-for-european-ownership-of-tiktok",
+   "t": {
+    "vi": "Đức và Áo muốn TikTok châu Âu thuộc sở hữu châu Âu",
+    "en": "Germany and Austria push for European ownership of TikTok",
+    "zh": "德国和奥地利推动TikTok欧洲业务由欧洲人持有",
+    "ko": "독일·오스트리아, 틱톡 유럽 사업의 유럽 소유 추진"
+   },
+   "s": {
+    "vi": "Đức và Áo kêu gọi mảng kinh doanh châu Âu của TikTok, kể cả thuật toán đề xuất và quyền truy cập dữ liệu, do châu Âu kiểm soát. TikTok bác đề xuất này và nhắc tới chương trình bảo vệ dữ liệu trị giá mười hai tỷ euro của mình.",
+    "en": "Germany and Austria want TikTok's European business, including its recommendation algorithm and data access, placed under European control. TikTok rejected the idea, pointing to its twelve billion euro data protection programme.",
+    "zh": "德国和奥地利呼吁将TikTok的欧洲业务，包括推荐算法和数据访问，置于欧洲控制之下。TikTok拒绝了这一提议，并提到其投入一百二十亿欧元的数据保护计划。",
+    "ko": "독일과 오스트리아는 추천 알고리즘과 데이터 접근을 포함한 틱톡의 유럽 사업을 유럽이 통제해야 한다고 요구했습니다. 틱톡은 120억 유로 규모의 데이터 보호 계획을 들며 이를 거부했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/11/2026",
+   "source": "BNEWS",
+   "url": "https://bnews.vn/tiktok-shop-ho-tro-230-trieu-dong-cho-moi-nha-ban-hang-dia-phuong-dip-tet/445839.html",
+   "t": {
+    "vi": "TikTok Shop hỗ trợ tới 230 triệu đồng cho nhà bán hàng địa phương dịp Tết",
+    "en": "TikTok Shop offers up to 230 million dong to local sellers for Tet",
+    "zh": "TikTok Shop春节期间为本地卖家提供最高二点三亿越南盾支持",
+    "ko": "틱톡샵, 설 맞아 지역 판매자에 최대 2억3천만 동 지원"
+   },
+   "s": {
+    "vi": "Nhà bán hàng địa phương mới đủ điều kiện trước ngày ba mươi mốt tháng mười hai được miễn phí hoa hồng sáu mươi ngày, kèm tín dụng quảng cáo và voucher. TikTok Shop cho biết mùa Tết trước đã bán hơn hai triệu tám trăm nghìn đơn áo dài.",
+    "en": "New local sellers who qualify before December thirty-first get sixty days without commission, plus ad credit and vouchers. TikTok Shop says it sold more than two point eight million ao dai orders last Tet season.",
+    "zh": "在十二月三十一日前符合条件的新本地卖家可享六十天免佣金，并获得广告额度和优惠券。TikTok Shop表示，上个春节季售出了超过二百八十万单奥黛。",
+    "ko": "12월 31일 전에 조건을 갖춘 신규 지역 판매자는 60일간 수수료가 면제되고 광고 크레딧과 쿠폰도 받습니다. 틱톡샵은 지난 설 시즌에 아오자이 주문이 280만 건을 넘었다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
    "d": "18/11/2026",
    "source": "The Neuron",
    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/",
@@ -17,42 +161,6 @@
     "en": "OpenAI has released GPT-6.2 Astra and Sol, two models aimed at professional work that also cut the computing cost of complex tasks.",
     "zh": "OpenAI 发布了 GPT-6.2 Astra 和 Sol 两款模型，面向专业工作，同时降低处理复杂任务的计算成本。",
     "ko": "OpenAI가 전문 업무를 겨냥한 두 모델 GPT-6.2 Astra와 Sol을 공개했습니다. 복잡한 작업의 연산 비용도 줄였습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "05/11/2026",
-   "source": "Gizmochina",
-   "url": "https://www.gizmochina.com/?p=762314",
-   "t": {
-    "vi": "Motorola Signature 27 ra mắt, hứa cập nhật hệ điều hành 7 năm",
-    "en": "Motorola Signature 27 launches with seven years of OS upgrades",
-    "zh": "摩托罗拉 Signature 27 发布，承诺七年系统升级",
-    "ko": "모토로라 시그니처 27 출시, 7년 OS 업데이트 약속"
-   },
-   "s": {
-    "vi": "Motorola ra mắt điện thoại cao cấp Signature 27 từ ngày 5 tháng 11, nổi bật với loa Bang và Olufsen, hệ thống tản nhiệt mới và cam kết bảy năm nâng cấp hệ điều hành.",
-    "en": "Motorola launched its premium Signature 27 phone on November 5, featuring Bang and Olufsen audio, a new cooling system and a promise of seven years of OS upgrades.",
-    "zh": "摩托罗拉于11月5日推出高端手机 Signature 27，主打 Bang and Olufsen 音效、全新散热系统，并承诺七年系统升级。",
-    "ko": "모토로라가 11월 5일 프리미엄 스마트폰 시그니처 27을 출시했습니다. 뱅앤올룹슨 오디오, 새로운 냉각 시스템, 7년간의 운영체제 업그레이드가 특징입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "10/11/2026",
-   "source": "SGGP",
-   "url": "https://www.sggp.org.vn/san-pham-cong-nghe/",
-   "t": {
-    "vi": "Kaspersky phát hiện tấn công mạng dùng AI và mã hóa hậu lượng tử",
-    "en": "Kaspersky uncovers cyberattacks using AI and post-quantum encryption",
-    "zh": "卡巴斯基发现利用 AI 和后量子加密的网络攻击",
-    "ko": "카스퍼스키, AI와 양자내성 암호를 쓰는 사이버 공격 발견"
-   },
-   "s": {
-    "vi": "Hãng bảo mật Kaspersky cho biết đã phát hiện một chiến dịch tấn công mạng sử dụng trí tuệ nhân tạo kết hợp mã hóa hậu lượng tử, cho thấy tin tặc đang áp dụng công nghệ mới rất nhanh.",
-    "en": "Security firm Kaspersky says it has found a cyberattack campaign that combines artificial intelligence with post-quantum encryption, showing how quickly attackers adopt new technology.",
-    "zh": "安全公司卡巴斯基表示，发现了一场结合人工智能与后量子加密的网络攻击活动，显示黑客正在迅速采用新技术。",
-    "ko": "보안 기업 카스퍼스키는 인공지능과 양자내성 암호를 결합한 사이버 공격 캠페인을 발견했다고 밝혔습니다. 해커들이 새 기술을 매우 빠르게 도입하고 있음을 보여 줍니다."
    }
   },
   {
@@ -75,42 +183,6 @@
   },
   {
    "cat": "news",
-   "d": "14/11/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/cong-nghe-14-11-facebook-xoa-trang-ca-nhan-phu-tu-thang-12-188261114080134307.chn",
-   "t": {
-    "vi": "Jensen Huang rời ghế CEO, vốn hóa NVIDIA mất 1.600 tỷ đô",
-    "en": "Jensen Huang steps down as CEO; NVIDIA loses $1.6 trillion in value",
-    "zh": "黄仁勋卸任 CEO，英伟达市值蒸发1.6万亿美元",
-    "ko": "젠슨 황 CEO 사임, 엔비디아 시가총액 1조6천억 달러 증발"
-   },
-   "s": {
-    "vi": "Vốn hóa của NVIDIA giảm khoảng 1.600 tỷ đô la Mỹ từ ngày 2 tháng 10 đến ngày 12 tháng 11. Ông Jensen Huang đã từ chức CEO vào ngày 12 tháng 11.",
-    "en": "NVIDIA's market value fell by about 1.6 trillion US dollars between October 2 and November 12. Jensen Huang resigned as CEO on November 12.",
-    "zh": "从10月2日到11月12日，英伟达市值下跌约1.6万亿美元。黄仁勋已于11月12日辞去首席执行官职务。",
-    "ko": "엔비디아의 시가총액이 10월 2일부터 11월 12일까지 약 1조6천억 달러 줄었습니다. 젠슨 황은 11월 12일 CEO직에서 사임했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/11/2026",
-   "source": "SGGP",
-   "url": "https://www.sggp.org.vn/thitruong-chinhsach/",
-   "t": {
-    "vi": "Việt Nam và Nhật Bản tài trợ 11 dự án bán dẫn gần 500 tỷ đồng",
-    "en": "Vietnam and Japan fund 11 chip research projects worth nearly 500 billion dong",
-    "zh": "越日资助11个半导体研究项目，总额近5000亿越南盾",
-    "ko": "베트남·일본, 약 5천억 동 규모 반도체 연구 11건 지원"
-   },
-   "s": {
-    "vi": "Thuộc chương trình NEXUS, Việt Nam và Nhật Bản tài trợ 11 dự án hợp tác nghiên cứu bán dẫn với tổng giá trị gần 500 tỷ đồng.",
-    "en": "Under the NEXUS program, Vietnam and Japan are funding 11 joint semiconductor research projects worth nearly 500 billion dong in total.",
-    "zh": "在 NEXUS 计划下，越南和日本共同资助11个半导体合作研究项目，总额近5000亿越南盾。",
-    "ko": "NEXUS 프로그램에 따라 베트남과 일본이 총 5천억 동 가까운 규모의 반도체 공동 연구 과제 11건을 지원합니다."
-   }
-  },
-  {
-   "cat": "news",
    "d": "19/11/2026",
    "source": "Mekong ASEAN",
    "url": "https://mekongasean.vn/thiet-bi-wi-fi-cua-vnpt-co-the-nghe-hieu-tieng-viet-dieu-khien-giong-noi-62022.html",
@@ -129,24 +201,6 @@
   },
   {
    "cat": "social",
-   "d": "14/11/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/cong-nghe-14-11-facebook-xoa-trang-ca-nhan-phu-tu-thang-12-188261114080134307.chn",
-   "t": {
-    "vi": "Facebook sắp xóa trang cá nhân phụ từ tháng 12",
-    "en": "Facebook will remove secondary profiles from December",
-    "zh": "Facebook 将于12月起删除副个人主页",
-    "ko": "페이스북, 12월부터 보조 프로필 삭제"
-   },
-   "s": {
-    "vi": "Facebook sẽ xóa các trang cá nhân phụ từ tháng 12. Người dùng nên tải dữ liệu quan trọng, chuyển quyền quản trị nhóm sang hồ sơ chính, và cảnh giác với tin nhắn giả danh Meta đòi mật khẩu hoặc mã OTP.",
-    "en": "Facebook will remove secondary profiles starting in December. Users should download important data, move group admin rights to their main profile, and watch out for fake Meta messages asking for passwords or OTP codes.",
-    "zh": "Facebook 将从12月起删除副个人主页。用户应下载重要数据，把群组管理权转到主账号，并警惕冒充 Meta 索要密码或验证码的消息。",
-    "ko": "페이스북이 12월부터 보조 프로필을 삭제합니다. 중요한 데이터를 내려받고 그룹 관리자 권한을 기본 프로필로 옮기며, 비밀번호나 OTP를 요구하는 가짜 메타 메시지를 조심해야 합니다."
-   }
-  },
-  {
-   "cat": "social",
    "source": "VnReview",
    "url": "https://vnreview.vn/threads/meta-cam-tiet-quang-cao-lien-quan-toi-tiktok-tai-viet-nam-va-my-khong-viec-gi-phai-tiep-tay-cho-doi-thu.93275/",
    "t": {
@@ -160,114 +214,6 @@
     "en": "Meta has banned ads from ByteDance and TikTok on Facebook and Instagram in seven markets: the US, Canada, Egypt, Indonesia, Japan, Thailand and Vietnam.",
     "zh": "Meta 禁止字节跳动和 TikTok 在 Facebook 和 Instagram 上投放广告，涉及美国、加拿大、埃及、印度尼西亚、日本、泰国和越南七个市场。",
     "ko": "메타가 미국, 캐나다, 이집트, 인도네시아, 일본, 태국, 베트남 등 7개 시장에서 페이스북과 인스타그램의 바이트댄스·틱톡 광고를 금지했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "13/11/2026",
-   "source": "MarketingProfs",
-   "url": "https://www.marketingprofs.com/opinions/2026/56258/ai-update-november-13-2026-ai-news-and-views-from-the-past-week",
-   "t": {
-    "vi": "ChatGPT mở hồ sơ doanh nghiệp, cho thương hiệu tự xác minh",
-    "en": "ChatGPT opens business profiles that brands can claim and verify",
-    "zh": "ChatGPT 推出企业主页，品牌可认领并验证",
-    "ko": "ChatGPT, 브랜드가 인증할 수 있는 기업 프로필 도입"
-   },
-   "s": {
-    "vi": "OpenAI thử nghiệm khu vực dành cho doanh nghiệp trong ChatGPT: doanh nghiệp có thể nhận và xác minh thông tin của mình, xem số liệu mức độ hiển thị và tạo trợ lý AI riêng cho thương hiệu.",
-    "en": "OpenAI is testing a business hub in ChatGPT where organizations can claim and verify their presence, see visibility metrics and set up brand AI agents.",
-    "zh": "OpenAI 正在测试 ChatGPT 企业中心，企业可认领并验证自己的信息、查看曝光数据，并设置品牌专属 AI 助手。",
-    "ko": "OpenAI가 ChatGPT 안에 기업 허브를 시험 운영합니다. 기업은 자사 정보를 인증하고 노출 지표를 확인하며 브랜드 전용 AI 에이전트를 만들 수 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "06/11/2026",
-   "source": "MarketingProfs",
-   "url": "https://www.marketingprofs.com/opinions/2026/56257/ai-update-november-6-2026-ai-news-and-views-from-the-past-week",
-   "t": {
-    "vi": "Lượt tìm kiếm trên ChatGPT đã bằng một phần năm Google",
-    "en": "ChatGPT search volume reaches one-fifth of Google's",
-    "zh": "ChatGPT 搜索量已达谷歌的五分之一",
-    "ko": "ChatGPT 검색량, 구글의 5분의 1 수준 도달"
-   },
-   "s": {
-    "vi": "Theo OpenAI, lượng tìm kiếm trên ChatGPT đã đạt khoảng một phần năm so với Google, cho thấy người dùng ngày càng hỏi AI thay vì gõ tìm kiếm truyền thống.",
-    "en": "According to OpenAI, ChatGPT search volume has reached about one-fifth of Google's, a sign that more people now ask AI instead of using traditional search.",
-    "zh": "据 OpenAI 称，ChatGPT 的搜索量已达到谷歌的约五分之一，说明越来越多的人选择询问 AI 而不是传统搜索。",
-    "ko": "OpenAI에 따르면 ChatGPT 검색량이 구글의 약 5분의 1에 이르렀습니다. 기존 검색 대신 AI에게 묻는 사람이 늘고 있다는 뜻입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/11/2026",
-   "source": "AIToolly",
-   "url": "https://aitoolly.com/ai-news/2026-11-12",
-   "t": {
-    "vi": "United Airlines chặn trợ lý AI cá nhân đặt vé máy bay",
-    "en": "United Airlines blocks personal AI assistants from booking flights",
-    "zh": "美联航禁止个人 AI 助手代订机票",
-    "ko": "유나이티드항공, 개인 AI 비서의 항공권 예약 차단"
-   },
-   "s": {
-    "vi": "Hãng hàng không United Airlines chặn các trợ lý AI cá nhân tự đặt vé vì lo ngại quyền riêng tư và quy định pháp lý, cho thấy doanh nghiệp đang lúng túng khi AI tự thao tác thay người dùng.",
-    "en": "United Airlines is blocking personal AI assistants from booking flights over privacy and regulatory concerns, showing how companies are struggling with AI tools acting on users' behalf.",
-    "zh": "美联航出于隐私和监管考虑，禁止个人 AI 助手自动订票，显示企业在面对代替用户操作的 AI 工具时仍在摸索。",
-    "ko": "유나이티드항공이 개인정보와 규제 우려로 개인 AI 비서의 항공권 예약을 막았습니다. 사용자를 대신해 움직이는 AI 도구에 기업들이 아직 고심하고 있음을 보여 줍니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "11/2026",
-   "source": "Everypixel",
-   "url": "https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-   "t": {
-    "vi": "OpenAI ra mắt Images 2.6, tạo ảnh nhanh hơn 50%",
-    "en": "OpenAI launches Images 2.6, generating pictures 50% faster",
-    "zh": "OpenAI 发布 Images 2.6，生成图像速度提升约50%",
-    "ko": "OpenAI, 이미지 생성 50% 빨라진 Images 2.6 공개"
-   },
-   "s": {
-    "vi": "OpenAI vừa ra công cụ tạo ảnh Images 2.6, tạo ảnh nhanh hơn khoảng 50 phần trăm, thêm tính năng xuất ảnh động GIF, xuất file SVG và chỉnh sửa ảnh theo vùng được đánh dấu.",
-    "en": "OpenAI has released its Images 2.6 image generator, which creates images about 50 percent faster and adds animated GIF export, SVG export, and editing by marked region.",
-    "zh": "OpenAI 推出图像生成工具 Images 2.6，生成速度提升约百分之五十，并新增动态 GIF 导出、SVG 导出以及按标记区域编辑的功能。",
-    "ko": "OpenAI가 이미지 생성 도구 Images 2.6을 공개했습니다. 생성 속도가 약 50퍼센트 빨라졌고 움직이는 GIF 내보내기, SVG 내보내기, 표시한 영역 편집 기능이 추가되었습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "11/2026",
-   "source": "Everypixel",
-   "url": "https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-   "t": {
-    "vi": "Kling 4.0 làm được clip dài tới 30 giây",
-    "en": "Kling 4.0 can create clips up to 30 seconds long",
-    "zh": "可灵 4.0 可生成长达30秒的视频",
-    "ko": "클링 4.0, 최대 30초 길이 영상 제작 가능"
-   },
-   "s": {
-    "vi": "Công cụ video AI Kling 4.0 của Kuaishou cho phép tạo clip dài tới 30 giây và điều khiển tới 10 khung hình chính, mở ra nhiều khả năng dựng video sản phẩm bằng AI.",
-    "en": "Kuaishou's Kling 4.0 AI video tool can generate clips up to 30 seconds long and control up to 10 keyframes, opening new ways to build product videos with AI.",
-    "zh": "快手的 AI 视频工具可灵 4.0 可以生成长达30秒的视频，并可控制多达10个关键帧，为用 AI 制作产品视频带来更多可能。",
-    "ko": "콰이쇼우의 AI 영상 도구 클링 4.0은 최대 30초 길이의 영상을 만들 수 있고 최대 10개의 키프레임을 제어할 수 있어, AI로 제품 영상을 만드는 데 더 많은 가능성을 엽니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "11/2026",
-   "source": "Everypixel",
-   "url": "https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
-   "t": {
-    "vi": "FLUX 3 Max biến ảnh tĩnh thành video trong vài giây",
-    "en": "FLUX 3 Max turns still images into video in seconds",
-    "zh": "FLUX 3 Max 数秒内将静态图片变成视频",
-    "ko": "FLUX 3 Max, 정지 이미지를 몇 초 만에 영상으로"
-   },
-   "s": {
-    "vi": "Mô hình FLUX 3 Max có thể biến ảnh tĩnh thành video rất nhanh, theo nhà phát triển chỉ mất khoảng 12 giây cho một clip 10 giây.",
-    "en": "The FLUX 3 Max model can turn a still image into video very quickly, taking only about 12 seconds for a 10-second clip according to its developer.",
-    "zh": "FLUX 3 Max 模型可以非常快速地将静态图片转换为视频，据开发者称，制作一段10秒的视频只需约12秒。",
-    "ko": "FLUX 3 Max 모델은 정지 이미지를 매우 빠르게 영상으로 바꿀 수 있으며, 개발사에 따르면 10초짜리 영상을 만드는 데 약 12초밖에 걸리지 않습니다."
    }
   },
   {
