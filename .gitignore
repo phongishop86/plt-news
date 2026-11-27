@@ -1,2 +1,3 @@
 audio_cache/
 site/
+__pycache__/
