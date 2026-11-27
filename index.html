@@ -442,19 +442,42 @@ button{font-family:inherit}
   }
 
   function speakText(n){ return n.t[state.lang]+". "+n.s[state.lang]; }
-  var current=null;
+  // Split into short sentences: mobile engines often cut off or drop long utterances
+  function chunks(text){
+    var parts=text.match(/[^.!?。！？]+[.!?。！？]*/g)||[text], out=[];
+    parts.forEach(function(p){ p=p.trim(); if(!p) return;
+      while(p.length>180){ var cut=p.lastIndexOf(",",180); if(cut<60) cut=p.lastIndexOf(" ",180); if(cut<60) cut=180; out.push(p.slice(0,cut+1)); p=p.slice(cut+1).trim(); }
+      if(p) out.push(p); });
+    return out;
+  }
+  // iOS/Android need the first speak() inside a tap; this silent utterance unlocks audio
+  var unlocked=false;
+  function unlock(){
+    if(unlocked||!ttsOK) return; unlocked=true;
+    try{ var w=new SpeechSynthesisUtterance(" "); w.volume=0; w.lang=LANGS[state.lang].code; synth.speak(w); }catch(e){}
+  }
+  var token=0;
   function playAt(i){
     if(!ttsOK){ updateVoiceNote(); return; }
+    unlock();
     if(!state.queue.length) state.queue=filtered().map(function(q){return q.i;});
     state.index=i; state.playing=true;
-    try{ synth.cancel(); }catch(e){}
-    var n=NEWS[i], utt=new SpeechSynthesisUtterance(speakText(n));
-    utt.lang=LANGS[state.lang].code; utt.rate=state.rate;
-    var v=pickVoice(state.lang,state.gender); if(v){ utt.voice=v; utt.lang=v.lang; }
-    utt.onstart=function(){ reflect(); };
-    utt.onend=function(){ if(state.playing&&state.index===i){ next(true); } };
-    utt.onerror=function(){ if(state.playing&&state.index===i){ next(true); } };
-    current=utt; try{ synth.speak(utt); }catch(e){ updateVoiceNote(); }
+    var my=++token;
+    var busy=false; try{ busy=synth.speaking||synth.pending; synth.cancel(); }catch(e){}
+    var list=chunks(speakText(NEWS[i])), k=0;
+    var v=pickVoice(state.lang,state.gender);
+    function say(){
+      if(my!==token||!state.playing) return;
+      if(k>=list.length){ next(true); return; }
+      var utt=new SpeechSynthesisUtterance(list[k]);
+      utt.lang=LANGS[state.lang].code; utt.rate=state.rate;
+      if(v) utt.voice=v;
+      utt.onend=function(){ if(my===token){ k++; say(); } };
+      utt.onerror=function(ev){ if(my!==token) return; if(ev&&(ev.error==="interrupted"||ev.error==="canceled")) return; k++; say(); };
+      try{ synth.resume(); synth.speak(utt); }catch(e){ updateVoiceNote(); }
+    }
+    // Chrome Android drops a speak() issued right after cancel(); wait a moment if something was playing
+    if(busy){ setTimeout(say,120); } else { say(); }
     reflect();
   }
   function next(auto){
@@ -476,7 +499,7 @@ button{font-family:inherit}
     var start=(state.index>=0&&q.indexOf(state.index)>=0)?state.index:q[0];
     playAt(start);
   }
-  function stop(){ state.playing=false; try{ synth.cancel(); }catch(e){} reflect(); }
+  function stop(){ state.playing=false; token++; try{ synth.cancel(); }catch(e){} reflect(); }
 
   function reflect(){
     el.playIcon.innerHTML=state.playing?ICON_PAUSE:ICON_PLAY;
