@@ -444,9 +444,9 @@ button{font-family:inherit}
   function speakText(n){ return n.t[state.lang]+". "+n.s[state.lang]; }
   // Split into short sentences: mobile engines often cut off or drop long utterances
   function chunks(text){
-    var parts=text.match(/[^.!?。！？]+[.!?。！？]*/g)||[text], out=[];
+    var parts=text.replace(/([.!?])\s+/g,"$1\n").replace(/([。！？])/g,"$1\n").split("\n"), out=[];
     parts.forEach(function(p){ p=p.trim(); if(!p) return;
-      while(p.length>180){ var cut=p.lastIndexOf(",",180); if(cut<60) cut=p.lastIndexOf(" ",180); if(cut<60) cut=180; out.push(p.slice(0,cut+1)); p=p.slice(cut+1).trim(); }
+      while(p.length>180){ var cut=Math.max(p.lastIndexOf(", ",180),p.lastIndexOf("，",180)); if(cut<60) cut=p.lastIndexOf(" ",180); if(cut<60) cut=180; out.push(p.slice(0,cut+1)); p=p.slice(cut+1).trim(); }
       if(p) out.push(p); });
     return out;
   }
