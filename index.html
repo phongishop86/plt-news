@@ -101,6 +101,10 @@ button{font-family:inherit}
 .seg button{border:none; background:transparent; color:inherit; cursor:pointer; font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:999px; opacity:.85}
 .seg button[aria-pressed="true"]{background:var(--accent-ink); color:var(--accent); opacity:1}
 .ctl-label{font-size:11px; text-transform:uppercase; letter-spacing:.06em; opacity:.82; margin-right:2px}
+.vsel{appearance:none; -webkit-appearance:none; font:inherit; font-size:12.5px; font-weight:600; color:inherit; cursor:pointer;
+  background:rgba(255,255,255,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='white' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center/10px;
+  border:none; border-radius:999px; padding:6px 28px 6px 12px; max-width:240px; text-overflow:ellipsis}
+.vsel option{color:#16211b; background:#fff}
 .note{font-size:12px; background:rgba(0,0,0,.18); border-radius:8px; padding:6px 10px}
 
 /* ---- Body layout ---- */
@@ -209,6 +213,8 @@ button{font-family:inherit}
           <button data-rate="1" aria-pressed="true">1×</button>
           <button data-rate="1.25" aria-pressed="false">1.25×</button>
         </div>
+        <label class="ctl-label" id="lblPick" for="voiceSel">Chọn giọng</label>
+        <select class="vsel" id="voiceSel"></select>
       </div>
       <div class="note" id="voiceNote" hidden></div>
     </div>
@@ -255,25 +261,25 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
         foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen to this", feedAll:"All topics",
         foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听这条", feedAll:"全部栏目",
         foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
         foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
@@ -297,6 +303,7 @@ button{font-family:inherit}
   function dkey(d){ if(!d) return 0; var p=d.split("/").map(Number); return p.length===3?p[2]*10000+p[1]*100+p[0]:p[1]*10000+p[0]*100; }
   function sortNews(list){ return list.map(function(n,i){return {n:n,i:i};}).sort(function(a,b){ return dkey(b.n.d)-dkey(a.n.d)||a.i-b.i; }).map(function(x){return x.n;}); }
 
+  var prefs={}; try{ prefs=JSON.parse(localStorage.getItem("pltVoice")||"{}")||{}; }catch(e){ prefs={}; }
   var state = { lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
   var synth = window.speechSynthesis;
   var voices = [];
@@ -312,14 +319,14 @@ button{font-family:inherit}
     rateSeg:document.getElementById("rateSeg"), note:document.getElementById("voiceNote"),
     brandTag:document.getElementById("brandTag"), sideTitle:document.getElementById("sideTitle"),
     lblVoice:document.getElementById("lblVoice"), lblSpeed:document.getElementById("lblSpeed"),
-    gF:document.getElementById("gF"), gM:document.getElementById("gM"), foot:document.getElementById("foot")
+    gF:document.getElementById("gF"), voiceSel:document.getElementById("voiceSel"), lblPick:document.getElementById("lblPick"), gM:document.getElementById("gM"), foot:document.getElementById("foot")
   };
 
   var ICON_PLAY='<path d="M8 5v14l11-7z"/>', ICON_PAUSE='<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>';
   function u(){ return UI[state.lang]; }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 
-  function loadVoices(){ try{ voices=synth.getVoices()||[]; }catch(e){ voices=[]; } updateVoiceNote(); }
+  function loadVoices(){ try{ voices=synth.getVoices()||[]; }catch(e){ voices=[]; } updateVoiceNote(); if(el&&el.voiceSel) renderVoiceSel(); }
   if(ttsOK){ loadVoices(); if(typeof synth.onvoiceschanged!=="undefined"){ synth.onvoiceschanged=loadVoices; } }
 
   function voicesFor(langKey){
@@ -328,8 +335,22 @@ button{font-family:inherit}
   }
   var FEMALE_HINT=/(female|woman|nữ|hoaimy|hoai my|mai|linh|lan|wavenet-a|standard-a|-a\b|zira|samantha|ting-ting|yuna|sora|heami)/i;
   var MALE_HINT=/(male|man|nam|minh|namminh|wavenet-b|wavenet-d|standard-b|standard-d|-b\b|-d\b|david|kangwoo|yunjin|liang|kyong)/i;
+  // Saved voice choice per language (per browser)
+  function savePrefs(){ try{ localStorage.setItem("pltVoice",JSON.stringify(prefs)); }catch(e){} }
+  function quality(v){ var n=v.name||"", q=0;
+    if(/natural|neural|online/i.test(n)) q+=3; if(/enhanced|premium|siri|nâng cao/i.test(n)) q+=2; if(/google/i.test(n)) q+=1; return q; }
+  function niceName(v){ return (v.name||"").replace(/^Microsoft\s+/i,"").replace(/\s+-\s+.*$/,"").replace(/\s*\(Natural\)/i," ✦ Natural"); }
+  function renderVoiceSel(){
+    var sel=el.voiceSel, list=voicesFor(state.lang).slice().sort(function(a,b){ return quality(b)-quality(a)||a.name.localeCompare(b.name); });
+    sel.innerHTML=""; var o=document.createElement("option"); o.value=""; o.textContent=u().auto+" ("+(state.gender==="male"?u().male:u().female)+")"; sel.appendChild(o);
+    list.forEach(function(v){ var op=document.createElement("option"); op.value=v.name; op.textContent=niceName(v)+(v.localService===false?" ☁":""); sel.appendChild(op); });
+    var cur=prefs[state.lang]||""; if(cur&&!list.some(function(v){return v.name===cur;})) cur="";
+    sel.value=cur; sel.hidden=!list.length; el.lblPick.hidden=!list.length;
+  }
   function pickVoice(langKey,gender){
     var list=voicesFor(langKey); if(!list.length) return null;
+    var chosen=prefs[langKey]; if(chosen){ var c=list.filter(function(v){return v.name===chosen;}); if(c.length) return c[0]; }
+    var best=list.filter(function(v){return quality(v)>=3;}); if(best.length>1) list=best.concat(list.filter(function(v){return quality(v)<3;}));
     var want=gender==="male"?MALE_HINT:FEMALE_HINT, avoid=gender==="male"?FEMALE_HINT:MALE_HINT;
     var hit=list.filter(function(v){return want.test(v.name);}); if(hit.length) return hit[0];
     var notOther=list.filter(function(v){return !avoid.test(v.name);}); if(notOther.length) return notOther[0];
@@ -398,7 +419,7 @@ button{font-family:inherit}
     document.documentElement.setAttribute("lang", LANGS[state.lang].htmlLang);
     el.brandTag.textContent=u().tag; el.sideTitle.textContent=u().side;
     el.lblVoice.textContent=u().voice; el.lblSpeed.textContent=u().speed;
-    el.gF.textContent=u().female; el.gM.textContent=u().male; el.foot.textContent=(state.updated?u().upd+": "+state.updated+" · ":"")+u().foot;
+    el.lblPick.textContent=u().pick; renderVoiceSel(); el.gF.textContent=u().female; el.gM.textContent=u().male; el.foot.textContent=(state.updated?u().upd+": "+state.updated+" · ":"")+u().foot;
   }
   function setLang(k){
     state.lang=k; renderFlags(); applyLangUI(); renderSide(); updateVoiceNote();
@@ -484,11 +505,20 @@ button{font-family:inherit}
       b.addEventListener("click", function(){
         seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
         b.setAttribute("aria-pressed","true"); state[key]=cast(b.dataset[key]);
+        if(key==="gender") renderVoiceSel();
         if(state.playing&&state.index>=0){ playAt(state.index); } reflect();
       });
     });
   }
-  segBind(el.genderSeg,"gender",function(v){return v;});
+  segBind(el.genderSeg,"gender",function(v){ delete prefs[state.lang]; savePrefs(); return v; });
+  el.voiceSel.addEventListener("change", function(){
+    if(el.voiceSel.value) prefs[state.lang]=el.voiceSel.value; else delete prefs[state.lang];
+    savePrefs();
+    if(state.playing&&state.index>=0){ playAt(state.index); return; }
+    // Preview the chosen voice
+    try{ synth.cancel(); var t=new SpeechSynthesisUtterance(u().sample); t.lang=LANGS[state.lang].code; t.rate=state.rate;
+      var v=pickVoice(state.lang,state.gender); if(v) t.voice=v; synth.speak(t); }catch(e){}
+  });
   segBind(el.rateSeg,"rate",function(v){return parseFloat(v);});
   document.addEventListener("visibilitychange", function(){ if(document.hidden&&state.playing){ stop(); } });
   window.addEventListener("beforeunload", function(){ try{ synth.cancel(); }catch(e){} });
