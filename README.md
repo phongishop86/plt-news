@@ -1,0 +1,32 @@
+# PLT News — Trang tin công nghệ nghe được
+
+Trang tin tức audio của **Phát Lộc Tech**. Người dùng bấm **PLAY** để nghe tin,
+chọn **giọng Nam/Nữ** và **ngôn ngữ (Việt / Anh / Trung / Hàn)** để vừa cập nhật
+tin vừa luyện nghe.
+
+## Tính năng
+- Thanh audio chạy ở đầu trang: PLAY/Dừng, tin trước/sau, tốc độ đọc.
+- Sidebar lĩnh vực: Công nghệ, Thời sự, Xu hướng công nghệ, Mạng xã hội.
+- Tab cờ quốc gia ở góc trên: bấm đổi cả giao diện và nội dung sang tiếng đó.
+- Mỗi tin có nút PLAY riêng; có bản chữ để vừa nghe vừa đọc.
+- Giọng đọc dùng Web Speech API sẵn trong trình duyệt (không cần API key).
+
+## Chạy
+Trang tĩnh một file. Mở `index.html` bằng trình duyệt, hoặc bật GitHub Pages
+(Settings → Pages → Branch: main → /root). Có file `.nojekyll` để Pages phục vụ
+nguyên trạng.
+
+## Trỏ tên miền news.phatloctech.vn
+Tạo bản ghi CNAME `news` trỏ về `<user>.github.io`, thêm file `CNAME` chứa
+`news.phatloctech.vn`, rồi bật Custom domain trong Settings → Pages.
+
+## Giới hạn & hướng nâng cấp
+Web Speech đọc bằng giọng có sẵn trên máy người dùng, nên chất giọng và việc có
+đủ 4 thứ tiếng phụ thuộc thiết bị. Để giọng ổn định và đều trên mọi máy, chuyển
+sang **file âm thanh tạo sẵn** bằng Google Cloud TTS (miễn phí tới 4 triệu ký
+tự/tháng) hoặc FPT.AI, rồi thay phần đọc bằng phát file MP3.
+
+## Nội dung
+Tin demo nằm trong mảng `NEWS` ở cuối `index.html` (mỗi tin có 4 bản ngôn ngữ và
+link nguồn thật). Khi chạy thật, sinh mảng này tự động mỗi sáng từ bản tin công
+nghệ (thu thập → dịch → đăng).

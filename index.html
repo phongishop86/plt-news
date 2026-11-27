@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>PLT News</title>
+<meta name="description" content="Trang tin công nghệ nghe được của Phát Lộc Tech — sidebar lĩnh vực, tab cờ đổi ngôn ngữ, bấm PLAY để nghe audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: sticky header (brand + flag tabs + audio player), then sidebar of topics + news feed */
+:root{
+  --bg:#f5f7f5; --surface:#ffffff; --surface-2:#eef2ee;
+  --fg:#16211b; --muted:#5d6b62; --line:#dde5df;
+  --accent:#0a9d66; --accent-ink:#ffffff; --gold:#c6912f;
+  --radius:14px; --shadow:0 1px 2px rgba(20,40,30,.06),0 8px 24px rgba(20,40,30,.06);
+  --font-head:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter","Noto Sans SC","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1512; --surface:#15201b; --surface-2:#1b2822;
+  --fg:#e9f1ec; --muted:#9bb0a4; --line:#263831;
+  --accent:#2fd48c; --accent-ink:#07130d; --gold:#e0b45c;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0e1512; --surface:#15201b; --surface-2:#1b2822;
+  --fg:#e9f1ec; --muted:#9bb0a4; --line:#263831;
+  --accent:#2fd48c; --accent-ink:#07130d; --gold:#e0b45c;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:var(--font-body); font-size:15px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:40}
+a{color:var(--accent)}
+button{font-family:inherit}
+
+/* ---- Sticky header ---- */
+.head{position:sticky; top:env(safe-area-inset-top,0px); z-index:30}
+.top{background:var(--surface); border-bottom:1px solid var(--line)}
+.top__in{
+  max-width:1060px; margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:10px;
+  display:flex; align-items:center; gap:14px;
+}
+.brand{display:flex; align-items:baseline; gap:9px; min-width:0}
+.brand h1{font-family:var(--font-head); font-weight:700; font-size:21px; margin:0; letter-spacing:-.01em; white-space:nowrap}
+.brand .dot{color:var(--gold)}
+.brand p{margin:0; color:var(--muted); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.flags{margin-left:auto; display:flex; gap:6px}
+.flagbtn{
+  display:inline-flex; align-items:center; gap:5px; cursor:pointer;
+  border:1px solid var(--line); background:var(--surface-2); color:var(--fg);
+  border-radius:999px; padding:4px 9px 4px 5px; font-size:12px; font-weight:600;
+}
+.flagbtn svg{width:22px; height:15px; border-radius:2px; display:block; box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.flagbtn[aria-pressed="true"]{border-color:var(--accent); background:color-mix(in srgb,var(--accent) 14%,var(--surface)); color:var(--accent)}
+.flagbtn .cc{letter-spacing:.02em}
+
+/* ---- Player band ---- */
+.player{background:var(--accent); color:var(--accent-ink)}
+.player__in{
+  max-width:1060px; margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:10px;
+  display:flex; flex-direction:column; gap:8px;
+}
+.player__row{display:flex; align-items:center; gap:12px}
+.playbtn{
+  flex:0 0 auto; width:50px; height:50px; border-radius:50%;
+  border:none; cursor:pointer; background:var(--accent-ink); color:var(--accent);
+  display:grid; place-items:center; box-shadow:0 4px 12px rgba(0,0,0,.18); transition:transform .08s ease;
+}
+.playbtn:active{transform:scale(.94)}
+.playbtn svg{width:23px;height:23px;display:block}
+.nowwrap{min-width:0; flex:1 1 auto}
+.nowlabel{font-size:11px; text-transform:uppercase; letter-spacing:.07em; opacity:.82}
+.nowtitle{font-family:var(--font-head); font-weight:600; font-size:15px; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.skip{flex:0 0 auto; width:34px; height:34px; border-radius:50%; cursor:pointer; border:1px solid rgba(255,255,255,.4); background:transparent; color:inherit; display:grid; place-items:center}
+.skip svg{width:16px;height:16px}
+.progress{height:4px; border-radius:4px; background:rgba(255,255,255,.3); overflow:hidden}
+.progress__bar{height:100%; width:0; background:var(--accent-ink); transition:width .25s linear}
+.controls{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+.seg{display:inline-flex; background:rgba(255,255,255,.18); border-radius:999px; padding:3px}
+.seg button{border:none; background:transparent; color:inherit; cursor:pointer; font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:999px; opacity:.85}
+.seg button[aria-pressed="true"]{background:var(--accent-ink); color:var(--accent); opacity:1}
+.ctl-label{font-size:11px; text-transform:uppercase; letter-spacing:.06em; opacity:.82; margin-right:2px}
+.note{font-size:12px; background:rgba(0,0,0,.18); border-radius:8px; padding:6px 10px}
+
+/* ---- Body layout ---- */
+.layout{
+  max-width:1060px; margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;
+  display:grid; grid-template-columns:214px 1fr; gap:22px; align-items:start;
+}
+/* Sidebar */
+.side{position:sticky; top:calc(env(safe-area-inset-top,0px) + 148px); padding-top:20px}
+.side h2{font-size:11px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:0 0 10px 4px}
+.sidelist{display:flex; flex-direction:column; gap:4px}
+.sidelist button{
+  display:flex; align-items:center; gap:10px; width:100%; text-align:left; cursor:pointer;
+  border:none; background:transparent; color:var(--fg); border-radius:10px; padding:9px 11px; font-size:14px; font-weight:500;
+}
+.sidelist button:hover{background:var(--surface-2)}
+.sidelist button[aria-pressed="true"]{background:var(--accent); color:var(--accent-ink); font-weight:600}
+.sidelist .ic{width:9px; height:9px; border-radius:3px; background:currentColor; opacity:.55; flex:0 0 auto}
+.sidelist button[aria-pressed="true"] .ic{opacity:.9}
+
+/* Feed */
+.main{padding-top:20px}
+.feedhead{font-family:var(--font-head); font-weight:600; font-size:15px; color:var(--muted); margin:0 0 12px}
+.feed{display:flex; flex-direction:column; gap:12px; padding-bottom:40px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px; display:flex; gap:12px; box-shadow:var(--shadow)}
+.card.active{border-color:var(--accent); box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent),var(--shadow)}
+.card__play{flex:0 0 auto; width:42px; height:42px; border-radius:50%; cursor:pointer; margin-top:2px; border:1px solid var(--line); background:var(--surface-2); color:var(--accent); display:grid; place-items:center}
+.card.active .card__play{background:var(--accent); color:var(--accent-ink); border-color:var(--accent)}
+.card__play svg{width:18px;height:18px}
+.card__body{min-width:0; flex:1 1 auto}
+.tag{display:inline-block; font-size:11px; font-weight:600; letter-spacing:.03em; color:var(--accent); background:color-mix(in srgb,var(--accent) 12%,transparent); border-radius:6px; padding:2px 8px; margin-bottom:6px}
+.card h3{font-family:var(--font-head); font-weight:600; font-size:16.5px; line-height:1.3; margin:0 0 5px; text-wrap:balance}
+.card p{margin:0 0 9px; color:var(--fg)}
+.card .src{font-size:12.5px}
+.card .src a{color:var(--muted); text-decoration:none}
+.card .src a:hover{color:var(--accent); text-decoration:underline}
+.eq{display:inline-flex; gap:2px; height:12px; margin-left:8px; vertical-align:middle}
+.eq span{width:3px; background:var(--accent); align-self:flex-end; animation:eq 1s infinite ease-in-out}
+.eq span:nth-child(2){animation-delay:.2s}
+.eq span:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:3px}50%{height:12px}}
+@media (prefers-reduced-motion:reduce){.eq span{animation:none;height:8px}}
+
+.foot{color:var(--muted); font-size:12px; border-top:1px solid var(--line); padding:16px 0 34px; text-align:center}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+/* ---- Mobile ---- */
+@media (max-width:720px){
+  .brand p{display:none}
+  .layout{grid-template-columns:1fr; gap:10px}
+  .side{position:static; top:auto; padding-top:14px}
+  .side h2{display:none}
+  .sidelist{flex-direction:row; overflow-x:auto; gap:8px; scrollbar-width:none; padding-bottom:4px}
+  .sidelist::-webkit-scrollbar{display:none}
+  .sidelist button{flex:0 0 auto; width:auto; border:1px solid var(--line); border-radius:999px; padding:7px 13px; font-size:13px}
+  .sidelist .ic{display:none}
+  .main{padding-top:6px}
+  .flagbtn .cc{display:none}
+  .flagbtn{padding:4px 6px}
+}
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="top">
+    <div class="top__in">
+      <div class="brand">
+        <h1>PLT News<span class="dot">.</span></h1>
+        <p id="brandTag">Trang tin công nghệ nghe được</p>
+      </div>
+      <nav class="flags" id="flags" aria-label="Chọn ngôn ngữ"></nav>
+    </div>
+  </div>
+  <div class="player" aria-label="Trình phát">
+    <div class="player__in">
+      <div class="player__row">
+        <button class="playbtn" id="playBtn" aria-label="Phát / Dừng">
+          <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div class="nowwrap">
+          <div class="nowlabel" id="nowLabel">Nhấn PLAY để nghe bản tin</div>
+          <div class="nowtitle" id="nowTitle">PLT News</div>
+        </div>
+        <button class="skip" id="prevBtn" aria-label="Trước"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+        <button class="skip" id="nextBtn" aria-label="Sau"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+      </div>
+      <div class="progress"><div class="progress__bar" id="progBar"></div></div>
+      <div class="controls">
+        <span class="ctl-label" id="lblVoice">Giọng</span>
+        <div class="seg" id="genderSeg" role="group">
+          <button data-gender="female" aria-pressed="true" id="gF">Nữ</button>
+          <button data-gender="male" aria-pressed="false" id="gM">Nam</button>
+        </div>
+        <span class="ctl-label" id="lblSpeed">Tốc độ</span>
+        <div class="seg" id="rateSeg" role="group">
+          <button data-rate="0.85" aria-pressed="false">0.85×</button>
+          <button data-rate="1" aria-pressed="true">1×</button>
+          <button data-rate="1.25" aria-pressed="false">1.25×</button>
+        </div>
+      </div>
+      <div class="note" id="voiceNote" hidden></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <h2 id="sideTitle">Lĩnh vực</h2>
+    <nav class="sidelist" id="sidelist" aria-label="Lĩnh vực thông tin"></nav>
+  </aside>
+  <main class="main">
+    <p class="feedhead" id="feedHead"></p>
+    <div class="feed" id="feed"></div>
+    <div class="foot" id="foot"></div>
+  </main>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var LANGS = {
+    vi:{code:"vi-VN", cc:"VI", htmlLang:"vi"},
+    en:{code:"en-US", cc:"EN", htmlLang:"en"},
+    zh:{code:"zh-CN", cc:"ZH", htmlLang:"zh"},
+    ko:{code:"ko-KR", cc:"KO", htmlLang:"ko"}
+  };
+
+  // Simplified SVG flags (render the same on every OS, unlike emoji flags)
+  function star(cx,cy,r){
+    var p=""; for(var i=0;i<5;i++){
+      var ao=-Math.PI/2+i*2*Math.PI/5, ai=ao+Math.PI/5;
+      p+=(cx+r*Math.cos(ao))+","+(cy+r*Math.sin(ao))+" ";
+      p+=(cx+r*0.42*Math.cos(ai))+","+(cy+r*0.42*Math.sin(ai))+" ";
+    } return p.trim();
+  }
+  var FLAGS = {
+    vi:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon points="'+star(15,10,6)+'" fill="#ff0"/></svg>',
+    en:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#012169"/><path d="M0 0 30 20M30 0 0 20" stroke="#fff" stroke-width="3"/><path d="M0 0 30 20M30 0 0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="5"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3"/></svg>',
+    zh:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon points="'+star(6,5,3.4)+'" fill="#ffde00"/><polygon points="'+star(12,2.4,1.1)+'" fill="#ffde00"/><polygon points="'+star(14,4.6,1.1)+'" fill="#ffde00"/><polygon points="'+star(14,7.6,1.1)+'" fill="#ffde00"/><polygon points="'+star(12,9.6,1.1)+'" fill="#ffde00"/></svg>',
+    ko:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5" fill="#0047a0"/><path d="M10 10 A5 5 0 0 1 20 10 Z" fill="#cd2e3a"/><circle cx="12.5" cy="10" r="2.5" fill="#cd2e3a"/><circle cx="17.5" cy="10" r="2.5" fill="#0047a0"/></svg>'
+  };
+
+  // UI strings per language
+  var UI = {
+    vi:{tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+        idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
+        source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
+        foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
+        noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
+        noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
+    en:{tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+        idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
+        source:"Source", listen:"Listen to this", feedAll:"All topics",
+        foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
+        noVoice:"Your device has no voice for this language yet. Other languages still work.",
+        noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
+    zh:{tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+        idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
+        source:"来源", listen:"收听这条", feedAll:"全部栏目",
+        foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
+        noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
+        noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
+    ko:{tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+        idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
+        source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
+        foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
+        noVoice:"기기에 이 언어의 음성이 없습니다. 다른 언어는 계속 들을 수 있습니다.",
+        noTTS:"이 브라우저는 음성 읽기를 지원하지 않습니다. 최신 Chrome, Edge 또는 Safari를 사용하세요."}
+  };
+
+  // Categories: canonical key + localized labels
+  var CATS = ["all","tech","news","trend","social"];
+  var CATLABEL = {
+    all:{vi:"Tất cả", en:"All", zh:"全部", ko:"전체"},
+    tech:{vi:"Công nghệ", en:"Technology", zh:"科技", ko:"기술"},
+    news:{vi:"Thời sự", en:"Current affairs", zh:"时事", ko:"시사"},
+    trend:{vi:"Xu hướng công nghệ", en:"Tech trends", zh:"科技趋势", ko:"기술 트렌드"},
+    social:{vi:"Mạng xã hội", en:"Social media", zh:"社交媒体", ko:"소셜미디어"}
+  };
+
+  var NEWS = [
+    {cat:"tech", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
+     t:{vi:"OpenAI ra mắt Images 2.6, tạo ảnh nhanh hơn 50%", en:"OpenAI launches Images 2.6, generating pictures 50% faster", zh:"OpenAI 发布 Images 2.6，生成图像速度提升约50%", ko:"OpenAI, 이미지 생성 50% 빨라진 Images 2.6 공개"},
+     s:{vi:"OpenAI vừa ra công cụ tạo ảnh Images 2.6, tạo ảnh nhanh hơn khoảng 50 phần trăm, thêm tính năng xuất ảnh động GIF, xuất file SVG và chỉnh sửa ảnh theo vùng được đánh dấu.",
+        en:"OpenAI has released its Images 2.6 image generator, which creates images about 50 percent faster and adds animated GIF export, SVG export, and editing by marked region.",
+        zh:"OpenAI 推出图像生成工具 Images 2.6，生成速度提升约百分之五十，并新增动态 GIF 导出、SVG 导出以及按标记区域编辑的功能。",
+        ko:"OpenAI가 이미지 생성 도구 Images 2.6을 공개했습니다. 생성 속도가 약 50퍼센트 빨라졌고 움직이는 GIF 내보내기, SVG 내보내기, 표시한 영역 편집 기능이 추가되었습니다."}},
+    {cat:"tech", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
+     t:{vi:"Kling 4.0 làm được clip dài tới 30 giây", en:"Kling 4.0 can create clips up to 30 seconds long", zh:"可灵 4.0 可生成长达30秒的视频", ko:"클링 4.0, 최대 30초 길이 영상 제작 가능"},
+     s:{vi:"Công cụ video AI Kling 4.0 của Kuaishou cho phép tạo clip dài tới 30 giây và điều khiển tới 10 khung hình chính, mở ra nhiều khả năng dựng video sản phẩm bằng AI.",
+        en:"Kuaishou's Kling 4.0 AI video tool can generate clips up to 30 seconds long and control up to 10 keyframes, opening new ways to build product videos with AI.",
+        zh:"快手的 AI 视频工具可灵 4.0 可以生成长达30秒的视频，并可控制多达10个关键帧，为用 AI 制作产品视频带来更多可能。",
+        ko:"콰이쇼우의 AI 영상 도구 클링 4.0은 최대 30초 길이의 영상을 만들 수 있고 최대 10개의 키프레임을 제어할 수 있어, AI로 제품 영상을 만드는 데 더 많은 가능성을 엽니다."}},
+    {cat:"tech", source:"Everypixel", url:"https://journal.everypixel.com/ai-image-video-news-october-early-november-2026",
+     t:{vi:"FLUX 3 Max biến ảnh tĩnh thành video trong vài giây", en:"FLUX 3 Max turns still images into video in seconds", zh:"FLUX 3 Max 数秒内将静态图片变成视频", ko:"FLUX 3 Max, 정지 이미지를 몇 초 만에 영상으로"},
+     s:{vi:"Mô hình FLUX 3 Max có thể biến ảnh tĩnh thành video rất nhanh, theo nhà phát triển chỉ mất khoảng 12 giây cho một clip 10 giây.",
+        en:"The FLUX 3 Max model can turn a still image into video very quickly, taking only about 12 seconds for a 10-second clip according to its developer.",
+        zh:"FLUX 3 Max 模型可以非常快速地将静态图片转换为视频，据开发者称，制作一段10秒的视频只需约12秒。",
+        ko:"FLUX 3 Max 모델은 정지 이미지를 매우 빠르게 영상으로 바꿀 수 있으며, 개발사에 따르면 10초짜리 영상을 만드는 데 약 12초밖에 걸리지 않습니다."}},
+    {cat:"news", source:"VnExpress", url:"https://vnexpress.net/viettel-bat-dau-cung-cap-internet-ve-tinh-starlink-5149233.html",
+     t:{vi:"Viettel bắt đầu cung cấp Internet vệ tinh Starlink toàn quốc", en:"Viettel begins offering Starlink satellite internet nationwide", zh:"Viettel 开始在越南全国提供星链卫星互联网", ko:"비엣텔, 베트남 전국에 스타링크 위성 인터넷 제공 시작"},
+     s:{vi:"Từ ngày 26 tháng 11, Viettel bắt đầu bán Internet vệ tinh Starlink trên toàn quốc, với thiết bị từ 9,3 triệu đồng và gói cước từ 1,59 triệu đồng mỗi tháng, tốc độ trên 400 megabit mỗi giây.",
+        en:"From November 26, Viettel began selling Starlink satellite internet across Vietnam, with equipment from 9.3 million dong and plans from 1.59 million dong per month at speeds above 400 megabits per second.",
+        zh:"从11月26日起，Viettel 开始在越南全国销售星链卫星互联网，设备价格从930万越南盾起，套餐每月从159万越南盾起，速度超过每秒400兆比特。",
+        ko:"11월 26일부터 비엣텔이 베트남 전국에서 스타링크 위성 인터넷 판매를 시작했습니다. 장비는 930만 동부터, 요금제는 월 159만 동부터이며 속도는 초당 400메가비트 이상입니다."}},
+    {cat:"news", source:"GenK", url:"https://genk.vn/anthropic-va-openai-chan-chung-cat-du-lieu-lam-ai-trung-quoc-khon-don-cong-suc-khai-thac-tang-gap-10-lan-nguy-co-tut-hau-voi-my-den-9-thang-165261126205444579.chn",
+     t:{vi:"Anthropic và OpenAI chặn khai thác dữ liệu, AI Trung Quốc gặp khó", en:"Anthropic and OpenAI curb data extraction, challenging Chinese AI", zh:"Anthropic 与 OpenAI 封堵数据蒸馏，中国 AI 承压", ko:"앤트로픽과 OpenAI, 데이터 추출 차단으로 중국 AI 압박"},
+     s:{vi:"Anthropic và OpenAI siết chặt việc khai thác dữ liệu hàng loạt từ mô hình của họ, khiến các công ty AI Trung Quốc tốn công hơn và khoảng cách với Mỹ có thể nới rộng.",
+        en:"Anthropic and OpenAI have tightened measures against mass data extraction from their models, making it harder for Chinese AI firms and potentially widening the gap with the US.",
+        zh:"Anthropic 和 OpenAI 加强了防止从其模型大规模提取数据的措施，使中国 AI 公司更加吃力，与美国的差距可能进一步拉大。",
+        ko:"앤트로픽과 OpenAI가 자사 모델에서 대량으로 데이터를 추출하는 것을 막는 조치를 강화하면서, 중국 AI 기업들이 더 어려움을 겪고 미국과의 격차가 더 벌어질 수 있습니다."}},
+    {cat:"news", source:"GenK", url:"https://genk.vn/trieu-tien-bat-ngo-trinh-lang-chatbot-ai-rieng-mang-ten-suoi-nguon-tri-tue-165261125153020929.chn",
+     t:{vi:"Triều Tiên trình làng chatbot AI riêng tên Suối Nguồn Trí Tuệ", en:"North Korea unveils its own AI chatbot, 'Fountain of Wisdom'", zh:"朝鲜推出自研 AI 聊天机器人“智慧之泉”", ko:"북한, 자체 AI 챗봇 '지혜의 샘' 공개"},
+     s:{vi:"Triều Tiên lần đầu giới thiệu một chatbot AI do nhà nước phát triển, giao diện giống ChatGPT nhưng bị giới hạn chặt về chủ đề được hỏi.",
+        en:"North Korea has for the first time introduced a state-developed AI chatbot with an interface similar to ChatGPT, but with tightly restricted topics.",
+        zh:"朝鲜首次推出由国家开发的 AI 聊天机器人，界面类似 ChatGPT，但可询问的话题受到严格限制。",
+        ko:"북한이 국가가 개발한 AI 챗봇을 처음으로 공개했습니다. 인터페이스는 ChatGPT와 비슷하지만 질문할 수 있는 주제가 엄격히 제한됩니다."}},
+    {cat:"trend", source:"Dân Trí", url:"https://dantri.com.vn/cong-nghe/ban-khuon-mat-cho-ai-dong-phim-nguoi-that-co-the-nhan-toi-700-usd-20261118141411375.htm",
+     t:{vi:"Cho AI thuê khuôn mặt đóng phim, người thật nhận tới 700 đô", en:"Renting your face to AI films can pay up to $700", zh:"把脸租给 AI 拍电影，真人每次最高可得700美元", ko:"AI 영화에 얼굴 빌려주면 한 번에 최대 700달러"},
+     s:{vi:"Một xu hướng mới đang nổi: người thật cấp phép khuôn mặt cho các công ty làm phim bằng AI, và có thể nhận tới 700 đô la Mỹ cho mỗi lần sử dụng.",
+        en:"A new trend is emerging: real people license their faces to AI film companies and can earn up to 700 US dollars each time their face is used.",
+        zh:"一种新趋势正在兴起：真人把自己的脸授权给用 AI 制作电影的公司，每次使用最高可获得700美元。",
+        ko:"새로운 트렌드가 떠오르고 있습니다. 실제 사람이 AI 영화 제작사에 자신의 얼굴 사용을 허가하고, 얼굴이 사용될 때마다 최대 700달러를 받을 수 있습니다."}},
+    {cat:"social", source:"AccessTrade", url:"https://accesstrade.vn/san-pham-hot-trend/",
+     t:{vi:"Video ngắn tiếp tục thống trị mạng xã hội năm 2026", en:"Short-form video keeps dominating social media in 2026", zh:"2026年短视频继续主导社交媒体", ko:"2026년에도 숏폼 영상이 소셜미디어를 주도"},
+     s:{vi:"Các báo cáo xu hướng cho thấy video ngắn trên TikTok, Reels và Shorts tiếp tục thống trị mạng xã hội năm 2026, và chọn đúng ngách sản phẩm là cách ra đơn affiliate dễ nhất.",
+        en:"Trend reports show that short videos on TikTok, Reels and Shorts continue to dominate social media in 2026, and picking the right product niche is the easiest way to earn affiliate sales.",
+        zh:"趋势报告显示，TikTok、Reels 和 Shorts 上的短视频在2026年继续主导社交媒体，而选对产品细分领域是最容易带来联盟销售的方式。",
+        ko:"트렌드 보고서에 따르면 틱톡, 릴스, 쇼츠의 숏폼 영상이 2026년에도 소셜미디어를 주도하고 있으며, 알맞은 제품 틈새를 고르는 것이 제휴 판매를 올리는 가장 쉬운 방법입니다."}}
+  ];
+
+  var state = { lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
+  var synth = window.speechSynthesis;
+  var voices = [];
+  var ttsOK = !!synth && typeof SpeechSynthesisUtterance !== "undefined";
+
+  var el = {
+    flags:document.getElementById("flags"), sidelist:document.getElementById("sidelist"),
+    feed:document.getElementById("feed"), feedHead:document.getElementById("feedHead"),
+    playBtn:document.getElementById("playBtn"), playIcon:document.getElementById("playIcon"),
+    prevBtn:document.getElementById("prevBtn"), nextBtn:document.getElementById("nextBtn"),
+    nowTitle:document.getElementById("nowTitle"), nowLabel:document.getElementById("nowLabel"),
+    progBar:document.getElementById("progBar"), genderSeg:document.getElementById("genderSeg"),
+    rateSeg:document.getElementById("rateSeg"), note:document.getElementById("voiceNote"),
+    brandTag:document.getElementById("brandTag"), sideTitle:document.getElementById("sideTitle"),
+    lblVoice:document.getElementById("lblVoice"), lblSpeed:document.getElementById("lblSpeed"),
+    gF:document.getElementById("gF"), gM:document.getElementById("gM"), foot:document.getElementById("foot")
+  };
+
+  var ICON_PLAY='<path d="M8 5v14l11-7z"/>', ICON_PAUSE='<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>';
+  function u(){ return UI[state.lang]; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  function loadVoices(){ try{ voices=synth.getVoices()||[]; }catch(e){ voices=[]; } updateVoiceNote(); }
+  if(ttsOK){ loadVoices(); if(typeof synth.onvoiceschanged!=="undefined"){ synth.onvoiceschanged=loadVoices; } }
+
+  function voicesFor(langKey){
+    var code=LANGS[langKey].code.toLowerCase(), base=code.split("-")[0];
+    return voices.filter(function(v){ var l=(v.lang||"").toLowerCase().replace("_","-"); return l===code||l.split("-")[0]===base; });
+  }
+  var FEMALE_HINT=/(female|woman|nữ|hoaimy|hoai my|mai|linh|lan|wavenet-a|standard-a|-a\b|zira|samantha|ting-ting|yuna|sora|heami)/i;
+  var MALE_HINT=/(male|man|nam|minh|namminh|wavenet-b|wavenet-d|standard-b|standard-d|-b\b|-d\b|david|kangwoo|yunjin|liang|kyong)/i;
+  function pickVoice(langKey,gender){
+    var list=voicesFor(langKey); if(!list.length) return null;
+    var want=gender==="male"?MALE_HINT:FEMALE_HINT, avoid=gender==="male"?FEMALE_HINT:MALE_HINT;
+    var hit=list.filter(function(v){return want.test(v.name);}); if(hit.length) return hit[0];
+    var notOther=list.filter(function(v){return !avoid.test(v.name);}); if(notOther.length) return notOther[0];
+    if(list.length>1) return gender==="male"?list[1]:list[0];
+    return list[0];
+  }
+  function updateVoiceNote(){
+    if(!ttsOK){ showNote(u().noTTS); return; }
+    var list=voicesFor(state.lang);
+    if(voices.length && !list.length){ showNote(u().noVoice); } else { hideNote(); }
+  }
+  function showNote(m){ el.note.textContent=m; el.note.hidden=false; }
+  function hideNote(){ el.note.hidden=true; }
+
+  function filtered(){ return NEWS.map(function(n,i){return {n:n,i:i};}).filter(function(x){ return state.cat==="all"||x.n.cat===state.cat; }); }
+
+  function renderFlags(){
+    el.flags.innerHTML="";
+    Object.keys(LANGS).forEach(function(k){
+      var b=document.createElement("button");
+      b.className="flagbtn"; b.setAttribute("aria-pressed", state.lang===k?"true":"false");
+      b.innerHTML=FLAGS[k]+'<span class="cc">'+LANGS[k].cc+'</span>';
+      b.addEventListener("click", function(){ setLang(k); });
+      el.flags.appendChild(b);
+    });
+  }
+  function renderSide(){
+    el.sidelist.innerHTML="";
+    CATS.forEach(function(c){
+      var b=document.createElement("button");
+      b.setAttribute("aria-pressed", state.cat===c?"true":"false");
+      b.innerHTML='<span class="ic"></span>'+esc(CATLABEL[c][state.lang]);
+      b.addEventListener("click", function(){ state.cat=c; stop(); renderSide(); renderFeed(); });
+      el.sidelist.appendChild(b);
+    });
+  }
+  function renderFeed(){
+    el.feedHead.textContent = state.cat==="all" ? u().feedAll : CATLABEL[state.cat][state.lang];
+    el.feed.innerHTML="";
+    filtered().forEach(function(x){
+      var n=x.n, i=x.i;
+      var card=document.createElement("article");
+      card.className="card"+(state.index===i&&state.playing?" active":"");
+      var btn=document.createElement("button");
+      btn.className="card__play"; btn.setAttribute("aria-label", u().listen);
+      btn.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor">'+(state.index===i&&state.playing?ICON_PAUSE:ICON_PLAY)+'</svg>';
+      btn.addEventListener("click", function(){
+        if(state.index===i&&state.playing){ stop(); }
+        else { state.queue=filtered().map(function(q){return q.i;}); playAt(i); }
+      });
+      var body=document.createElement("div"); body.className="card__body";
+      var eq=(state.index===i&&state.playing)?' <span class="eq"><span></span><span></span><span></span></span>':"";
+      body.innerHTML='<span class="tag">'+esc(CATLABEL[n.cat][state.lang])+'</span>'+
+        '<h3>'+esc(n.t[state.lang])+eq+'</h3>'+
+        '<p>'+esc(n.s[state.lang])+'</p>'+
+        '<div class="src">'+esc(u().source)+': <a href="'+n.url+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div>';
+      card.appendChild(btn); card.appendChild(body); el.feed.appendChild(card);
+    });
+  }
+
+  function applyLangUI(){
+    document.documentElement.setAttribute("lang", LANGS[state.lang].htmlLang);
+    el.brandTag.textContent=u().tag; el.sideTitle.textContent=u().side;
+    el.lblVoice.textContent=u().voice; el.lblSpeed.textContent=u().speed;
+    el.gF.textContent=u().female; el.gM.textContent=u().male; el.foot.textContent=u().foot;
+  }
+  function setLang(k){
+    state.lang=k; renderFlags(); applyLangUI(); renderSide(); updateVoiceNote();
+    if(state.playing&&state.index>=0){ playAt(state.index); }
+    reflect();
+  }
+
+  function speakText(n){ return n.t[state.lang]+". "+n.s[state.lang]; }
+  var current=null;
+  function playAt(i){
+    if(!ttsOK){ updateVoiceNote(); return; }
+    if(!state.queue.length) state.queue=filtered().map(function(q){return q.i;});
+    state.index=i; state.playing=true;
+    try{ synth.cancel(); }catch(e){}
+    var n=NEWS[i], utt=new SpeechSynthesisUtterance(speakText(n));
+    utt.lang=LANGS[state.lang].code; utt.rate=state.rate;
+    var v=pickVoice(state.lang,state.gender); if(v){ utt.voice=v; utt.lang=v.lang; }
+    utt.onstart=function(){ reflect(); };
+    utt.onend=function(){ if(state.playing&&state.index===i){ next(true); } };
+    utt.onerror=function(){ if(state.playing&&state.index===i){ next(true); } };
+    current=utt; try{ synth.speak(utt); }catch(e){ updateVoiceNote(); }
+    reflect();
+  }
+  function next(auto){
+    var q=state.queue.length?state.queue:filtered().map(function(x){return x.i;});
+    var pos=q.indexOf(state.index);
+    if(pos<0){ playAt(q[0]); return; }
+    if(pos+1<q.length){ playAt(q[pos+1]); } else { if(auto){ stop(); } else { playAt(q[0]); } }
+  }
+  function prev(){
+    var q=state.queue.length?state.queue:filtered().map(function(x){return x.i;});
+    var pos=q.indexOf(state.index);
+    playAt(pos>0?q[pos-1]:q[0]);
+  }
+  function toggle(){
+    if(!ttsOK){ updateVoiceNote(); return; }
+    if(state.playing){ stop(); return; }
+    var q=filtered().map(function(x){return x.i;}); if(!q.length) return;
+    state.queue=q;
+    var start=(state.index>=0&&q.indexOf(state.index)>=0)?state.index:q[0];
+    playAt(start);
+  }
+  function stop(){ state.playing=false; try{ synth.cancel(); }catch(e){} reflect(); }
+
+  function reflect(){
+    el.playIcon.innerHTML=state.playing?ICON_PAUSE:ICON_PLAY;
+    var q=filtered().map(function(x){return x.i;}), total=q.length||1, pos=q.indexOf(state.index);
+    el.progBar.style.width=(state.playing&&pos>=0)?Math.round(((pos+1)/total)*100)+"%":"0%";
+    if(state.index>=0){
+      el.nowTitle.textContent=NEWS[state.index].t[state.lang];
+      el.nowLabel.textContent=state.playing?(u().reading+" · "+CATLABEL[NEWS[state.index].cat][state.lang]):u().stopped;
+    } else {
+      el.nowTitle.textContent="PLT News"; el.nowLabel.textContent=u().idle;
+    }
+    renderFeed();
+  }
+
+  el.playBtn.addEventListener("click", toggle);
+  el.nextBtn.addEventListener("click", function(){ state.index<0?toggle():next(false); });
+  el.prevBtn.addEventListener("click", function(){ state.index<0?toggle():prev(); });
+  function segBind(seg,key,cast){
+    seg.querySelectorAll("button").forEach(function(b){
+      b.addEventListener("click", function(){
+        seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+        b.setAttribute("aria-pressed","true"); state[key]=cast(b.dataset[key]);
+        if(state.playing&&state.index>=0){ playAt(state.index); } reflect();
+      });
+    });
+  }
+  segBind(el.genderSeg,"gender",function(v){return v;});
+  segBind(el.rateSeg,"rate",function(v){return parseFloat(v);});
+  document.addEventListener("visibilitychange", function(){ if(document.hidden&&state.playing){ stop(); } });
+  window.addEventListener("beforeunload", function(){ try{ synth.cancel(); }catch(e){} });
+
+  renderFlags(); applyLangUI(); renderSide(); renderFeed(); reflect();
+  if(!ttsOK) updateVoiceNote();
+})();
+</script>
+</body>
+</html>
