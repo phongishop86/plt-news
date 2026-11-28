@@ -1,6 +1,222 @@
 {
- "updated": "28/11/2026",
+ "updated": "29/11/2026",
  "items": [
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+   "t": {
+    "vi": "Làn sóng tấn công mạng mới nhắm vào cơ quan quân sự và tình báo Mỹ",
+    "en": "A new wave of cyberattacks targets US military and intelligence agencies",
+    "zh": "新一轮网络攻击瞄准美国军方和情报机构",
+    "ko": "미국 군·정보기관 겨냥한 새로운 사이버 공격 물결"
+   },
+   "s": {
+    "vi": "Sau vụ xâm nhập nền tảng Cloud One của Không quân, CIA, Văn phòng Giám đốc Tình báo Quốc gia và Cơ quan Tình báo Không gian Địa lý Mỹ cũng phát hiện một vụ rò rỉ thông tin không mật. Fortune cho rằng đây là đợt tấn công tiếp nối chuỗi vụ hack 'Tháng Mười Đen'.",
+    "en": "After the breach of the Air Force's Cloud One platform, the CIA, the Office of the Director of National Intelligence and the National Geospatial-Intelligence Agency also found a breach exposing unclassified information. Fortune describes it as a follow-on to the 'Black October' hacking spree.",
+    "zh": "继美国空军Cloud One平台遭入侵后，中央情报局、国家情报总监办公室和国家地理空间情报局也发现一起泄露非机密信息的入侵事件。《财富》称这是“黑色十月”黑客潮之后的又一波攻击。",
+    "ko": "공군 클라우드 원 침입에 이어 CIA, 국가정보장실, 국가지리정보국도 비기밀 정보가 노출된 침해 사실을 발견했다. 포춘은 이를 '블랙 옥토버' 해킹 사태에 이은 새로운 공격으로 봤다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
+   "t": {
+    "vi": "Vì sao 'đội hình' AI đông đảo của Trung Quốc khó bị vượt mặt",
+    "en": "Why China's deep bench of AI companies is hard to beat",
+    "zh": "为何中国庞大的AI阵容难以超越",
+    "ko": "중국의 두터운 AI 기업층이 넘기 어려운 이유"
+   },
+   "s": {
+    "vi": "Một bài bình luận trên Fortune nhận định Mỹ dựa vào vài phòng thí nghiệm lớn, còn Trung Quốc có hàng chục hãng làm mô hình như Alibaba, ByteDance, Tencent, DeepSeek hay Moonshot. Tác giả cho rằng các mô hình Trung Quốc rẻ và phổ biến đang thách thức bài toán tài chính của làn sóng AI tại Mỹ.",
+    "en": "A Fortune commentary argues the US relies on a handful of big labs, while China has dozens of model makers such as Alibaba, ByteDance, Tencent, DeepSeek and Moonshot. The author says cheap, widely available Chinese models challenge the financial logic of the US AI boom.",
+    "zh": "《财富》一篇评论认为，美国依赖少数几家大型实验室，而中国有阿里巴巴、字节跳动、腾讯、DeepSeek、月之暗面等数十家模型公司。作者认为，廉价且普及的中国模型正在挑战美国AI热潮的财务逻辑。",
+    "ko": "포춘 칼럼은 미국이 소수의 대형 연구소에 의존하는 반면 중국에는 알리바바, 바이트댄스, 텐센트, 딥시크, 문샷 등 수십 개의 모델 기업이 있다고 분석했다. 필자는 저렴하고 널리 쓰이는 중국 모델이 미국 AI 붐의 수익 논리를 흔든다고 봤다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/11/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
+   "t": {
+    "vi": "Lãnh đạo Siemens: AI sẽ mở ra kỷ nguyên xây nhà máy và trung tâm dữ liệu mới",
+    "en": "Siemens executive sees a new era of factories and data centers driven by AI",
+    "zh": "西门子高管：AI将开启工厂和数据中心建设新时代",
+    "ko": "지멘스 임원 \"AI가 공장·데이터센터 건설의 새 시대 연다\""
+   },
+   "s": {
+    "vi": "Ông Ujjwal Kumar, phụ trách mảng tự động hóa của Siemens tại châu Mỹ, cho biết khu vực này có khoảng 30.000 dự án công nghiệp mới, trong đó chỉ khoảng 3.000 là trung tâm dữ liệu và nhà máy chip. Ông phản bác cách giới công nghệ nói AI sẽ xóa sổ việc làm, và nhắc cam kết đào tạo 200.000 thợ điện, công nhân sản xuất của Siemens.",
+    "en": "Ujjwal Kumar, head of Siemens' automation business in the Americas, says about 30,000 new industrial projects are underway in the region, only about 3,000 of them data centers and chip plants. He pushes back on Silicon Valley's story that AI will wipe out jobs and points to Siemens' pledge to train 200,000 electricians and factory workers.",
+    "zh": "西门子美洲自动化业务负责人乌贾瓦尔·库马尔表示，该地区约有3万个新工业项目，其中数据中心和芯片厂仅约3000个。他反驳硅谷关于AI将消灭工作的说法，并提到西门子培训20万名电工和制造业工人的承诺。",
+    "ko": "지멘스 미주 자동화 사업 책임자 우즈왈 쿠마르는 미주 지역에 약 3만 건의 신규 산업 프로젝트가 있으며, 그중 데이터센터와 반도체 공장은 약 3천 건뿐이라고 밝혔다. 그는 AI가 일자리를 없앤다는 실리콘밸리의 주장에 반박하며 전기 기술자와 제조 인력 20만 명 양성 계획을 소개했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/11/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+   "t": {
+    "vi": "Anthropic đối mặt căng thẳng nội bộ về văn hóa an toàn AI sau khi niêm yết",
+    "en": "Anthropic faces internal strain over AI safety culture after its IPO",
+    "zh": "Anthropic上市后面临AI安全文化的内部紧张",
+    "ko": "앤트로픽, 상장 후 AI 안전 문화 둘러싼 내부 갈등"
+   },
+   "s": {
+    "vi": "Fortune cho biết sau khi Anthropic lên sàn ngày 19/11, một số cựu nhân viên và nhóm phê bình cho rằng văn hóa an toàn của công ty đang bị thử thách, kèm một tuyên bố phản đối có 89 người ký. Anthropic khẳng định vẫn cam kết với tầm nhìn về an toàn.",
+    "en": "Fortune reports that since Anthropic went public on November 19, some former employees and critics say its safety culture is under strain, and a protest statement launched with 89 signatories. Anthropic says it remains committed to its safety vision.",
+    "zh": "《财富》报道，自Anthropic于11月19日上市以来，一些前员工和批评者认为其安全文化正承受压力，一份抗议声明发布时有89人签名。Anthropic表示仍坚守其安全愿景。",
+    "ko": "포춘에 따르면 앤트로픽이 11월 19일 상장한 뒤 일부 전 직원과 비판론자들은 회사의 안전 문화가 흔들리고 있다고 지적했고, 89명이 서명한 항의 성명도 나왔다. 앤트로픽은 안전 비전을 계속 지키겠다고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+   "t": {
+    "vi": "CEO Nvidia Jensen Huang sắp điều trần trước Quốc hội Mỹ về xuất khẩu chip",
+    "en": "Nvidia CEO Jensen Huang to testify before the US Congress on chip exports",
+    "zh": "英伟达CEO黄仁勋将就芯片出口在美国国会作证",
+    "ko": "엔비디아 젠슨 황 CEO, 미 의회서 반도체 수출 관련 증언 예정"
+   },
+   "s": {
+    "vi": "Sau khi được hội đồng quản trị Nvidia phục chức CEO ngày 23/11, ông Jensen Huang sẽ trả lời ba ủy ban Hạ viện vào ngày 1/12 và dự phiên điều trần công khai của Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu vào ngày 3/12.",
+    "en": "After Nvidia's board reinstated him as CEO on November 23, Jensen Huang will answer questions from three House committees on December 1 and appear at a public Senate Banking Committee hearing on export controls on December 3.",
+    "zh": "黄仁勋于11月23日被英伟达董事会恢复CEO职务后，将于12月1日接受美国众议院三个委员会问询，并于12月3日出席参议院银行委员会关于出口管制的公开听证会。",
+    "ko": "11월 23일 엔비디아 이사회에서 CEO로 복귀한 젠슨 황은 12월 1일 하원 3개 위원회의 질의에 답하고, 12월 3일 수출 통제를 다루는 상원 은행위원회 공개 청문회에 출석한다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/11/2026",
+   "source": "EdSource (The Almanac)",
+   "url": "https://www.almanacnews.com/news/2026/11/28/metas-new-daily-limits-will-impact-only-8-of-teens-study-says/",
+   "t": {
+    "vi": "Nghiên cứu: giới hạn 2 giờ mỗi ngày của Meta chỉ ảnh hưởng 8% thiếu niên",
+    "en": "Study: Meta's two-hour daily limit would affect only 8% of teens",
+    "zh": "研究：Meta每日两小时限制仅影响8%的青少年",
+    "ko": "연구 \"메타의 하루 2시간 제한, 청소년 8%에만 영향\""
+   },
+   "s": {
+    "vi": "Một nghiên cứu đăng trên JAMA dựa trên dữ liệu điện thoại của hơn 1.800 thiếu niên cho thấy Instagram và Facebook chỉ chiếm khoảng 20% thời gian dùng mạng xã hội. Nếu áp giới hạn 2 giờ cho cả năm nền tảng lớn, tỷ lệ bị ảnh hưởng sẽ lên khoảng 63%.",
+    "en": "A JAMA study using phone data from more than 1,800 teens found Instagram and Facebook make up only about 20% of their social media time. If the two-hour cap applied to all five major platforms, about 63% of teens would be affected.",
+    "zh": "一项发表在《美国医学会杂志》上的研究基于1800多名青少年的手机数据发现，Instagram和Facebook仅占其社交媒体使用时间的约20%。若对五大平台都实行两小时上限，受影响比例将升至约63%。",
+    "ko": "1,800여 명의 청소년 휴대전화 데이터를 분석한 JAMA 연구에 따르면 인스타그램과 페이스북은 소셜미디어 이용 시간의 약 20%에 불과했다. 5대 플랫폼 모두에 2시간 제한을 적용하면 약 63%가 영향을 받는다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/11/2026",
+   "source": "Kênh14",
+   "url": "https://kenh14.vn/cong-an-thong-bao-toi-nguoi-dan-nhan-duoc-tin-nhan-cuoc-goi-video-zalo-co-noi-dung-sau-215261128180920243.chn",
+   "t": {
+    "vi": "Công an cảnh báo chiêu chiếm tài khoản Zalo, giả giọng bằng AI để vay tiền",
+    "en": "Police warn of Zalo account takeovers and AI deepfake calls asking for money",
+    "zh": "警方警告：骗子盗用Zalo账号并用AI伪造视频借钱",
+    "ko": "경찰, 잘로 계정 탈취·AI 딥페이크 송금 사기 경고"
+   },
+   "s": {
+    "vi": "Công an Đà Nẵng cho biết kẻ gian gửi đường link giả dạng quà tặng, khảo sát hay xác minh tài khoản để chiếm Zalo, rồi nhắn tin, thậm chí gọi video giả mặt bằng AI để vay tiền người thân. Người dân nên gọi lại số quen trước khi chuyển tiền, bật xác thực hai lớp và không chia sẻ mã OTP.",
+    "en": "Da Nang police say scammers send fake gift, survey or verification links to hijack Zalo accounts, then message relatives and even make AI face-swapped video calls to borrow money. People should call back a known number before transferring money, turn on two-factor authentication and never share OTP codes.",
+    "zh": "岘港警方表示，骗子发送伪装成礼品、调查或账号验证的链接来盗取Zalo账号，再给亲友发消息，甚至用AI换脸视频通话借钱。民众转账前应回拨熟悉的号码核实，开启双重验证，切勿分享验证码。",
+    "ko": "다낭 경찰은 사기범이 선물·설문·계정 인증을 가장한 링크로 잘로 계정을 탈취한 뒤 지인에게 메시지를 보내고 AI로 얼굴을 바꾼 영상통화까지 걸어 돈을 빌린다고 밝혔다. 송금 전 아는 번호로 다시 확인하고 2단계 인증을 켜며 OTP를 공유하지 말라고 당부했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/11/2026",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/chung-ket-cuoc-thi-sang-tao-tre-quoc-gia-ve-tri-tue-nhan-tao-2026-post1406710.html",
+   "t": {
+    "vi": "43 đội tranh tài chung kết Cuộc thi Sáng tạo trẻ quốc gia về AI 2026",
+    "en": "43 teams compete in the final of Vietnam's 2026 National Youth AI Innovation Contest",
+    "zh": "43支队伍角逐2026年越南全国青年人工智能创新大赛决赛",
+    "ko": "43개 팀, 2026 베트남 전국 청년 AI 창의대회 결선 경쟁"
+   },
+   "s": {
+    "vi": "Tối 28/11 tại Hà Nội, 43 đội từ 11 tỉnh thành thi hackathon 6 giờ ở vòng chung kết, sau khi cuộc thi thu hút 359 đội. Hai giải Nhất thuộc về đội AI4Youth của Trường THPT chuyên Lê Quý Đôn Đà Nẵng và đội Vika của Đại học Ngoại thương.",
+    "en": "On the evening of November 28 in Hanoi, 43 teams from 11 provinces took part in a six-hour hackathon final, out of 359 teams that entered. The two first prizes went to team AI4Youth from Le Quy Don High School for the Gifted in Da Nang and team Vika from the Foreign Trade University.",
+    "zh": "11月28日晚，来自11个省市的43支队伍在河内参加了6小时黑客马拉松决赛，本届比赛共有359支队伍报名。两个一等奖由岘港黎贵惇专科高中的AI4Youth队和外贸大学的Vika队获得。",
+    "ko": "11월 28일 저녁 하노이에서 11개 지역 43개 팀이 6시간 해커톤 결선을 치렀으며, 대회에는 총 359개 팀이 참가했다. 1등상 두 개는 다낭 레꾸이던 영재고의 AI4Youth 팀과 외상대학교의 Vika 팀이 차지했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/11/2026",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/don-song-mua-sam-tet-2027-tren-khong-gian-so-post1406587.html",
+   "t": {
+    "vi": "Mua sắm Tết 2027 dồn lên các sàn thương mại điện tử",
+    "en": "Tet 2027 shopping shifts heavily onto e-commerce platforms",
+    "zh": "2027年春节购物大量转向电商平台",
+    "ko": "2027년 설 쇼핑, 전자상거래 플랫폼으로 대거 이동"
+   },
+   "s": {
+    "vi": "Theo Metric, doanh số trên Shopee, TikTok Shop, Lazada và Tiki đạt gần 442.000 tỷ đồng trong 9 tháng năm 2026, tăng hơn 44%. Khảo sát của Kantar cho thấy 79% người Việt dự định chi tiêu nhiều hơn cho Tết 2027.",
+    "en": "According to Metric, sales on Shopee, TikTok Shop, Lazada and Tiki reached nearly 442 trillion dong in the first nine months of 2026, up more than 44%. A Kantar survey found 79% of Vietnamese plan to spend more for Tet 2027.",
+    "zh": "据Metric数据，2026年前9个月Shopee、TikTok Shop、Lazada和Tiki的销售额近442万亿越南盾，增长逾44%。凯度调查显示，79%的越南人计划在2027年春节增加支出。",
+    "ko": "메트릭에 따르면 2026년 1~9월 쇼피, 틱톡숍, 라자다, 티키의 매출은 약 442조 동으로 44% 넘게 늘었다. 칸타 조사에서는 베트남인 79%가 2027년 설에 지출을 늘릴 계획이라고 답했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/11/2026",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/dot-pha-cua-ai-trong-toan-hoc-co-the-gay-thach-thuc-ve-an-ninh-mang-post1406636.html",
+   "t": {
+    "vi": "Đột phá toán học của AI có thể đặt ra thách thức cho mã hóa và an ninh mạng",
+    "en": "AI breakthroughs in mathematics could challenge encryption and cybersecurity",
+    "zh": "AI在数学上的突破或将挑战加密与网络安全",
+    "ko": "AI의 수학적 돌파구, 암호화·사이버보안에 도전 될 수도"
+   },
+   "s": {
+    "vi": "Các nhà khoa học máy tính lo ngại những bước tiến toán học gần đây nhờ AI có thể làm lung lay hệ thống mã hóa bảo vệ ngân hàng và liên lạc chính phủ. Dù vậy, một kết quả toán học chưa đồng nghĩa với công cụ giải mã dùng được ngay.",
+    "en": "Computer scientists worry that recent AI-assisted math advances could shake the encryption that protects banking and government communications. Still, a mathematical result does not immediately mean a usable decryption tool.",
+    "zh": "计算机科学家担心，近期AI辅助取得的数学进展可能动摇保护银行和政府通信的加密体系。不过，一项数学成果并不意味着马上就有可用的破解工具。",
+    "ko": "컴퓨터 과학자들은 최근 AI의 도움으로 이룬 수학적 진전이 은행과 정부 통신을 보호하는 암호 체계를 흔들 수 있다고 우려한다. 다만 수학적 성과가 곧바로 쓸 수 있는 해독 도구를 뜻하지는 않는다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/11/2026",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/con-sot-ai-khien-tham-hut-thuong-mai-gia-tang-tai-my-post1406630.html",
+   "t": {
+    "vi": "Cơn sốt AI đẩy thâm hụt thương mại hàng hóa của Mỹ lên mức cao",
+    "en": "The AI boom pushes the US goods trade deficit higher",
+    "zh": "AI热潮推高美国商品贸易逆差",
+    "ko": "AI 열풍에 미국 상품 무역적자 확대"
+   },
+   "s": {
+    "vi": "Số liệu Bộ Thương mại Mỹ cho thấy thâm hụt thương mại hàng hóa tháng 10 tăng 10,7% lên 149,5 tỷ USD, cao nhất kể từ tháng 3/2025. Nhập khẩu tư liệu sản xuất tăng mạnh do các khoản chi cho hạ tầng AI.",
+    "en": "US Commerce Department data show the October goods trade deficit rose 10.7% to 149.5 billion dollars, the highest since March 2025. Imports of capital goods jumped on spending for AI infrastructure.",
+    "zh": "美国商务部数据显示，10月商品贸易逆差增长10.7%，达1495亿美元，为2025年3月以来最高。受AI基础设施支出推动，资本品进口大幅增加。",
+    "ko": "미 상무부 자료에 따르면 10월 상품 무역적자는 10.7% 늘어난 1,495억 달러로 2025년 3월 이후 최대였다. AI 인프라 투자로 자본재 수입이 크게 늘었다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/11/2026",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/israel-day-nhanh-xay-dung-trung-tam-du-lieu-tham-vong-tro-thanh-sieu-cuong-ai-post1406665.html",
+   "t": {
+    "vi": "Israel tăng tốc xây trung tâm dữ liệu, tham vọng thành cường quốc AI",
+    "en": "Israel speeds up data center building in a bid to become an AI power",
+    "zh": "以色列加快建设数据中心，力争成为AI强国",
+    "ko": "이스라엘, AI 강국 목표로 데이터센터 건설 가속"
+   },
+   "s": {
+    "vi": "Israel đang gỡ bỏ rào cản thủ tục để thu hút trung tâm dữ liệu, nổi bật là dự án Ofek gần cảng Ashdod với vốn ban đầu 1,5 tỷ USD và công suất 130 MW, dự kiến xong năm 2029. Bài viết cũng gợi ý những kinh nghiệm Việt Nam có thể tham khảo.",
+    "en": "Israel is cutting red tape to attract data centers, led by the Ofek project near Ashdod port with an initial 1.5 billion dollars and 130 megawatts of capacity, due in 2029. The article also suggests lessons Vietnam could draw.",
+    "zh": "以色列正简化审批以吸引数据中心投资，其中阿什杜德港附近的Ofek项目初期投资15亿美元、容量130兆瓦，预计2029年建成。文章还探讨了越南可借鉴的经验。",
+    "ko": "이스라엘은 데이터센터 유치를 위해 행정 장벽을 없애고 있으며, 대표 사업인 아슈도드항 인근 오펙 프로젝트는 초기 15억 달러, 130MW 규모로 2029년 완공 예정이다. 기사는 베트남이 참고할 점도 제시했다."
+   }
+  },
   {
    "cat": "tech",
    "d": "27/11/2026",
@@ -395,24 +611,6 @@
     "en": "Anthropic and OpenAI have tightened measures against mass data extraction from their models, making it harder for Chinese AI firms and potentially widening the gap with the US.",
     "zh": "Anthropic 和 OpenAI 加强了防止从其模型大规模提取数据的措施，使中国 AI 公司更加吃力，与美国的差距可能进一步拉大。",
     "ko": "앤트로픽과 OpenAI가 자사 모델에서 대량으로 데이터를 추출하는 것을 막는 조치를 강화하면서, 중국 AI 기업들이 더 어려움을 겪고 미국과의 격차가 더 벌어질 수 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/11/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/trieu-tien-bat-ngo-trinh-lang-chatbot-ai-rieng-mang-ten-suoi-nguon-tri-tue-165261125153020929.chn",
-   "t": {
-    "vi": "Triều Tiên trình làng chatbot AI riêng tên Suối Nguồn Trí Tuệ",
-    "en": "North Korea unveils its own AI chatbot, 'Fountain of Wisdom'",
-    "zh": "朝鲜推出自研 AI 聊天机器人“智慧之泉”",
-    "ko": "북한, 자체 AI 챗봇 '지혜의 샘' 공개"
-   },
-   "s": {
-    "vi": "Triều Tiên lần đầu giới thiệu một chatbot AI do nhà nước phát triển, giao diện giống ChatGPT nhưng bị giới hạn chặt về chủ đề được hỏi.",
-    "en": "North Korea has for the first time introduced a state-developed AI chatbot with an interface similar to ChatGPT, but with tightly restricted topics.",
-    "zh": "朝鲜首次推出由国家开发的 AI 聊天机器人，界面类似 ChatGPT，但可询问的话题受到严格限制。",
-    "ko": "북한이 국가가 개발한 AI 챗봇을 처음으로 공개했습니다. 인터페이스는 ChatGPT와 비슷하지만 질문할 수 있는 주제가 엄격히 제한됩니다."
    }
   }
  ]
