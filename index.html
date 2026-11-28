@@ -145,6 +145,7 @@ button{font-family:inherit}
 .card.press{padding:12px 14px}
 .card.press h3{font-size:15.5px}
 .card.press p{font-size:14px; color:var(--muted); margin-bottom:6px}
+.feed .more{align-self:center; border:1px solid var(--line); background:var(--surface); color:var(--accent); font-weight:600; font-size:14px; padding:10px 22px; border-radius:999px; cursor:pointer}
 .feed .empty{color:var(--muted); padding:20px 4px}
 @media (max-width:720px){.srcbar{flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none}.srcbar::-webkit-scrollbar{display:none}.srcbar button{flex:0 0 auto}}
 .feed{display:flex; flex-direction:column; gap:12px; padding-bottom:40px}
@@ -276,25 +277,25 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{vPick:"Tin tuyển chọn", vPress:"Điểm báo", allSrc:"Tất cả báo", min:"phút trước", hr:"giờ trước", day:"ngày trước", pressEmpty:"Đang cập nhật điểm báo, vui lòng quay lại sau ít phút.", ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{more:"Xem thêm", vPick:"Tin tuyển chọn", vPress:"Điểm báo", allSrc:"Tất cả báo", min:"phút trước", hr:"giờ trước", day:"ngày trước", pressEmpty:"Đang cập nhật điểm báo, vui lòng quay lại sau ít phút.", ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
         foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{vPick:"Curated", vPress:"Press review", allSrc:"All outlets", min:"min ago", hr:"h ago", day:"d ago", pressEmpty:"The press review is updating. Please check back in a few minutes.", ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{more:"Show more", vPick:"Curated", vPress:"Press review", allSrc:"All outlets", min:"min ago", hr:"h ago", day:"d ago", pressEmpty:"The press review is updating. Please check back in a few minutes.", ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen to this", feedAll:"All topics",
         foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{vPick:"精选", vPress:"报刊速览", allSrc:"全部媒体", min:"分钟前", hr:"小时前", day:"天前", pressEmpty:"报刊速览正在更新，请稍后再来。", ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{more:"加载更多", vPick:"精选", vPress:"报刊速览", allSrc:"全部媒体", min:"分钟前", hr:"小时前", day:"天前", pressEmpty:"报刊速览正在更新，请稍后再来。", ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听这条", feedAll:"全部栏目",
         foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{vPick:"엄선 뉴스", vPress:"언론 브리핑", allSrc:"전체 언론사", min:"분 전", hr:"시간 전", day:"일 전", pressEmpty:"언론 브리핑을 업데이트하는 중입니다. 잠시 후 다시 확인하세요.", ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{more:"더 보기", vPick:"엄선 뉴스", vPress:"언론 브리핑", allSrc:"전체 언론사", min:"분 전", hr:"시간 전", day:"일 전", pressEmpty:"언론 브리핑을 업데이트하는 중입니다. 잠시 후 다시 확인하세요.", ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
         foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
@@ -303,11 +304,12 @@ button{font-family:inherit}
   };
 
   // Categories: canonical key + localized labels
-  var CATS_PICK = ["all","tech","news","trend","social"], CATS_PRESS = ["all","tech","news","biz","world"];
+  var CATS_PICK = ["all","tech","news","trend","social"], CATS_PRESS = ["all","tech","world","social","news","global","biz"];
   function cats(){ return state.view==="press"?CATS_PRESS:CATS_PICK; }
   var CATLABEL = {
     all:{vi:"Tất cả", en:"All", zh:"全部", ko:"전체"},
     biz:{vi:"Kinh doanh", en:"Business", zh:"商业", ko:"경제"},
+    global:{vi:"Thế giới", en:"World", zh:"国际", ko:"국제"},
     world:{vi:"Công nghệ thế giới", en:"World tech", zh:"国际科技", ko:"해외 기술"},
     tech:{vi:"Công nghệ", en:"Technology", zh:"科技", ko:"기술"},
     news:{vi:"Thời sự", en:"Current affairs", zh:"时事", ko:"시사"},
@@ -405,16 +407,18 @@ button{font-family:inherit}
   }
   function renderSrc(){
     el.srcbar.hidden=state.view!=="press"||!PRESS.length; if(el.srcbar.hidden) return;
-    el.srcbar.innerHTML=""; var seen={}, list=[""];
-    PRESS.forEach(function(n){ if(!seen[n.source]){ seen[n.source]=1; list.push(n.source); } });
+    el.srcbar.innerHTML=""; var cnt={};
+    PRESS.forEach(function(n){ if(state.cat==="all"||n.cat===state.cat) cnt[n.source]=(cnt[n.source]||0)+1; });
+    if(state.src&&!cnt[state.src]) state.src="";
+    var list=[""].concat(Object.keys(cnt).sort(function(a,b){ return cnt[b]-cnt[a]; }));
     list.forEach(function(sname){
       var b=document.createElement("button"); b.setAttribute("aria-pressed",state.src===sname?"true":"false");
-      b.textContent=sname||u().allSrc; b.addEventListener("click",function(){ state.src=sname; stop(); renderSrc(); renderFeed(); });
+      b.textContent=sname||u().allSrc; b.addEventListener("click",function(){ state.src=sname; state.limit=0; stop(); renderSrc(); renderFeed(); });
       el.srcbar.appendChild(b);
     });
   }
   function setView(v){
-    if(state.view===v) return; stop(); state.view=v; state.cat="all"; state.src=""; state.index=-1; state.queue=[];
+    if(state.view===v) return; stop(); state.view=v; state.limit=0; state.cat="all"; state.src=""; state.index=-1; state.queue=[];
     NEWS=v==="press"?PRESS:PICK; renderViews(); renderSide(); renderSrc(); reflect();
   }
 
@@ -435,7 +439,7 @@ button{font-family:inherit}
       b.setAttribute("aria-pressed", state.cat===c?"true":"false");
       var cnt=c==="all"?NEWS.length:NEWS.filter(function(n){return n.cat===c;}).length;
       b.innerHTML='<span class="ic"></span><span class="lb">'+esc(CATLABEL[c][state.lang])+'</span><span class="cnt">'+cnt+'</span>';
-      b.addEventListener("click", function(){ state.cat=c; stop(); renderSide(); renderFeed(); });
+      b.addEventListener("click", function(){ state.cat=c; state.limit=0; stop(); renderSide(); renderSrc(); renderFeed(); });
       el.sidelist.appendChild(b);
     });
   }
@@ -444,7 +448,8 @@ button{font-family:inherit}
     el.feed.innerHTML="";
     var fl=filtered();
     if(!fl.length){ var e=document.createElement("p"); e.className="empty"; e.textContent=state.view==="press"?u().pressEmpty:"…"; el.feed.appendChild(e); }
-    fl.slice(0,150).forEach(function(x){
+    var lim=state.limit||100;
+    fl.slice(0,lim).forEach(function(x){
       var n=x.n, i=x.i;
       var card=document.createElement("article");
       card.className="card"+(n.press?" press":"")+(state.index===i&&state.playing?" active":"");
@@ -464,6 +469,9 @@ button{font-family:inherit}
         '<div class="src">'+(n.ts?'<span class="date">'+esc(ago(n.ts))+'</span> · ':n.d?'<span class="date">'+esc(n.d)+'</span> · ':'')+esc(u().source)+': <a href="'+n.url+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div>';
       card.appendChild(btn); card.appendChild(body); el.feed.appendChild(card);
     });
+    if(fl.length>lim){ var more=document.createElement("button"); more.className="more";
+      more.textContent=u().more+" ("+(fl.length-lim)+")";
+      more.addEventListener("click",function(){ state.limit=lim+100; renderFeed(); }); el.feed.appendChild(more); }
   }
 
   function applyLangUI(){

@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 import feedparser
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "site"
-MAX_AGE_H, MAX_ITEMS, PER_FEED, DESC_LEN = 48, 500, 30, 220
+MAX_AGE_H, MAX_ITEMS, PER_FEED, DESC_LEN = 72, 1500, 40, 220
 UA = "Mozilla/5.0 (compatible; PLTNewsBot/1.0; +https://news.phatloctech.vn)"
 
 
