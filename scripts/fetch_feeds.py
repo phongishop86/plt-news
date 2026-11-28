@@ -1,13 +1,15 @@
 """Gom tin từ RSS các báo (scripts/feeds.json) thành site/feed.json cho mục "Điểm báo".
 Chỉ lấy tiêu đề + mô tả ngắn + link bài gốc. Nguồn nào lỗi thì bỏ qua, các nguồn khác vẫn chạy.
 Chạy: python3 scripts/fetch_feeds.py [thư_mục_ra]   (mặc định: site)"""
-import calendar, html, json, os, re, sys, time
+import calendar, gzip, html, json, os, re, sys, time, urllib.request
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 
 import feedparser
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "site"
-MAX_AGE_H, MAX_ITEMS, PER_FEED, DESC_LEN = 48, 400, 40, 220
+MAX_AGE_H, MAX_ITEMS, PER_FEED, DESC_LEN = 48, 500, 30, 220
 UA = "Mozilla/5.0 (compatible; PLTNewsBot/1.0; +https://news.phatloctech.vn)"
 
 
@@ -20,12 +22,48 @@ def clean(text):
     return text
 
 
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "vi,en", "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        data = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            data = gzip.decompress(data)
+    return data.lstrip(b"\xef\xbb\xbf \t\r\n")  # một số báo có BOM/khoảng trắng trước <?xml
+
+
+def when(e, tz_hours):
+    """Thời điểm đăng (unix). Xử lý cả kiểu ngày lạ: '+07' (GenK), '11/28/2026 12:17:00 PM' (Tuổi Trẻ)."""
+    t = e.get("published_parsed") or e.get("updated_parsed")
+    if t:
+        return calendar.timegm(t)
+    raw = (e.get("published") or e.get("updated") or "").strip()
+    if not raw:
+        return None
+    fixed = re.sub(r"\s*GMT([+-]\d{1,2})$", lambda m: " %+03d00" % int(m.group(1)), raw)
+    fixed = re.sub(r"([+-]\d{2})$", r"\g<1>00", fixed)
+    try:
+        dt = parsedate_to_datetime(fixed)
+    except (TypeError, ValueError):
+        dt = None
+        for fmt in ("%m/%d/%Y %I:%M:%S %p", "%d/%m/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%d/%m/%Y %H:%M"):
+            try:
+                dt = datetime.strptime(raw, fmt)
+                break
+            except ValueError:
+                pass
+    if dt is None:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone(timedelta(hours=tz_hours)))
+    return int(dt.timestamp())
+
+
 def fetch(feed):
     try:
-        d = feedparser.parse(feed["url"], agent=UA, request_headers={"Accept-Language": "vi,en"})
+        d = feedparser.parse(get(feed["url"]))
         out = []
         for e in d.entries[:PER_FEED]:
-            t = e.get("published_parsed") or e.get("updated_parsed")
+            t = when(e, 7 if feed["lang"] == "vi" else 0)
             title, link = clean(e.get("title")), (e.get("link") or "").strip()
             if not (t and title and link.startswith("http")):
                 continue
@@ -33,7 +71,7 @@ def fetch(feed):
             if desc.rstrip(".… ").lower() == title.rstrip(". ").lower():
                 desc = ""  # một số báo lặp lại nguyên tiêu đề trong mô tả
             out.append({"title": title, "desc": desc, "link": link, "source": feed["source"],
-                        "topic": feed["topic"], "lang": feed["lang"], "ts": calendar.timegm(t)})
+                        "topic": feed["topic"], "lang": feed["lang"], "ts": t})
         print(f"  {feed['source']:15} {feed['topic']:6} {len(out):3} tin" + ("" if out else f"  (lỗi/không có tin: {d.get('bozo_exception', '')})"))
         return out
     except Exception as ex:
