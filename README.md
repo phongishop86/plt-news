@@ -31,3 +31,6 @@ Tin nằm trong `news.json` (mỗi tin có 4 bản ngôn ngữ và link nguồn 
 Một tác vụ Claude theo lịch cập nhật file này mỗi sáng: thêm tin mới, bỏ tin cũ,
 chạy `python3 scripts/validate_news.py` rồi commit lên `main`.
 Sửa giao diện thì sửa `index.html`; thêm/bớt tin thì chỉ sửa `news.json`.
+
+## Điểm báo
+GitHub Actions chạy 30 phút/lần (`.github/workflows/pages.yml`): `scripts/fetch_feeds.py` đọc RSS các báo trong `scripts/feeds.json`, giữ tin 48 giờ qua (tối đa 400 tin, bỏ trùng) và tạo `feed.json` khi đăng trang — file này không lưu vào repo. Chỉ lấy tiêu đề, mô tả ngắn và link bài gốc. Thêm/bớt báo: sửa `scripts/feeds.json`.

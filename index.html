@@ -117,7 +117,7 @@ button{font-family:inherit}
 }
 .layout>*{min-width:0}
 /* Sidebar */
-.side{position:sticky; top:calc(env(safe-area-inset-top,0px) + 148px); padding-top:20px}
+.side{position:sticky; top:calc(env(safe-area-inset-top,0px) + 148px); padding-top:14px}
 .side h2{font-size:11px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:0 0 10px 4px}
 .sidelist{display:flex; flex-direction:column; gap:4px}
 .sidelist button{
@@ -132,8 +132,21 @@ button{font-family:inherit}
 .sidelist button[aria-pressed="true"] .ic{opacity:.9}
 
 /* Feed */
-.main{padding-top:20px}
+.main{padding-top:14px}
 .feedhead{font-family:var(--font-head); font-weight:600; font-size:15px; color:var(--muted); margin:0 0 12px}
+.viewbar{max-width:1060px; margin:0 auto; padding:16px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.viewbar .views{margin:0}
+.views{display:inline-flex; background:var(--surface-2); border:1px solid var(--line); border-radius:999px; padding:3px; margin:0 0 12px}
+.views button{border:none; background:transparent; color:var(--muted); cursor:pointer; font-size:13.5px; font-weight:600; padding:7px 16px; border-radius:999px}
+.views button[aria-selected="true"]{background:var(--accent); color:var(--accent-ink)}
+.srcbar{display:flex; flex-wrap:wrap; gap:6px; margin:-4px 0 12px}
+.srcbar button{border:1px solid var(--line); background:var(--surface); color:var(--fg); cursor:pointer; font-size:12px; font-weight:500; padding:4px 10px; border-radius:999px}
+.srcbar button[aria-pressed="true"]{border-color:var(--accent); color:var(--accent); background:color-mix(in srgb,var(--accent) 10%,var(--surface)); font-weight:600}
+.card.press{padding:12px 14px}
+.card.press h3{font-size:15.5px}
+.card.press p{font-size:14px; color:var(--muted); margin-bottom:6px}
+.feed .empty{color:var(--muted); padding:20px 4px}
+@media (max-width:720px){.srcbar{flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none}.srcbar::-webkit-scrollbar{display:none}.srcbar button{flex:0 0 auto}}
 .feed{display:flex; flex-direction:column; gap:12px; padding-bottom:40px}
 .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px; display:flex; gap:12px; box-shadow:var(--shadow)}
 .card.active{border-color:var(--accent); box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent),var(--shadow)}
@@ -221,6 +234,7 @@ button{font-family:inherit}
   </div>
 </header>
 
+<div class="viewbar"><div class="views" id="views" role="tablist"></div></div>
 <div class="layout">
   <aside class="side">
     <h2 id="sideTitle">Lĩnh vực</h2>
@@ -228,6 +242,7 @@ button{font-family:inherit}
   </aside>
   <main class="main">
     <p class="feedhead" id="feedHead"></p>
+    <div class="srcbar" id="srcbar" hidden></div>
     <div class="feed" id="feed"></div>
     <div class="foot" id="foot"></div>
   </main>
@@ -261,25 +276,25 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{vPick:"Tin tuyển chọn", vPress:"Điểm báo", allSrc:"Tất cả báo", min:"phút trước", hr:"giờ trước", day:"ngày trước", pressEmpty:"Đang cập nhật điểm báo, vui lòng quay lại sau ít phút.", ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Trang tin công nghệ nghe được", side:"Lĩnh vực", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe tin này", feedAll:"Tất cả lĩnh vực",
         foot:"PLT News · nghe tin bằng giọng đọc của trình duyệt. Muốn giọng mượt và đủ 4 thứ tiếng trên mọi máy thì chuyển sang file âm thanh tạo sẵn.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{vPick:"Curated", vPress:"Press review", allSrc:"All outlets", min:"min ago", hr:"h ago", day:"d ago", pressEmpty:"The press review is updating. Please check back in a few minutes.", ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Audio tech news", side:"Topics", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen to this", feedAll:"All topics",
         foot:"PLT News · news read aloud by your browser. For smoother voices and all four languages on every device, switch to pre-generated audio files.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{vPick:"精选", vPress:"报刊速览", allSrc:"全部媒体", min:"分钟前", hr:"小时前", day:"天前", pressEmpty:"报刊速览正在更新，请稍后再来。", ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", side:"栏目", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听这条", feedAll:"全部栏目",
         foot:"PLT News · 由浏览器朗读新闻。如需更自然的声音并在所有设备上支持四种语言，请改用预生成的音频文件。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{vPick:"엄선 뉴스", vPress:"언론 브리핑", allSrc:"전체 언론사", min:"분 전", hr:"시간 전", day:"일 전", pressEmpty:"언론 브리핑을 업데이트하는 중입니다. 잠시 후 다시 확인하세요.", ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", side:"분야", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"이 뉴스 듣기", feedAll:"전체 분야",
         foot:"PLT News · 브라우저가 뉴스를 읽어 줍니다. 더 자연스러운 음성과 모든 기기에서의 4개 언어 지원을 원하면 미리 생성된 오디오 파일로 전환하세요.",
@@ -288,9 +303,12 @@ button{font-family:inherit}
   };
 
   // Categories: canonical key + localized labels
-  var CATS = ["all","tech","news","trend","social"];
+  var CATS_PICK = ["all","tech","news","trend","social"], CATS_PRESS = ["all","tech","news","biz","world"];
+  function cats(){ return state.view==="press"?CATS_PRESS:CATS_PICK; }
   var CATLABEL = {
     all:{vi:"Tất cả", en:"All", zh:"全部", ko:"전체"},
+    biz:{vi:"Kinh doanh", en:"Business", zh:"商业", ko:"경제"},
+    world:{vi:"Công nghệ thế giới", en:"World tech", zh:"国际科技", ko:"해외 기술"},
     tech:{vi:"Công nghệ", en:"Technology", zh:"科技", ko:"기술"},
     news:{vi:"Thời sự", en:"Current affairs", zh:"时事", ko:"시사"},
     trend:{vi:"Xu hướng công nghệ", en:"Tech trends", zh:"科技趋势", ko:"기술 트렌드"},
@@ -305,14 +323,15 @@ button{font-family:inherit}
 
   var prefs={}; try{ prefs=JSON.parse(localStorage.getItem("pltVoice")||"{}")||{}; }catch(e){ prefs={}; }
   var AUDIO={}, player=new Audio(); player.preload="auto";
-  var state = { lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
+  var PICK=[], PRESS=[], pressAt=0;
+  var state = { view:"pick", src:"", lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
   var synth = window.speechSynthesis;
   var voices = [];
   var ttsOK = !!synth && typeof SpeechSynthesisUtterance !== "undefined";
 
   var el = {
     flags:document.getElementById("flags"), sidelist:document.getElementById("sidelist"),
-    feed:document.getElementById("feed"), feedHead:document.getElementById("feedHead"),
+    feed:document.getElementById("feed"), views:document.getElementById("views"), srcbar:document.getElementById("srcbar"), feedHead:document.getElementById("feedHead"),
     playBtn:document.getElementById("playBtn"), playIcon:document.getElementById("playIcon"),
     prevBtn:document.getElementById("prevBtn"), nextBtn:document.getElementById("nextBtn"),
     nowTitle:document.getElementById("nowTitle"), nowLabel:document.getElementById("nowLabel"),
@@ -370,7 +389,34 @@ button{font-family:inherit}
   function showTip(soft){ if(soft&&tipShown) return; showNote(u().tip); tipShown=true; }
   function hideNoteIfTip(){ /* keep tip visible on iOS: speaking may still be muted by the silent switch */ if(tipShown&&!IOS) hideNote(); }
 
-  function filtered(){ return NEWS.map(function(n,i){return {n:n,i:i};}).filter(function(x){ return state.cat==="all"||x.n.cat===state.cat; }); }
+  function filtered(){ return NEWS.map(function(n,i){return {n:n,i:i};}).filter(function(x){ return (state.cat==="all"||x.n.cat===state.cat)&&(!state.src||x.n.source===state.src); }); }
+  // Press-review items (feed.json) adapted to the same shape as curated items
+  function adapt(p){ var t={vi:p.title,en:p.title,zh:p.title,ko:p.title}, d={vi:p.desc||"",en:p.desc||"",zh:p.desc||"",ko:p.desc||""};
+    return {cat:p.topic, ts:p.ts, source:p.source, url:p.link, lang:p.lang, t:t, s:d, press:true}; }
+  function ago(ts){ var m=Math.max(1,Math.round((Date.now()/1000-ts)/60)), L=u();
+    if(m<60) return m+" "+L.min; var h=Math.round(m/60); if(h<24) return h+" "+L.hr; return Math.round(h/24)+" "+L.day; }
+  function renderViews(){
+    el.views.innerHTML="";
+    [["pick",u().vPick],["press",u().vPress]].forEach(function(v){
+      var b=document.createElement("button"); b.setAttribute("role","tab"); b.setAttribute("aria-selected",state.view===v[0]?"true":"false");
+      b.textContent=v[1]+(v[0]==="press"&&PRESS.length?" ("+PRESS.length+")":"");
+      b.addEventListener("click",function(){ setView(v[0]); }); el.views.appendChild(b);
+    });
+  }
+  function renderSrc(){
+    el.srcbar.hidden=state.view!=="press"||!PRESS.length; if(el.srcbar.hidden) return;
+    el.srcbar.innerHTML=""; var seen={}, list=[""];
+    PRESS.forEach(function(n){ if(!seen[n.source]){ seen[n.source]=1; list.push(n.source); } });
+    list.forEach(function(sname){
+      var b=document.createElement("button"); b.setAttribute("aria-pressed",state.src===sname?"true":"false");
+      b.textContent=sname||u().allSrc; b.addEventListener("click",function(){ state.src=sname; stop(); renderSrc(); renderFeed(); });
+      el.srcbar.appendChild(b);
+    });
+  }
+  function setView(v){
+    if(state.view===v) return; stop(); state.view=v; state.cat="all"; state.src=""; state.index=-1; state.queue=[];
+    NEWS=v==="press"?PRESS:PICK; renderViews(); renderSide(); renderSrc(); reflect();
+  }
 
   function renderFlags(){
     el.flags.innerHTML="";
@@ -384,7 +430,7 @@ button{font-family:inherit}
   }
   function renderSide(){
     el.sidelist.innerHTML="";
-    CATS.forEach(function(c){
+    cats().forEach(function(c){
       var b=document.createElement("button");
       b.setAttribute("aria-pressed", state.cat===c?"true":"false");
       var cnt=c==="all"?NEWS.length:NEWS.filter(function(n){return n.cat===c;}).length;
@@ -396,10 +442,13 @@ button{font-family:inherit}
   function renderFeed(){
     el.feedHead.textContent = state.cat==="all" ? u().feedAll : CATLABEL[state.cat][state.lang];
     el.feed.innerHTML="";
-    filtered().forEach(function(x){
+    var fl=filtered();
+    if(!fl.length){ var e=document.createElement("p"); e.className="empty"; e.textContent=state.view==="press"?u().pressEmpty:"…"; el.feed.appendChild(e); }
+    fl.slice(0,150).forEach(function(x){
       var n=x.n, i=x.i;
       var card=document.createElement("article");
-      card.className="card"+(state.index===i&&state.playing?" active":"");
+      card.className="card"+(n.press?" press":"")+(state.index===i&&state.playing?" active":"");
+      if(n.lang) card.setAttribute("lang",n.lang);
       var btn=document.createElement("button");
       btn.className="card__play"; btn.setAttribute("aria-label", u().listen);
       btn.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor">'+(state.index===i&&state.playing?ICON_PAUSE:ICON_PLAY)+'</svg>';
@@ -411,13 +460,14 @@ button{font-family:inherit}
       var eq=(state.index===i&&state.playing)?' <span class="eq"><span></span><span></span><span></span></span>':"";
       body.innerHTML='<span class="tag">'+esc(CATLABEL[n.cat][state.lang])+'</span>'+
         '<h3>'+esc(n.t[state.lang])+eq+'</h3>'+
-        '<p>'+esc(n.s[state.lang])+'</p>'+
-        '<div class="src">'+(n.d?'<span class="date">'+esc(n.d)+'</span> · ':'')+esc(u().source)+': <a href="'+n.url+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div>';
+        (n.s[state.lang]?'<p>'+esc(n.s[state.lang])+'</p>':'')+
+        '<div class="src">'+(n.ts?'<span class="date">'+esc(ago(n.ts))+'</span> · ':n.d?'<span class="date">'+esc(n.d)+'</span> · ':'')+esc(u().source)+': <a href="'+n.url+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div>';
       card.appendChild(btn); card.appendChild(body); el.feed.appendChild(card);
     });
   }
 
   function applyLangUI(){
+    renderViews(); renderSrc();
     document.documentElement.setAttribute("lang", LANGS[state.lang].htmlLang);
     el.brandTag.textContent=u().tag; el.sideTitle.textContent=u().side;
     el.lblVoice.textContent=u().voice; el.lblSpeed.textContent=u().speed;
@@ -429,7 +479,7 @@ button{font-family:inherit}
     reflect();
   }
 
-  function speakText(n){ return n.t[state.lang]+". "+n.s[state.lang]; }
+  function speakText(n){ var a=n.t[state.lang].replace(/[.。]\s*$/,""), b=n.s[state.lang]; return b?a+". "+b:a+"."; }
   // Split into short sentences: mobile engines often cut off or drop long utterances
   function chunks(text){
     var parts=text.replace(/([.!?])\s+/g,"$1\n").replace(/([。！？])/g,"$1\n").split("\n"), out=[];
@@ -444,7 +494,7 @@ button{font-family:inherit}
   // Pre-generated AI voice files (audio/manifest.json, built by GitHub Actions)
   function aiKey(n){ return n.url+"|"+n.t.vi; }
   function aiSrc(i){
-    var pref=prefs[state.lang]||""; if(pref) return null;
+    var pref=prefs[state.lang]||""; if(pref||NEWS[i].press) return null;
     var m=AUDIO[aiKey(NEWS[i])]; return m&&m[state.lang]&&m[state.lang][state.gender]||null;
   }
   function hasAI(){ return Object.keys(AUDIO).length>0; }
@@ -465,13 +515,13 @@ button{font-family:inherit}
     }
     if(!ttsOK){ updateVoiceNote(); return; }
     var busy=false; try{ busy=synth.speaking||synth.pending; synth.cancel(); }catch(e){}
-    var list=chunks(speakText(NEWS[i])), k=0;
-    var v=pickVoice(state.lang,state.gender);
+    var list=chunks(speakText(NEWS[i])), k=0, lk=NEWS[i].lang||state.lang;
+    var v=pickVoice(lk,state.gender);
     function say(){
       if(my!==token||!state.playing) return;
       if(k>=list.length){ next(true); return; }
       var utt=new SpeechSynthesisUtterance(list[k]);
-      utt.lang=LANGS[state.lang].code; utt.rate=state.rate;
+      utt.lang=LANGS[lk].code; utt.rate=state.rate;
       if(v) utt.voice=v;
       utt.onstart=function(){ clearTimeout(watchdog); hideNoteIfTip(); };
       utt.onend=function(){ if(my===token){ k++; say(); } };
@@ -549,8 +599,18 @@ button{font-family:inherit}
   fetch("audio/manifest.json?v="+Date.now(),{cache:"no-store"}).then(function(r){ return r.ok?r.json():{}; }).then(function(m){
     AUDIO=m||{}; renderVoiceSel(); if(hasAI()) hideNote();
   }).catch(function(){});
+  function loadPress(){
+    return fetch("feed.json?v="+Date.now(),{cache:"no-store"}).then(function(r){ return r.ok?r.json():{items:[]}; }).then(function(j){
+      PRESS=(j.items||[]).map(adapt).sort(function(a,b){return b.ts-a.ts;}); pressAt=Date.now();
+      if(state.view==="press"&&!state.playing){ NEWS=PRESS; renderSide(); renderSrc(); reflect(); }
+      renderViews();
+    }).catch(function(){});
+  }
+  loadPress();
+  setInterval(function(){ if(!state.playing&&!document.hidden) loadPress(); }, 10*60*1000);
+  if(/[?&#]view=press/.test(location.href)) setTimeout(function(){ setView("press"); },0);
   fetch("news.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
-    NEWS=sortNews(j.items||[]); state.updated=j.updated||"";
+    PICK=sortNews(j.items||[]); if(state.view==="pick") NEWS=PICK; state.updated=j.updated||"";
     applyLangUI(); renderSide(); reflect();
   }).catch(function(){ el.feedHead.textContent="⚠ news.json"; });
 })();
