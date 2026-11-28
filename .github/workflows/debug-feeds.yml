@@ -5,7 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in https://tuoitre.vn/rss/cong-nghe.rss https://tuoitre.vn/rss/tin-moi-nhat.rss https://tuoitre.vn/rss/thoi-su.rss \
-                   https://genk.vn/rss/home.rss https://genk.vn/rss/trang-chu.rss https://genk.vn/rss/ai.rss https://genk.vn/rss/mobile.rss \
-                   https://vnexpress.net/rss/so-hoa.rss https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss https://vnexpress.net/rss/khoa-hoc.rss https://vnexpress.net/rss/tin-moi-nhat.rss; do
-            echo "=== $u"; curl -sSL -m 20 -A "Mozilla/5.0 (compatible; PLTNewsBot/1.0)" -D - -o /tmp/b "$u" | grep -iE "^HTTP|content-type|content-encoding"; head -c 400 /tmp/b | tr '\n' ' '; echo; grep -c "<item" /tmp/b; done
+          set +e
+          for u in https://genk.vn/rss/home.rss https://tuoitre.vn/rss/cong-nghe.rss https://vnexpress.net/rss/so-hoa.rss https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss https://vnexpress.net/rss/cong-nghe.rss; do
+            echo "=== $u"; curl -sSL -m 20 -A "Mozilla/5.0 (compatible; PLTNewsBot/1.0)" -o /tmp/b -w "%{http_code} %{content_type}\n" "$u"
+            grep -o "<pubDate>[^<]*</pubDate>" /tmp/b | head -2; grep -o "<item" /tmp/b | wc -l; head -c 200 /tmp/b | tr '\n' ' '; echo
+          done
