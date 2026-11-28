@@ -1,0 +1,69 @@
+name: debug-feeds
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          while read u; do
+            code=$(curl -sSL -m 20 -A "Mozilla/5.0 (compatible; PLTNewsBot/1.0)" -o /tmp/b -w "%{http_code}" "$u")
+            n=$(grep -oE "<item[ >]|<entry[ >]" /tmp/b | wc -l)
+            d=$(grep -oE "<(pubDate|updated|published)>[^<]*" /tmp/b | sed -n 2p | sed "s/<[a-zA-Z]*>//")
+            echo "RES $code $n | $u | $d"
+          done <<LIST
+          https://vnexpress.net/rss/tin-moi-nhat.rss
+          https://vnexpress.net/rss/the-gioi.rss
+          https://dantri.com.vn/rss/suc-manh-so.rss
+          https://dantri.com.vn/rss/the-gioi.rss
+          https://thanhnien.vn/rss/the-gioi.rss
+          https://tuoitre.vn/rss/the-gioi.rss
+          https://tuoitre.vn/rss/nhip-song-so.rss
+          https://vietnamnet.vn/rss/the-gioi.rss
+          https://nld.com.vn/rss/cong-nghe.rss
+          https://nld.com.vn/rss/thoi-su.rss
+          https://nld.com.vn/rss/kinh-te.rss
+          https://laodong.vn/rss/cong-nghe.rss
+          https://laodong.vn/rss/thoi-su.rss
+          https://laodong.vn/rss/kinh-doanh.rss
+          https://znews.vn/cong-nghe.rss
+          https://znews.vn/kinh-doanh-tai-chinh.rss
+          https://znews.vn/thoi-su.rss
+          https://tienphong.vn/rss/home.rss
+          https://cafef.vn/doanh-nghiep.rss
+          https://cafef.vn/thi-truong-chung-khoan.rss
+          https://cafef.vn/cong-nghe.rss
+          https://cafebiz.vn/rss/home.rss
+          https://cafebiz.vn/rss/cong-nghe.rss
+          https://vnreview.vn/feeds/news.rss
+          https://tinhte.vn/rss
+          https://www.sggp.org.vn/rss/khoahoc-congnghe-17.rss
+          https://baochinhphu.vn/rss/home.rss
+          https://vov.vn/rss/cong-nghe.rss
+          https://vtv.vn/cong-nghe.rss
+          https://ictnews.vietnamnet.vn/rss/home.rss
+          https://www.wired.com/feed/rss
+          https://www.technologyreview.com/feed/
+          https://venturebeat.com/feed/
+          https://www.zdnet.com/news/rss.xml
+          https://9to5mac.com/feed/
+          https://9to5google.com/feed/
+          https://www.androidauthority.com/feed/
+          https://www.tomshardware.com/feeds/all
+          https://www.theguardian.com/uk/technology/rss
+          https://www.cnbc.com/id/19854910/device/rss/rss.html
+          https://mashable.com/feeds/rss/all
+          https://www.techradar.com/rss
+          https://gizmodo.com/rss
+          https://www.socialmediatoday.com/feeds/news/
+          https://www.theverge.com/rss/tech/index.xml
+          https://www.businessinsider.com/sai/rss
+          https://feeds.feedburner.com/TheHackersNews
+          https://www.bleepingcomputer.com/feed/
+          https://blog.google/rss/
+          https://about.fb.com/feed/
+          https://newsroom.tiktok.com/en-us/rss
+          https://openai.com/news/rss.xml
+          https://www.anthropic.com/rss.xml
+          https://www.nvidia.com/en-us/about-nvidia/press-releases/rss/
+          LIST
