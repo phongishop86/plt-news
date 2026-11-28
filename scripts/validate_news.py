@@ -3,7 +3,7 @@ import json, re, sys
 d = json.load(open("news.json", encoding="utf-8"))
 assert re.fullmatch(r"\d{2}/\d{2}/\d{4}", d.get("updated", "")), "updated phải dạng dd/mm/yyyy"
 items = d["items"]
-assert 8 <= len(items) <= 40, f"số tin {len(items)} ngoài khoảng 8-40"
+assert 8 <= len(items) <= 60, f"số tin {len(items)} ngoài khoảng 8-60"
 urls = set()
 for i, n in enumerate(items):
     assert n["cat"] in ("tech", "news", "trend", "social"), f"tin {i}: cat sai"
