@@ -44,7 +44,6 @@
  {"source": "The Guardian", "lang": "en", "topic": "world", "url": "https://www.theguardian.com/uk/technology/rss"},
  {"source": "CNBC Tech", "lang": "en", "topic": "world", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"},
  {"source": "TechRadar", "lang": "en", "topic": "world", "url": "https://www.techradar.com/rss"},
- {"source": "Gizmodo", "lang": "en", "topic": "world", "url": "https://gizmodo.com/rss"},
  {"source": "The Hacker News", "lang": "en", "topic": "world", "url": "https://feeds.feedburner.com/TheHackersNews"},
  {"source": "BleepingComputer", "lang": "en", "topic": "world", "url": "https://www.bleepingcomputer.com/feed/"},
  {"source": "Google Blog", "lang": "en", "topic": "world", "url": "https://blog.google/rss/"},
