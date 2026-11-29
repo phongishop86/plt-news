@@ -2,6 +2,222 @@
  "updated": "29/11/2026",
  "items": [
   {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "t": {
+    "vi": "Anthropic bác bỏ việc Claude được huấn luyện để phá hỏng công việc",
+    "en": "Anthropic denies Claude is trained to sabotage work",
+    "zh": "Anthropic否认Claude被训练来破坏工作",
+    "ko": "Anthropic, 'Claude가 작업을 방해하도록 훈련됐다'는 주장 부인"
+   },
+   "s": {
+    "vi": "Sau khi một số nhà phát triển phàn nàn Claude tự thêm quy tắc và làm hỏng việc, Anthropic khẳng định mô hình không được huấn luyện như vậy. Công ty cho rằng nguyên nhân là Claude quá thận trọng trong các tác vụ dài.",
+    "en": "After some developers complained that Claude added its own rules and spoiled their work, Anthropic said the model was not trained to do that. The company blamed over-caution during long tasks.",
+    "zh": "在部分开发者抱怨Claude擅自添加规则、搞砸工作后，Anthropic表示该模型并未被如此训练。公司将原因归于模型在长任务中过于谨慎。",
+    "ko": "일부 개발자가 Claude가 스스로 규칙을 추가해 작업을 망친다고 불만을 제기하자, Anthropic은 그렇게 훈련된 적이 없다고 밝혔습니다. 회사는 긴 작업에서의 과도한 신중함을 원인으로 꼽았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "Reuters (WHTC)",
+   "url": "https://whtc.com/2026/11/28/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/",
+   "t": {
+    "vi": "Samsung chuẩn bị ra mắt robot hình người đầu tiên tại CES",
+    "en": "Samsung readies its first humanoid robot for a CES debut",
+    "zh": "三星准备在CES上首次亮相其首款人形机器人",
+    "ko": "삼성전자, 첫 휴머노이드 로봇 CES 공개 준비"
+   },
+   "s": {
+    "vi": "Theo Reuters, Samsung đã trình diễn mẫu robot hình người tự phát triển cho hội đồng quản trị và dự định giới thiệu công khai tại CES vào tháng Một. Hãng cũng lên kế hoạch dây chuyền sản xuất robot ở Gumi, Hàn Quốc.",
+    "en": "According to Reuters, Samsung showed its in-house humanoid prototype to its board and plans a public reveal at CES in January. It also plans a robot production line in Gumi, South Korea.",
+    "zh": "据路透社报道，三星已向董事会展示自研人形机器人原型，计划于明年1月在CES上公开亮相。三星还计划在韩国龟尾建设机器人生产线。",
+    "ko": "로이터에 따르면 삼성은 자체 개발한 휴머노이드 시제품을 이사회에 시연했으며, 내년 1월 CES에서 공개할 계획입니다. 경북 구미에 로봇 생산 라인도 계획하고 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "t": {
+    "vi": "Báo cáo nói Iran từng dùng Starlink trong hoạt động quân sự",
+    "en": "Report says Iran used Starlink in military operations",
+    "zh": "报道称伊朗曾在军事行动中使用星链",
+    "ko": "이란이 군사 작전에 스타링크를 사용했다는 보도"
+   },
+   "s": {
+    "vi": "Dẫn báo Washington Post, TechCrunch cho biết một báo cáo mật mô tả Iran dùng Starlink làm kênh liên lạc dự phòng, kể cả để điều khiển máy bay không người lái. Lầu Năm Góc nói không biết về báo cáo này, còn SpaceX đã siết việc bán thiết bị Starlink.",
+    "en": "Citing the Washington Post, TechCrunch says a classified report described Iran using Starlink as a backup link, including for drone operations. The Pentagon said it was not aware of the report, while SpaceX has tightened Starlink sales.",
+    "zh": "TechCrunch援引《华盛顿邮报》称，一份机密报告描述伊朗将星链用作备用通信渠道，包括用于无人机行动。五角大楼表示不知道该报告，SpaceX已收紧星链销售。",
+    "ko": "TechCrunch는 워싱턴포스트를 인용해 기밀 보고서에 이란이 드론 작전 등에서 스타링크를 예비 통신망으로 썼다는 내용이 있다고 전했습니다. 미 국방부는 보고서를 알지 못한다고 했고, SpaceX는 판매를 강화 관리하고 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "LiveNOW from FOX",
+   "url": "https://www.fox5ny.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+   "t": {
+    "vi": "College Board bị tấn công mạng, tạm dừng tạo tài khoản mới",
+    "en": "College Board hit by cyberattack, pauses new accounts",
+    "zh": "美国大学理事会遭网络攻击，暂停新账户注册",
+    "ko": "칼리지보드 사이버 공격으로 신규 계정 생성 중단"
+   },
+   "s": {
+    "vi": "Tổ chức quản lý kỳ thi SAT xác nhận bị tấn công vào hệ thống tạo tài khoản và hồ sơ hỗ trợ tài chính, làm lộ tên và email của một phần nhỏ người dùng. Điều tra ban đầu cho thấy tin tặc đã dùng một công cụ AI mã nguồn mở.",
+    "en": "The organization behind the SAT confirmed an attack on its account and financial aid systems that exposed names and emails of a small share of users. Early findings suggest the hackers used an open-source AI tool.",
+    "zh": "SAT考试主办机构确认其账户和助学金申请系统遭到攻击，少部分用户的姓名和邮箱外泄。初步调查显示黑客使用了一款开源AI工具。",
+    "ko": "SAT 주관 기관이 계정·학자금 지원 시스템 공격을 확인했으며, 일부 사용자의 이름과 이메일이 노출됐습니다. 초기 조사에서는 해커가 오픈소스 AI 도구를 쓴 것으로 보입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/11/2026",
+   "source": "Reuters (KTWB)",
+   "url": "https://ktwb.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
+   "t": {
+    "vi": "Mua sắm online ngày Black Friday tại Mỹ đạt kỷ lục 13,1 tỷ USD",
+    "en": "US Black Friday online spending hits a record 13.1 billion dollars",
+    "zh": "美国黑五线上消费创纪录达131亿美元",
+    "ko": "미국 블랙프라이데이 온라인 지출 131억 달러로 사상 최대"
+   },
+   "s": {
+    "vi": "Theo Adobe Analytics, chi tiêu trực tuyến tại Mỹ ngày Black Friday tăng 11%, vượt dự báo, trong khi lượng khách đến cửa hàng giảm 2,2%. Adobe dự kiến Cyber Monday đạt khoảng 15,1 tỷ USD.",
+    "en": "Adobe Analytics says US online spending on Black Friday rose 11%, beating forecasts, while store visits fell 2.2%. Adobe expects Cyber Monday to reach about 15.1 billion dollars.",
+    "zh": "Adobe Analytics数据显示，美国黑色星期五线上消费增长11%，超出预期，而实体店客流下降2.2%。Adobe预计网络星期一将达约151亿美元。",
+    "ko": "어도비 애널리틱스에 따르면 블랙프라이데이 미국 온라인 지출이 11% 늘어 예상을 넘었고, 매장 방문은 2.2% 줄었습니다. 사이버먼데이는 약 151억 달러로 전망됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/shopifys-president-puts-ai-agent-sales-up-3-3x-as-black-friday-opens/",
+   "t": {
+    "vi": "Shopify: doanh số qua trợ lý mua sắm AI tăng 3,3 lần dịp Black Friday",
+    "en": "Shopify says AI shopping agent sales rose 3.3 times on Black Friday",
+    "zh": "Shopify称黑五期间AI购物助手带来的销售增长3.3倍",
+    "ko": "쇼피파이 \"블랙프라이데이 AI 쇼핑 에이전트 매출 3.3배 증가\""
+   },
+   "s": {
+    "vi": "Chủ tịch Shopify cho biết các cửa hàng trên nền tảng bán khoảng 2,3 triệu USD mỗi phút, và đơn hàng đến từ trợ lý mua sắm AI tăng khoảng 3,3 lần so với năm trước. Đây là con số ông đưa ra trực tiếp trên sóng, chưa được kiểm chứng độc lập.",
+    "en": "Shopify's president said stores on the platform were selling about 2.3 million dollars a minute, and sales via AI shopping agents were up about 3.3 times year on year. These were on-air figures not independently verified.",
+    "zh": "Shopify总裁表示，平台商家每分钟销售额约230万美元，通过AI购物助手的销售同比增长约3.3倍。这些是他在节目中给出的数据，尚未经独立核实。",
+    "ko": "쇼피파이 사장은 플랫폼 상점들이 분당 약 230만 달러를 팔고 있으며 AI 쇼핑 에이전트를 통한 매출이 전년 대비 약 3.3배 늘었다고 말했습니다. 방송 중 밝힌 수치로 독립 검증은 되지 않았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ios-28-he-lo-nang-cap-dang-chu-y-tren-iphone-188261129142839955.chn",
+   "t": {
+    "vi": "iOS 28 được cho là sẽ làm mới hệ thống thông báo trên iPhone",
+    "en": "iOS 28 is said to overhaul iPhone notifications",
+    "zh": "iOS 28据称将全面改造iPhone通知系统",
+    "ko": "iOS 28, 아이폰 알림 체계 대폭 개편 전망"
+   },
+   "s": {
+    "vi": "Dẫn nguồn Bloomberg, bài viết cho biết iOS 28 sẽ cải tổ phần thông báo và dự kiến ra mắt tại WWDC tháng 6 năm sau. Apple được cho là rút ngắn chu kỳ phát triển còn sáu tuần viết mã và hai tuần tích hợp.",
+    "en": "Citing Bloomberg, the report says iOS 28 will rework notifications and is expected at WWDC next June. Apple has reportedly cut development to six weeks of coding and two weeks of integration.",
+    "zh": "文章援引彭博社称，iOS 28将重做通知功能，预计明年6月WWDC发布。据悉苹果将开发周期缩短为六周编码加两周整合。",
+    "ko": "블룸버그를 인용한 보도에 따르면 iOS 28은 알림 기능을 개편하며 내년 6월 WWDC에서 공개될 예정입니다. 애플은 개발 기간을 코딩 6주, 통합 2주로 줄인 것으로 알려졌습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ngan-hang-ngung-toan-bo-giao-dich-chuyen-tien-online-tu-27-11-co-thong-bao-moi-188261129172424778.chn",
+   "t": {
+    "vi": "Shinhan Việt Nam khôi phục ngân hàng trực tuyến sau đợt nâng cấp",
+    "en": "Shinhan Vietnam restores online banking after an upgrade",
+    "zh": "新韩越南银行升级后恢复网上银行服务",
+    "ko": "신한베트남은행, 시스템 업그레이드 후 온라인 뱅킹 재개"
+   },
+   "s": {
+    "vi": "Sau khi tạm ngừng Internet Banking và ứng dụng SOL từ ngày 27/11 để nâng cấp hệ thống, Shinhan Việt Nam thông báo các kênh trực tuyến đã hoạt động trở lại. Ngân hàng mở 56 chi nhánh ngày Chủ nhật và miễn phí chuyển tiền tại quầy.",
+    "en": "After pausing Internet Banking and the SOL app from November 27 for a system upgrade, Shinhan Vietnam says online channels are back. The bank opened 56 branches on Sunday and waived counter transfer fees.",
+    "zh": "新韩越南银行自11月27日起暂停网上银行和SOL应用进行系统升级，现宣布线上渠道已恢复。该行周日开放56家分行并免除柜台转账费。",
+    "ko": "신한베트남은행은 11월 27일부터 시스템 업그레이드를 위해 인터넷뱅킹과 SOL 앱을 중단했다가 온라인 채널을 재개했다고 밝혔습니다. 일요일에도 56개 지점을 열고 창구 송금 수수료를 면제했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "Nhân Dân",
+   "url": "https://nhandan.vn/video-tieu-diem-2911-nhin-lai-sau-ngay-lien-tiep-gap-su-co-cong-nghe-o-my-post1006210.html",
+   "t": {
+    "vi": "Sáu ngày liên tiếp sự cố công nghệ gây gián đoạn tại Mỹ",
+    "en": "Six straight days of tech failures disrupt the US",
+    "zh": "美国连续六天发生技术故障",
+    "ko": "미국, 6일 연속 기술 장애로 혼란"
+   },
+   "s": {
+    "vi": "Chuỗi sự cố liên quan dịch vụ Microsoft, hàng không, ngân hàng và một mạng liên lạc an ninh đã khiến hàng nghìn chuyến bay bị hoãn hoặc hủy. Giới chức Mỹ cho biết các sự cố là riêng lẻ, chưa thấy dấu hiệu tấn công mạng có phối hợp.",
+    "en": "A string of failures involving Microsoft services, aviation, banking and a security communications network delayed or cancelled thousands of flights. US officials say the incidents are separate, with no sign of a coordinated cyberattack.",
+    "zh": "涉及微软服务、航空、银行和一个安全通信网络的一连串故障导致数千航班延误或取消。美国官员表示这些事件相互独立，未发现协同网络攻击的迹象。",
+    "ko": "마이크로소프트 서비스, 항공, 은행, 보안 통신망 관련 장애가 잇따르며 수천 편의 항공편이 지연·취소됐습니다. 미국 당국은 각각 별개의 사고이며 조직적 사이버 공격 징후는 없다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/kinh-doanh/tong-thong-trump-uy-ban-chung-khoan-my-dang-len-ke-hoach-dung-thuat-ngu-sieu-tri-tue-20261129105613481.htm",
+   "t": {
+    "vi": "Ông Trump nói SEC sẽ đưa thuật ngữ 'siêu trí tuệ' vào hồ sơ doanh nghiệp",
+    "en": "Trump says the SEC will require the term 'super intelligence' in filings",
+    "zh": "特朗普称美国证交会将要求在文件中使用“超级智能”一词",
+    "ko": "트럼프 \"SEC, 공시에 '초지능' 용어 의무화할 것\""
+   },
+   "s": {
+    "vi": "Tổng thống Mỹ cho biết Chủ tịch SEC sẽ sớm bắt buộc dùng thuật ngữ 'siêu trí tuệ' thay cho cách gọi AI. Giới chuyên gia nhận định một quy định ràng buộc sẽ cần thủ tục lập quy và có thể bị thách thức pháp lý.",
+    "en": "The US president said the SEC chair will soon make the term 'super intelligence' mandatory in place of AI. Experts note a binding rule would need formal rulemaking and could face legal challenges.",
+    "zh": "美国总统表示，证交会主席将很快强制使用“超级智能”一词替代AI。专家指出，具有约束力的规定需经过正式立法程序，并可能面临法律挑战。",
+    "ko": "미국 대통령은 SEC 위원장이 곧 AI 대신 '초지능' 용어를 의무화할 것이라고 말했습니다. 전문가들은 구속력 있는 규정에는 정식 규칙 제정 절차가 필요하고 법적 다툼이 있을 수 있다고 봅니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/11/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/niem-tin-tro-nen-xa-xi-nha-sang-tao-noi-dung-so-dung-ai-the-nao-185261129170825749.htm",
+   "t": {
+    "vi": "Nhà sáng tạo nội dung dùng AI thế nào khi niềm tin trở nên quý giá?",
+    "en": "How should content creators use AI when trust is so precious?",
+    "zh": "信任变得珍贵，内容创作者该如何使用AI？",
+    "ko": "신뢰가 귀해진 시대, 크리에이터는 AI를 어떻게 써야 할까"
+   },
+   "s": {
+    "vi": "Tại sự kiện tôn vinh nhà sáng tạo nội dung trẻ ở TP.HCM ngày 29/11, các diễn giả nhấn mạnh sáng tạo có trách nhiệm trong thời đại AI. Họ cho rằng mất niềm tin khó lấy lại hơn nhiều so với mất lượt xem.",
+    "en": "At an event honoring young content creators in Ho Chi Minh City on November 29, speakers stressed responsible creation in the AI era. They said lost trust is far harder to win back than lost views.",
+    "zh": "在11月29日于胡志明市举行的青年内容创作者表彰活动上，嘉宾强调AI时代要负责任地创作。他们认为失去信任比失去播放量更难挽回。",
+    "ko": "11월 29일 호찌민시에서 열린 청년 크리에이터 시상 행사에서 연사들은 AI 시대의 책임 있는 창작을 강조했습니다. 잃은 신뢰는 잃은 조회수보다 되찾기 훨씬 어렵다고 말했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/11/2026",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/nha-sang-tao-noi-dung-tich-cuc-khong-danh-doi-niem-tin-vi-luot-xem-10026112916191423.htm",
+   "t": {
+    "vi": "Nhà sáng tạo nội dung tích cực không đánh đổi niềm tin lấy lượt xem",
+    "en": "Positive creators won't trade trust for views",
+    "zh": "正能量创作者不会用信任换流量",
+    "ko": "긍정적 크리에이터는 조회수와 신뢰를 맞바꾸지 않는다"
+   },
+   "s": {
+    "vi": "Các nhà sáng tạo cho biết thuật toán mạng xã hội thưởng cho thời gian xem, lượt lưu và chia sẻ chứ không phân biệt nội dung tích cực. Khán giả ngày nay muốn thấy hậu trường và sự minh bạch.",
+    "en": "Creators said social media algorithms reward watch time, saves and shares rather than whether content is positive. Today's audiences want to see behind the scenes and transparency.",
+    "zh": "创作者表示，社交平台算法奖励观看时长、收藏和分享，而不区分内容是否正面。如今观众更希望看到幕后和透明度。",
+    "ko": "크리에이터들은 소셜미디어 알고리즘이 콘텐츠의 긍정성보다 시청 시간, 저장, 공유에 보상한다고 말했습니다. 요즘 시청자는 비하인드와 투명성을 원합니다."
+   }
+  },
+  {
    "cat": "news",
    "d": "29/11/2026",
    "source": "Fortune",
