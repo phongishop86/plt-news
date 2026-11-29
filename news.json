@@ -1,6 +1,186 @@
 {
- "updated": "29/11/2026",
+ "updated": "30/11/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "30/11/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+   "t": {
+    "vi": "Uber và Nuro thử xe tự lái trên đường phố San Francisco",
+    "en": "Uber and Nuro test driverless cars on San Francisco streets",
+    "zh": "Uber与Nuro在旧金山街头测试无人驾驶汽车",
+    "ko": "우버와 누로, 샌프란시스코 도로에서 자율주행차 시험"
+   },
+   "s": {
+    "vi": "Uber và Nuro bắt đầu chạy thử vài chục xe SUV Lucid Gravity không người lái tại San Francisco, dự kiến tăng lên hàng trăm xe khi mở dịch vụ thương mại vào năm sau. Đây là thách thức trực tiếp với Waymo ngay trên sân nhà.",
+    "en": "Uber and Nuro have begun testing a few dozen driverless Lucid Gravity SUVs in San Francisco, aiming for hundreds once paid service starts next year. It is a direct challenge to Waymo on its home turf.",
+    "zh": "Uber与Nuro已在旧金山开始测试数十辆无人驾驶Lucid Gravity SUV，计划明年商业服务启动后扩大到数百辆，直接挑战Waymo的大本营。",
+    "ko": "우버와 누로가 샌프란시스코에서 무인 루시드 그래비티 SUV 수십 대의 시험 운행을 시작했으며, 내년 상용 서비스 때 수백 대로 늘릴 계획입니다. 웨이모의 안방을 직접 겨냥한 행보입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+   "t": {
+    "vi": "Triều Tiên giới thiệu chatbot AI tự phát triển 'Suối nguồn trí tuệ'",
+    "en": "North Korea shows off its homegrown 'Fountain of Wisdom' AI chatbot",
+    "zh": "朝鲜展示自主研发的“智慧之泉”AI聊天机器人",
+    "ko": "북한, 자체 개발 AI 챗봇 '지혜의 샘' 공개"
+   },
+   "s": {
+    "vi": "Chatbot do Đại học Kim Il Sung phát triển, tập trung trả lời câu hỏi khoa học kỹ thuật và chặn các câu hỏi chính trị xã hội. Người dùng được cảnh báo phải tự chịu trách nhiệm về hậu quả khi sử dụng.",
+    "en": "Built by Kim Il Sung University, the chatbot focuses on science and technology questions and blocks socio-political ones. Users are warned they are fully responsible for any consequences.",
+    "zh": "该聊天机器人由金日成综合大学开发，专注于科技类问题，并屏蔽社会政治类提问。系统提醒用户须对使用后果承担全部责任。",
+    "ko": "김일성종합대학이 개발한 이 챗봇은 과학기술 질문에 집중하고 사회·정치 질문은 차단합니다. 사용자는 결과에 전적으로 책임진다는 경고를 받습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/11/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/sinh-vien-phat-trien-kinh-phien-dich-cho-nguoi-khiem-thinh-5147760.html",
+   "t": {
+    "vi": "Sinh viên Đà Nẵng làm kính AR phiên dịch cho người khiếm thính",
+    "en": "Da Nang students build AR glasses that translate for deaf people",
+    "zh": "岘港大学生研发为听障人士翻译的AR眼镜",
+    "ko": "다낭 대학생들, 청각장애인용 AR 통역 안경 개발"
+   },
+   "s": {
+    "vi": "Nhóm sinh viên Đại học Sư phạm Kỹ thuật Đà Nẵng phát triển kính SignSound, chuyển lời nói tiếng Việt thành nhân vật 3D làm ngôn ngữ ký hiệu với độ trễ dưới 0,2 giây. Nhóm đã thương mại hóa phần mềm và cung cấp bộ công cụ cho nhà phát triển.",
+    "en": "Students at the University of Technology and Education in Da Nang built SignSound glasses, which turn spoken Vietnamese into a 3D sign-language avatar with under 0.2 seconds of delay. The team already sells the software and offers a developer kit.",
+    "zh": "岘港理工师范大学的学生研发了SignSound眼镜，可将越南语语音转换为3D手语虚拟人物，延迟不到0.2秒。团队已将软件商业化，并提供开发工具包。",
+    "ko": "다낭 기술교육대 학생들이 베트남어 음성을 3D 수어 아바타로 바꿔 주는 SignSound 안경을 개발했으며, 지연 시간은 0.2초 미만입니다. 팀은 이미 소프트웨어를 판매하고 개발자 키트도 제공합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+   "t": {
+    "vi": "Google dừng xây trung tâm dữ liệu AI ở Bỉ vì tranh chấp giấy phép",
+    "en": "Google halts its Belgian AI data centre over a permit dispute",
+    "zh": "谷歌因许可证纠纷暂停比利时AI数据中心建设",
+    "ko": "구글, 허가 분쟁으로 벨기에 AI 데이터센터 공사 중단"
+   },
+   "s": {
+    "vi": "Google đã ngừng thi công trung tâm dữ liệu AI trị giá khoảng 1 tỷ euro tại Farciennes sau khi chính quyền vùng Wallonia cho rằng dự án thiếu giấy phép hợp lệ. Google đang kháng cáo lên Hội đồng Nhà nước Bỉ.",
+    "en": "Google stopped work on its roughly one-billion-euro AI data centre in Farciennes after Wallonia officials said it lacked a valid permit. Google is appealing to Belgium's Council of State.",
+    "zh": "瓦隆大区官员称项目缺乏有效许可证后，谷歌暂停了位于法尔西安、价值约10亿欧元的AI数据中心施工。谷歌正向比利时国务委员会上诉。",
+    "ko": "왈로니아 당국이 유효한 허가가 없다고 밝히자 구글은 약 10억 유로 규모의 파르시엔 AI 데이터센터 공사를 멈췄습니다. 구글은 벨기에 국무원에 이의를 제기한 상태입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/11/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/khoi-cong-nha-may-chip-ban-dan-va-robot-tai-hung-yen-5150263.html",
+   "t": {
+    "vi": "Khởi công nhà máy chip bán dẫn và robot tại Hưng Yên",
+    "en": "Construction begins on chip and robot factories in Hung Yen",
+    "zh": "兴安省半导体芯片和机器人工厂动工",
+    "ko": "흥옌성에 반도체 칩·로봇 공장 착공"
+   },
+   "s": {
+    "vi": "Geleximco và hãng Chery khởi công nhà máy chip vốn giai đoạn đầu khoảng 70 triệu USD, công suất 47 triệu chip mỗi năm, cùng nhà máy robot khoảng 30 triệu USD. Nhà máy robot dự kiến hoạt động cuối năm 2027, nhà máy chip vào năm 2028.",
+    "en": "Geleximco and Chery broke ground on a chip plant with about 70 million dollars in first-phase investment and capacity of 47 million chips a year, plus a 30-million-dollar robot plant. The robot plant should open in late 2027 and the chip plant in 2028.",
+    "zh": "Geleximco与奇瑞动工建设一期投资约7000万美元、年产4700万颗芯片的工厂，以及投资约3000万美元的机器人工厂。机器人工厂预计2027年底投产，芯片工厂2028年投产。",
+    "ko": "게렉심코와 체리가 1단계 투자 약 7천만 달러, 연간 4,700만 개 생산 규모의 칩 공장과 3천만 달러 규모의 로봇 공장을 착공했습니다. 로봇 공장은 2027년 말, 칩 공장은 2028년 가동 예정입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/",
+   "t": {
+    "vi": "Startup tạo ứng dụng bằng AI Rocket của Ấn Độ sắp đóng cửa",
+    "en": "Indian AI app builder Rocket is shutting down",
+    "zh": "印度AI应用构建初创公司Rocket即将关闭",
+    "ko": "인도 AI 앱 빌더 스타트업 로켓, 서비스 종료"
+   },
+   "s": {
+    "vi": "Rocket, đối thủ của Lovable và Replit, sẽ ngừng hoạt động ngày 31/12 sau khi nhà đầu tư hủy vòng gọi vốn. Người dùng chỉ còn được tạo ứng dụng đến ngày 5/12 và nên xuất dự án sớm.",
+    "en": "Rocket, a rival to Lovable and Replit, will close on December 31 after investors cancelled a planned funding round. Users can keep building only until December 5 and should export their projects.",
+    "zh": "作为Lovable和Replit的竞争对手，Rocket在投资方取消融资后将于12月31日停止运营。用户只能使用到12月5日，应尽早导出项目。",
+    "ko": "러버블·리플릿의 경쟁사인 로켓은 투자자들이 예정된 투자를 취소하면서 12월 31일 문을 닫습니다. 사용자는 12월 5일까지만 앱을 만들 수 있어 프로젝트를 미리 내보내야 합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+   "t": {
+    "vi": "Giải thưởng game tự làm Atari bị hủy vì tràn ngập game viết bằng AI",
+    "en": "Atari Homebrew Awards cancelled amid a flood of AI-made games",
+    "zh": "大量AI制作游戏涌入，雅达利自制游戏奖被取消",
+    "ko": "AI 제작 게임 범람에 아타리 홈브루 어워드 취소"
+   },
+   "s": {
+    "vi": "Ban tổ chức hủy giải năm nay vì nhiều người dùng AI để ra vài game mỗi tuần và không có cách nào phân biệt chắc chắn với game do người viết. Diễn đàn AtariAge chuyển các dự án AI sang khu vực riêng có gắn nhãn.",
+    "en": "Organizers called off this year's awards because many entrants used AI to release several games a week, with no reliable way to tell them apart from human-made ones. The AtariAge forum moved AI projects into a separate labeled section.",
+    "zh": "主办方取消了今年的评奖，因为许多参赛者借助AI每周推出多款游戏，且无法可靠区分人类作品。AtariAge论坛已将AI项目移至单独的标注版块。",
+    "ko": "많은 참가자가 AI로 매주 여러 게임을 내놓고 사람이 만든 게임과 구별할 방법이 없자 주최 측은 올해 시상을 취소했습니다. AtariAge 포럼은 AI 프로젝트를 별도 표시 게시판으로 옮겼습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/11/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/ai-cua-startup-viet-phat-hien-loi-san-pham-trong-mot-giay-5150266.html",
+   "t": {
+    "vi": "AI của startup Việt phát hiện lỗi sản phẩm trong chưa đầy một giây",
+    "en": "Vietnamese startup's AI spots product defects in under a second",
+    "zh": "越南初创公司AI不到一秒即可发现产品缺陷",
+    "ko": "베트남 스타트업 AI, 1초 안에 제품 불량 찾아내"
+   },
+   "s": {
+    "vi": "Nền tảng ViCore của Viet Dynamic giúp một dây chuyền máy giặt giảm thời gian kiểm tra từ 6,5 xuống 0,2 giây mỗi sản phẩm, độ chính xác tăng lên 99,4%. Dự án lọt top 15 Giải thưởng Âu Lạc 2026.",
+    "en": "Viet Dynamic's ViCore platform cut inspection time on a washing-machine line from 6.5 to 0.2 seconds per unit and raised accuracy to 99.4 percent. The project is among the top 15 of the 2026 Au Lac Prize.",
+    "zh": "Viet Dynamic的ViCore平台使某洗衣机生产线每件产品的检测时间从6.5秒降至0.2秒，准确率提升至99.4%。该项目入围2026年瓯雒奖前15名。",
+    "ko": "비엣 다이내믹의 ViCore 플랫폼은 세탁기 생산라인의 제품당 검사 시간을 6.5초에서 0.2초로 줄이고 정확도를 99.4%로 높였습니다. 이 프로젝트는 2026 어우락상 상위 15개에 올랐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/11/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "t": {
+    "vi": "Người dùng bị Hinge cấm vì bí mật ghi âm buổi hẹn rồi nhờ AI phân tích",
+    "en": "Hinge bans a user who secretly recorded dates and had AI analyze them",
+    "zh": "一名用户偷录约会并让AI分析，遭Hinge封号",
+    "ko": "데이트 몰래 녹음해 AI로 분석한 사용자, 힌지서 퇴출"
+   },
+   "s": {
+    "vi": "Một quản lý quỹ ở New York dùng ứng dụng ghi chép để thu âm các buổi hẹn rồi nhờ chatbot viết báo cáo đánh giá. Anh bị ứng dụng hẹn hò Hinge khóa tài khoản, kéo theo các ứng dụng khác cùng tập đoàn Match.",
+    "en": "A New York fund manager used a transcription app to record his dates and asked a chatbot to write reports on them. He was banned from Hinge, which also locks him out of other Match Group apps.",
+    "zh": "纽约一名基金经理用转录应用录下约会内容，再让聊天机器人撰写评估报告。他被约会应用Hinge封号，同时无法使用Match集团旗下其他应用。",
+    "ko": "뉴욕의 한 펀드매니저가 기록 앱으로 데이트를 녹음하고 챗봇에 평가 보고서를 쓰게 했습니다. 그는 힌지에서 퇴출돼 매치 그룹의 다른 앱도 쓸 수 없게 됐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/11/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/thong-bao-quan-trong-ve-viec-nhan-tin-nhan-qua-ung-dung-zalo-188261129144058355.chn",
+   "t": {
+    "vi": "Zalo nhắc người dùng chú ý cảnh báo lừa đảo khi nhắn tin với người lạ",
+    "en": "Zalo urges users to heed scam warnings when chatting with strangers",
+    "zh": "Zalo提醒用户与陌生人聊天时留意诈骗警告",
+    "ko": "잘로, 낯선 사람과 대화 시 사기 경고에 주의 당부"
+   },
+   "s": {
+    "vi": "Zalo hiển thị cảnh báo trong cửa sổ chat với tài khoản lạ có rủi ro cao. Người dùng được khuyên không chuyển tiền, không gửi mã xác thực và cẩn thận với đường link mời bình chọn hay nhận thưởng.",
+    "en": "Zalo now shows warnings in chats with high-risk unknown accounts. Users are advised not to send money or verification codes and to be wary of links for votes or prizes.",
+    "zh": "Zalo会在与高风险陌生账号的聊天窗口中显示警告。建议用户不要转账、不要提供验证码，并警惕投票或领奖链接。",
+    "ko": "잘로는 위험도가 높은 낯선 계정과의 채팅 창에 경고를 표시합니다. 송금이나 인증번호 전송을 하지 말고 투표·경품 링크를 조심하라고 권고합니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "29/11/2026",
@@ -719,114 +899,6 @@
     "en": "Cyber insurance experts warn that AI is making attacks faster and more damaging during the shopping season. Retailers are exposed through third-party services such as payments and cloud platforms.",
     "zh": "网络保险专家警告，在购物旺季，人工智能让网络攻击更快、破坏更大。零售商容易通过支付和云服务等第三方服务受到波及。",
     "ko": "사이버 보험 전문가들은 쇼핑 시즌에 AI가 공격을 더 빠르고 위험하게 만든다고 경고했습니다. 소매업체는 결제나 클라우드 같은 외부 서비스를 통해 피해를 입을 수 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/11/2026",
-   "source": "VTV",
-   "url": "https://vtv.vn/black-friday-2026-pho-xa-giam-nhiet-suc-mua-dich-chuyen-len-san-so-100261127192055258.htm",
-   "t": {
-    "vi": "Black Friday 2026: phố mua sắm vắng, sức mua chuyển lên sàn số",
-    "en": "Black Friday 2026: quieter streets as shoppers move online",
-    "zh": "2026年黑色星期五：街头降温，购物转向线上",
-    "ko": "2026 블랙프라이데이: 거리는 한산, 소비는 온라인으로"
-   },
-   "s": {
-    "vi": "Tại Thành phố Hồ Chí Minh, cửa hàng giảm giá tới bảy mươi phần trăm nhưng lượng khách chỉ nhích nhẹ, trong khi mua sắm trên sàn số tăng. Khảo sát của Kantar cho thấy bảy mươi chín phần trăm người Việt định chi nhiều hơn cho dịp cuối năm và Tết.",
-    "en": "In Ho Chi Minh City, stores offered up to seventy percent off but foot traffic barely rose, while online shopping grew. A Kantar survey found seventy-nine percent of Vietnamese plan to spend more for year-end and Tet.",
-    "zh": "在胡志明市，商店折扣高达七折以上，但客流仅小幅增加，网购则在增长。凯度调查显示，百分之七十九的越南人计划在年底和春节期间增加消费。",
-    "ko": "호찌민시 매장들은 최대 70% 할인을 내걸었지만 손님은 조금 늘었을 뿐이고, 온라인 쇼핑은 늘었습니다. 칸타 조사에 따르면 베트남인의 79%가 연말과 설에 지출을 늘릴 계획입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/11/2026",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/why-adobe-adbe-forecasting-47-181250702.html",
-   "t": {
-    "vi": "Adobe dự báo doanh số online tuần Cyber Week đạt 47,5 tỷ đô",
-    "en": "Adobe forecasts 47.5 billion dollars in Cyber Week online sales",
-    "zh": "Adobe预测网络周线上销售额达475亿美元",
-    "ko": "어도비, 사이버 위크 온라인 매출 475억 달러 전망"
-   },
-   "s": {
-    "vi": "Adobe dự báo người mua trên toàn cầu sẽ chi khoảng bốn mươi bảy tỷ rưỡi đô la mua sắm trực tuyến từ Lễ Tạ ơn đến Cyber Monday. Hãng cho rằng công cụ AI đang ảnh hưởng tới cách nhà bán lẻ định giá, cá nhân hóa và khuyến mãi.",
-    "en": "Adobe expects shoppers worldwide to spend about forty-seven and a half billion dollars online from Thanksgiving through Cyber Monday. It says AI tools are shaping how retailers set prices, personalize and run promotions.",
-    "zh": "Adobe预计，从感恩节到网络星期一，全球消费者线上消费约四百七十五亿美元。该公司认为，人工智能工具正在影响零售商的定价、个性化和促销方式。",
-    "ko": "어도비는 추수감사절부터 사이버 먼데이까지 전 세계 온라인 소비가 약 475억 달러에 이를 것으로 내다봤습니다. AI 도구가 소매업체의 가격 책정, 개인화, 판촉 방식에 영향을 주고 있다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/11/2026",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/11/27/germany-and-austria-push-for-european-ownership-of-tiktok",
-   "t": {
-    "vi": "Đức và Áo muốn TikTok châu Âu thuộc sở hữu châu Âu",
-    "en": "Germany and Austria push for European ownership of TikTok",
-    "zh": "德国和奥地利推动TikTok欧洲业务由欧洲人持有",
-    "ko": "독일·오스트리아, 틱톡 유럽 사업의 유럽 소유 추진"
-   },
-   "s": {
-    "vi": "Đức và Áo kêu gọi mảng kinh doanh châu Âu của TikTok, kể cả thuật toán đề xuất và quyền truy cập dữ liệu, do châu Âu kiểm soát. TikTok bác đề xuất này và nhắc tới chương trình bảo vệ dữ liệu trị giá mười hai tỷ euro của mình.",
-    "en": "Germany and Austria want TikTok's European business, including its recommendation algorithm and data access, placed under European control. TikTok rejected the idea, pointing to its twelve billion euro data protection programme.",
-    "zh": "德国和奥地利呼吁将TikTok的欧洲业务，包括推荐算法和数据访问，置于欧洲控制之下。TikTok拒绝了这一提议，并提到其投入一百二十亿欧元的数据保护计划。",
-    "ko": "독일과 오스트리아는 추천 알고리즘과 데이터 접근을 포함한 틱톡의 유럽 사업을 유럽이 통제해야 한다고 요구했습니다. 틱톡은 120억 유로 규모의 데이터 보호 계획을 들며 이를 거부했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/11/2026",
-   "source": "BNEWS",
-   "url": "https://bnews.vn/tiktok-shop-ho-tro-230-trieu-dong-cho-moi-nha-ban-hang-dia-phuong-dip-tet/445839.html",
-   "t": {
-    "vi": "TikTok Shop hỗ trợ tới 230 triệu đồng cho nhà bán hàng địa phương dịp Tết",
-    "en": "TikTok Shop offers up to 230 million dong to local sellers for Tet",
-    "zh": "TikTok Shop春节期间为本地卖家提供最高二点三亿越南盾支持",
-    "ko": "틱톡샵, 설 맞아 지역 판매자에 최대 2억3천만 동 지원"
-   },
-   "s": {
-    "vi": "Nhà bán hàng địa phương mới đủ điều kiện trước ngày ba mươi mốt tháng mười hai được miễn phí hoa hồng sáu mươi ngày, kèm tín dụng quảng cáo và voucher. TikTok Shop cho biết mùa Tết trước đã bán hơn hai triệu tám trăm nghìn đơn áo dài.",
-    "en": "New local sellers who qualify before December thirty-first get sixty days without commission, plus ad credit and vouchers. TikTok Shop says it sold more than two point eight million ao dai orders last Tet season.",
-    "zh": "在十二月三十一日前符合条件的新本地卖家可享六十天免佣金，并获得广告额度和优惠券。TikTok Shop表示，上个春节季售出了超过二百八十万单奥黛。",
-    "ko": "12월 31일 전에 조건을 갖춘 신규 지역 판매자는 60일간 수수료가 면제되고 광고 크레딧과 쿠폰도 받습니다. 틱톡샵은 지난 설 시즌에 아오자이 주문이 280만 건을 넘었다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "26/11/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/viettel-bat-dau-cung-cap-internet-ve-tinh-starlink-5149233.html",
-   "t": {
-    "vi": "Viettel bắt đầu cung cấp Internet vệ tinh Starlink toàn quốc",
-    "en": "Viettel begins offering Starlink satellite internet nationwide",
-    "zh": "Viettel 开始在越南全国提供星链卫星互联网",
-    "ko": "비엣텔, 베트남 전국에 스타링크 위성 인터넷 제공 시작"
-   },
-   "s": {
-    "vi": "Từ ngày 26 tháng 11, Viettel bắt đầu bán Internet vệ tinh Starlink trên toàn quốc, với thiết bị từ 9,3 triệu đồng và gói cước từ 1,59 triệu đồng mỗi tháng, tốc độ trên 400 megabit mỗi giây.",
-    "en": "From November 26, Viettel began selling Starlink satellite internet across Vietnam, with equipment from 9.3 million dong and plans from 1.59 million dong per month at speeds above 400 megabits per second.",
-    "zh": "从11月26日起，Viettel 开始在越南全国销售星链卫星互联网，设备价格从930万越南盾起，套餐每月从159万越南盾起，速度超过每秒400兆比特。",
-    "ko": "11월 26일부터 비엣텔이 베트남 전국에서 스타링크 위성 인터넷 판매를 시작했습니다. 장비는 930만 동부터, 요금제는 월 159만 동부터이며 속도는 초당 400메가비트 이상입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "26/11/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/anthropic-va-openai-chan-chung-cat-du-lieu-lam-ai-trung-quoc-khon-don-cong-suc-khai-thac-tang-gap-10-lan-nguy-co-tut-hau-voi-my-den-9-thang-165261126205444579.chn",
-   "t": {
-    "vi": "Anthropic và OpenAI chặn khai thác dữ liệu, AI Trung Quốc gặp khó",
-    "en": "Anthropic and OpenAI curb data extraction, challenging Chinese AI",
-    "zh": "Anthropic 与 OpenAI 封堵数据蒸馏，中国 AI 承压",
-    "ko": "앤트로픽과 OpenAI, 데이터 추출 차단으로 중국 AI 압박"
-   },
-   "s": {
-    "vi": "Anthropic và OpenAI siết chặt việc khai thác dữ liệu hàng loạt từ mô hình của họ, khiến các công ty AI Trung Quốc tốn công hơn và khoảng cách với Mỹ có thể nới rộng.",
-    "en": "Anthropic and OpenAI have tightened measures against mass data extraction from their models, making it harder for Chinese AI firms and potentially widening the gap with the US.",
-    "zh": "Anthropic 和 OpenAI 加强了防止从其模型大规模提取数据的措施，使中国 AI 公司更加吃力，与美国的差距可能进一步拉大。",
-    "ko": "앤트로픽과 OpenAI가 자사 모델에서 대량으로 데이터를 추출하는 것을 막는 조치를 강화하면서, 중국 AI 기업들이 더 어려움을 겪고 미국과의 격차가 더 벌어질 수 있습니다."
    }
   }
  ]
