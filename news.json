@@ -4,6 +4,168 @@
   {
    "cat": "tech",
    "d": "30/11/2026",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
+   "t": {
+    "vi": "Amazon tính bán thẳng chip AI Trainium để cạnh tranh Nvidia",
+    "en": "Amazon plans to sell its Trainium AI chips directly to rival Nvidia",
+    "zh": "亚马逊拟直接对外销售Trainium AI芯片，挑战英伟达",
+    "ko": "아마존, 트레이니엄 AI 칩 직접 판매로 엔비디아에 도전"
+   },
+   "s": {
+    "vi": "Theo Bloomberg, Amazon chuẩn bị bán hệ thống chip Trainium cho khách hàng bên ngoài, lô hàng đầu dự kiến vào cuối năm 2027. Mảng chip của hãng đang tăng trưởng hơn gấp đôi mỗi năm, nhưng nguồn cung tiến trình 3 nanomet của TSMC là thách thức lớn.",
+    "en": "Bloomberg reports Amazon is preparing to sell Trainium systems to outside customers, with first shipments expected in late 2027. Its chip business is more than doubling each year, but securing TSMC 3-nanometer capacity is a key challenge.",
+    "zh": "据彭博社报道，亚马逊正准备向外部客户销售Trainium系统，首批预计2027年底出货。其芯片业务年增长超过一倍，但台积电3纳米产能是主要挑战。",
+    "ko": "블룸버그에 따르면 아마존은 트레이니엄 시스템을 외부 고객에게 판매할 준비를 하고 있으며 첫 출하는 2027년 말로 예상됩니다. 칩 사업은 매년 두 배 이상 성장 중이지만 TSMC 3나노 생산능력 확보가 관건입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/11/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/vu-khi-cuoi-cung-cua-dien-thoai-trung-quoc-post1699970.html",
+   "t": {
+    "vi": "Điện thoại Trung Quốc chuyển sang đua màn hình 240 Hz",
+    "en": "Chinese phone makers turn to 240 Hz screens as their next edge",
+    "zh": "中国手机厂商转向240Hz屏幕寻求新优势",
+    "ko": "중국 스마트폰 업체들, 240Hz 화면으로 새 경쟁력 모색"
+   },
+   "s": {
+    "vi": "Khi giá RAM và chip tăng làm mất lợi thế cấu hình, các hãng Trung Quốc chuyển sang đầu tư màn hình. TCL CSOT, Tianma, BOE và Visionox được cho là đang thử tấm nền 240 Hz, có thể xuất hiện trên điện thoại từ năm 2027.",
+    "en": "With rising RAM and chip prices eroding their spec advantage, Chinese brands are betting on displays. TCL CSOT, Tianma, BOE and Visionox are reportedly testing 240 Hz panels that could reach phones in 2027.",
+    "zh": "随着内存和芯片涨价削弱配置优势，中国品牌开始押注屏幕。据称TCL华星、天马、京东方和维信诺正在测试240Hz面板，最早可能在2027年用于手机。",
+    "ko": "램과 칩 가격 상승으로 사양 우위가 약해지자 중국 업체들이 디스플레이에 투자하고 있습니다. TCL CSOT, 톈마, BOE, 비전옥스가 240Hz 패널을 시험 중이며 2027년 스마트폰에 탑재될 수 있다고 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/11/2026",
+   "source": "Newsmax (Yahoo News)",
+   "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html",
+   "t": {
+    "vi": "Mỹ có thể siết kiểm soát nếu chip Nvidia mới nhất lọt vào Trung Quốc",
+    "en": "US may tighten controls if Nvidia's newest chips reached China",
+    "zh": "美官员称若英伟达最新芯片流入中国将收紧管制",
+    "ko": "미국, 엔비디아 최신 칩 중국 유입 시 통제 강화 시사"
+   },
+   "s": {
+    "vi": "Cố vấn kinh tế Nhà Trắng Kevin Hassett nói Mỹ sẽ phải siết biện pháp bảo vệ xuất khẩu nếu chip Nvidia đời mới nhất đến được Trung Quốc, dù ông chưa xác nhận điều đó đã xảy ra. Phát biểu đưa ra sau tin chip Blackwell bị phát hiện tại một trung tâm dữ liệu ở Thượng Hải.",
+    "en": "White House economic adviser Kevin Hassett said the US would have to tighten export safeguards if Nvidia's newest chips have reached China, though he did not confirm that they had. The remarks follow reports of Blackwell chips found at a Shanghai data center.",
+    "zh": "白宫经济顾问哈西特表示，如果英伟达最新芯片已流入中国，美国将不得不收紧出口防护措施，但他未证实此事。此前有报道称上海一处数据中心发现了Blackwell芯片。",
+    "ko": "케빈 해싯 백악관 경제 고문은 엔비디아 최신 칩이 중국에 들어갔다면 수출 안전장치를 강화해야 한다고 말했지만 사실 여부는 확인하지 않았습니다. 상하이 데이터센터에서 블랙웰 칩이 발견됐다는 보도 이후 나온 발언입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/11/2026",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+   "t": {
+    "vi": "Hội nghị AWS re:Invent 2026 khai mạc, Sam Altman lên sân khấu cùng CEO AWS",
+    "en": "AWS re:Invent 2026 opens, with Sam Altman joining the AWS CEO keynote",
+    "zh": "AWS re:Invent 2026开幕，萨姆·奥尔特曼将亮相CEO主题演讲",
+    "ko": "AWS 리인벤트 2026 개막, 샘 올트먼 CEO 기조연설 합류"
+   },
+   "s": {
+    "vi": "Hội nghị điện toán đám mây lớn nhất năm của Amazon diễn ra tại Las Vegas từ 30/11 đến 4/12 với hơn 2.200 phiên và khoảng 60.000 người tham dự. CEO OpenAI Sam Altman sẽ góp mặt trong bài phát biểu của CEO AWS Matt Garman ngày 1/12.",
+    "en": "Amazon's biggest cloud conference runs in Las Vegas from November 30 to December 4, with over 2,200 sessions and some 60,000 attendees. OpenAI CEO Sam Altman will appear in AWS CEO Matt Garman's keynote on December 1.",
+    "zh": "亚马逊年度最大云计算大会于11月30日至12月4日在拉斯维加斯举行，设有2200多场会议，预计约6万人参加。OpenAI首席执行官奥尔特曼将在12月1日AWS首席执行官加曼的主题演讲中亮相。",
+    "ko": "아마존 최대 클라우드 행사가 11월 30일부터 12월 4일까지 라스베이거스에서 열리며 2,200개 이상 세션에 약 6만 명이 참석합니다. 오픈AI CEO 샘 올트먼은 12월 1일 맷 가먼 AWS CEO 기조연설에 등장합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/11/2026",
+   "source": "AP (ABC News)",
+   "url": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
+   "t": {
+    "vi": "Cyber Monday có thể lập kỷ lục mua sắm trực tuyến hơn 15 tỷ USD",
+    "en": "Cyber Monday could set an online spending record above 15 billion dollars",
+    "zh": "网络星期一线上消费有望创下逾150亿美元纪录",
+    "ko": "사이버 먼데이, 온라인 지출 150억 달러 넘는 신기록 전망"
+   },
+   "s": {
+    "vi": "Adobe dự báo doanh số trực tuyến tại Mỹ trong ngày Cyber Monday lần đầu vượt 15 tỷ USD, tăng khoảng 6% so với năm ngoái. Trước đó, người Mỹ đã chi hơn 7 tỷ USD trong Lễ Tạ ơn và 13,1 tỷ USD trong Black Friday.",
+    "en": "Adobe expects US online sales on Cyber Monday to top 15 billion dollars for the first time, about 6% more than last year. Shoppers already spent over 7 billion on Thanksgiving and 13.1 billion on Black Friday.",
+    "zh": "Adobe预计美国网络星期一线上销售额将首次突破150亿美元，同比增长约6%。此前感恩节消费超过70亿美元，黑色星期五达131亿美元。",
+    "ko": "어도비는 사이버 먼데이 미국 온라인 매출이 처음으로 150억 달러를 넘어 작년보다 약 6% 늘 것으로 전망했습니다. 앞서 추수감사절에는 70억 달러 이상, 블랙프라이데이에는 131억 달러가 지출됐습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/11/2026",
+   "source": "DigitalToday",
+   "url": "https://www.digitaltoday.co.kr/en/view/132625/about-15-percent-of-chatgpt-chats-are-life-advice-half-on-relationships",
+   "t": {
+    "vi": "Khoảng 15% cuộc trò chuyện ChatGPT là xin lời khuyên cuộc sống",
+    "en": "About 15% of ChatGPT chats seek life advice",
+    "zh": "约15%的ChatGPT对话是在寻求生活建议",
+    "ko": "챗GPT 대화의 약 15%는 인생 조언 요청"
+   },
+   "s": {
+    "vi": "Theo tài liệu nội bộ OpenAI mà New York Times dẫn lại, khoảng 15% cuộc trò chuyện trên ChatGPT là hỏi lời khuyên cuộc sống, một nửa trong đó liên quan đến các mối quan hệ. Xu hướng này đặt ra câu hỏi về việc AI có nên đồng tình quá mức với người dùng hay không.",
+    "en": "Internal OpenAI documents cited by The New York Times show about 15% of ChatGPT conversations seek life advice, half of them about relationships. The trend raises questions about whether AI agrees with users too readily.",
+    "zh": "《纽约时报》援引OpenAI内部文件称，约15%的ChatGPT对话是在寻求生活建议，其中一半涉及人际关系。这一趋势引发了AI是否过度迎合用户的讨论。",
+    "ko": "뉴욕타임스가 인용한 오픈AI 내부 문서에 따르면 챗GPT 대화의 약 15%가 인생 조언 요청이며 그중 절반은 인간관계에 관한 것입니다. AI가 사용자에게 지나치게 동조하는지에 대한 의문도 제기됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/11/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/buc-thu-gay-chan-dong-tu-nhan-vien-cu-openai-post1700041.html",
+   "t": {
+    "vi": "Thư gửi nhà đầu tư của cựu nhân viên OpenAI gây xôn xao giới công nghệ",
+    "en": "A former OpenAI researcher's investor letter stirs the tech world",
+    "zh": "前OpenAI研究员的投资者信函引发科技圈热议",
+    "ko": "전 오픈AI 연구원의 투자자 서한, 테크 업계 화제"
+   },
+   "s": {
+    "vi": "Leopold Aschenbrenner, nhà sáng lập quỹ Situational Awareness, viết thư dài 167 trang dự đoán AI sẽ làm đảo lộn giá trị tài sản và Anthropic có thể thành công ty sinh lời nhất thế giới vào cuối 2027. Theo WSJ, quỹ này mất 65% giá trị đầu tư trong quý III.",
+    "en": "Leopold Aschenbrenner, founder of the Situational Awareness fund, wrote a 167-page letter predicting AI will upend asset values and that Anthropic could be the world's most profitable company by late 2027. The WSJ says the fund lost 65% of its investment value in the third quarter.",
+    "zh": "Situational Awareness基金创始人阿申布伦纳撰写了167页的信函，预测AI将颠覆资产价值，Anthropic可能在2027年底成为全球最赚钱的公司。据《华尔街日报》报道，该基金第三季度投资价值下跌65%。",
+    "ko": "시추에이셔널 어웨어니스 펀드 창업자 레오폴드 아셴브레너는 167쪽 서한에서 AI가 자산 가치를 뒤흔들고 앤트로픽이 2027년 말 세계에서 가장 수익성 높은 기업이 될 수 있다고 전망했습니다. WSJ에 따르면 이 펀드는 3분기에 투자 가치의 65%를 잃었습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/11/2026",
+   "source": "Việt Giải Trí",
+   "url": "https://vietgiaitri.com/viet-nam-lai-co-mxh-moi-nhung-cau-hoi-tung-lam-kho-lotus-va-gapo-van-chua-co-loi-dap-20261130i7824694/",
+   "t": {
+    "vi": "Việt Nam có thêm mạng xã hội MAYogu nhắm tới Gen Z",
+    "en": "Vietnam gets a new social network, MAYogu, aimed at Gen Z",
+    "zh": "越南推出面向Z世代的新社交网络MAYogu",
+    "ko": "베트남, Z세대 겨냥한 새 소셜네트워크 MAYogu 등장"
+   },
+   "s": {
+    "vi": "Mạng xã hội MAYogu ra mắt trong tháng 11 với các cộng đồng do người dùng tạo gọi là Hẻm và phòng chat nhóm ngẫu nhiên, dành cho người từ 16 tuổi. Số người dùng, nguồn vốn và nơi lưu trữ dữ liệu chưa được công bố, gợi nhớ những khó khăn của Lotus và Gapo trước đây.",
+    "en": "MAYogu launched in November with user-created communities called Hem and random group chat rooms, for users aged 16 and up. Its user numbers, funding and data storage location have not been disclosed, recalling the struggles of Lotus and Gapo.",
+    "zh": "MAYogu于11月上线，提供名为Hem的用户自建社区和随机群聊，面向16岁以上用户。其用户数、融资和数据存储地点尚未公布，让人想起Lotus和Gapo此前的困境。",
+    "ko": "MAYogu는 11월 출시됐으며 '헴'이라는 사용자 커뮤니티와 무작위 그룹 채팅방을 제공하고 16세 이상이 대상입니다. 사용자 수, 투자 규모, 데이터 저장 위치는 공개되지 않아 과거 로터스와 가포의 어려움을 떠올리게 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/11/2026",
+   "source": "Kênh14",
+   "url": "https://kenh14.vn/cong-an-thong-bao-nhan-cuoc-goi-sau-khong-nen-bat-may-khong-ket-ban-zalo-215261130100428622.chn",
+   "t": {
+    "vi": "Công an cảnh báo chiêu dụ trẻ em qua Facebook, TikTok và Zalo",
+    "en": "Police warn of schemes luring minors via Facebook, TikTok and Zalo",
+    "zh": "越南警方警告不法分子借Facebook、TikTok和Zalo引诱未成年人",
+    "ko": "베트남 경찰, 페이스북·틱톡·잘로 통한 미성년자 유인 경고"
+   },
+   "s": {
+    "vi": "Công an tỉnh Khánh Hòa cảnh báo kẻ xấu dùng mạng xã hội mời trẻ vị thành niên làm việc nhẹ lương cao ở quán bar, karaoke, có thể dẫn tới mua bán người. Phụ huynh và các em được khuyên không kết bạn người lạ, không gửi ảnh giấy tờ và gọi đường dây 111 hoặc 113 khi cần.",
+    "en": "Khanh Hoa police warn that criminals use social media to offer minors easy, well-paid jobs at bars and karaoke venues, which can lead to trafficking. Families are advised not to befriend strangers or send ID photos, and to call hotlines 111 or 113 when needed.",
+    "zh": "庆和省警方警告，不法分子利用社交媒体以轻松高薪为诱饵，招揽未成年人到酒吧、卡拉OK工作，可能导致人口贩卖。警方建议不要添加陌生人、不要发送证件照片，必要时拨打111或113热线。",
+    "ko": "칸호아성 경찰은 범죄자들이 소셜미디어로 미성년자에게 바나 노래방의 고수익 일자리를 제안해 인신매매로 이어질 수 있다고 경고했습니다. 낯선 사람과 친구를 맺거나 신분증 사진을 보내지 말고 필요하면 111이나 113에 신고하라고 당부했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/11/2026",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
    "t": {
@@ -615,24 +777,6 @@
   },
   {
    "cat": "tech",
-   "d": "27/11/2026",
-   "source": "Reuters (Military Times)",
-   "url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-   "t": {
-    "vi": "Tin tặc xâm nhập nền tảng đám mây Cloud One của Không quân Mỹ",
-    "en": "Hackers breach the US Air Force's Cloud One platform",
-    "zh": "黑客入侵美国空军云平台Cloud One",
-    "ko": "해커, 미 공군 클라우드 플랫폼 '클라우드 원' 침입"
-   },
-   "s": {
-    "vi": "Theo Reuters, tin tặc đã lợi dụng một lỗ hổng phần mềm để vào tới lớp điều khiển của Cloud One, nền tảng chạy các ứng dụng nhân sự, lương và hậu cần của Không quân Mỹ. Bộ Tư lệnh Không gian mạng đã vào cuộc, còn thủ phạm và việc dữ liệu có bị lấy hay không vẫn chưa rõ.",
-    "en": "Reuters reports that attackers used a software flaw to reach the control layer of Cloud One, which runs Air Force personnel, pay and logistics apps. Cyber Command has been called in, and it is still unclear who did it or whether data was taken.",
-    "zh": "据路透社报道，黑客利用软件漏洞进入了Cloud One的控制层，该平台运行美国空军的人事、薪酬和后勤应用。网络司令部已介入调查，攻击者身份以及数据是否被窃仍不清楚。",
-    "ko": "로이터에 따르면 해커들이 소프트웨어 결함을 이용해 미 공군의 인사, 급여, 물류 앱이 돌아가는 클라우드 원의 제어 영역까지 들어갔습니다. 사이버사령부가 조사에 나섰지만 범인과 데이터 유출 여부는 아직 밝혀지지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
    "d": "28/11/2026",
    "source": "Engadget",
    "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
@@ -647,24 +791,6 @@
     "en": "Code in the One UI 9.5 beta points to a Vision mode: aim the camera at something to get an AI summary, pull out text, translate it or ask Gemini. Samsung has not announced it, but it may arrive with the Galaxy S27 early next year.",
     "zh": "One UI 9.5测试版的代码显示了一个名为Vision的模式：把相机对准物体即可获得AI摘要、提取文字、翻译或询问Gemini。三星尚未官宣，该功能可能随明年初的Galaxy S27推出。",
     "ko": "One UI 9.5 베타 코드에서 비전 모드가 발견됐습니다. 카메라로 사물을 비추면 AI 요약, 텍스트 추출, 번역, 제미나이 질문이 가능합니다. 삼성은 아직 발표하지 않았지만 내년 초 갤럭시 S27과 함께 나올 수 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/11/2026",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-   "t": {
-    "vi": "Chip Nvidia Blackwell bị hạn chế xuất hiện tại trung tâm dữ liệu ở Thượng Hải",
-    "en": "Restricted Nvidia Blackwell chips found at a Shanghai data center",
-    "zh": "受限英伟达Blackwell芯片现身上海数据中心",
-    "ko": "수출 제한된 엔비디아 블랙웰 칩, 상하이 데이터센터서 발견"
-   },
-   "s": {
-    "vi": "Bloomberg phát hiện hai công ty Trung Quốc đã lắp máy chủ Nvidia Blackwell, gồm một tủ GB300, tại một dự án ở Thượng Hải liên quan đến nhà sáng lập Megaspeed. Megaspeed vừa bị Mỹ đưa vào danh sách đen thương mại trong tháng này.",
-    "en": "Bloomberg found that two Chinese firms installed Nvidia Blackwell servers, including a GB300 rack, at a Shanghai project linked to the founder of Megaspeed. Megaspeed was put on a US trade blacklist this month.",
-    "zh": "彭博社发现，两家中国公司在上海一处与Megaspeed创始人有关的项目中安装了英伟达Blackwell服务器，其中包括一台GB300机柜。Megaspeed本月刚被美国列入贸易黑名单。",
-    "ko": "블룸버그는 중국 기업 두 곳이 메가스피드 창업자와 연관된 상하이 프로젝트에 GB300 랙을 포함한 엔비디아 블랙웰 서버를 설치한 사실을 확인했습니다. 메가스피드는 이달 미국 무역 블랙리스트에 올랐습니다."
    }
   },
   {
@@ -773,132 +899,6 @@
     "en": "VinFuture Science and Technology Week runs in Hanoi from December second to eighth, featuring eight scientists from the US, UK, Australia, Canada and Singapore. Topics include next-generation batteries, quantum chips, the gut microbiome and ocean conservation.",
     "zh": "VinFuture科技周将于12月2日至8日在河内举行，八位来自美国、英国、澳大利亚、加拿大和新加坡的科学家将出席。议题包括新一代电池、量子芯片、肠道微生物和海洋保护。",
     "ko": "빈퓨처 과학기술 주간이 12월 2일부터 8일까지 하노이에서 열리며 미국, 영국, 호주, 캐나다, 싱가포르의 과학자 8명이 참석합니다. 차세대 배터리, 양자 칩, 장내 미생물, 해양 보전 등이 주제입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/11/2026",
-   "source": "Meta Newsroom",
-   "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-   "t": {
-    "vi": "Instagram cho TV sắp ra mắt tại Ấn Độ",
-    "en": "Instagram for TV is coming to India",
-    "zh": "Instagram电视版即将登陆印度",
-    "ko": "인스타그램 TV 앱, 인도 출시 예정"
-   },
-   "s": {
-    "vi": "Meta cho biết ứng dụng Instagram cho TV sẽ có mặt tại Ấn Độ trong vài ngày tới trên Apple TV, Fire TV và Google TV. Bản này tập trung vào Reels và Stories, hỗ trợ video ngang màn hình rộng và cho phép tối đa năm tài khoản trong một gia đình.",
-    "en": "Meta says the Instagram for TV app will reach India within days on Apple TV, Fire TV and Google TV. This version centers on Reels and Stories, supports widescreen horizontal video and lets up to five accounts sign in per household.",
-    "zh": "Meta表示，Instagram电视版应用将在几天内登陆印度的Apple TV、Fire TV和Google TV。该版本以Reels和快拍为核心，支持宽屏横版视频，每个家庭最多可登录五个账号。",
-    "ko": "메타는 인스타그램 TV 앱이 며칠 안에 인도의 애플TV, 파이어TV, 구글TV에 출시된다고 밝혔습니다. 릴스와 스토리 중심으로 구성되며 가로형 와이드 영상을 지원하고, 한 가정에서 최대 5개 계정으로 로그인할 수 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/11/2026",
-   "source": "Android Headlines",
-   "url": "https://androidheadlines.com/2026/11/youtube-users-can-now-change-their-app-icon-but-only-with-premium.html",
-   "t": {
-    "vi": "YouTube cho thành viên Premium đổi biểu tượng ứng dụng",
-    "en": "YouTube Premium members can now change the app icon",
-    "zh": "YouTube Premium会员现可更换应用图标",
-    "ko": "유튜브 프리미엄 회원, 앱 아이콘 변경 가능"
-   },
-   "s": {
-    "vi": "Người dùng YouTube Premium trên Android và iOS giờ có thể chọn biểu tượng ứng dụng mới trong phần cài đặt, gồm kiểu bạc ánh kim, nét cọ đỏ và dải màu pixel. Tính năng đang được triển khai dần và người dùng miễn phí không có.",
-    "en": "YouTube Premium users on Android and iOS can now pick a new app icon in settings, including metallic silver, a red brush stroke and a pixel gradient. The feature is rolling out gradually and is not available to free users.",
-    "zh": "安卓和iOS上的YouTube Premium用户现在可在设置中选择新的应用图标，包括金属银、红色笔刷和像素渐变等样式。该功能正在逐步推出，免费用户无法使用。",
-    "ko": "안드로이드와 iOS의 유튜브 프리미엄 사용자는 이제 설정에서 메탈릭 실버, 빨간 붓 터치, 픽셀 그라데이션 등 새 앱 아이콘을 고를 수 있습니다. 기능은 순차 적용 중이며 무료 사용자는 쓸 수 없습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/11/2026",
-   "source": "Thể thao & Văn hóa",
-   "url": "https://thethaovanhoa.vn/do-kim-phuc-am-cup-vang-tiktok-dong-nam-a-20261128160810716.htm",
-   "t": {
-    "vi": "Đỗ Kim Phúc giành cúp vàng tại TikTok Awards Đông Nam Á đầu tiên",
-    "en": "Vietnam's Do Kim Phuc wins gold at the first TikTok Awards Southeast Asia",
-    "zh": "越南杜金福在首届TikTok东南亚大奖中夺金",
-    "ko": "베트남 도낌푹, 첫 틱톡 어워즈 동남아시아서 금상"
-   },
-   "s": {
-    "vi": "Lễ trao giải TikTok Awards Đông Nam Á lần đầu diễn ra tại Bali, Indonesia, vinh danh nhà sáng tạo từ sáu nước. Đỗ Kim Phúc là người Việt duy nhất giành giải vàng, ở hạng mục Nhà sáng tạo thể thao của năm.",
-    "en": "The first TikTok Awards Southeast Asia was held in Bali, Indonesia, honoring creators from six countries. Do Kim Phuc was the only Vietnamese gold winner, taking Sports Creator of the Year.",
-    "zh": "首届TikTok东南亚大奖在印度尼西亚巴厘岛举行，表彰来自六个国家的创作者。杜金福是唯一获得金奖的越南人，荣获年度体育创作者奖。",
-    "ko": "첫 틱톡 어워즈 동남아시아가 인도네시아 발리에서 열려 6개국 크리에이터를 시상했습니다. 도낌푹은 올해의 스포츠 크리에이터 부문에서 베트남인 중 유일하게 금상을 받았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/11/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/chia-tay-hoan-toan-ma-nguon-android-cua-my-he-dieu-hanh-tu-viet-cua-huawei-chinh-thuc-can-moc-100-trieu-thiet-bi-165261127082339634.chn",
-   "t": {
-    "vi": "Hệ điều hành HarmonyOS của Huawei vượt mốc 100 triệu thiết bị",
-    "en": "Huawei's HarmonyOS passes 100 million devices",
-    "zh": "华为鸿蒙系统设备数突破一亿台",
-    "ko": "화웨이 하모니OS, 기기 1억 대 돌파"
-   },
-   "s": {
-    "vi": "Huawei cho biết HarmonyOS đã chạy trên hơn một trăm triệu điện thoại, máy tính bảng và máy tính. Từ phiên bản 5, hệ điều hành này không còn dùng mã nguồn Android và đã có hơn bốn trăm sáu mươi nghìn ứng dụng.",
-    "en": "Huawei says HarmonyOS now runs on more than one hundred million phones, tablets and PCs. Since version five it no longer uses Android code, and it now offers over four hundred sixty thousand apps.",
-    "zh": "华为表示，鸿蒙系统已运行在超过一亿台手机、平板和电脑上。从第五版起，该系统不再使用安卓代码，目前已有超过四十六万款应用和服务。",
-    "ko": "화웨이는 하모니OS가 1억 대가 넘는 스마트폰, 태블릿, PC에서 쓰이고 있다고 밝혔습니다. 5버전부터는 안드로이드 코드를 쓰지 않으며, 앱과 서비스는 46만 개가 넘습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/11/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/lg-cong-bo-co-cau-to-chuc-moi-va-tap-trung-vao-mang-robot-ai-165261127163049152.chn",
-   "t": {
-    "vi": "LG tái cơ cấu, dồn sức cho robot và AI",
-    "en": "LG reorganizes to focus on robots and AI",
-    "zh": "LG 调整组织架构，聚焦机器人与人工智能",
-    "ko": "LG전자, 조직 개편으로 로봇·AI에 집중"
-   },
-   "s": {
-    "vi": "LG Electronics công bố bộ máy mới cho năm 2027 với bốn mươi bốn lãnh đạo được bổ nhiệm. Hãng lập thêm đơn vị làm hệ thống làm mát cho trung tâm dữ liệu AI và đơn vị công nghệ xe hơi.",
-    "en": "LG Electronics announced its 2027 leadership lineup with forty-four executive appointments. It also created new units for AI data center cooling and vehicle technology.",
-    "zh": "LG电子公布了2027年的新管理架构，共任命四十四名高管，并新设人工智能数据中心冷却部门和汽车技术部门。",
-    "ko": "LG전자가 2027년 조직 개편을 발표하며 임원 44명을 선임했습니다. AI 데이터센터 냉각과 차량 기술을 맡을 새 조직도 만들었습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/11/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/nvidia-chan-don-hang-chip-toi-4-nuoc-dong-nam-a-165261127075013802.chn",
-   "t": {
-    "vi": "Nvidia tạm dừng giao máy chủ chip AI tới 4 nước Đông Nam Á",
-    "en": "Nvidia pauses AI server shipments to four Southeast Asian countries",
-    "zh": "英伟达暂停向东南亚四国发货AI服务器",
-    "ko": "엔비디아, 동남아 4개국에 AI 서버 출하 일시 중단"
-   },
-   "s": {
-    "vi": "Nvidia đề nghị các đối tác tạm ngừng giao máy chủ dùng chip của hãng tới Malaysia, Singapore, Thái Lan và Indonesia. Lý do là quy định xuất khẩu mới của Mỹ yêu cầu giấy phép cho một số chip AI cao cấp vào khu vực.",
-    "en": "Nvidia has asked partners to pause shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new US export rules requiring licences for some advanced AI chips sent to the region.",
-    "zh": "英伟达要求合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发货搭载其芯片的服务器，原因是美国新出口规定要求部分高端AI芯片进入该地区须获许可。",
-    "ko": "엔비디아가 협력사에 말레이시아, 싱가포르, 태국, 인도네시아로의 자사 칩 탑재 서버 출하를 멈춰 달라고 요청했습니다. 일부 고급 AI 칩에 허가를 요구하는 미국의 새 수출 규정 때문입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/canh-bao-nguy-co-gia-tang-cac-cuoc-tan-cong-mang-su-dung-ai-dip-black-friday-post1150999.vnp",
-   "t": {
-    "vi": "Cảnh báo tấn công mạng dùng AI tăng mạnh dịp Black Friday",
-    "en": "Warning of more AI-powered cyberattacks around Black Friday",
-    "zh": "黑色星期五期间AI网络攻击风险上升",
-    "ko": "블랙프라이데이 맞아 AI 활용 사이버 공격 경고"
-   },
-   "s": {
-    "vi": "Các chuyên gia bảo hiểm an ninh mạng cảnh báo AI đang giúp tin tặc tấn công nhanh và nguy hiểm hơn trong mùa mua sắm. Nhà bán lẻ dễ bị ảnh hưởng qua các dịch vụ bên thứ ba như thanh toán và điện toán đám mây.",
-    "en": "Cyber insurance experts warn that AI is making attacks faster and more damaging during the shopping season. Retailers are exposed through third-party services such as payments and cloud platforms.",
-    "zh": "网络保险专家警告，在购物旺季，人工智能让网络攻击更快、破坏更大。零售商容易通过支付和云服务等第三方服务受到波及。",
-    "ko": "사이버 보험 전문가들은 쇼핑 시즌에 AI가 공격을 더 빠르고 위험하게 만든다고 경고했습니다. 소매업체는 결제나 클라우드 같은 외부 서비스를 통해 피해를 입을 수 있습니다."
    }
   }
  ]
