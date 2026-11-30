@@ -1,6 +1,186 @@
 {
- "updated": "30/11/2026",
+ "updated": "01/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+   "t": {
+    "vi": "Công cụ lập trình AI Cursor chính thức đổi tên thành Grok Build",
+    "en": "AI coding tool Cursor is officially rebranded as Grok Build",
+    "zh": "AI编程工具Cursor正式更名为Grok Build",
+    "ko": "AI 코딩 도구 커서, 공식적으로 '그록 빌드'로 이름 변경"
+   },
+   "s": {
+    "vi": "Sau khi mua lại Cursor hồi tháng 8, SpaceX gộp các công cụ lập trình AI của mình dưới tên Grok Build, giữ nguyên tính năng và giao diện được cho là phản hồi nhanh hơn ba lần. Từ ngày 7/12, người dùng sẽ gọi @Build thay cho @Cursor trong Slack và GitHub.",
+    "en": "After acquiring Cursor in August, SpaceX is consolidating its AI coding tools under the Grok Build name, keeping existing features with an interface said to be three times more responsive. From December 7, users will tag @Build instead of @Cursor in Slack and GitHub.",
+    "zh": "SpaceX在8月收购Cursor后，将旗下AI编程工具统一更名为Grok Build，保留原有功能，界面响应据称快三倍。自12月7日起，用户在Slack和GitHub中需改用@Build。",
+    "ko": "8월 커서를 인수한 스페이스X가 AI 코딩 도구를 '그록 빌드'로 통합했습니다. 기존 기능은 유지되고 인터페이스는 세 배 빨라졌으며, 12월 7일부터 슬랙과 깃허브에서는 @Cursor 대신 @Build를 써야 합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/11/2026",
+   "source": "Insurance Business",
+   "url": "https://insurancebusinessmag.com/us/news/technology/anthropic-slams-the-brakes-on-ai-development-again--should-we-be-worried-599341.aspx",
+   "t": {
+    "vi": "Anthropic hoãn huấn luyện mô hình AI thế hệ mới ít nhất sáu tuần",
+    "en": "Anthropic delays training its next AI model by at least six weeks",
+    "zh": "Anthropic将下一代AI模型训练推迟至少六周",
+    "ko": "앤트로픽, 차세대 AI 모델 학습 최소 6주 연기"
+   },
+   "s": {
+    "vi": "Trong bài luận mới, CEO Dario Amodei cho biết Anthropic lùi việc tiền huấn luyện mô hình tiếp theo từ tháng 11 sang tháng 1 để tập trung vào bảo mật và an toàn. Ông cũng đề xuất năm nguyên tắc cho luật quản lý AI tiên tiến, như kiểm thử độc lập.",
+    "en": "In a new essay, CEO Dario Amodei said Anthropic is pushing pretraining of its next model from November to January to focus on security and safety. He also proposed five principles for frontier AI legislation, including independent testing.",
+    "zh": "首席执行官达里奥·阿莫代伊在新文章中表示，Anthropic将下一代模型的预训练从11月推迟到1月，以专注于安全工作。他还为前沿AI立法提出五项原则，包括独立测试。",
+    "ko": "다리오 아모데이 CEO는 새 에세이에서 차세대 모델 사전학습을 11월에서 1월로 미뤄 보안과 안전에 집중한다고 밝혔습니다. 그는 독립 테스트 등 첨단 AI 입법을 위한 다섯 가지 원칙도 제안했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/11/2026",
+   "source": "Reuters (The Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261201/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-of-huangs-hearings",
+   "t": {
+    "vi": "Nvidia buộc đối tác đám mây nước ngoài xác minh vị trí chip AI",
+    "en": "Nvidia requires foreign cloud partners to verify AI chip locations",
+    "zh": "英伟达要求海外云服务商核实AI芯片位置",
+    "ko": "엔비디아, 해외 클라우드 업체에 AI 칩 위치 검증 의무화"
+   },
+   "s": {
+    "vi": "Nvidia yêu cầu các nhà cung cấp đám mây ngoài Mỹ thuê chip của hãng dùng phần mềm Fleet Intelligence để chứng minh vị trí chip, đồng thời lập thêm ba vị trí lãnh đạo về tuân thủ và an ninh. Động thái diễn ra ngay trước các phiên điều trần của CEO Jensen Huang tại Quốc hội Mỹ.",
+    "en": "Nvidia is requiring non-US cloud providers that rent its chips to use Fleet Intelligence software to prove where the chips are, and has created three senior compliance and security roles. The move comes just before CEO Jensen Huang's hearings in the US Congress.",
+    "zh": "英伟达要求租用其芯片的美国以外云服务商使用Fleet Intelligence软件证明芯片所在位置，并新设三个合规与安全高管职位。此举正值首席执行官黄仁勋赴美国国会听证前夕。",
+    "ko": "엔비디아는 자사 칩을 임대하는 미국 외 클라우드 업체에 '플릿 인텔리전스'로 칩 위치를 증명하도록 하고, 준법·보안 고위직 3개를 신설했습니다. 젠슨 황 CEO의 미 의회 청문회 직전에 나온 조치입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/11/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/khoa-hoc/hang-tram-san-pham-cong-nghe-sap-duoc-trinh-dien-quanh-ho-guom-20261130181855405.htm",
+   "t": {
+    "vi": "TECHFEST Việt Nam 2026 sẽ trưng bày hàng trăm sản phẩm công nghệ quanh hồ Gươm",
+    "en": "TECHFEST Vietnam 2026 to showcase hundreds of tech products around Hoan Kiem Lake",
+    "zh": "2026越南TECHFEST将在还剑湖畔展示数百款科技产品",
+    "ko": "테크페스트 베트남 2026, 호안끼엠 호수 주변서 기술 제품 수백 종 전시"
+   },
+   "s": {
+    "vi": "Sự kiện diễn ra từ 11 đến 13/12 tại Hà Nội với hơn 400 gian hàng, khoảng 30 diễn đàn và dự kiến đón 50.000 đến 60.000 lượt khách. Việt Nam hiện có hơn 4.000 tổ chức khởi nghiệp và ba kỳ lân công nghệ.",
+    "en": "The event runs December 11 to 13 in Hanoi with more than 400 booths and about 30 forums, expecting 50,000 to 60,000 visitors. Vietnam now has more than 4,000 startup organizations and three tech unicorns.",
+    "zh": "活动将于12月11日至13日在河内举行，设400多个展位和约30场论坛，预计吸引5万至6万人次。越南目前有4000多个创业组织和三家科技独角兽。",
+    "ko": "행사는 12월 11~13일 하노이에서 400여 개 부스와 약 30개 포럼으로 열리며 5만~6만 명이 찾을 전망입니다. 베트남에는 현재 4천여 개 스타트업 조직과 유니콘 3곳이 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/11/2026",
+   "source": "Fast Company",
+   "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk",
+   "t": {
+    "vi": "Cổ phiếu Tesla tăng khi thương vụ sáp nhập với SpaceX đến gần",
+    "en": "Tesla shares rise as a merger with SpaceX draws closer",
+    "zh": "特斯拉与SpaceX合并临近，特斯拉股价上涨",
+    "ko": "스페이스X와 합병 임박 소식에 테슬라 주가 상승"
+   },
+   "s": {
+    "vi": "Theo Wall Street Journal, Tesla và SpaceX có thể công bố sáp nhập trước cuối năm, tạo ra công ty trị giá hơn 3.000 tỷ USD. Cổ đông Tesla được cho là có thể nhận mức giá cao hơn ít nhất 20% so với giá đóng cửa gần nhất.",
+    "en": "According to the Wall Street Journal, Tesla and SpaceX could announce a merger before year-end, creating a company worth over 3 trillion dollars. Tesla shareholders may reportedly get at least a 20 percent premium over the latest closing price.",
+    "zh": "据《华尔街日报》报道，特斯拉与SpaceX可能在年底前宣布合并，合并后公司估值超过3万亿美元。据称特斯拉股东可获得较最近收盘价至少20%的溢价。",
+    "ko": "월스트리트저널에 따르면 테슬라와 스페이스X가 연내 합병을 발표할 수 있으며, 합병 회사 가치는 3조 달러를 넘습니다. 테슬라 주주는 최근 종가 대비 최소 20% 프리미엄을 받을 수 있다고 합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/doubleverify-exits-the-stock-market-as-nielsen-pays-13-60-a-share/",
+   "t": {
+    "vi": "Nielsen hoàn tất mua lại công ty xác minh quảng cáo DoubleVerify",
+    "en": "Nielsen completes its acquisition of ad verifier DoubleVerify",
+    "zh": "尼尔森完成收购广告验证公司DoubleVerify",
+    "ko": "닐슨, 광고 검증업체 더블베리파이 인수 완료"
+   },
+   "s": {
+    "vi": "Nielsen đã trả 13,60 USD mỗi cổ phiếu bằng tiền mặt, đưa DoubleVerify rời sàn chứng khoán New York sau 116 ngày kể từ khi ký thỏa thuận. Thương hiệu DV được giữ lại và hoạt động độc lập với Nielsen.",
+    "en": "Nielsen paid 13.60 dollars per share in cash, taking DoubleVerify off the New York Stock Exchange 116 days after the deal was signed. The DV brand stays and will operate independently from Nielsen.",
+    "zh": "尼尔森以每股13.60美元现金完成交易，DoubleVerify在签约116天后从纽约证券交易所退市。DV品牌将保留，并独立于尼尔森运营。",
+    "ko": "닐슨은 주당 13.60달러를 현금으로 지급해 계약 116일 만에 더블베리파이를 뉴욕증권거래소에서 상장폐지했습니다. DV 브랜드는 유지되며 닐슨과 독립적으로 운영됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/11/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+   "t": {
+    "vi": "Apple Music ra mắt Replay 2026 và bảng thống kê nghe nhạc trọn đời",
+    "en": "Apple Music launches Replay 2026 and a lifetime listening dashboard",
+    "zh": "Apple Music推出Replay 2026及终身收听统计面板",
+    "ko": "애플 뮤직, '리플레이 2026'과 평생 청취 기록 대시보드 공개"
+   },
+   "s": {
+    "vi": "Bản tổng kết năm mới cho phép người dùng chia sẻ nghệ sĩ, album và bài hát nghe nhiều nhất dưới dạng ảnh hoặc video. Tính năng Replay All Time hiển thị toàn bộ lịch sử nghe nhạc quanh năm, còn nghệ sĩ có thêm số liệu về người nghe.",
+    "en": "The redesigned yearly recap lets users share their top artists, albums and songs as images or videos. The new Replay All Time shows a subscriber's full listening history year-round, and artists get listener analytics.",
+    "zh": "全新的年度回顾让用户以图片或视频分享最常听的艺人、专辑和歌曲。新功能Replay All Time全年展示订阅者的完整收听历史，艺人也可获得听众数据。",
+    "ko": "새로워진 연말 결산은 가장 많이 들은 아티스트·앨범·곡을 이미지나 영상으로 공유할 수 있게 합니다. '리플레이 올 타임'은 전체 청취 기록을 연중 보여주며, 아티스트는 청취자 분석을 받습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/meta-tiktok-snap-and-youtube-still-face-australian-probes-over-under-16s/",
+   "t": {
+    "vi": "Úc vẫn điều tra Meta, TikTok, Snap và YouTube về tài khoản người dưới 16 tuổi",
+    "en": "Australia still probing Meta, TikTok, Snap and YouTube over under-16 accounts",
+    "zh": "澳大利亚仍在调查Meta、TikTok、Snap和YouTube的16岁以下账户问题",
+    "ko": "호주, 16세 미만 계정 문제로 메타·틱톡·스냅·유튜브 조사 지속"
+   },
+   "s": {
+    "vi": "Cơ quan an toàn mạng Úc cho biết năm cuộc điều tra mở từ tháng 3 về quy định cấm tài khoản dưới 16 tuổi vẫn chưa có kết luận. Mức phạt dân sự tối đa có thể lên khoảng 49,5 triệu đô la Úc.",
+    "en": "Australia's eSafety regulator says five investigations opened in March into its under-16 account rules still have no outcome. Civil penalties can reach about 49.5 million Australian dollars.",
+    "zh": "澳大利亚网络安全专员表示，3月启动的五项关于16岁以下账户禁令的调查仍无结论。民事罚款最高可达约4950万澳元。",
+    "ko": "호주 eSafety 위원회는 3월 시작한 16세 미만 계정 규정 관련 조사 5건이 아직 결론나지 않았다고 밝혔습니다. 민사 벌금은 최대 약 4,950만 호주달러에 이를 수 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels",
+   "t": {
+    "vi": "Creatify biến sản phẩm cửa hàng Wix thành video quảng cáo AI cho TikTok và Reels",
+    "en": "Creatify turns Wix store products into AI video ads for TikTok and Reels",
+    "zh": "Creatify将Wix店铺商品转成适用于TikTok和Reels的AI视频广告",
+    "ko": "크리에이티파이, 윅스 쇼핑몰 상품을 틱톡·릴스용 AI 영상 광고로 제작"
+   },
+   "s": {
+    "vi": "Ứng dụng mới trên Wix cho phép người bán chọn một sản phẩm để AI tự tạo video quảng cáo ngắn kiểu người dùng tự quay cho TikTok, Reels và YouTube Shorts. Gói miễn phí có 10 lượt mỗi tháng, gói trả phí từ 10 USD.",
+    "en": "A new Wix app lets merchants pick a product and have AI generate a short user-style video ad for TikTok, Reels and YouTube Shorts. The free plan includes 10 credits a month, with paid plans from 10 dollars.",
+    "zh": "Wix上的新应用让商家选择一款商品，由AI自动生成适用于TikTok、Reels和YouTube Shorts的用户风格短视频广告。免费版每月10个点数，付费版每月10美元起。",
+    "ko": "윅스의 새 앱은 판매자가 상품을 고르면 AI가 틱톡·릴스·유튜브 쇼츠용 사용자 제작 스타일의 짧은 영상 광고를 만들어 줍니다. 무료 요금제는 월 10크레딧, 유료는 10달러부터입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/11/2026",
+   "source": "Việt Báo",
+   "url": "https://vietbao.vn/vi-sao-facebook-thong-bao-se-xoa-tai-khoan-clone-trong-thang-12-toi-day-617566.html",
+   "t": {
+    "vi": "Facebook thông báo xóa trang cá nhân phụ sau ngày 14/12",
+    "en": "Facebook says it will delete secondary profiles after December 14",
+    "zh": "Facebook通知将在12月14日后删除附属个人主页",
+    "ko": "페이스북, 12월 14일 이후 보조 프로필 삭제 예고"
+   },
+   "s": {
+    "vi": "Một số người dùng nhận thông báo trang cá nhân phụ, tính năng Meta ra mắt năm 2023, sẽ bị vô hiệu hóa rồi xóa vĩnh viễn, còn tài khoản chính không bị ảnh hưởng. Người dùng nên tải dữ liệu và chuyển quyền quản trị nhóm sang tài khoản chính.",
+    "en": "Some users were notified that secondary profiles, a feature Meta launched in 2023, will be deactivated and permanently deleted, while main accounts are unaffected. Users are advised to download their data and move group admin roles to their main profile.",
+    "zh": "部分用户收到通知，Meta于2023年推出的附属个人主页将被停用并永久删除，主账户不受影响。建议用户下载数据，并将群组管理权转移到主账户。",
+    "ko": "일부 사용자는 메타가 2023년 도입한 보조 프로필이 비활성화된 뒤 영구 삭제된다는 알림을 받았으며, 기본 계정은 영향이 없습니다. 데이터를 내려받고 그룹 관리자 권한을 기본 프로필로 옮기는 것이 좋습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "30/11/2026",
@@ -719,186 +899,6 @@
     "en": "According to Metric, sales on Shopee, TikTok Shop, Lazada and Tiki reached nearly 442 trillion dong in the first nine months of 2026, up more than 44%. A Kantar survey found 79% of Vietnamese plan to spend more for Tet 2027.",
     "zh": "据Metric数据，2026年前9个月Shopee、TikTok Shop、Lazada和Tiki的销售额近442万亿越南盾，增长逾44%。凯度调查显示，79%的越南人计划在2027年春节增加支出。",
     "ko": "메트릭에 따르면 2026년 1~9월 쇼피, 틱톡숍, 라자다, 티키의 매출은 약 442조 동으로 44% 넘게 늘었다. 칸타 조사에서는 베트남인 79%가 2027년 설에 지출을 늘릴 계획이라고 답했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/11/2026",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/dot-pha-cua-ai-trong-toan-hoc-co-the-gay-thach-thuc-ve-an-ninh-mang-post1406636.html",
-   "t": {
-    "vi": "Đột phá toán học của AI có thể đặt ra thách thức cho mã hóa và an ninh mạng",
-    "en": "AI breakthroughs in mathematics could challenge encryption and cybersecurity",
-    "zh": "AI在数学上的突破或将挑战加密与网络安全",
-    "ko": "AI의 수학적 돌파구, 암호화·사이버보안에 도전 될 수도"
-   },
-   "s": {
-    "vi": "Các nhà khoa học máy tính lo ngại những bước tiến toán học gần đây nhờ AI có thể làm lung lay hệ thống mã hóa bảo vệ ngân hàng và liên lạc chính phủ. Dù vậy, một kết quả toán học chưa đồng nghĩa với công cụ giải mã dùng được ngay.",
-    "en": "Computer scientists worry that recent AI-assisted math advances could shake the encryption that protects banking and government communications. Still, a mathematical result does not immediately mean a usable decryption tool.",
-    "zh": "计算机科学家担心，近期AI辅助取得的数学进展可能动摇保护银行和政府通信的加密体系。不过，一项数学成果并不意味着马上就有可用的破解工具。",
-    "ko": "컴퓨터 과학자들은 최근 AI의 도움으로 이룬 수학적 진전이 은행과 정부 통신을 보호하는 암호 체계를 흔들 수 있다고 우려한다. 다만 수학적 성과가 곧바로 쓸 수 있는 해독 도구를 뜻하지는 않는다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/11/2026",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/con-sot-ai-khien-tham-hut-thuong-mai-gia-tang-tai-my-post1406630.html",
-   "t": {
-    "vi": "Cơn sốt AI đẩy thâm hụt thương mại hàng hóa của Mỹ lên mức cao",
-    "en": "The AI boom pushes the US goods trade deficit higher",
-    "zh": "AI热潮推高美国商品贸易逆差",
-    "ko": "AI 열풍에 미국 상품 무역적자 확대"
-   },
-   "s": {
-    "vi": "Số liệu Bộ Thương mại Mỹ cho thấy thâm hụt thương mại hàng hóa tháng 10 tăng 10,7% lên 149,5 tỷ USD, cao nhất kể từ tháng 3/2025. Nhập khẩu tư liệu sản xuất tăng mạnh do các khoản chi cho hạ tầng AI.",
-    "en": "US Commerce Department data show the October goods trade deficit rose 10.7% to 149.5 billion dollars, the highest since March 2025. Imports of capital goods jumped on spending for AI infrastructure.",
-    "zh": "美国商务部数据显示，10月商品贸易逆差增长10.7%，达1495亿美元，为2025年3月以来最高。受AI基础设施支出推动，资本品进口大幅增加。",
-    "ko": "미 상무부 자료에 따르면 10월 상품 무역적자는 10.7% 늘어난 1,495억 달러로 2025년 3월 이후 최대였다. AI 인프라 투자로 자본재 수입이 크게 늘었다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/israel-day-nhanh-xay-dung-trung-tam-du-lieu-tham-vong-tro-thanh-sieu-cuong-ai-post1406665.html",
-   "t": {
-    "vi": "Israel tăng tốc xây trung tâm dữ liệu, tham vọng thành cường quốc AI",
-    "en": "Israel speeds up data center building in a bid to become an AI power",
-    "zh": "以色列加快建设数据中心，力争成为AI强国",
-    "ko": "이스라엘, AI 강국 목표로 데이터센터 건설 가속"
-   },
-   "s": {
-    "vi": "Israel đang gỡ bỏ rào cản thủ tục để thu hút trung tâm dữ liệu, nổi bật là dự án Ofek gần cảng Ashdod với vốn ban đầu 1,5 tỷ USD và công suất 130 MW, dự kiến xong năm 2029. Bài viết cũng gợi ý những kinh nghiệm Việt Nam có thể tham khảo.",
-    "en": "Israel is cutting red tape to attract data centers, led by the Ofek project near Ashdod port with an initial 1.5 billion dollars and 130 megawatts of capacity, due in 2029. The article also suggests lessons Vietnam could draw.",
-    "zh": "以色列正简化审批以吸引数据中心投资，其中阿什杜德港附近的Ofek项目初期投资15亿美元、容量130兆瓦，预计2029年建成。文章还探讨了越南可借鉴的经验。",
-    "ko": "이스라엘은 데이터센터 유치를 위해 행정 장벽을 없애고 있으며, 대표 사업인 아슈도드항 인근 오펙 프로젝트는 초기 15억 달러, 130MW 규모로 2029년 완공 예정이다. 기사는 베트남이 참고할 점도 제시했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/11/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
-   "t": {
-    "vi": "Samsung được cho là sắp thêm chế độ AI vào ứng dụng camera Galaxy",
-    "en": "Samsung reportedly adding an AI mode to the Galaxy camera app",
-    "zh": "三星据称将为Galaxy相机加入AI模式",
-    "ko": "삼성, 갤럭시 카메라 앱에 AI 모드 추가 예정"
-   },
-   "s": {
-    "vi": "Mã nguồn trong bản thử One UI 9.5 cho thấy chế độ Vision: hướng camera vào vật thể để nhận tóm tắt bằng AI, trích chữ, dịch hoặc hỏi Gemini. Samsung chưa công bố, nhưng tính năng có thể ra mắt cùng Galaxy S27 đầu năm sau.",
-    "en": "Code in the One UI 9.5 beta points to a Vision mode: aim the camera at something to get an AI summary, pull out text, translate it or ask Gemini. Samsung has not announced it, but it may arrive with the Galaxy S27 early next year.",
-    "zh": "One UI 9.5测试版的代码显示了一个名为Vision的模式：把相机对准物体即可获得AI摘要、提取文字、翻译或询问Gemini。三星尚未官宣，该功能可能随明年初的Galaxy S27推出。",
-    "ko": "One UI 9.5 베타 코드에서 비전 모드가 발견됐습니다. 카메라로 사물을 비추면 AI 요약, 텍스트 추출, 번역, 제미나이 질문이 가능합니다. 삼성은 아직 발표하지 않았지만 내년 초 갤럭시 S27과 함께 나올 수 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/bo-chinh-tri-phan-dau-den-2030-viet-nam-tro-thanh-trung-tam-du-lieu-cua-asean-100261128080849557.htm",
-   "t": {
-    "vi": "Việt Nam đặt mục tiêu trở thành trung tâm dữ liệu của ASEAN vào năm 2030",
-    "en": "Vietnam aims to become ASEAN's data hub by 2030",
-    "zh": "越南力争2030年成为东盟数据中心",
-    "ko": "베트남, 2030년 아세안 데이터 허브 목표"
-   },
-   "s": {
-    "vi": "Bộ Chính trị ban hành kết luận về phát triển cơ sở dữ liệu quốc gia, hướng tới đưa Việt Nam thành trung tâm dữ liệu của ASEAN vào năm 2030. Dữ liệu cốt lõi và quan trọng phải được lưu trữ, xử lý trong nước, trên hạ tầng do Việt Nam làm chủ.",
-    "en": "Vietnam's Politburo issued a conclusion on building national databases, aiming to make the country ASEAN's data hub by 2030. Core and important data must be stored and processed at home, on infrastructure Vietnam controls.",
-    "zh": "越南中央政治局发布关于发展国家数据库的结论，目标是到2030年使越南成为东盟的数据中心。核心和重要数据须在国内、在越南自主掌控的基础设施上存储和处理。",
-    "ko": "베트남 정치국이 국가 데이터베이스 발전에 관한 결론을 발표하고 2030년까지 아세안의 데이터 허브가 되겠다는 목표를 세웠습니다. 핵심·중요 데이터는 베트남이 통제하는 국내 인프라에서 저장하고 처리해야 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nhieu-chinh-sach-kinh-te-va-cong-nghe-co-hieu-luc-tu-thang-122026-post1151096.vnp",
-   "t": {
-    "vi": "Nhiều chính sách công nghệ số có hiệu lực từ tháng 12",
-    "en": "New digital tech rules take effect in Vietnam from December",
-    "zh": "越南多项数字技术政策12月起生效",
-    "ko": "베트남, 12월부터 디지털 기술 관련 새 규정 시행"
-   },
-   "s": {
-    "vi": "Từ tháng 12, nghị định xử phạt trong lĩnh vực công nghiệp công nghệ số có hiệu lực với mức phạt tới hai trăm triệu đồng cho tổ chức. Doanh nghiệp nhỏ được hỗ trợ tới bảy mươi phần trăm chi phí xây dựng sản phẩm dữ liệu, còn nhà cung cấp dịch vụ tài sản mã hóa phải báo cáo phòng chống rửa tiền.",
-    "en": "From December, a decree on penalties in the digital technology industry takes effect, with fines of up to two hundred million dong for organizations. Small firms can get up to seventy percent of the cost of building data products covered, and crypto service providers must file anti-money-laundering reports.",
-    "zh": "从12月起，越南数字技术产业行政处罚法令生效，对组织的罚款最高可达两亿越南盾。中小企业开发数据产品最多可获得七成费用支持，加密资产服务商须履行反洗钱报告义务。",
-    "ko": "12월부터 디지털 기술 산업 분야 처벌 시행령이 발효돼 기관은 최대 2억 동의 벌금을 받을 수 있습니다. 중소기업은 데이터 상품 개발 비용의 최대 70%를 지원받고, 가상자산 서비스 업체는 자금세탁 방지 보고 의무를 집니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "The Korea Herald",
-   "url": "https://www.koreaherald.com/article/10952405",
-   "t": {
-    "vi": "Bưu chính Hàn Quốc xác nhận rò rỉ dữ liệu hơn 113.000 khách hàng",
-    "en": "Korea Post confirms a data breach hitting over 113,000 customers",
-    "zh": "韩国邮政确认逾11.3万名客户数据泄露",
-    "ko": "우정사업본부, 고객 11만3천여 명 개인정보 유출 확인"
-   },
-   "s": {
-    "vi": "Tin tặc dùng địa chỉ IP nước ngoài đã xâm nhập tính năng đổi địa chỉ giao hàng trên ứng dụng của Bưu chính Hàn Quốc, lấy tên, địa chỉ và số điện thoại khách hàng. Đơn vị đã tạm dừng dịch vụ, chặn IP nước ngoài và cảnh báo người dân về cuộc gọi lừa đảo mạo danh.",
-    "en": "Attackers using overseas IP addresses broke into the delivery address change feature in Korea Post's app, taking customers' names, addresses and phone numbers. The service has been suspended, foreign IPs blocked, and customers warned about phishing calls posing as Korea Post.",
-    "zh": "黑客利用境外IP入侵韩国邮政应用中的更改投递地址功能，窃取了客户的姓名、地址和电话号码。韩国邮政已暂停相关服务、封锁境外IP，并提醒民众警惕冒充邮政的诈骗电话。",
-    "ko": "해외 IP를 쓴 해커들이 우체국 앱의 배송지 변경 기능에 침입해 고객 이름, 주소, 전화번호를 빼냈습니다. 우정사업본부는 해당 서비스를 중단하고 해외 IP를 차단했으며, 우체국을 사칭한 피싱 전화에 주의하라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-   "t": {
-    "vi": "OpenAI kiện ngược Apple về bí mật kinh doanh và gây sức ép lên nhà cung cấp",
-    "en": "OpenAI countersues Apple over trade secrets and supplier pressure",
-    "zh": "OpenAI就商业机密和施压供应商反诉苹果",
-    "ko": "오픈AI, 영업비밀·공급업체 압박 이유로 애플 맞소송"
-   },
-   "s": {
-    "vi": "OpenAI đã nộp đơn phản tố tại tòa liên bang ở San Jose, cáo buộc Apple đánh cắp bí mật kinh doanh và ép các nhà cung cấp chung né tránh đơn hàng của OpenAI. Vụ việc bắt nguồn từ đơn kiện Apple gửi hồi tháng bảy, phiên xử dự kiến vào tháng bảy năm sau.",
-    "en": "OpenAI filed counterclaims in federal court in San Jose, accusing Apple of stealing trade secrets and pushing shared suppliers to avoid OpenAI work. The dispute began with Apple's lawsuit in July, and trial is set for July next year.",
-    "zh": "OpenAI在圣何塞联邦法院提起反诉，指控苹果窃取商业机密，并向共同供应商施压、让其回避OpenAI的订单。此案源于苹果今年七月提起的诉讼，预计明年七月开庭。",
-    "ko": "오픈AI는 새너제이 연방법원에 반소를 제기해 애플이 영업비밀을 훔치고 공동 공급업체들에 오픈AI 일을 피하도록 압박했다고 주장했습니다. 이번 분쟁은 지난 7월 애플의 소송에서 시작됐으며 재판은 내년 7월로 잡혀 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/11/2026",
-   "source": "Reuters (Investing.com)",
-   "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
-   "t": {
-    "vi": "Musk: Google muốn thuê thêm năng lực tính toán từ SpaceX",
-    "en": "Musk says Google wants to rent more computing power from SpaceX",
-    "zh": "马斯克称谷歌有意向SpaceX租用更多算力",
-    "ko": "머스크 \"구글, 스페이스X 컴퓨팅 추가 임대 원해\""
-   },
-   "s": {
-    "vi": "Elon Musk cho biết Google quan tâm thuê thêm năng lực tính toán từ SpaceX. Theo hợp đồng hiện tại, Google trả khoảng chín trăm hai mươi triệu đô mỗi tháng cho chừng một trăm mười nghìn GPU Nvidia, cho thấy cơn khát hạ tầng AI vẫn rất lớn.",
-    "en": "Elon Musk said Google is interested in renting more computing capacity from SpaceX. Under the current deal Google pays about nine hundred twenty million dollars a month for roughly one hundred ten thousand Nvidia GPUs, a sign that demand for AI infrastructure remains huge.",
-    "zh": "马斯克表示，谷歌有意向SpaceX租用更多算力。根据现有协议，谷歌每月支付约九亿两千万美元，使用约十一万块英伟达GPU，显示AI基础设施需求依然旺盛。",
-    "ko": "일론 머스크는 구글이 스페이스X에서 컴퓨팅 용량을 더 빌리고 싶어 한다고 밝혔습니다. 현재 계약에 따라 구글은 엔비디아 GPU 약 11만 개에 매달 약 9억2천만 달러를 내고 있어, AI 인프라 수요가 여전히 크다는 점을 보여줍니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/11/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/8-nha-khoa-hoc-danh-tieng-gop-mat-tai-tuan-le-vinfuture-2026-5149924.html",
-   "t": {
-    "vi": "Tám nhà khoa học hàng đầu dự Tuần lễ VinFuture 2026",
-    "en": "Eight leading scientists to join VinFuture Week 2026",
-    "zh": "八位顶尖科学家将出席2026年VinFuture周",
-    "ko": "세계적 과학자 8명, 2026 빈퓨처 주간 참석"
-   },
-   "s": {
-    "vi": "Tuần lễ Khoa học Công nghệ VinFuture diễn ra tại Hà Nội từ ngày hai đến ngày tám tháng mười hai, với tám nhà khoa học đến từ Mỹ, Anh, Úc, Canada và Singapore. Các chủ đề gồm pin thế hệ mới, chip lượng tử, hệ vi sinh đường ruột và bảo tồn đại dương.",
-    "en": "VinFuture Science and Technology Week runs in Hanoi from December second to eighth, featuring eight scientists from the US, UK, Australia, Canada and Singapore. Topics include next-generation batteries, quantum chips, the gut microbiome and ocean conservation.",
-    "zh": "VinFuture科技周将于12月2日至8日在河内举行，八位来自美国、英国、澳大利亚、加拿大和新加坡的科学家将出席。议题包括新一代电池、量子芯片、肠道微生物和海洋保护。",
-    "ko": "빈퓨처 과학기술 주간이 12월 2일부터 8일까지 하노이에서 열리며 미국, 영국, 호주, 캐나다, 싱가포르의 과학자 8명이 참석합니다. 차세대 배터리, 양자 칩, 장내 미생물, 해양 보전 등이 주제입니다."
    }
   }
  ]
