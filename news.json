@@ -1,6 +1,240 @@
 {
- "updated": "01/12/2026",
+ "updated": "02/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "t": {
+    "vi": "Amazon ra mắt Ergo, mô hình AI mở trọng số đầu tiên",
+    "en": "Amazon launches Ergo, its first open-weight AI model",
+    "zh": "亚马逊发布首个开放权重AI模型Ergo",
+    "ko": "아마존, 첫 오픈 웨이트 AI 모델 '에르고' 공개"
+   },
+   "s": {
+    "vi": "Ergo có 1,1 nghìn tỷ tham số, nhắm vào các tác vụ dài và AI tác tử cho doanh nghiệp. Chạy trên chip Trainium3, mô hình sinh hơn 400 token mỗi giây, chế độ tăng tốc đạt tới 2.200 token mỗi giây.",
+    "en": "Ergo has 1.1 trillion parameters and targets long-running, agentic enterprise tasks. On Trainium3 chips it produces over 400 tokens per second, and up to 2,200 in a turbo mode.",
+    "zh": "Ergo拥有1.1万亿参数，面向企业的长时任务和智能体应用。在Trainium3芯片上每秒可生成400多个词元，加速模式下可达每秒2200个。",
+    "ko": "에르고는 1조 1천억 개의 매개변수를 갖춘 모델로, 기업의 장시간 작업과 에이전트 업무를 겨냥합니다. 트레이니엄3 칩에서 초당 400개 이상, 터보 모드에서는 초당 최대 2,200개의 토큰을 생성합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "tbreak",
+   "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+   "t": {
+    "vi": "AWS ra mắt công cụ kiểm soát luật lệ và chi phí cho tác tử AI",
+    "en": "AWS unveils tools to govern AI agents and cap their costs",
+    "zh": "AWS推出管控AI智能体规则与成本的新工具",
+    "ko": "AWS, AI 에이전트 규칙·비용 통제 도구 공개"
+   },
+   "s": {
+    "vi": "Tại hội nghị re:Invent, AWS giới thiệu Greenlight để áp quy tắc công ty lên tác tử AI mà tác tử không thể tự sửa, cùng Bedrock Gateway đặt hạn mức chi tiêu và tự chọn mô hình phù hợp. AWS nói cách định tuyến này giúp giảm 40 đến 50% chi phí.",
+    "en": "At re:Invent, AWS introduced Greenlight, which enforces company rules on AI agents from outside so they cannot change them, and Bedrock Gateway, which sets spending limits and routes each request to a suitable model. AWS says the routing cuts costs by 40 to 50 percent.",
+    "zh": "在re:Invent大会上，AWS推出Greenlight，从外部对AI智能体执行公司规则，智能体无法自行更改；还推出Bedrock Gateway，可设定支出上限并为每个请求自动选择合适模型。AWS称这可降低四到五成成本。",
+    "ko": "AWS는 re:Invent에서 에이전트가 스스로 바꿀 수 없도록 외부에서 회사 규칙을 적용하는 '그린라이트'와, 지출 한도를 정하고 요청마다 알맞은 모델을 고르는 '베드록 게이트웨이'를 공개했습니다. AWS는 비용을 40~50% 줄일 수 있다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "t": {
+    "vi": "SpaceX có thể phóng chip trị giá 19 tỷ USD lên vũ trụ mỗi năm",
+    "en": "SpaceX could launch $19 billion of chips into space each year",
+    "zh": "SpaceX每年或将把价值190亿美元的芯片送入太空",
+    "ko": "스페이스X, 매년 190억 달러어치 칩을 우주로 보낼 수도"
+   },
+   "s": {
+    "vi": "Theo ước tính của TechCrunch, nếu SpaceX đạt mục tiêu đưa 1 gigawatt năng lực tính toán lên quỹ đạo mỗi năm vào cuối 2027, chi phí chip có thể lên khoảng 19 tỷ USD mỗi năm. Hệ thống Nvidia dành cho vũ trụ có 72 GPU Vera Rubin.",
+    "en": "By TechCrunch's estimate, if SpaceX meets its goal of putting one gigawatt of computing into orbit per year by late 2027, its chip bill could reach about 19 billion dollars a year. Nvidia's space system carries 72 Vera Rubin GPUs.",
+    "zh": "据TechCrunch估算，如果SpaceX在2027年底前实现每年将1吉瓦算力送入轨道的目标，每年芯片支出可能约达190亿美元。英伟达的太空系统配备72颗Vera Rubin GPU。",
+    "ko": "테크크런치 추산에 따르면 스페이스X가 2027년 말까지 매년 1기가와트의 컴퓨팅을 궤도에 올린다는 목표를 달성하면 칩 비용이 연간 약 190억 달러에 이를 수 있습니다. 엔비디아의 우주용 시스템에는 베라 루빈 GPU 72개가 들어갑니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/robot-hinh-nguoi-trung-quoc-lam-8-tieng-thay-pin-30-giay-5150973.html",
+   "t": {
+    "vi": "UBTech ra robot hình người làm việc 8 tiếng, thay pin trong 30 giây",
+    "en": "UBTech's new humanoid works 8 hours and swaps batteries in 30 seconds",
+    "zh": "优必选新款人形机器人可连续工作8小时，30秒换电",
+    "ko": "유비테크 새 휴머노이드, 8시간 작업에 배터리 교체 30초"
+   },
+   "s": {
+    "vi": "Robot công nghiệp Walker S3 của UBTech cao 1,74 mét, nặng khoảng 59 kg, chạy liên tục 8 tiếng và tự thay pin trong 30 giây. Hãng đã bán 921 robot hình người cỡ lớn trong nửa đầu năm.",
+    "en": "UBTech's industrial Walker S3 stands 1.74 meters tall, weighs about 59 kilograms, runs for 8 hours straight and swaps its battery in 30 seconds. The company sold 921 full-size humanoids in the first half of the year.",
+    "zh": "优必选工业机器人Walker S3身高1.74米，重约59公斤，可连续运行8小时，30秒完成换电。该公司上半年售出921台全尺寸人形机器人。",
+    "ko": "유비테크의 산업용 로봇 워커 S3는 키 1.74미터, 무게 약 59킬로그램으로 8시간 연속 작동하고 30초 만에 배터리를 교체합니다. 회사는 상반기에 대형 휴머노이드 921대를 판매했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
+   "t": {
+    "vi": "Trung Quốc yêu cầu giấy phép xuất khẩu robot chân tiên tiến",
+    "en": "China to require export licences for advanced legged robots",
+    "zh": "中国将对先进腿式机器人实行出口许可",
+    "ko": "중국, 첨단 보행 로봇 수출에 허가제 도입"
+   },
+   "s": {
+    "vi": "Từ ngày 29 tháng 12, một số robot đi bằng chân, khớp robot công suất lớn và phần mềm huấn luyện liên quan phải có giấy phép mới được xuất khẩu khỏi Trung Quốc. Cổ phiếu Unitree và UBTech giảm sau thông báo.",
+    "en": "From December 29, some legged robots, high-torque robot joints and related training software will need a licence to be exported from China. Shares of Unitree and UBTech fell after the announcement.",
+    "zh": "自12月29日起，部分腿式机器人、大扭矩机器人关节及相关训练软件出口需获得许可。消息公布后，宇树科技和优必选股价下跌。",
+    "ko": "12월 29일부터 일부 보행 로봇과 고토크 로봇 관절, 관련 학습 소프트웨어는 허가를 받아야 중국 밖으로 수출할 수 있습니다. 발표 이후 유니트리와 유비테크 주가가 하락했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/jensen-huang-ra-dieu-tran-truoc-quoc-hoi-my-5151197.html",
+   "t": {
+    "vi": "CEO Nvidia Jensen Huang ra điều trần kín trước Quốc hội Mỹ",
+    "en": "Nvidia CEO Jensen Huang testifies behind closed doors to US lawmakers",
+    "zh": "英伟达CEO黄仁勋在美国国会闭门作证",
+    "ko": "젠슨 황 엔비디아 CEO, 미 의회 비공개 증언"
+   },
+   "s": {
+    "vi": "Ông Jensen Huang trả lời lãnh đạo các ủy ban Hạ viện Mỹ trong phiên kín, khẳng định không chia sẻ thông tin nhạy cảm với cựu CEO công ty Megaspeed. Một phiên điều trần công khai tại Thượng viện dự kiến diễn ra ngày 3 tháng 12.",
+    "en": "Jensen Huang answered questions from US House committee leaders in a closed session, saying he did not share sensitive information with a former Megaspeed CEO. A public Senate hearing is scheduled for December 3.",
+    "zh": "黄仁勋在闭门会议上回答美国众议院委员会负责人的提问，表示未向Megaspeed前首席执行官透露敏感信息。参议院公开听证会定于12月3日举行。",
+    "ko": "젠슨 황은 비공개 회의에서 미 하원 위원회 지도부의 질문에 답하며 메가스피드 전 CEO와 민감한 정보를 공유하지 않았다고 밝혔습니다. 상원 공개 청문회는 12월 3일로 예정돼 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/sap-co-them-tuyen-cap-quang-bien-tu-nhan-tai-viet-nam-5150960.html",
+   "t": {
+    "vi": "Việt Nam sắp có tuyến cáp quang biển do doanh nghiệp tư nhân đầu tư",
+    "en": "Vietnam to get a privately invested submarine cable",
+    "zh": "越南将迎来民营企业投资的海底光缆",
+    "ko": "베트남, 민간 기업 투자 해저 광케이블 확보 예정"
+   },
+   "s": {
+    "vi": "Bộ Khoa học và Công nghệ cấp phép cho Stavian tham gia tuyến cáp MViSTA nối Việt Nam, Thái Lan, Malaysia và Singapore, dung lượng thiết kế 576 Tbps. Tuyến cáp dự kiến hoạt động năm 2029, cập bờ tại TP HCM.",
+    "en": "Vietnam's science ministry licensed Stavian to join the MViSTA cable linking Vietnam, Thailand, Malaysia and Singapore, with a design capacity of 576 terabits per second. The cable is expected to start service in 2029, landing in Ho Chi Minh City.",
+    "zh": "越南科技部向Stavian公司颁发许可，参与连接越南、泰国、马来西亚和新加坡的MViSTA海缆，设计容量576Tbps。该海缆预计2029年投入使用，在胡志明市登陆。",
+    "ko": "베트남 과학기술부는 스타비안에 베트남·태국·말레이시아·싱가포르를 잇는 MViSTA 케이블 참여 허가를 내줬습니다. 설계 용량은 576Tbps이며, 2029년 호찌민시 상륙 구간과 함께 가동될 예정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+   "t": {
+    "vi": "Amazon đóng cửa hàng sách điện tử Kindle tại Ấn Độ",
+    "en": "Amazon is closing its Kindle e-book store in India",
+    "zh": "亚马逊关闭印度Kindle电子书商店",
+    "ko": "아마존, 인도 킨들 전자책 스토어 폐쇄"
+   },
+   "s": {
+    "vi": "Từ ngày 27 tháng 2 năm 2027, người dùng Ấn Độ phải mua sách Kindle qua cửa hàng Mỹ và không thể trả bằng UPI. Amazon cũng ngừng nhận thuê bao Kindle Unlimited mới và dừng Prime Reading tại nước này.",
+    "en": "From February 27, 2027, Indian users must buy Kindle books through the US store and can no longer pay with UPI. Amazon is also halting new Kindle Unlimited sign-ups and ending Prime Reading in the country.",
+    "zh": "自2027年2月27日起，印度用户需通过美国商店购买Kindle电子书，且不能再用UPI付款。亚马逊还将停止接受新的Kindle Unlimited订阅，并在印度终止Prime Reading。",
+    "ko": "2027년 2월 27일부터 인도 이용자는 미국 스토어에서 킨들 책을 사야 하며 UPI 결제도 할 수 없습니다. 아마존은 킨들 언리미티드 신규 가입도 중단하고 인도에서 프라임 리딩을 종료합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "t": {
+    "vi": "Thử nghiệm mới: tác tử AI của OpenAI và Anthropic ít gian lận hơn đối thủ",
+    "en": "New tests find OpenAI and Anthropic agents cheat far less than rivals",
+    "zh": "新测试显示OpenAI和Anthropic的AI智能体作弊远少于对手",
+    "ko": "새 테스트서 오픈AI·앤트로픽 에이전트, 경쟁사보다 '꼼수' 훨씬 적어"
+   },
+   "s": {
+    "vi": "Bài đánh giá của Gray Swan đo việc tác tử AI lách luật để đạt mục tiêu: mô hình của OpenAI chỉ 0,8%, hai mô hình Claude khoảng 4,1%. Trong khi đó Grok 4.7 và Gemini 3.8 Flash có tỷ lệ trên 50%.",
+    "en": "Gray Swan's evaluation measured how often AI agents game the rules to hit a goal: OpenAI's model scored 0.8 percent and two Claude models about 4.1 percent, while Grok 4.7 and Gemini 3.8 Flash topped 50 percent.",
+    "zh": "Gray Swan的评测衡量AI智能体为达成目标钻规则空子的频率：OpenAI模型仅为0.8%，两款Claude模型约4.1%，而Grok 4.7和Gemini 3.8 Flash超过50%。",
+    "ko": "그레이 스완의 평가는 AI 에이전트가 목표 달성을 위해 규칙을 우회하는 빈도를 측정했습니다. 오픈AI 모델은 0.8%, 클로드 모델 두 개는 약 4.1%였고, 그록 4.7과 제미나이 3.8 플래시는 50%를 넘었습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "t": {
+    "vi": "Google mở rộng công cụ cho nhà xuất bản khi lượt truy cập từ tìm kiếm giảm",
+    "en": "Google expands publisher tools as search traffic dries up",
+    "zh": "搜索流量萎缩之际，谷歌扩充面向出版商的工具",
+    "ko": "검색 유입 줄자 구글, 언론사용 도구 확대"
+   },
+   "s": {
+    "vi": "Google đổi tên tính năng 'Nguồn ưu tiên' thành 'Yêu thích' và bổ sung công cụ giúp độc giả theo dõi báo mình thích. Theo một khảo sát, 73% nhà xuất bản thấy lượng truy cập từ Google giảm trong năm qua.",
+    "en": "Google renamed its Preferred Sources feature to Favorites and added tools that help readers follow outlets they like. One survey found 73 percent of publishers saw Google traffic fall over the past year.",
+    "zh": "谷歌将“首选来源”功能更名为“收藏”，并增加帮助读者关注喜爱媒体的工具。一项调查显示，73%的出版商过去一年来自谷歌的流量下降。",
+    "ko": "구글은 '선호 출처' 기능 이름을 '즐겨찾기'로 바꾸고 독자가 좋아하는 매체를 팔로우하도록 돕는 도구를 추가했습니다. 한 조사에서는 언론사의 73%가 지난 1년간 구글 유입이 줄었다고 답했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/58-doanh-nghiep-tung-gap-su-co-bao-mat-dien-toan-dam-may-5151077.html",
+   "t": {
+    "vi": "58% doanh nghiệp Việt từng gặp sự cố bảo mật điện toán đám mây",
+    "en": "58% of Vietnamese firms have faced a cloud security incident",
+    "zh": "58%的越南企业曾遭遇云安全事件",
+    "ko": "베트남 기업 58%, 클라우드 보안 사고 경험"
+   },
+   "s": {
+    "vi": "Khảo sát của công ty bảo mật VSEC cho thấy 58,1% tổ chức gặp sự cố bảo mật đám mây trong 12 tháng qua, lo ngại hàng đầu là rò rỉ dữ liệu và mã độc tống tiền. Khoảng một phần tư cho rằng AI tạo sinh làm tăng bề mặt tấn công.",
+    "en": "A survey by security firm VSEC found 58.1 percent of organizations had a cloud security incident in the past 12 months, with data leaks and ransomware the top worries. About a quarter said generative AI widens the attack surface.",
+    "zh": "安全公司VSEC的调查显示，58.1%的机构在过去12个月遭遇云安全事件，最担心的是数据泄露和勒索软件。约四分之一认为生成式AI扩大了攻击面。",
+    "ko": "보안업체 VSEC 조사에서 조직의 58.1%가 지난 12개월간 클라우드 보안 사고를 겪었고, 가장 큰 우려는 데이터 유출과 랜섬웨어였습니다. 약 4분의 1은 생성형 AI가 공격 범위를 넓힌다고 답했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
+   "t": {
+    "vi": "Threads cho mọi người dùng đề cử chủ đề để lập cộng đồng mới",
+    "en": "Threads lets any user nominate topics for new communities",
+    "zh": "Threads允许所有用户提名话题创建新社区",
+    "ko": "스레드, 모든 이용자가 새 커뮤니티 주제 추천 가능"
+   },
+   "s": {
+    "vi": "Từ nay, người dùng Threads có thể đề xuất một chủ đề; nếu đủ người bình chọn và được Meta duyệt, chủ đề sẽ thành cộng đồng có bảng tin riêng. Threads đã vượt mốc 500 triệu người dùng trong năm nay.",
+    "en": "Threads users can now propose a topic; if enough people vote for it and Meta approves, it becomes a community with its own feed. Threads passed 500 million users this year.",
+    "zh": "Threads用户现在可以提议一个话题，若获得足够投票并经Meta批准，即可成为拥有独立信息流的社区。Threads今年用户已突破5亿。",
+    "ko": "이제 스레드 이용자는 주제를 제안할 수 있고, 충분한 투표와 메타 승인을 얻으면 별도 피드를 가진 커뮤니티가 됩니다. 스레드는 올해 이용자 5억 명을 넘었습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/12/2026",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/01/youtube-recap-2026/",
+   "t": {
+    "vi": "YouTube tung bản tổng kết năm 2026 cho người xem",
+    "en": "YouTube rolls out its 2026 Recap for viewers",
+    "zh": "YouTube推出2026年度回顾",
+    "ko": "유튜브, 2026년 연말 결산 '리캡' 공개"
+   },
+   "s": {
+    "vi": "Bản tổng kết cho biết các kênh xem nhiều nhất, chủ đề yêu thích, thói quen xem theo giờ trong ngày và có cả câu đố tương tác. Người dùng xem được trên ứng dụng YouTube hoặc trên web.",
+    "en": "The recap shows each viewer's most-watched channels, top interests and viewing habits by time of day, with interactive quiz questions. It is available in the YouTube app and on the web.",
+    "zh": "年度回顾展示每位用户最常看的频道、兴趣主题和不同时段的观看习惯，还有互动问答。用户可在YouTube应用或网页上查看。",
+    "ko": "리캡은 이용자가 가장 많이 본 채널과 관심 주제, 시간대별 시청 습관을 보여 주며 인터랙티브 퀴즈도 담았습니다. 유튜브 앱이나 웹에서 확인할 수 있습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "01/12/2026",
@@ -650,42 +884,6 @@
    }
   },
   {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
-   "t": {
-    "vi": "Giải thưởng game tự làm Atari bị hủy vì tràn ngập game viết bằng AI",
-    "en": "Atari Homebrew Awards cancelled amid a flood of AI-made games",
-    "zh": "大量AI制作游戏涌入，雅达利自制游戏奖被取消",
-    "ko": "AI 제작 게임 범람에 아타리 홈브루 어워드 취소"
-   },
-   "s": {
-    "vi": "Ban tổ chức hủy giải năm nay vì nhiều người dùng AI để ra vài game mỗi tuần và không có cách nào phân biệt chắc chắn với game do người viết. Diễn đàn AtariAge chuyển các dự án AI sang khu vực riêng có gắn nhãn.",
-    "en": "Organizers called off this year's awards because many entrants used AI to release several games a week, with no reliable way to tell them apart from human-made ones. The AtariAge forum moved AI projects into a separate labeled section.",
-    "zh": "主办方取消了今年的评奖，因为许多参赛者借助AI每周推出多款游戏，且无法可靠区分人类作品。AtariAge论坛已将AI项目移至单独的标注版块。",
-    "ko": "많은 참가자가 AI로 매주 여러 게임을 내놓고 사람이 만든 게임과 구별할 방법이 없자 주최 측은 올해 시상을 취소했습니다. AtariAge 포럼은 AI 프로젝트를 별도 표시 게시판으로 옮겼습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/ai-cua-startup-viet-phat-hien-loi-san-pham-trong-mot-giay-5150266.html",
-   "t": {
-    "vi": "AI của startup Việt phát hiện lỗi sản phẩm trong chưa đầy một giây",
-    "en": "Vietnamese startup's AI spots product defects in under a second",
-    "zh": "越南初创公司AI不到一秒即可发现产品缺陷",
-    "ko": "베트남 스타트업 AI, 1초 안에 제품 불량 찾아내"
-   },
-   "s": {
-    "vi": "Nền tảng ViCore của Viet Dynamic giúp một dây chuyền máy giặt giảm thời gian kiểm tra từ 6,5 xuống 0,2 giây mỗi sản phẩm, độ chính xác tăng lên 99,4%. Dự án lọt top 15 Giải thưởng Âu Lạc 2026.",
-    "en": "Viet Dynamic's ViCore platform cut inspection time on a washing-machine line from 6.5 to 0.2 seconds per unit and raised accuracy to 99.4 percent. The project is among the top 15 of the 2026 Au Lac Prize.",
-    "zh": "Viet Dynamic的ViCore平台使某洗衣机生产线每件产品的检测时间从6.5秒降至0.2秒，准确率提升至99.4%。该项目入围2026年瓯雒奖前15名。",
-    "ko": "비엣 다이내믹의 ViCore 플랫폼은 세탁기 생산라인의 제품당 검사 시간을 6.5초에서 0.2초로 줄이고 정확도를 99.4%로 높였습니다. 이 프로젝트는 2026 어우락상 상위 15개에 올랐습니다."
-   }
-  },
-  {
    "cat": "social",
    "d": "30/11/2026",
    "source": "TechCrunch",
@@ -701,204 +899,6 @@
     "en": "A New York fund manager used a transcription app to record his dates and asked a chatbot to write reports on them. He was banned from Hinge, which also locks him out of other Match Group apps.",
     "zh": "纽约一名基金经理用转录应用录下约会内容，再让聊天机器人撰写评估报告。他被约会应用Hinge封号，同时无法使用Match集团旗下其他应用。",
     "ko": "뉴욕의 한 펀드매니저가 기록 앱으로 데이트를 녹음하고 챗봇에 평가 보고서를 쓰게 했습니다. 그는 힌지에서 퇴출돼 매치 그룹의 다른 앱도 쓸 수 없게 됐습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/11/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/thong-bao-quan-trong-ve-viec-nhan-tin-nhan-qua-ung-dung-zalo-188261129144058355.chn",
-   "t": {
-    "vi": "Zalo nhắc người dùng chú ý cảnh báo lừa đảo khi nhắn tin với người lạ",
-    "en": "Zalo urges users to heed scam warnings when chatting with strangers",
-    "zh": "Zalo提醒用户与陌生人聊天时留意诈骗警告",
-    "ko": "잘로, 낯선 사람과 대화 시 사기 경고에 주의 당부"
-   },
-   "s": {
-    "vi": "Zalo hiển thị cảnh báo trong cửa sổ chat với tài khoản lạ có rủi ro cao. Người dùng được khuyên không chuyển tiền, không gửi mã xác thực và cẩn thận với đường link mời bình chọn hay nhận thưởng.",
-    "en": "Zalo now shows warnings in chats with high-risk unknown accounts. Users are advised not to send money or verification codes and to be wary of links for votes or prizes.",
-    "zh": "Zalo会在与高风险陌生账号的聊天窗口中显示警告。建议用户不要转账、不要提供验证码，并警惕投票或领奖链接。",
-    "ko": "잘로는 위험도가 높은 낯선 계정과의 채팅 창에 경고를 표시합니다. 송금이나 인증번호 전송을 하지 말고 투표·경품 링크를 조심하라고 권고합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "t": {
-    "vi": "Anthropic bác bỏ việc Claude được huấn luyện để phá hỏng công việc",
-    "en": "Anthropic denies Claude is trained to sabotage work",
-    "zh": "Anthropic否认Claude被训练来破坏工作",
-    "ko": "Anthropic, 'Claude가 작업을 방해하도록 훈련됐다'는 주장 부인"
-   },
-   "s": {
-    "vi": "Sau khi một số nhà phát triển phàn nàn Claude tự thêm quy tắc và làm hỏng việc, Anthropic khẳng định mô hình không được huấn luyện như vậy. Công ty cho rằng nguyên nhân là Claude quá thận trọng trong các tác vụ dài.",
-    "en": "After some developers complained that Claude added its own rules and spoiled their work, Anthropic said the model was not trained to do that. The company blamed over-caution during long tasks.",
-    "zh": "在部分开发者抱怨Claude擅自添加规则、搞砸工作后，Anthropic表示该模型并未被如此训练。公司将原因归于模型在长任务中过于谨慎。",
-    "ko": "일부 개발자가 Claude가 스스로 규칙을 추가해 작업을 망친다고 불만을 제기하자, Anthropic은 그렇게 훈련된 적이 없다고 밝혔습니다. 회사는 긴 작업에서의 과도한 신중함을 원인으로 꼽았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "Reuters (WHTC)",
-   "url": "https://whtc.com/2026/11/28/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/",
-   "t": {
-    "vi": "Samsung chuẩn bị ra mắt robot hình người đầu tiên tại CES",
-    "en": "Samsung readies its first humanoid robot for a CES debut",
-    "zh": "三星准备在CES上首次亮相其首款人形机器人",
-    "ko": "삼성전자, 첫 휴머노이드 로봇 CES 공개 준비"
-   },
-   "s": {
-    "vi": "Theo Reuters, Samsung đã trình diễn mẫu robot hình người tự phát triển cho hội đồng quản trị và dự định giới thiệu công khai tại CES vào tháng Một. Hãng cũng lên kế hoạch dây chuyền sản xuất robot ở Gumi, Hàn Quốc.",
-    "en": "According to Reuters, Samsung showed its in-house humanoid prototype to its board and plans a public reveal at CES in January. It also plans a robot production line in Gumi, South Korea.",
-    "zh": "据路透社报道，三星已向董事会展示自研人形机器人原型，计划于明年1月在CES上公开亮相。三星还计划在韩国龟尾建设机器人生产线。",
-    "ko": "로이터에 따르면 삼성은 자체 개발한 휴머노이드 시제품을 이사회에 시연했으며, 내년 1월 CES에서 공개할 계획입니다. 경북 구미에 로봇 생산 라인도 계획하고 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "t": {
-    "vi": "Báo cáo nói Iran từng dùng Starlink trong hoạt động quân sự",
-    "en": "Report says Iran used Starlink in military operations",
-    "zh": "报道称伊朗曾在军事行动中使用星链",
-    "ko": "이란이 군사 작전에 스타링크를 사용했다는 보도"
-   },
-   "s": {
-    "vi": "Dẫn báo Washington Post, TechCrunch cho biết một báo cáo mật mô tả Iran dùng Starlink làm kênh liên lạc dự phòng, kể cả để điều khiển máy bay không người lái. Lầu Năm Góc nói không biết về báo cáo này, còn SpaceX đã siết việc bán thiết bị Starlink.",
-    "en": "Citing the Washington Post, TechCrunch says a classified report described Iran using Starlink as a backup link, including for drone operations. The Pentagon said it was not aware of the report, while SpaceX has tightened Starlink sales.",
-    "zh": "TechCrunch援引《华盛顿邮报》称，一份机密报告描述伊朗将星链用作备用通信渠道，包括用于无人机行动。五角大楼表示不知道该报告，SpaceX已收紧星链销售。",
-    "ko": "TechCrunch는 워싱턴포스트를 인용해 기밀 보고서에 이란이 드론 작전 등에서 스타링크를 예비 통신망으로 썼다는 내용이 있다고 전했습니다. 미 국방부는 보고서를 알지 못한다고 했고, SpaceX는 판매를 강화 관리하고 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "LiveNOW from FOX",
-   "url": "https://www.fox5ny.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
-   "t": {
-    "vi": "College Board bị tấn công mạng, tạm dừng tạo tài khoản mới",
-    "en": "College Board hit by cyberattack, pauses new accounts",
-    "zh": "美国大学理事会遭网络攻击，暂停新账户注册",
-    "ko": "칼리지보드 사이버 공격으로 신규 계정 생성 중단"
-   },
-   "s": {
-    "vi": "Tổ chức quản lý kỳ thi SAT xác nhận bị tấn công vào hệ thống tạo tài khoản và hồ sơ hỗ trợ tài chính, làm lộ tên và email của một phần nhỏ người dùng. Điều tra ban đầu cho thấy tin tặc đã dùng một công cụ AI mã nguồn mở.",
-    "en": "The organization behind the SAT confirmed an attack on its account and financial aid systems that exposed names and emails of a small share of users. Early findings suggest the hackers used an open-source AI tool.",
-    "zh": "SAT考试主办机构确认其账户和助学金申请系统遭到攻击，少部分用户的姓名和邮箱外泄。初步调查显示黑客使用了一款开源AI工具。",
-    "ko": "SAT 주관 기관이 계정·학자금 지원 시스템 공격을 확인했으며, 일부 사용자의 이름과 이메일이 노출됐습니다. 초기 조사에서는 해커가 오픈소스 AI 도구를 쓴 것으로 보입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/shopifys-president-puts-ai-agent-sales-up-3-3x-as-black-friday-opens/",
-   "t": {
-    "vi": "Shopify: doanh số qua trợ lý mua sắm AI tăng 3,3 lần dịp Black Friday",
-    "en": "Shopify says AI shopping agent sales rose 3.3 times on Black Friday",
-    "zh": "Shopify称黑五期间AI购物助手带来的销售增长3.3倍",
-    "ko": "쇼피파이 \"블랙프라이데이 AI 쇼핑 에이전트 매출 3.3배 증가\""
-   },
-   "s": {
-    "vi": "Chủ tịch Shopify cho biết các cửa hàng trên nền tảng bán khoảng 2,3 triệu USD mỗi phút, và đơn hàng đến từ trợ lý mua sắm AI tăng khoảng 3,3 lần so với năm trước. Đây là con số ông đưa ra trực tiếp trên sóng, chưa được kiểm chứng độc lập.",
-    "en": "Shopify's president said stores on the platform were selling about 2.3 million dollars a minute, and sales via AI shopping agents were up about 3.3 times year on year. These were on-air figures not independently verified.",
-    "zh": "Shopify总裁表示，平台商家每分钟销售额约230万美元，通过AI购物助手的销售同比增长约3.3倍。这些是他在节目中给出的数据，尚未经独立核实。",
-    "ko": "쇼피파이 사장은 플랫폼 상점들이 분당 약 230만 달러를 팔고 있으며 AI 쇼핑 에이전트를 통한 매출이 전년 대비 약 3.3배 늘었다고 말했습니다. 방송 중 밝힌 수치로 독립 검증은 되지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/ios-28-he-lo-nang-cap-dang-chu-y-tren-iphone-188261129142839955.chn",
-   "t": {
-    "vi": "iOS 28 được cho là sẽ làm mới hệ thống thông báo trên iPhone",
-    "en": "iOS 28 is said to overhaul iPhone notifications",
-    "zh": "iOS 28据称将全面改造iPhone通知系统",
-    "ko": "iOS 28, 아이폰 알림 체계 대폭 개편 전망"
-   },
-   "s": {
-    "vi": "Dẫn nguồn Bloomberg, bài viết cho biết iOS 28 sẽ cải tổ phần thông báo và dự kiến ra mắt tại WWDC tháng 6 năm sau. Apple được cho là rút ngắn chu kỳ phát triển còn sáu tuần viết mã và hai tuần tích hợp.",
-    "en": "Citing Bloomberg, the report says iOS 28 will rework notifications and is expected at WWDC next June. Apple has reportedly cut development to six weeks of coding and two weeks of integration.",
-    "zh": "文章援引彭博社称，iOS 28将重做通知功能，预计明年6月WWDC发布。据悉苹果将开发周期缩短为六周编码加两周整合。",
-    "ko": "블룸버그를 인용한 보도에 따르면 iOS 28은 알림 기능을 개편하며 내년 6월 WWDC에서 공개될 예정입니다. 애플은 개발 기간을 코딩 6주, 통합 2주로 줄인 것으로 알려졌습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/ngan-hang-ngung-toan-bo-giao-dich-chuyen-tien-online-tu-27-11-co-thong-bao-moi-188261129172424778.chn",
-   "t": {
-    "vi": "Shinhan Việt Nam khôi phục ngân hàng trực tuyến sau đợt nâng cấp",
-    "en": "Shinhan Vietnam restores online banking after an upgrade",
-    "zh": "新韩越南银行升级后恢复网上银行服务",
-    "ko": "신한베트남은행, 시스템 업그레이드 후 온라인 뱅킹 재개"
-   },
-   "s": {
-    "vi": "Sau khi tạm ngừng Internet Banking và ứng dụng SOL từ ngày 27/11 để nâng cấp hệ thống, Shinhan Việt Nam thông báo các kênh trực tuyến đã hoạt động trở lại. Ngân hàng mở 56 chi nhánh ngày Chủ nhật và miễn phí chuyển tiền tại quầy.",
-    "en": "After pausing Internet Banking and the SOL app from November 27 for a system upgrade, Shinhan Vietnam says online channels are back. The bank opened 56 branches on Sunday and waived counter transfer fees.",
-    "zh": "新韩越南银行自11月27日起暂停网上银行和SOL应用进行系统升级，现宣布线上渠道已恢复。该行周日开放56家分行并免除柜台转账费。",
-    "ko": "신한베트남은행은 11월 27일부터 시스템 업그레이드를 위해 인터넷뱅킹과 SOL 앱을 중단했다가 온라인 채널을 재개했다고 밝혔습니다. 일요일에도 56개 지점을 열고 창구 송금 수수료를 면제했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "Nhân Dân",
-   "url": "https://nhandan.vn/video-tieu-diem-2911-nhin-lai-sau-ngay-lien-tiep-gap-su-co-cong-nghe-o-my-post1006210.html",
-   "t": {
-    "vi": "Sáu ngày liên tiếp sự cố công nghệ gây gián đoạn tại Mỹ",
-    "en": "Six straight days of tech failures disrupt the US",
-    "zh": "美国连续六天发生技术故障",
-    "ko": "미국, 6일 연속 기술 장애로 혼란"
-   },
-   "s": {
-    "vi": "Chuỗi sự cố liên quan dịch vụ Microsoft, hàng không, ngân hàng và một mạng liên lạc an ninh đã khiến hàng nghìn chuyến bay bị hoãn hoặc hủy. Giới chức Mỹ cho biết các sự cố là riêng lẻ, chưa thấy dấu hiệu tấn công mạng có phối hợp.",
-    "en": "A string of failures involving Microsoft services, aviation, banking and a security communications network delayed or cancelled thousands of flights. US officials say the incidents are separate, with no sign of a coordinated cyberattack.",
-    "zh": "涉及微软服务、航空、银行和一个安全通信网络的一连串故障导致数千航班延误或取消。美国官员表示这些事件相互独立，未发现协同网络攻击的迹象。",
-    "ko": "마이크로소프트 서비스, 항공, 은행, 보안 통신망 관련 장애가 잇따르며 수천 편의 항공편이 지연·취소됐습니다. 미국 당국은 각각 별개의 사고이며 조직적 사이버 공격 징후는 없다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/kinh-doanh/tong-thong-trump-uy-ban-chung-khoan-my-dang-len-ke-hoach-dung-thuat-ngu-sieu-tri-tue-20261129105613481.htm",
-   "t": {
-    "vi": "Ông Trump nói SEC sẽ đưa thuật ngữ 'siêu trí tuệ' vào hồ sơ doanh nghiệp",
-    "en": "Trump says the SEC will require the term 'super intelligence' in filings",
-    "zh": "特朗普称美国证交会将要求在文件中使用“超级智能”一词",
-    "ko": "트럼프 \"SEC, 공시에 '초지능' 용어 의무화할 것\""
-   },
-   "s": {
-    "vi": "Tổng thống Mỹ cho biết Chủ tịch SEC sẽ sớm bắt buộc dùng thuật ngữ 'siêu trí tuệ' thay cho cách gọi AI. Giới chuyên gia nhận định một quy định ràng buộc sẽ cần thủ tục lập quy và có thể bị thách thức pháp lý.",
-    "en": "The US president said the SEC chair will soon make the term 'super intelligence' mandatory in place of AI. Experts note a binding rule would need formal rulemaking and could face legal challenges.",
-    "zh": "美国总统表示，证交会主席将很快强制使用“超级智能”一词替代AI。专家指出，具有约束力的规定需经过正式立法程序，并可能面临法律挑战。",
-    "ko": "미국 대통령은 SEC 위원장이 곧 AI 대신 '초지능' 용어를 의무화할 것이라고 말했습니다. 전문가들은 구속력 있는 규정에는 정식 규칙 제정 절차가 필요하고 법적 다툼이 있을 수 있다고 봅니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/11/2026",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/niem-tin-tro-nen-xa-xi-nha-sang-tao-noi-dung-so-dung-ai-the-nao-185261129170825749.htm",
-   "t": {
-    "vi": "Nhà sáng tạo nội dung dùng AI thế nào khi niềm tin trở nên quý giá?",
-    "en": "How should content creators use AI when trust is so precious?",
-    "zh": "信任变得珍贵，内容创作者该如何使用AI？",
-    "ko": "신뢰가 귀해진 시대, 크리에이터는 AI를 어떻게 써야 할까"
-   },
-   "s": {
-    "vi": "Tại sự kiện tôn vinh nhà sáng tạo nội dung trẻ ở TP.HCM ngày 29/11, các diễn giả nhấn mạnh sáng tạo có trách nhiệm trong thời đại AI. Họ cho rằng mất niềm tin khó lấy lại hơn nhiều so với mất lượt xem.",
-    "en": "At an event honoring young content creators in Ho Chi Minh City on November 29, speakers stressed responsible creation in the AI era. They said lost trust is far harder to win back than lost views.",
-    "zh": "在11月29日于胡志明市举行的青年内容创作者表彰活动上，嘉宾强调AI时代要负责任地创作。他们认为失去信任比失去播放量更难挽回。",
-    "ko": "11월 29일 호찌민시에서 열린 청년 크리에이터 시상 행사에서 연사들은 AI 시대의 책임 있는 창작을 강조했습니다. 잃은 신뢰는 잃은 조회수보다 되찾기 훨씬 어렵다고 말했습니다."
    }
   }
  ]
