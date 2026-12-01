@@ -5,6 +5,204 @@
    "cat": "tech",
    "d": "01/12/2026",
    "source": "Engadget",
+   "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+   "t": {
+    "vi": "Apple cáo buộc OpenAI lấy 481 bí mật thương mại",
+    "en": "Apple alleges OpenAI took 481 trade secrets",
+    "zh": "苹果指控OpenAI窃取481项商业机密",
+    "ko": "애플, 오픈AI가 영업비밀 481건을 빼갔다고 주장"
+   },
+   "s": {
+    "vi": "Trong đơn kiện sửa đổi, Apple nói đã xác định ít nhất 481 bí mật thương mại mà OpenAI có được qua các nhân viên chuyển việc, phần lớn liên quan cựu phó chủ tịch phần cứng Tang Tan. Đơn kiện được nộp vài ngày sau khi OpenAI kiện ngược Apple.",
+    "en": "In an amended complaint, Apple says it has identified at least 481 trade secrets OpenAI obtained through former employees, many tied to ex-hardware executive Tang Tan. The filing comes days after OpenAI countersued Apple.",
+    "zh": "苹果在修改后的诉状中称，已确认OpenAI通过跳槽员工获取了至少481项商业机密，其中许多与前硬件高管唐谭有关。此前几天，OpenAI刚对苹果提起反诉。",
+    "ko": "애플은 수정 소장에서 오픈AI가 이직한 직원들을 통해 최소 481건의 영업비밀을 확보했으며, 상당수가 전 하드웨어 임원 탕 탄과 관련돼 있다고 밝혔습니다. 오픈AI가 애플을 맞고소한 지 며칠 만입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+   "t": {
+    "vi": "Eight Sleep thay miễn phí thiết bị bị hỏng do bản cập nhật",
+    "en": "Eight Sleep offers free replacements after an update bricked older devices",
+    "zh": "Eight Sleep为因更新变砖的旧设备免费更换",
+    "ko": "에이트 슬립, 업데이트로 먹통 된 구형 기기 무상 교체"
+   },
+   "s": {
+    "vi": "Hãng đệm thông minh Eight Sleep xác nhận một bản cập nhật phần mềm đã làm hỏng một số bộ điều khiển Pod đời cũ và không thể sửa từ xa. Công ty sẽ sửa hoặc thay miễn phí, kể cả máy đã hết bảo hành.",
+    "en": "Smart mattress maker Eight Sleep confirmed a software update disabled some older Pod hubs that cannot be fixed remotely. The company will repair or replace them for free, even out of warranty.",
+    "zh": "智能床垫公司Eight Sleep证实，一次软件更新导致部分旧款Pod主机损坏且无法远程修复。公司将免费维修或更换，过保设备也包括在内。",
+    "ko": "스마트 매트리스 업체 에이트 슬립은 소프트웨어 업데이트로 일부 구형 포드 허브가 고장 나 원격 복구가 불가능하다고 확인했습니다. 보증 기간이 지난 제품도 무상 수리 또는 교체해 줍니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/may-tinh-luong-tu-con-chua-pho-bien-claude-ai-da-phat-hien-diem-yeu-trong-cong-nghe-ma-hoa-hau-luong-tu-165261201061505563.chn",
+   "t": {
+    "vi": "Claude AI được cho là tìm ra điểm yếu trong mã hóa hậu lượng tử",
+    "en": "Claude AI reportedly finds a weakness in post-quantum encryption",
+    "zh": "据报Claude AI发现后量子加密的弱点",
+    "ko": "클로드 AI, 양자내성 암호의 약점 찾아낸 것으로 알려져"
+   },
+   "s": {
+    "vi": "Theo các báo quốc tế, Anthropic được cho là đã tìm ra một hướng tấn công vào chuẩn mã hóa hậu lượng tử ML-KEM nhờ trợ giúp của Claude. Giới chuyên gia cho biết chưa rõ đây là điểm yếu lý thuyết hay thực tế, còn mã hóa RSA không bị ảnh hưởng.",
+    "en": "According to international reports, Anthropic reportedly found a line of attack on the ML-KEM post-quantum encryption standard with help from Claude. Experts say it is not yet clear whether the weakness is theoretical or practical, and RSA is not affected.",
+    "zh": "据国际媒体报道，Anthropic借助Claude找到了针对后量子加密标准ML-KEM的一种攻击思路。专家表示，目前尚不清楚这一弱点是理论上的还是实际可利用的，RSA加密不受影响。",
+    "ko": "해외 보도에 따르면 앤트로픽이 클로드의 도움으로 양자내성 암호 표준 ML-KEM을 공격할 방법을 찾아낸 것으로 알려졌습니다. 전문가들은 이론적 약점인지 실제 위협인지는 아직 불분명하며 RSA는 영향이 없다고 말합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-12-5150394.html",
+   "t": {
+    "vi": "Từ tháng 12, nhân tài dữ liệu và AI được thỏa thuận mức lương",
+    "en": "From December, data and AI talent can negotiate their pay",
+    "zh": "12月起越南数据与AI人才可协商薪资",
+    "ko": "12월부터 베트남 데이터·AI 인재 급여 협상 가능"
+   },
+   "s": {
+    "vi": "Nghị định 386/2026 có hiệu lực từ 1/12 cho phép trả lương theo thỏa thuận với nhân tài dữ liệu và trí tuệ nhân tạo từ 16 đến 35 tuổi. Từ 15/12, chung cư phải bố trí khu sạc xe điện riêng, có phòng cháy và chữa cháy tự động.",
+    "en": "Decree 386/2026, effective December 1, allows negotiated salaries for data and AI talent aged 16 to 35. From December 15, apartment buildings must set up separate electric vehicle charging zones with fire protection and automatic suppression.",
+    "zh": "越南第386/2026号议定自12月1日起生效，允许与16至35岁的数据和人工智能人才协商薪资。自12月15日起，公寓楼须设置独立的电动车充电区，并配备防火和自动灭火设施。",
+    "ko": "12월 1일 시행된 베트남 정령 386/2026호는 16~35세 데이터·인공지능 인재에게 협상 급여를 허용합니다. 12월 15일부터는 아파트에 화재 방호와 자동 소화 설비를 갖춘 전기차 전용 충전 구역을 둬야 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/khong-kha-dung-voi-kieu-bao-5150944.html",
+   "t": {
+    "vi": "Kiều bào gặp khó khi dùng ứng dụng thuế eTax Mobile ở nước ngoài",
+    "en": "Overseas Vietnamese struggle to use the eTax Mobile tax app abroad",
+    "zh": "海外越南人在国外难以使用eTax Mobile税务应用",
+    "ko": "해외 베트남 교민, 세금 앱 eTax Mobile 이용에 어려움"
+   },
+   "s": {
+    "vi": "Bộ Ngoại giao khuyên kiều bào kiểm tra nghĩa vụ thuế qua eTax Mobile trước khi về nước, nhưng ứng dụng này không tải được trên Google Play ở một số nước. Người dùng iPhone tải được thì lại khó đăng nhập vì chưa có mã số thuế gắn với căn cước mới hoặc không dùng được VNeID.",
+    "en": "Vietnam's Foreign Ministry advises overseas Vietnamese to check their tax status via eTax Mobile before returning, but the app is unavailable on Google Play in some countries. iPhone users who can install it often cannot log in without a tax code linked to the new ID or access to VNeID.",
+    "zh": "越南外交部建议海外侨胞回国前通过eTax Mobile核查纳税情况，但该应用在部分国家的Google Play上无法下载。能在iPhone上安装的用户，也常因没有与新身份证绑定的税号或无法使用VNeID而无法登录。",
+    "ko": "베트남 외교부는 교민들에게 귀국 전 eTax Mobile로 납세 의무를 확인하라고 권하지만, 일부 국가의 구글 플레이에서는 앱을 받을 수 없습니다. 아이폰 사용자도 새 신분증과 연결된 세금 코드가 없거나 VNeID를 쓸 수 없어 로그인하지 못하는 경우가 많습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "t": {
+    "vi": "Chính phủ Ấn Độ dẫn đầu vòng gọi vốn 27 triệu USD cho startup AI Soket",
+    "en": "India's government leads a $27M round for AI startup Soket",
+    "zh": "印度政府领投AI初创公司Soket的2700万美元融资",
+    "ko": "인도 정부, AI 스타트업 소켓에 2700만 달러 투자 주도"
+   },
+   "s": {
+    "vi": "Startup Soket AI ở Bengaluru nhận 27 triệu USD, trong đó khoảng 21 triệu là hỗ trợ năng lực tính toán từ chương trình IndiaAI của chính phủ. Công ty đã phát hành mô hình Eka-1 mã nguồn mở và dự định ra mô hình 120 tỷ tham số vào đầu năm 2027.",
+    "en": "Bengaluru-based Soket AI raised $27 million, about $21 million of it as computing support from the government's IndiaAI Mission. The company has released its open Eka-1 model and plans a 120-billion-parameter model in early 2027.",
+    "zh": "总部位于班加罗尔的Soket AI获得2700万美元融资，其中约2100万美元是印度政府IndiaAI计划提供的算力支持。该公司已发布开源模型Eka-1，并计划于2027年初推出1200亿参数模型。",
+    "ko": "벵갈루루의 소켓 AI가 2700만 달러를 유치했으며, 이 중 약 2100만 달러는 정부 IndiaAI 미션의 컴퓨팅 지원입니다. 회사는 오픈 모델 Eka-1을 공개했고 2027년 초 1200억 매개변수 모델을 내놓을 계획입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "t": {
+    "vi": "Startup mua lại phần mềm bằng AI Aries Global nhận 500 triệu USD",
+    "en": "AI rollup startup Aries Global lands $500M from General Catalyst",
+    "zh": "AI整合型初创公司Aries Global获General Catalyst 5亿美元资金",
+    "ko": "AI 기반 인수 스타트업 에리즈 글로벌, 5억 달러 확보"
+   },
+   "s": {
+    "vi": "Aries Global của Anh, chuyên mua lại các công ty phần mềm doanh nghiệp rồi dùng AI để cải thiện, nhận 500 triệu USD vốn không pha loãng từ quỹ General Catalyst. Công ty đã mua hơn 10 doanh nghiệp và đang đàm phán thương vụ lớn hơn nhiều.",
+    "en": "UK-based Aries Global, which buys business software companies and improves them with AI, received $500 million in non-dilutive financing from General Catalyst. It has acquired more than 10 companies and is reportedly in talks for a much larger deal.",
+    "zh": "英国公司Aries Global专门收购企业软件公司并用AI加以改进，获得General Catalyst提供的5亿美元非稀释性融资。该公司已收购十余家企业，据报正在洽谈规模大得多的交易。",
+    "ko": "기업용 소프트웨어 회사를 인수해 AI로 개선하는 영국의 에리즈 글로벌이 제너럴 카탈리스트로부터 5억 달러의 비희석성 자금을 받았습니다. 이미 10곳 넘게 인수했으며 훨씬 큰 거래도 협상 중인 것으로 알려졌습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2331893/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/",
+   "t": {
+    "vi": "Từ của năm 2026 theo Oxford là 'slopaganda'",
+    "en": "Oxford names 'slopaganda' its word of the year",
+    "zh": "牛津年度词汇为“slopaganda”",
+    "ko": "옥스퍼드 올해의 단어는 '슬로파간다'"
+   },
+   "s": {
+    "vi": "Oxford chọn 'slopaganda', chỉ nội dung tuyên truyền kém chất lượng do AI tạo ra và lan truyền trên mạng xã hội, làm từ của năm. Danh sách rút gọn còn có doomerism, microdrama và post-literate.",
+    "en": "Oxford chose 'slopaganda', meaning low-quality propaganda made with generative AI and spread on social media, as its word of the year. The shortlist also included doomerism, microdrama and post-literate.",
+    "zh": "牛津将“slopaganda”选为年度词汇，指用生成式AI制作、在社交媒体上广泛传播的低质量宣传内容。入围词汇还有doomerism、microdrama和post-literate。",
+    "ko": "옥스퍼드는 생성형 AI로 만들어 소셜미디어에 퍼지는 저품질 선전물을 뜻하는 '슬로파간다'를 올해의 단어로 선정했습니다. 후보에는 둠머리즘, 마이크로드라마, 포스트 리터럿도 올랐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/brazil-flags-86-176-illegal-betting-sites-and-profiles-in-two-months/",
+   "t": {
+    "vi": "Brazil phát hiện hơn 86.000 trang và tài khoản cá cược bất hợp pháp",
+    "en": "Brazil flags more than 86,000 illegal betting sites and profiles",
+    "zh": "巴西两个月内查出8.6万多个非法博彩网站和账号",
+    "ko": "브라질, 두 달간 불법 도박 사이트·계정 8만6천여 건 적발"
+   },
+   "s": {
+    "vi": "Bộ Tư pháp Brazil cho biết đã xác định 86.176 trang web, trang Facebook, nhóm Telegram và tài khoản liên quan cá cược trái phép trong hai tháng. Cơ quan này cũng yêu cầu gỡ 348 tài khoản người có ảnh hưởng với tổng cộng hơn 150 triệu người theo dõi.",
+    "en": "Brazil's Justice Ministry says it identified 86,176 websites, Facebook profiles, Telegram groups and accounts tied to illegal betting in two months. It also asked for the removal of 348 influencer profiles with more than 150 million followers in total.",
+    "zh": "巴西司法部表示，两个月内共查出86176个与非法博彩有关的网站、Facebook主页、Telegram群组和账号，并要求删除348个网红账号，其粉丝总数超过1.5亿。",
+    "ko": "브라질 법무부는 두 달 동안 불법 도박과 연관된 웹사이트, 페이스북 프로필, 텔레그램 그룹 등 86,176건을 찾아냈다고 밝혔습니다. 또 팔로워 합계 1억5천만 명이 넘는 인플루언서 계정 348개의 삭제를 요청했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "Kênh14",
+   "url": "https://kenh14.vn/cong-an-canh-bao-nguoi-dan-xem-phim-ngan-ai-tren-facebook-tiktok-215261201062353384.chn",
+   "t": {
+    "vi": "Công an cảnh báo bẫy lừa đảo qua phim ngắn AI trên Facebook, TikTok",
+    "en": "Police warn of scams using AI short films on Facebook and TikTok",
+    "zh": "越南警方提醒警惕脸书和TikTok上的AI短剧骗局",
+    "ko": "베트남 경찰, 페이스북·틱톡 AI 숏드라마 사기 경고"
+   },
+   "s": {
+    "vi": "Kẻ gian đăng các đoạn phim ngắn AI gây tò mò rồi để đường link xem trọn bộ ở phần bình luận, bấm vào có thể bị cài mã độc, mất tài khoản và tiền ngân hàng. Công an khuyên không bấm link lạ và không chia sẻ mã OTP, mật khẩu.",
+    "en": "Scammers post catchy AI short films and leave links to the full series in the comments; clicking them can install malware and lead to stolen accounts and bank funds. Police advise not clicking unknown links and never sharing OTP codes or passwords.",
+    "zh": "骗子发布吸引眼球的AI短剧，并在评论区留下“观看全集”链接，点击后可能被植入恶意软件，导致账号和银行存款被盗。警方建议不要点击陌生链接，也不要泄露验证码和密码。",
+    "ko": "사기범들은 호기심을 끄는 AI 숏드라마를 올리고 댓글에 전편 보기 링크를 남기는데, 누르면 악성코드가 설치돼 계정과 은행 돈을 잃을 수 있습니다. 경찰은 모르는 링크를 누르지 말고 OTP와 비밀번호를 공유하지 말라고 당부했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/ngan-ngam-trao-luu-phim-ngan-bang-giay-o-trung-quoc-qua-so-rac-ai-roi-165261201090531056.chn",
+   "t": {
+    "vi": "Trung Quốc nở rộ trào lưu 'phim ngắn bằng giấy' từ phim AI",
+    "en": "China sees a craze for 'paper short dramas' made from AI clips",
+    "zh": "中国兴起由AI短剧制成的“纸质短剧”潮流",
+    "ko": "중국서 AI 숏드라마로 만든 '종이 숏드라마' 유행"
+   },
+   "s": {
+    "vi": "Ở Trung Quốc, các dải giấy in ảnh chụp và lời thoại từ phim ngắn do AI tạo, gấp lại giống điện thoại, được bán chỉ từ 1 nhân dân tệ trước cổng trường. Ước tính 90 đến 95% phim ngắn mới năm 2026 được làm hoàn toàn bằng AI.",
+    "en": "In China, paper strips printed with screenshots and dialogue from AI-made short dramas, folded to look like a phone, sell for as little as 1 yuan outside schools. An estimated 90 to 95 percent of new short dramas in 2026 were made entirely with AI.",
+    "zh": "在中国，印有AI短剧截图和台词、折成手机模样的纸条在校门口售价低至1元。据估计，2026年新上线短剧中有90%至95%完全由AI制作。",
+    "ko": "중국에서는 AI 숏드라마 장면과 대사를 인쇄해 휴대폰처럼 접은 종이가 학교 앞에서 1위안부터 팔리고 있습니다. 2026년 새 숏드라마의 90~95%가 전부 AI로 제작된 것으로 추정됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/12/2026",
+   "source": "Engadget",
    "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
    "t": {
     "vi": "Công cụ lập trình AI Cursor chính thức đổi tên thành Grok Build",
@@ -597,24 +795,6 @@
   },
   {
    "cat": "trend",
-   "d": "28/11/2026",
-   "source": "Reuters (KTWB)",
-   "url": "https://ktwb.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
-   "t": {
-    "vi": "Mua sắm online ngày Black Friday tại Mỹ đạt kỷ lục 13,1 tỷ USD",
-    "en": "US Black Friday online spending hits a record 13.1 billion dollars",
-    "zh": "美国黑五线上消费创纪录达131亿美元",
-    "ko": "미국 블랙프라이데이 온라인 지출 131억 달러로 사상 최대"
-   },
-   "s": {
-    "vi": "Theo Adobe Analytics, chi tiêu trực tuyến tại Mỹ ngày Black Friday tăng 11%, vượt dự báo, trong khi lượng khách đến cửa hàng giảm 2,2%. Adobe dự kiến Cyber Monday đạt khoảng 15,1 tỷ USD.",
-    "en": "Adobe Analytics says US online spending on Black Friday rose 11%, beating forecasts, while store visits fell 2.2%. Adobe expects Cyber Monday to reach about 15.1 billion dollars.",
-    "zh": "Adobe Analytics数据显示，美国黑色星期五线上消费增长11%，超出预期，而实体店客流下降2.2%。Adobe预计网络星期一将达约151亿美元。",
-    "ko": "어도비 애널리틱스에 따르면 블랙프라이데이 미국 온라인 지출이 11% 늘어 예상을 넘었고, 매장 방문은 2.2% 줄었습니다. 사이버먼데이는 약 151억 달러로 전망됩니다."
-   }
-  },
-  {
-   "cat": "trend",
    "d": "29/11/2026",
    "source": "PPC Land",
    "url": "https://ppc.land/shopifys-president-puts-ai-agent-sales-up-3-3x-as-black-friday-opens/",
@@ -719,186 +899,6 @@
     "en": "At an event honoring young content creators in Ho Chi Minh City on November 29, speakers stressed responsible creation in the AI era. They said lost trust is far harder to win back than lost views.",
     "zh": "在11月29日于胡志明市举行的青年内容创作者表彰活动上，嘉宾强调AI时代要负责任地创作。他们认为失去信任比失去播放量更难挽回。",
     "ko": "11월 29일 호찌민시에서 열린 청년 크리에이터 시상 행사에서 연사들은 AI 시대의 책임 있는 창작을 강조했습니다. 잃은 신뢰는 잃은 조회수보다 되찾기 훨씬 어렵다고 말했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/11/2026",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/nha-sang-tao-noi-dung-tich-cuc-khong-danh-doi-niem-tin-vi-luot-xem-10026112916191423.htm",
-   "t": {
-    "vi": "Nhà sáng tạo nội dung tích cực không đánh đổi niềm tin lấy lượt xem",
-    "en": "Positive creators won't trade trust for views",
-    "zh": "正能量创作者不会用信任换流量",
-    "ko": "긍정적 크리에이터는 조회수와 신뢰를 맞바꾸지 않는다"
-   },
-   "s": {
-    "vi": "Các nhà sáng tạo cho biết thuật toán mạng xã hội thưởng cho thời gian xem, lượt lưu và chia sẻ chứ không phân biệt nội dung tích cực. Khán giả ngày nay muốn thấy hậu trường và sự minh bạch.",
-    "en": "Creators said social media algorithms reward watch time, saves and shares rather than whether content is positive. Today's audiences want to see behind the scenes and transparency.",
-    "zh": "创作者表示，社交平台算法奖励观看时长、收藏和分享，而不区分内容是否正面。如今观众更希望看到幕后和透明度。",
-    "ko": "크리에이터들은 소셜미디어 알고리즘이 콘텐츠의 긍정성보다 시청 시간, 저장, 공유에 보상한다고 말했습니다. 요즘 시청자는 비하인드와 투명성을 원합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
-   "t": {
-    "vi": "Làn sóng tấn công mạng mới nhắm vào cơ quan quân sự và tình báo Mỹ",
-    "en": "A new wave of cyberattacks targets US military and intelligence agencies",
-    "zh": "新一轮网络攻击瞄准美国军方和情报机构",
-    "ko": "미국 군·정보기관 겨냥한 새로운 사이버 공격 물결"
-   },
-   "s": {
-    "vi": "Sau vụ xâm nhập nền tảng Cloud One của Không quân, CIA, Văn phòng Giám đốc Tình báo Quốc gia và Cơ quan Tình báo Không gian Địa lý Mỹ cũng phát hiện một vụ rò rỉ thông tin không mật. Fortune cho rằng đây là đợt tấn công tiếp nối chuỗi vụ hack 'Tháng Mười Đen'.",
-    "en": "After the breach of the Air Force's Cloud One platform, the CIA, the Office of the Director of National Intelligence and the National Geospatial-Intelligence Agency also found a breach exposing unclassified information. Fortune describes it as a follow-on to the 'Black October' hacking spree.",
-    "zh": "继美国空军Cloud One平台遭入侵后，中央情报局、国家情报总监办公室和国家地理空间情报局也发现一起泄露非机密信息的入侵事件。《财富》称这是“黑色十月”黑客潮之后的又一波攻击。",
-    "ko": "공군 클라우드 원 침입에 이어 CIA, 국가정보장실, 국가지리정보국도 비기밀 정보가 노출된 침해 사실을 발견했다. 포춘은 이를 '블랙 옥토버' 해킹 사태에 이은 새로운 공격으로 봤다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
-   "t": {
-    "vi": "Vì sao 'đội hình' AI đông đảo của Trung Quốc khó bị vượt mặt",
-    "en": "Why China's deep bench of AI companies is hard to beat",
-    "zh": "为何中国庞大的AI阵容难以超越",
-    "ko": "중국의 두터운 AI 기업층이 넘기 어려운 이유"
-   },
-   "s": {
-    "vi": "Một bài bình luận trên Fortune nhận định Mỹ dựa vào vài phòng thí nghiệm lớn, còn Trung Quốc có hàng chục hãng làm mô hình như Alibaba, ByteDance, Tencent, DeepSeek hay Moonshot. Tác giả cho rằng các mô hình Trung Quốc rẻ và phổ biến đang thách thức bài toán tài chính của làn sóng AI tại Mỹ.",
-    "en": "A Fortune commentary argues the US relies on a handful of big labs, while China has dozens of model makers such as Alibaba, ByteDance, Tencent, DeepSeek and Moonshot. The author says cheap, widely available Chinese models challenge the financial logic of the US AI boom.",
-    "zh": "《财富》一篇评论认为，美国依赖少数几家大型实验室，而中国有阿里巴巴、字节跳动、腾讯、DeepSeek、月之暗面等数十家模型公司。作者认为，廉价且普及的中国模型正在挑战美国AI热潮的财务逻辑。",
-    "ko": "포춘 칼럼은 미국이 소수의 대형 연구소에 의존하는 반면 중국에는 알리바바, 바이트댄스, 텐센트, 딥시크, 문샷 등 수십 개의 모델 기업이 있다고 분석했다. 필자는 저렴하고 널리 쓰이는 중국 모델이 미국 AI 붐의 수익 논리를 흔든다고 봤다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/11/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
-   "t": {
-    "vi": "Lãnh đạo Siemens: AI sẽ mở ra kỷ nguyên xây nhà máy và trung tâm dữ liệu mới",
-    "en": "Siemens executive sees a new era of factories and data centers driven by AI",
-    "zh": "西门子高管：AI将开启工厂和数据中心建设新时代",
-    "ko": "지멘스 임원 \"AI가 공장·데이터센터 건설의 새 시대 연다\""
-   },
-   "s": {
-    "vi": "Ông Ujjwal Kumar, phụ trách mảng tự động hóa của Siemens tại châu Mỹ, cho biết khu vực này có khoảng 30.000 dự án công nghiệp mới, trong đó chỉ khoảng 3.000 là trung tâm dữ liệu và nhà máy chip. Ông phản bác cách giới công nghệ nói AI sẽ xóa sổ việc làm, và nhắc cam kết đào tạo 200.000 thợ điện, công nhân sản xuất của Siemens.",
-    "en": "Ujjwal Kumar, head of Siemens' automation business in the Americas, says about 30,000 new industrial projects are underway in the region, only about 3,000 of them data centers and chip plants. He pushes back on Silicon Valley's story that AI will wipe out jobs and points to Siemens' pledge to train 200,000 electricians and factory workers.",
-    "zh": "西门子美洲自动化业务负责人乌贾瓦尔·库马尔表示，该地区约有3万个新工业项目，其中数据中心和芯片厂仅约3000个。他反驳硅谷关于AI将消灭工作的说法，并提到西门子培训20万名电工和制造业工人的承诺。",
-    "ko": "지멘스 미주 자동화 사업 책임자 우즈왈 쿠마르는 미주 지역에 약 3만 건의 신규 산업 프로젝트가 있으며, 그중 데이터센터와 반도체 공장은 약 3천 건뿐이라고 밝혔다. 그는 AI가 일자리를 없앤다는 실리콘밸리의 주장에 반박하며 전기 기술자와 제조 인력 20만 명 양성 계획을 소개했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/11/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
-   "t": {
-    "vi": "Anthropic đối mặt căng thẳng nội bộ về văn hóa an toàn AI sau khi niêm yết",
-    "en": "Anthropic faces internal strain over AI safety culture after its IPO",
-    "zh": "Anthropic上市后面临AI安全文化的内部紧张",
-    "ko": "앤트로픽, 상장 후 AI 안전 문화 둘러싼 내부 갈등"
-   },
-   "s": {
-    "vi": "Fortune cho biết sau khi Anthropic lên sàn ngày 19/11, một số cựu nhân viên và nhóm phê bình cho rằng văn hóa an toàn của công ty đang bị thử thách, kèm một tuyên bố phản đối có 89 người ký. Anthropic khẳng định vẫn cam kết với tầm nhìn về an toàn.",
-    "en": "Fortune reports that since Anthropic went public on November 19, some former employees and critics say its safety culture is under strain, and a protest statement launched with 89 signatories. Anthropic says it remains committed to its safety vision.",
-    "zh": "《财富》报道，自Anthropic于11月19日上市以来，一些前员工和批评者认为其安全文化正承受压力，一份抗议声明发布时有89人签名。Anthropic表示仍坚守其安全愿景。",
-    "ko": "포춘에 따르면 앤트로픽이 11월 19일 상장한 뒤 일부 전 직원과 비판론자들은 회사의 안전 문화가 흔들리고 있다고 지적했고, 89명이 서명한 항의 성명도 나왔다. 앤트로픽은 안전 비전을 계속 지키겠다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-   "t": {
-    "vi": "CEO Nvidia Jensen Huang sắp điều trần trước Quốc hội Mỹ về xuất khẩu chip",
-    "en": "Nvidia CEO Jensen Huang to testify before the US Congress on chip exports",
-    "zh": "英伟达CEO黄仁勋将就芯片出口在美国国会作证",
-    "ko": "엔비디아 젠슨 황 CEO, 미 의회서 반도체 수출 관련 증언 예정"
-   },
-   "s": {
-    "vi": "Sau khi được hội đồng quản trị Nvidia phục chức CEO ngày 23/11, ông Jensen Huang sẽ trả lời ba ủy ban Hạ viện vào ngày 1/12 và dự phiên điều trần công khai của Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu vào ngày 3/12.",
-    "en": "After Nvidia's board reinstated him as CEO on November 23, Jensen Huang will answer questions from three House committees on December 1 and appear at a public Senate Banking Committee hearing on export controls on December 3.",
-    "zh": "黄仁勋于11月23日被英伟达董事会恢复CEO职务后，将于12月1日接受美国众议院三个委员会问询，并于12月3日出席参议院银行委员会关于出口管制的公开听证会。",
-    "ko": "11월 23일 엔비디아 이사회에서 CEO로 복귀한 젠슨 황은 12월 1일 하원 3개 위원회의 질의에 답하고, 12월 3일 수출 통제를 다루는 상원 은행위원회 공개 청문회에 출석한다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/11/2026",
-   "source": "EdSource (The Almanac)",
-   "url": "https://www.almanacnews.com/news/2026/11/28/metas-new-daily-limits-will-impact-only-8-of-teens-study-says/",
-   "t": {
-    "vi": "Nghiên cứu: giới hạn 2 giờ mỗi ngày của Meta chỉ ảnh hưởng 8% thiếu niên",
-    "en": "Study: Meta's two-hour daily limit would affect only 8% of teens",
-    "zh": "研究：Meta每日两小时限制仅影响8%的青少年",
-    "ko": "연구 \"메타의 하루 2시간 제한, 청소년 8%에만 영향\""
-   },
-   "s": {
-    "vi": "Một nghiên cứu đăng trên JAMA dựa trên dữ liệu điện thoại của hơn 1.800 thiếu niên cho thấy Instagram và Facebook chỉ chiếm khoảng 20% thời gian dùng mạng xã hội. Nếu áp giới hạn 2 giờ cho cả năm nền tảng lớn, tỷ lệ bị ảnh hưởng sẽ lên khoảng 63%.",
-    "en": "A JAMA study using phone data from more than 1,800 teens found Instagram and Facebook make up only about 20% of their social media time. If the two-hour cap applied to all five major platforms, about 63% of teens would be affected.",
-    "zh": "一项发表在《美国医学会杂志》上的研究基于1800多名青少年的手机数据发现，Instagram和Facebook仅占其社交媒体使用时间的约20%。若对五大平台都实行两小时上限，受影响比例将升至约63%。",
-    "ko": "1,800여 명의 청소년 휴대전화 데이터를 분석한 JAMA 연구에 따르면 인스타그램과 페이스북은 소셜미디어 이용 시간의 약 20%에 불과했다. 5대 플랫폼 모두에 2시간 제한을 적용하면 약 63%가 영향을 받는다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/11/2026",
-   "source": "Kênh14",
-   "url": "https://kenh14.vn/cong-an-thong-bao-toi-nguoi-dan-nhan-duoc-tin-nhan-cuoc-goi-video-zalo-co-noi-dung-sau-215261128180920243.chn",
-   "t": {
-    "vi": "Công an cảnh báo chiêu chiếm tài khoản Zalo, giả giọng bằng AI để vay tiền",
-    "en": "Police warn of Zalo account takeovers and AI deepfake calls asking for money",
-    "zh": "警方警告：骗子盗用Zalo账号并用AI伪造视频借钱",
-    "ko": "경찰, 잘로 계정 탈취·AI 딥페이크 송금 사기 경고"
-   },
-   "s": {
-    "vi": "Công an Đà Nẵng cho biết kẻ gian gửi đường link giả dạng quà tặng, khảo sát hay xác minh tài khoản để chiếm Zalo, rồi nhắn tin, thậm chí gọi video giả mặt bằng AI để vay tiền người thân. Người dân nên gọi lại số quen trước khi chuyển tiền, bật xác thực hai lớp và không chia sẻ mã OTP.",
-    "en": "Da Nang police say scammers send fake gift, survey or verification links to hijack Zalo accounts, then message relatives and even make AI face-swapped video calls to borrow money. People should call back a known number before transferring money, turn on two-factor authentication and never share OTP codes.",
-    "zh": "岘港警方表示，骗子发送伪装成礼品、调查或账号验证的链接来盗取Zalo账号，再给亲友发消息，甚至用AI换脸视频通话借钱。民众转账前应回拨熟悉的号码核实，开启双重验证，切勿分享验证码。",
-    "ko": "다낭 경찰은 사기범이 선물·설문·계정 인증을 가장한 링크로 잘로 계정을 탈취한 뒤 지인에게 메시지를 보내고 AI로 얼굴을 바꾼 영상통화까지 걸어 돈을 빌린다고 밝혔다. 송금 전 아는 번호로 다시 확인하고 2단계 인증을 켜며 OTP를 공유하지 말라고 당부했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/11/2026",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/chung-ket-cuoc-thi-sang-tao-tre-quoc-gia-ve-tri-tue-nhan-tao-2026-post1406710.html",
-   "t": {
-    "vi": "43 đội tranh tài chung kết Cuộc thi Sáng tạo trẻ quốc gia về AI 2026",
-    "en": "43 teams compete in the final of Vietnam's 2026 National Youth AI Innovation Contest",
-    "zh": "43支队伍角逐2026年越南全国青年人工智能创新大赛决赛",
-    "ko": "43개 팀, 2026 베트남 전국 청년 AI 창의대회 결선 경쟁"
-   },
-   "s": {
-    "vi": "Tối 28/11 tại Hà Nội, 43 đội từ 11 tỉnh thành thi hackathon 6 giờ ở vòng chung kết, sau khi cuộc thi thu hút 359 đội. Hai giải Nhất thuộc về đội AI4Youth của Trường THPT chuyên Lê Quý Đôn Đà Nẵng và đội Vika của Đại học Ngoại thương.",
-    "en": "On the evening of November 28 in Hanoi, 43 teams from 11 provinces took part in a six-hour hackathon final, out of 359 teams that entered. The two first prizes went to team AI4Youth from Le Quy Don High School for the Gifted in Da Nang and team Vika from the Foreign Trade University.",
-    "zh": "11月28日晚，来自11个省市的43支队伍在河内参加了6小时黑客马拉松决赛，本届比赛共有359支队伍报名。两个一等奖由岘港黎贵惇专科高中的AI4Youth队和外贸大学的Vika队获得。",
-    "ko": "11월 28일 저녁 하노이에서 11개 지역 43개 팀이 6시간 해커톤 결선을 치렀으며, 대회에는 총 359개 팀이 참가했다. 1등상 두 개는 다낭 레꾸이던 영재고의 AI4Youth 팀과 외상대학교의 Vika 팀이 차지했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/11/2026",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/don-song-mua-sam-tet-2027-tren-khong-gian-so-post1406587.html",
-   "t": {
-    "vi": "Mua sắm Tết 2027 dồn lên các sàn thương mại điện tử",
-    "en": "Tet 2027 shopping shifts heavily onto e-commerce platforms",
-    "zh": "2027年春节购物大量转向电商平台",
-    "ko": "2027년 설 쇼핑, 전자상거래 플랫폼으로 대거 이동"
-   },
-   "s": {
-    "vi": "Theo Metric, doanh số trên Shopee, TikTok Shop, Lazada và Tiki đạt gần 442.000 tỷ đồng trong 9 tháng năm 2026, tăng hơn 44%. Khảo sát của Kantar cho thấy 79% người Việt dự định chi tiêu nhiều hơn cho Tết 2027.",
-    "en": "According to Metric, sales on Shopee, TikTok Shop, Lazada and Tiki reached nearly 442 trillion dong in the first nine months of 2026, up more than 44%. A Kantar survey found 79% of Vietnamese plan to spend more for Tet 2027.",
-    "zh": "据Metric数据，2026年前9个月Shopee、TikTok Shop、Lazada和Tiki的销售额近442万亿越南盾，增长逾44%。凯度调查显示，79%的越南人计划在2027年春节增加支出。",
-    "ko": "메트릭에 따르면 2026년 1~9월 쇼피, 틱톡숍, 라자다, 티키의 매출은 약 442조 동으로 44% 넘게 늘었다. 칸타 조사에서는 베트남인 79%가 2027년 설에 지출을 늘릴 계획이라고 답했다."
    }
   }
  ]
