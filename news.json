@@ -1,6 +1,204 @@
 {
- "updated": "02/12/2026",
+ "updated": "03/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "03/12/2026",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/google-gemini-tasks-free-expansion-190-countries.html",
+   "t": {
+    "vi": "Google mở miễn phí tính năng Gemini Tasks tại 190 quốc gia",
+    "en": "Google opens Gemini Tasks for free in 190 countries",
+    "zh": "谷歌在190个国家免费开放Gemini Tasks功能",
+    "ko": "구글, 190개국에서 '제미나이 태스크' 무료 개방"
+   },
+   "s": {
+    "vi": "Sau đợt thử nghiệm ở sáu nước, Google cho người dùng giao tối đa 15 việc chạy nền cùng lúc cho trợ lý Gemini. Châu Âu chưa nằm trong đợt triển khai đầu tiên.",
+    "en": "After a six-country test, Google now lets users hand up to 15 background tasks at once to its Gemini assistant. Europe is not included in the first rollout.",
+    "zh": "在六个国家测试后，谷歌允许用户同时交给Gemini助手最多15项后台任务。欧洲暂未纳入首批推出范围。",
+    "ko": "구글은 6개국 시범 운영 후 사용자가 제미나이 비서에게 최대 15개의 백그라운드 작업을 동시에 맡길 수 있게 했습니다. 유럽은 첫 출시 대상에서 빠졌습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/ong-jensen-huang-thua-nhan-chip-nvidia-da-bi-tuon-sang-trung-quoc-165261202211228019.chn",
+   "t": {
+    "vi": "Jensen Huang thừa nhận một số chip Nvidia đã bị chuyển sang Trung Quốc",
+    "en": "Jensen Huang acknowledges some Nvidia chips were diverted to China",
+    "zh": "黄仁勋承认部分英伟达芯片被转运至中国",
+    "ko": "젠슨 황, 일부 엔비디아 칩의 중국 유입 인정"
+   },
+   "s": {
+    "vi": "Theo một nghị sĩ Mỹ, CEO Nvidia đã thừa nhận điều này dưới lời tuyên thệ sau phiên chất vấn kín hơn 11 giờ. Ông vẫn khẳng định Nvidia tuân thủ quy định kiểm soát xuất khẩu.",
+    "en": "According to a US lawmaker, the Nvidia CEO acknowledged this under oath after a closed-door session lasting more than 11 hours. He maintained that Nvidia complies with export controls.",
+    "zh": "据一名美国议员称，英伟达首席执行官在超过11小时的闭门质询后宣誓承认了这一点。他仍坚称英伟达遵守出口管制规定。",
+    "ko": "미국 하원의원에 따르면 엔비디아 CEO는 11시간 넘는 비공개 청문 후 선서하에 이를 인정했습니다. 그는 엔비디아가 수출 통제를 준수한다고 거듭 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/sac-xe-dien-o-tang-ham-chung-cu-bai-toan-ha-tang-ma-a-quan-techfest-2025-dung-ai-de-giai-165261202113356171.chn",
+   "t": {
+    "vi": "Startup Việt dùng AI chia điện cho trạm sạc xe điện dưới hầm chung cư",
+    "en": "Vietnamese startup uses AI to share power among basement EV chargers",
+    "zh": "越南初创公司用AI为公寓地下室电动车充电桩分配电力",
+    "ko": "베트남 스타트업, AI로 아파트 지하 전기차 충전 전력 배분"
+   },
+   "s": {
+    "vi": "Quy định mới có hiệu lực từ 15/12 giới hạn trụ sạc dưới hầm ở mức 22 kW. Startup Volterra từ VinUni dùng AI và bản sao số để điều phối tải, công bố giảm tới 40% chi phí vận hành.",
+    "en": "New rules taking effect on December 15 cap basement chargers at 22 kW. VinUni spin-off Volterra uses AI and digital twins to balance load, claiming up to 40% lower operating costs.",
+    "zh": "12月15日生效的新规将地下室充电桩功率限制在22千瓦。源自VinUni的初创公司Volterra利用AI和数字孪生调配负载，称运营成本最多可降40%。",
+    "ko": "12월 15일 시행되는 새 규정은 지하 충전기 출력을 22kW로 제한합니다. 빈유니 출신 스타트업 볼테라는 AI와 디지털 트윈으로 부하를 조절해 운영비를 최대 40% 줄였다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "03/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "t": {
+    "vi": "Thượng nghị sĩ Bernie Sanders gọi AI là 'tình trạng khẩn cấp quốc gia'",
+    "en": "Senator Bernie Sanders calls AI a 'national emergency'",
+    "zh": "美国参议员桑德斯称AI为“国家紧急状态”",
+    "ko": "버니 샌더스 상원의원, AI를 '국가 비상사태'로 규정"
+   },
+   "s": {
+    "vi": "Phát biểu tại Thượng viện Mỹ, ông kêu gọi Quốc hội thông qua luật tạm dừng AI tiên tiến và cấm siêu trí tuệ trong vài tuần tới. Chưa rõ việc tạm dừng sẽ được thực hiện ra sao trên phạm vi toàn cầu.",
+    "en": "Speaking on the Senate floor, he urged Congress to pass a law pausing advanced AI and banning superintelligence in the coming weeks. It is unclear how such a pause would work globally.",
+    "zh": "他在参议院发言，呼吁国会在未来几周内通过法律暂停先进AI并禁止超级智能。目前尚不清楚这种暂停如何在全球范围内实施。",
+    "ko": "그는 상원 연설에서 앞으로 몇 주 안에 첨단 AI를 중단하고 초지능을 금지하는 법안을 통과시키라고 의회에 촉구했습니다. 이런 중단이 전 세계적으로 어떻게 시행될지는 불분명합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/12/2026",
+   "source": "VTV",
+   "url": "https://vtv.vn/vietnam-internet-day-2026-kien-tao-tuong-lai-so-dang-tin-cay-100261202234818405.htm",
+   "t": {
+    "vi": "Vietnam Internet Day 2026 diễn ra tại Hà Nội với chủ đề tương lai số đáng tin cậy",
+    "en": "Vietnam Internet Day 2026 opens in Hanoi focused on a trusted digital future",
+    "zh": "2026越南互联网日在河内举行，聚焦可信数字未来",
+    "ko": "'베트남 인터넷 데이 2026' 하노이 개최, 신뢰할 수 있는 디지털 미래 조명"
+   },
+   "s": {
+    "vi": "Sự kiện do Hiệp hội Internet Việt Nam tổ chức ngày 3/12, bàn về AI, tác tử AI, hạ tầng số xanh và bảo vệ trẻ em trên mạng. Chương trình dùng công cụ phiên dịch AI đa ngôn ngữ do kỹ sư Việt phát triển.",
+    "en": "Organised by the Vietnam Internet Association on December 3, the event covers AI, AI agents, green digital infrastructure and child safety online. It uses a real-time multilingual AI interpreter built by Vietnamese engineers.",
+    "zh": "活动由越南互联网协会于12月3日举办，讨论AI、AI智能体、绿色数字基础设施和儿童网络安全。会议使用越南工程师开发的实时多语种AI翻译工具。",
+    "ko": "베트남 인터넷협회가 12월 3일 개최하는 이 행사는 AI, AI 에이전트, 친환경 디지털 인프라, 아동 온라인 보호를 다룹니다. 베트남 엔지니어가 만든 실시간 다국어 AI 통역 도구가 사용됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+   "t": {
+    "vi": "CEO AWS: nhà cung cấp tác tử AI phải chứng minh hiệu quả thay vì hứa hẹn",
+    "en": "AWS CEO: AI agent vendors must prove results, not just promise them",
+    "zh": "AWS首席执行官：AI智能体厂商须用成果说话而非空许承诺",
+    "ko": "AWS CEO \"AI 에이전트 기업, 약속보다 성과로 증명해야\""
+   },
+   "s": {
+    "vi": "Tại re:Invent, Matt Garman cho biết AWS dự kiến bổ sung 2 triệu GPU Nvidia trong hai năm. Mô hình Amazon Ergo có giá 1 USD cho mỗi triệu token đầu vào.",
+    "en": "At re:Invent, Matt Garman said AWS plans to add 2 million Nvidia GPUs over two years. Amazon's Ergo model is priced at $1 per million input tokens.",
+    "zh": "在re:Invent大会上，马特·加曼表示AWS计划两年内新增200万块英伟达GPU。亚马逊Ergo模型每百万输入token定价1美元。",
+    "ko": "맷 가먼은 리인벤트에서 AWS가 2년간 엔비디아 GPU 200만 개를 추가할 계획이라고 밝혔습니다. 아마존 에르고 모델은 입력 토큰 100만 개당 1달러입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/ai-in-2026-the-shift-from-chatbots-to-agentic-systems-and-what-comes-next-126120200793_1.html",
+   "t": {
+    "vi": "Năm 2026: AI chuyển từ chatbot trả lời sang tác tử tự làm việc",
+    "en": "2026: AI shifts from answering chatbots to agents that act",
+    "zh": "2026年：AI从问答聊天机器人转向自主行动的智能体",
+    "ko": "2026년, AI는 답하는 챗봇에서 행동하는 에이전트로"
+   },
+   "s": {
+    "vi": "Bài tổng kết cho thấy năm nay AI bắt đầu tự thực hiện các tác vụ nhiều bước thay vì chỉ trả lời câu hỏi. OpenAI, Google, Apple và Meta đều ra mắt sản phẩm tác tử riêng.",
+    "en": "A year-end review finds AI began carrying out multi-step tasks this year instead of only answering questions. OpenAI, Google, Apple and Meta all launched their own agent products.",
+    "zh": "年终回顾指出，今年AI开始自主执行多步骤任务，而不仅是回答问题。OpenAI、谷歌、苹果和Meta都推出了各自的智能体产品。",
+    "ko": "연말 결산에 따르면 올해 AI는 질문에 답하는 데 그치지 않고 여러 단계의 작업을 직접 수행하기 시작했습니다. 오픈AI, 구글, 애플, 메타 모두 에이전트 제품을 내놓았습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/pantone-cong-bo-mau-sac-cua-nam-2027-sac-xanh-aqua-splash-dai-dien-cho-cong-nghe-va-thien-nhien-165261202111600629.chn",
+   "t": {
+    "vi": "Pantone chọn sắc xanh Aqua Splash làm màu của năm 2027",
+    "en": "Pantone names Aqua Splash its Color of the Year 2027",
+    "zh": "潘通将Aqua Splash水绿色选为2027年度代表色",
+    "ko": "팬톤, '아쿠아 스플래시'를 2027 올해의 컬러로 선정"
+   },
+   "s": {
+    "vi": "Gam màu pha giữa xanh dương và xanh lá được xem là đại diện cho công nghệ và thiên nhiên. Màu này dự kiến ảnh hưởng tới thiết kế sản phẩm, quảng cáo và thời trang năm tới.",
+    "en": "The blend of blue and green is meant to represent technology and nature. It is expected to influence product design, advertising and fashion next year.",
+    "zh": "这种介于蓝绿之间的颜色象征科技与自然。预计将影响明年的产品设计、广告和时尚。",
+    "ko": "파랑과 초록 사이의 이 색은 기술과 자연을 상징합니다. 내년 제품 디자인, 광고, 패션에 영향을 줄 것으로 보입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "Thurrott",
+   "url": "https://www.thurrott.com/a-i/344433/instagram-and-facebook-now-exclude-unlabeled-realistic-ai-content-from-recommendations",
+   "t": {
+    "vi": "Instagram và Facebook ngừng đề xuất nội dung AI chân thực không gắn nhãn",
+    "en": "Instagram and Facebook stop recommending unlabeled realistic AI content",
+    "zh": "Instagram和Facebook停止推荐未标注的逼真AI内容",
+    "ko": "인스타그램·페이스북, 라벨 없는 실사형 AI 콘텐츠 추천 중단"
+   },
+   "s": {
+    "vi": "Từ ngày 2/12, nhà sáng tạo phải gắn nhãn ảnh, video và âm thanh AI trông như thật, nếu không sẽ bị giảm phân phối. Người bị hạn chế có thể thêm nhãn hoặc yêu cầu xem xét lại.",
+    "en": "From December 2, creators must label realistic AI images, video and audio or see their reach cut. Affected creators can add a label or request a review.",
+    "zh": "自12月2日起，创作者须为逼真的AI图片、视频和音频添加标签，否则曝光将受限。受影响者可补加标签或申请复审。",
+    "ko": "12월 2일부터 창작자는 실제처럼 보이는 AI 이미지·영상·음성에 라벨을 달아야 하며, 그렇지 않으면 노출이 줄어듭니다. 제한을 받은 창작자는 라벨을 추가하거나 재검토를 요청할 수 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/12/2026",
+   "source": "Metricool (PR Newswire)",
+   "url": "https://finance.yahoo.com/media-advertising/articles/metricool-analyzes-317-million-social-150000181.html",
+   "t": {
+    "vi": "Phân tích 317 triệu bài đăng: YouTube tăng mạnh, carousel Instagram hút tương tác",
+    "en": "Study of 317 million posts: YouTube views surge, Instagram carousels drive engagement",
+    "zh": "分析3.17亿条帖子：YouTube观看量大涨，Instagram轮播帖互动更高",
+    "ko": "게시물 3억 1,700만 건 분석: 유튜브 조회 급증, 인스타 캐러셀 반응 높아"
+   },
+   "s": {
+    "vi": "Báo cáo của Metricool cho thấy lượt xem YouTube tăng 55% so với năm trước, còn bài carousel trên Instagram có tương tác gấp 3,4 lần ảnh đơn. Khoảng 77% lượt xem TikTok đến từ trang Dành cho bạn.",
+    "en": "Metricool's report finds YouTube views rose 55% year on year, while Instagram carousels earned 3.4 times the interactions of single images. About 77% of TikTok views came from the For You page.",
+    "zh": "Metricool报告显示YouTube观看量同比增长55%，Instagram轮播帖互动量是单图的3.4倍。约77%的TikTok观看来自“为你推荐”页面。",
+    "ko": "메트리쿨 보고서에 따르면 유튜브 조회수는 전년 대비 55% 늘었고, 인스타그램 캐러셀은 단일 이미지보다 3.4배 많은 반응을 얻었습니다. 틱톡 조회의 약 77%는 추천 피드에서 나왔습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/spotify-wrapped-2026-chinh-thuc-do-bo-nam-nay-con-cho-ghep-doi-voi-nguoi-la-165261202205938437.chn",
+   "t": {
+    "vi": "Spotify Wrapped 2026 ra mắt, thêm tính năng ghép 'cặp đôi âm nhạc'",
+    "en": "Spotify Wrapped 2026 launches with a new 'Audio Twin' match",
+    "zh": "Spotify Wrapped 2026上线，新增“音乐双胞胎”配对",
+    "ko": "스포티파이 랩드 2026 공개, '오디오 트윈' 매칭 추가"
+   },
+   "s": {
+    "vi": "Bản tổng kết năm có 9 tính năng mới, trong đó Audio Twin ghép ẩn danh người dùng với người lạ có gu nhạc giống mình. Bad Bunny là nghệ sĩ được nghe nhiều nhất toàn cầu năm thứ năm.",
+    "en": "This year's recap adds nine features, including Audio Twin, which anonymously pairs users with strangers who share their taste. Bad Bunny is the world's most-streamed artist for a fifth time.",
+    "zh": "今年的年度回顾新增9项功能，其中“音乐双胞胎”会匿名为用户匹配音乐品味相近的陌生人。Bad Bunny第五次成为全球播放量最高的艺人。",
+    "ko": "올해 결산에는 취향이 비슷한 낯선 사람과 익명으로 연결해 주는 오디오 트윈 등 9가지 새 기능이 추가됐습니다. 배드 버니는 다섯 번째로 전 세계 최다 스트리밍 아티스트가 됐습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "02/12/2026",
@@ -650,78 +848,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "30/11/2026",
-   "source": "Insurance Business",
-   "url": "https://insurancebusinessmag.com/us/news/technology/anthropic-slams-the-brakes-on-ai-development-again--should-we-be-worried-599341.aspx",
-   "t": {
-    "vi": "Anthropic hoãn huấn luyện mô hình AI thế hệ mới ít nhất sáu tuần",
-    "en": "Anthropic delays training its next AI model by at least six weeks",
-    "zh": "Anthropic将下一代AI模型训练推迟至少六周",
-    "ko": "앤트로픽, 차세대 AI 모델 학습 최소 6주 연기"
-   },
-   "s": {
-    "vi": "Trong bài luận mới, CEO Dario Amodei cho biết Anthropic lùi việc tiền huấn luyện mô hình tiếp theo từ tháng 11 sang tháng 1 để tập trung vào bảo mật và an toàn. Ông cũng đề xuất năm nguyên tắc cho luật quản lý AI tiên tiến, như kiểm thử độc lập.",
-    "en": "In a new essay, CEO Dario Amodei said Anthropic is pushing pretraining of its next model from November to January to focus on security and safety. He also proposed five principles for frontier AI legislation, including independent testing.",
-    "zh": "首席执行官达里奥·阿莫代伊在新文章中表示，Anthropic将下一代模型的预训练从11月推迟到1月，以专注于安全工作。他还为前沿AI立法提出五项原则，包括独立测试。",
-    "ko": "다리오 아모데이 CEO는 새 에세이에서 차세대 모델 사전학습을 11월에서 1월로 미뤄 보안과 안전에 집중한다고 밝혔습니다. 그는 독립 테스트 등 첨단 AI 입법을 위한 다섯 가지 원칙도 제안했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/11/2026",
-   "source": "Reuters (The Korea Times)",
-   "url": "https://www.koreatimes.co.kr/world/20261201/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-of-huangs-hearings",
-   "t": {
-    "vi": "Nvidia buộc đối tác đám mây nước ngoài xác minh vị trí chip AI",
-    "en": "Nvidia requires foreign cloud partners to verify AI chip locations",
-    "zh": "英伟达要求海外云服务商核实AI芯片位置",
-    "ko": "엔비디아, 해외 클라우드 업체에 AI 칩 위치 검증 의무화"
-   },
-   "s": {
-    "vi": "Nvidia yêu cầu các nhà cung cấp đám mây ngoài Mỹ thuê chip của hãng dùng phần mềm Fleet Intelligence để chứng minh vị trí chip, đồng thời lập thêm ba vị trí lãnh đạo về tuân thủ và an ninh. Động thái diễn ra ngay trước các phiên điều trần của CEO Jensen Huang tại Quốc hội Mỹ.",
-    "en": "Nvidia is requiring non-US cloud providers that rent its chips to use Fleet Intelligence software to prove where the chips are, and has created three senior compliance and security roles. The move comes just before CEO Jensen Huang's hearings in the US Congress.",
-    "zh": "英伟达要求租用其芯片的美国以外云服务商使用Fleet Intelligence软件证明芯片所在位置，并新设三个合规与安全高管职位。此举正值首席执行官黄仁勋赴美国国会听证前夕。",
-    "ko": "엔비디아는 자사 칩을 임대하는 미국 외 클라우드 업체에 '플릿 인텔리전스'로 칩 위치를 증명하도록 하고, 준법·보안 고위직 3개를 신설했습니다. 젠슨 황 CEO의 미 의회 청문회 직전에 나온 조치입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/11/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/khoa-hoc/hang-tram-san-pham-cong-nghe-sap-duoc-trinh-dien-quanh-ho-guom-20261130181855405.htm",
-   "t": {
-    "vi": "TECHFEST Việt Nam 2026 sẽ trưng bày hàng trăm sản phẩm công nghệ quanh hồ Gươm",
-    "en": "TECHFEST Vietnam 2026 to showcase hundreds of tech products around Hoan Kiem Lake",
-    "zh": "2026越南TECHFEST将在还剑湖畔展示数百款科技产品",
-    "ko": "테크페스트 베트남 2026, 호안끼엠 호수 주변서 기술 제품 수백 종 전시"
-   },
-   "s": {
-    "vi": "Sự kiện diễn ra từ 11 đến 13/12 tại Hà Nội với hơn 400 gian hàng, khoảng 30 diễn đàn và dự kiến đón 50.000 đến 60.000 lượt khách. Việt Nam hiện có hơn 4.000 tổ chức khởi nghiệp và ba kỳ lân công nghệ.",
-    "en": "The event runs December 11 to 13 in Hanoi with more than 400 booths and about 30 forums, expecting 50,000 to 60,000 visitors. Vietnam now has more than 4,000 startup organizations and three tech unicorns.",
-    "zh": "活动将于12月11日至13日在河内举行，设400多个展位和约30场论坛，预计吸引5万至6万人次。越南目前有4000多个创业组织和三家科技独角兽。",
-    "ko": "행사는 12월 11~13일 하노이에서 400여 개 부스와 약 30개 포럼으로 열리며 5만~6만 명이 찾을 전망입니다. 베트남에는 현재 4천여 개 스타트업 조직과 유니콘 3곳이 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/11/2026",
-   "source": "Fast Company",
-   "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk",
-   "t": {
-    "vi": "Cổ phiếu Tesla tăng khi thương vụ sáp nhập với SpaceX đến gần",
-    "en": "Tesla shares rise as a merger with SpaceX draws closer",
-    "zh": "特斯拉与SpaceX合并临近，特斯拉股价上涨",
-    "ko": "스페이스X와 합병 임박 소식에 테슬라 주가 상승"
-   },
-   "s": {
-    "vi": "Theo Wall Street Journal, Tesla và SpaceX có thể công bố sáp nhập trước cuối năm, tạo ra công ty trị giá hơn 3.000 tỷ USD. Cổ đông Tesla được cho là có thể nhận mức giá cao hơn ít nhất 20% so với giá đóng cửa gần nhất.",
-    "en": "According to the Wall Street Journal, Tesla and SpaceX could announce a merger before year-end, creating a company worth over 3 trillion dollars. Tesla shareholders may reportedly get at least a 20 percent premium over the latest closing price.",
-    "zh": "据《华尔街日报》报道，特斯拉与SpaceX可能在年底前宣布合并，合并后公司估值超过3万亿美元。据称特斯拉股东可获得较最近收盘价至少20%的溢价。",
-    "ko": "월스트리트저널에 따르면 테슬라와 스페이스X가 연내 합병을 발표할 수 있으며, 합병 회사 가치는 3조 달러를 넘습니다. 테슬라 주주는 최근 종가 대비 최소 20% 프리미엄을 받을 수 있다고 합니다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "01/12/2026",
    "source": "PPC Land",
@@ -737,24 +863,6 @@
     "en": "Nielsen paid 13.60 dollars per share in cash, taking DoubleVerify off the New York Stock Exchange 116 days after the deal was signed. The DV brand stays and will operate independently from Nielsen.",
     "zh": "尼尔森以每股13.60美元现金完成交易，DoubleVerify在签约116天后从纽约证券交易所退市。DV品牌将保留，并独立于尼尔森运营。",
     "ko": "닐슨은 주당 13.60달러를 현금으로 지급해 계약 116일 만에 더블베리파이를 뉴욕증권거래소에서 상장폐지했습니다. DV 브랜드는 유지되며 닐슨과 독립적으로 운영됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/11/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-   "t": {
-    "vi": "Apple Music ra mắt Replay 2026 và bảng thống kê nghe nhạc trọn đời",
-    "en": "Apple Music launches Replay 2026 and a lifetime listening dashboard",
-    "zh": "Apple Music推出Replay 2026及终身收听统计面板",
-    "ko": "애플 뮤직, '리플레이 2026'과 평생 청취 기록 대시보드 공개"
-   },
-   "s": {
-    "vi": "Bản tổng kết năm mới cho phép người dùng chia sẻ nghệ sĩ, album và bài hát nghe nhiều nhất dưới dạng ảnh hoặc video. Tính năng Replay All Time hiển thị toàn bộ lịch sử nghe nhạc quanh năm, còn nghệ sĩ có thêm số liệu về người nghe.",
-    "en": "The redesigned yearly recap lets users share their top artists, albums and songs as images or videos. The new Replay All Time shows a subscriber's full listening history year-round, and artists get listener analytics.",
-    "zh": "全新的年度回顾让用户以图片或视频分享最常听的艺人、专辑和歌曲。新功能Replay All Time全年展示订阅者的完整收听历史，艺人也可获得听众数据。",
-    "ko": "새로워진 연말 결산은 가장 많이 들은 아티스트·앨범·곡을 이미지나 영상으로 공유할 수 있게 합니다. '리플레이 올 타임'은 전체 청취 기록을 연중 보여주며, 아티스트는 청취자 분석을 받습니다."
    }
   },
   {
@@ -791,114 +899,6 @@
     "en": "A new Wix app lets merchants pick a product and have AI generate a short user-style video ad for TikTok, Reels and YouTube Shorts. The free plan includes 10 credits a month, with paid plans from 10 dollars.",
     "zh": "Wix上的新应用让商家选择一款商品，由AI自动生成适用于TikTok、Reels和YouTube Shorts的用户风格短视频广告。免费版每月10个点数，付费版每月10美元起。",
     "ko": "윅스의 새 앱은 판매자가 상품을 고르면 AI가 틱톡·릴스·유튜브 쇼츠용 사용자 제작 스타일의 짧은 영상 광고를 만들어 줍니다. 무료 요금제는 월 10크레딧, 유료는 10달러부터입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/11/2026",
-   "source": "Việt Báo",
-   "url": "https://vietbao.vn/vi-sao-facebook-thong-bao-se-xoa-tai-khoan-clone-trong-thang-12-toi-day-617566.html",
-   "t": {
-    "vi": "Facebook thông báo xóa trang cá nhân phụ sau ngày 14/12",
-    "en": "Facebook says it will delete secondary profiles after December 14",
-    "zh": "Facebook通知将在12月14日后删除附属个人主页",
-    "ko": "페이스북, 12월 14일 이후 보조 프로필 삭제 예고"
-   },
-   "s": {
-    "vi": "Một số người dùng nhận thông báo trang cá nhân phụ, tính năng Meta ra mắt năm 2023, sẽ bị vô hiệu hóa rồi xóa vĩnh viễn, còn tài khoản chính không bị ảnh hưởng. Người dùng nên tải dữ liệu và chuyển quyền quản trị nhóm sang tài khoản chính.",
-    "en": "Some users were notified that secondary profiles, a feature Meta launched in 2023, will be deactivated and permanently deleted, while main accounts are unaffected. Users are advised to download their data and move group admin roles to their main profile.",
-    "zh": "部分用户收到通知，Meta于2023年推出的附属个人主页将被停用并永久删除，主账户不受影响。建议用户下载数据，并将群组管理权转移到主账户。",
-    "ko": "일부 사용자는 메타가 2023년 도입한 보조 프로필이 비활성화된 뒤 영구 삭제된다는 알림을 받았으며, 기본 계정은 영향이 없습니다. 데이터를 내려받고 그룹 관리자 권한을 기본 프로필로 옮기는 것이 좋습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/11/2026",
-   "source": "TrendForce",
-   "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
-   "t": {
-    "vi": "Amazon tính bán thẳng chip AI Trainium để cạnh tranh Nvidia",
-    "en": "Amazon plans to sell its Trainium AI chips directly to rival Nvidia",
-    "zh": "亚马逊拟直接对外销售Trainium AI芯片，挑战英伟达",
-    "ko": "아마존, 트레이니엄 AI 칩 직접 판매로 엔비디아에 도전"
-   },
-   "s": {
-    "vi": "Theo Bloomberg, Amazon chuẩn bị bán hệ thống chip Trainium cho khách hàng bên ngoài, lô hàng đầu dự kiến vào cuối năm 2027. Mảng chip của hãng đang tăng trưởng hơn gấp đôi mỗi năm, nhưng nguồn cung tiến trình 3 nanomet của TSMC là thách thức lớn.",
-    "en": "Bloomberg reports Amazon is preparing to sell Trainium systems to outside customers, with first shipments expected in late 2027. Its chip business is more than doubling each year, but securing TSMC 3-nanometer capacity is a key challenge.",
-    "zh": "据彭博社报道，亚马逊正准备向外部客户销售Trainium系统，首批预计2027年底出货。其芯片业务年增长超过一倍，但台积电3纳米产能是主要挑战。",
-    "ko": "블룸버그에 따르면 아마존은 트레이니엄 시스템을 외부 고객에게 판매할 준비를 하고 있으며 첫 출하는 2027년 말로 예상됩니다. 칩 사업은 매년 두 배 이상 성장 중이지만 TSMC 3나노 생산능력 확보가 관건입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/11/2026",
-   "source": "Newsmax (Yahoo News)",
-   "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html",
-   "t": {
-    "vi": "Mỹ có thể siết kiểm soát nếu chip Nvidia mới nhất lọt vào Trung Quốc",
-    "en": "US may tighten controls if Nvidia's newest chips reached China",
-    "zh": "美官员称若英伟达最新芯片流入中国将收紧管制",
-    "ko": "미국, 엔비디아 최신 칩 중국 유입 시 통제 강화 시사"
-   },
-   "s": {
-    "vi": "Cố vấn kinh tế Nhà Trắng Kevin Hassett nói Mỹ sẽ phải siết biện pháp bảo vệ xuất khẩu nếu chip Nvidia đời mới nhất đến được Trung Quốc, dù ông chưa xác nhận điều đó đã xảy ra. Phát biểu đưa ra sau tin chip Blackwell bị phát hiện tại một trung tâm dữ liệu ở Thượng Hải.",
-    "en": "White House economic adviser Kevin Hassett said the US would have to tighten export safeguards if Nvidia's newest chips have reached China, though he did not confirm that they had. The remarks follow reports of Blackwell chips found at a Shanghai data center.",
-    "zh": "白宫经济顾问哈西特表示，如果英伟达最新芯片已流入中国，美国将不得不收紧出口防护措施，但他未证实此事。此前有报道称上海一处数据中心发现了Blackwell芯片。",
-    "ko": "케빈 해싯 백악관 경제 고문은 엔비디아 최신 칩이 중국에 들어갔다면 수출 안전장치를 강화해야 한다고 말했지만 사실 여부는 확인하지 않았습니다. 상하이 데이터센터에서 블랙웰 칩이 발견됐다는 보도 이후 나온 발언입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/11/2026",
-   "source": "Tech Times",
-   "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
-   "t": {
-    "vi": "Hội nghị AWS re:Invent 2026 khai mạc, Sam Altman lên sân khấu cùng CEO AWS",
-    "en": "AWS re:Invent 2026 opens, with Sam Altman joining the AWS CEO keynote",
-    "zh": "AWS re:Invent 2026开幕，萨姆·奥尔特曼将亮相CEO主题演讲",
-    "ko": "AWS 리인벤트 2026 개막, 샘 올트먼 CEO 기조연설 합류"
-   },
-   "s": {
-    "vi": "Hội nghị điện toán đám mây lớn nhất năm của Amazon diễn ra tại Las Vegas từ 30/11 đến 4/12 với hơn 2.200 phiên và khoảng 60.000 người tham dự. CEO OpenAI Sam Altman sẽ góp mặt trong bài phát biểu của CEO AWS Matt Garman ngày 1/12.",
-    "en": "Amazon's biggest cloud conference runs in Las Vegas from November 30 to December 4, with over 2,200 sessions and some 60,000 attendees. OpenAI CEO Sam Altman will appear in AWS CEO Matt Garman's keynote on December 1.",
-    "zh": "亚马逊年度最大云计算大会于11月30日至12月4日在拉斯维加斯举行，设有2200多场会议，预计约6万人参加。OpenAI首席执行官奥尔特曼将在12月1日AWS首席执行官加曼的主题演讲中亮相。",
-    "ko": "아마존 최대 클라우드 행사가 11월 30일부터 12월 4일까지 라스베이거스에서 열리며 2,200개 이상 세션에 약 6만 명이 참석합니다. 오픈AI CEO 샘 올트먼은 12월 1일 맷 가먼 AWS CEO 기조연설에 등장합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/11/2026",
-   "source": "AP (ABC News)",
-   "url": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
-   "t": {
-    "vi": "Cyber Monday có thể lập kỷ lục mua sắm trực tuyến hơn 15 tỷ USD",
-    "en": "Cyber Monday could set an online spending record above 15 billion dollars",
-    "zh": "网络星期一线上消费有望创下逾150亿美元纪录",
-    "ko": "사이버 먼데이, 온라인 지출 150억 달러 넘는 신기록 전망"
-   },
-   "s": {
-    "vi": "Adobe dự báo doanh số trực tuyến tại Mỹ trong ngày Cyber Monday lần đầu vượt 15 tỷ USD, tăng khoảng 6% so với năm ngoái. Trước đó, người Mỹ đã chi hơn 7 tỷ USD trong Lễ Tạ ơn và 13,1 tỷ USD trong Black Friday.",
-    "en": "Adobe expects US online sales on Cyber Monday to top 15 billion dollars for the first time, about 6% more than last year. Shoppers already spent over 7 billion on Thanksgiving and 13.1 billion on Black Friday.",
-    "zh": "Adobe预计美国网络星期一线上销售额将首次突破150亿美元，同比增长约6%。此前感恩节消费超过70亿美元，黑色星期五达131亿美元。",
-    "ko": "어도비는 사이버 먼데이 미국 온라인 매출이 처음으로 150억 달러를 넘어 작년보다 약 6% 늘 것으로 전망했습니다. 앞서 추수감사절에는 70억 달러 이상, 블랙프라이데이에는 131억 달러가 지출됐습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/11/2026",
-   "source": "DigitalToday",
-   "url": "https://www.digitaltoday.co.kr/en/view/132625/about-15-percent-of-chatgpt-chats-are-life-advice-half-on-relationships",
-   "t": {
-    "vi": "Khoảng 15% cuộc trò chuyện ChatGPT là xin lời khuyên cuộc sống",
-    "en": "About 15% of ChatGPT chats seek life advice",
-    "zh": "约15%的ChatGPT对话是在寻求生活建议",
-    "ko": "챗GPT 대화의 약 15%는 인생 조언 요청"
-   },
-   "s": {
-    "vi": "Theo tài liệu nội bộ OpenAI mà New York Times dẫn lại, khoảng 15% cuộc trò chuyện trên ChatGPT là hỏi lời khuyên cuộc sống, một nửa trong đó liên quan đến các mối quan hệ. Xu hướng này đặt ra câu hỏi về việc AI có nên đồng tình quá mức với người dùng hay không.",
-    "en": "Internal OpenAI documents cited by The New York Times show about 15% of ChatGPT conversations seek life advice, half of them about relationships. The trend raises questions about whether AI agrees with users too readily.",
-    "zh": "《纽约时报》援引OpenAI内部文件称，约15%的ChatGPT对话是在寻求生活建议，其中一半涉及人际关系。这一趋势引发了AI是否过度迎合用户的讨论。",
-    "ko": "뉴욕타임스가 인용한 오픈AI 내부 문서에 따르면 챗GPT 대화의 약 15%가 인생 조언 요청이며 그중 절반은 인간관계에 관한 것입니다. AI가 사용자에게 지나치게 동조하는지에 대한 의문도 제기됩니다."
    }
   }
  ]
