@@ -5,6 +5,204 @@
    "cat": "tech",
    "d": "02/12/2026",
    "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "t": {
+    "vi": "Character.AI phá sản sắp bán dữ liệu 21 triệu người dùng với giá 10 triệu USD",
+    "en": "Bankrupt Character.AI set to sell data on 21 million users for $10 million",
+    "zh": "破产的Character.AI拟以1000万美元出售2100万用户数据",
+    "ko": "파산한 캐릭터AI, 이용자 2,100만 명 데이터 1,000만 달러에 매각 추진"
+   },
+   "s": {
+    "vi": "Dữ liệu gồm nội dung trò chuyện, địa chỉ IP và vị trí của 21 triệu tài khoản tại Mỹ. 42 tổng chưởng lý bang đã phản đối vì lo người mua không phải tôn trọng chính sách bảo mật cũ.",
+    "en": "The data covers chats, IP addresses and location details from 21 million US accounts. Forty-two state attorneys general have objected, fearing the buyer would not be bound by the old privacy policy.",
+    "zh": "这些数据包括美国2100万个账户的聊天记录、IP地址和位置信息。42位州总检察长提出反对，担心买家不必遵守原有隐私政策。",
+    "ko": "데이터에는 미국 계정 2,100만 개의 대화 내용, IP 주소, 위치 정보가 포함됩니다. 42개 주 법무장관은 인수자가 기존 개인정보 정책을 지키지 않을 수 있다며 반대했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "t": {
+    "vi": "Dữ liệu robot mã nguồn mở bùng nổ trên Hugging Face",
+    "en": "Open-source robotics data surges on Hugging Face",
+    "zh": "Hugging Face上的开源机器人数据激增",
+    "ko": "허깅페이스에서 오픈소스 로봇 데이터 급증"
+   },
+   "s": {
+    "vi": "Báo cáo mới của Hugging Face cho thấy năm 2026, robot đã thành nhóm dữ liệu phổ biến thứ hai, chỉ sau tạo văn bản. Hàng nghìn người đang chia sẻ dữ liệu ghi từ robot của mình để huấn luyện AI vật lý.",
+    "en": "A new Hugging Face report shows robotics became the second most popular dataset category in 2026, behind only text generation. Thousands of people are sharing data recorded from their own robots to train physical AI.",
+    "zh": "Hugging Face最新报告显示，2026年机器人已成为第二大热门数据集类别，仅次于文本生成。数千人正在分享自家机器人记录的数据，用于训练物理AI。",
+    "ko": "허깅페이스의 새 보고서에 따르면 2026년 로봇 데이터는 텍스트 생성에 이어 두 번째로 인기 있는 데이터셋 분야가 됐습니다. 수천 명이 자신의 로봇에서 기록한 데이터를 공유해 물리 AI 학습에 쓰고 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/nvidia-thu-nho-ca-he-thong-xuong-chi-con-1-3-kich-thuoc-108-chip-ai-chuan-bi-cung-spacex-tien-vao-khong-gian-165261202150937272.chn",
+   "t": {
+    "vi": "Nvidia và SpaceX giới thiệu hệ thống AI Kyber Galaxy để đưa lên quỹ đạo",
+    "en": "Nvidia and SpaceX unveil Kyber Galaxy AI system bound for orbit",
+    "zh": "英伟达与SpaceX推出将送入轨道的Kyber Galaxy AI系统",
+    "ko": "엔비디아·스페이스X, 궤도용 AI 시스템 '카이버 갤럭시' 공개"
+   },
+   "s": {
+    "vi": "Hệ thống gồm 72 GPU Rubin và 36 CPU Vera, nhỏ bằng một phần ba hệ thống mặt đất tương đương và chịu được bức xạ. Nó sẽ được lắp vào vệ tinh của SpaceX, dự kiến có mặt năm 2027.",
+    "en": "The system packs 72 Rubin GPUs and 36 Vera CPUs into a third of the size of a comparable ground system and is radiation-tolerant. It will go into SpaceX satellites, with availability expected in 2027.",
+    "zh": "该系统集成72颗Rubin GPU和36颗Vera CPU，体积仅为同类地面系统的三分之一，并具备抗辐射能力。它将装入SpaceX卫星，预计2027年推出。",
+    "ko": "이 시스템은 루빈 GPU 72개와 베라 CPU 36개를 지상 시스템의 3분의 1 크기에 담았고 방사선에도 견딥니다. 스페이스X 위성에 탑재되며 2027년 출시가 예상됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/kinh-ai-cua-meta-sap-ket-noi-voi-xe-mercedes-benz-tien-loi-hon-nhung-cung-lam-day-len-lo-ngai-mat-an-toan-165261202111318868.chn",
+   "t": {
+    "vi": "Kính AI của Meta sắp kết nối với xe Mercedes-Benz",
+    "en": "Meta's AI glasses to connect with Mercedes-Benz cars",
+    "zh": "Meta AI眼镜将与梅赛德斯-奔驰汽车互联",
+    "ko": "메타 AI 안경, 메르세데스-벤츠 차량과 연동 예정"
+   },
+   "s": {
+    "vi": "Từ năm 2027, một số mẫu Mercedes chạy MB.OS sẽ chuyển chỉ đường và cuộc gọi sang kính của tài xế, trong khi nhạc vẫn phát qua loa xe. Tính năng tiện lợi nhưng cũng gây lo ngại về mất tập trung khi lái.",
+    "en": "From 2027, some Mercedes models running MB.OS will send directions and calls to the driver's glasses while music keeps playing through the car speakers. It is convenient but raises concerns about driver distraction.",
+    "zh": "从2027年起，部分搭载MB.OS的奔驰车型可将导航和来电转到驾驶员眼镜上，音乐仍由车内音响播放。这很方便，但也引发了分心驾驶的担忧。",
+    "ko": "2027년부터 MB.OS를 쓰는 일부 메르세데스 모델은 길 안내와 통화를 운전자 안경으로 보내고 음악은 차량 스피커로 계속 재생합니다. 편리하지만 운전 집중력 저하 우려도 나옵니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/fpt-bat-tay-ky-lan-ai-canada-cohere-nham-thi-truong-ai-tu-chu-ha-tang-cho-doanh-nghiep-165261202141335754.chn",
+   "t": {
+    "vi": "FPT hợp tác với kỳ lân AI Canada Cohere phát triển AI tự chủ",
+    "en": "FPT partners with Canadian AI unicorn Cohere on sovereign AI",
+    "zh": "FPT与加拿大AI独角兽Cohere合作开发主权AI",
+    "ko": "FPT, 캐나다 AI 유니콘 코히어와 소버린 AI 협력"
+   },
+   "s": {
+    "vi": "Hai bên ký biên bản ghi nhớ để phát triển AI chạy hoàn toàn trên hạ tầng của khách hàng, trước hết ở Việt Nam, Nhật Bản, Singapore và Canada. FPT sẽ lập trung tâm xuất sắc tại Hà Nội.",
+    "en": "The two signed an agreement to build AI that runs entirely on customers' own infrastructure, starting in Vietnam, Japan, Singapore and Canada. FPT will set up a center of excellence in Hanoi.",
+    "zh": "双方签署合作备忘录，开发完全运行在客户自有基础设施上的AI，首批市场为越南、日本、新加坡和加拿大。FPT将在河内设立卓越中心。",
+    "ko": "양측은 고객 자체 인프라에서만 구동되는 AI를 개발하는 양해각서를 맺었으며, 베트남·일본·싱가포르·캐나다에서 먼저 시작합니다. FPT는 하노이에 우수센터를 세울 예정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/12/2026",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/tphcm-khai-mac-tuan-le-doi-moi-sang-tao-2026-dua-ai-va-cong-nghe-luong-tu-vao-bai-toan-thuc-tien-100261202135033643.htm",
+   "t": {
+    "vi": "TP.HCM khai mạc Tuần lễ đổi mới sáng tạo 2026, tập trung AI và lượng tử",
+    "en": "Ho Chi Minh City opens 2026 innovation week focused on AI and quantum tech",
+    "zh": "胡志明市2026创新周开幕，聚焦AI与量子技术",
+    "ko": "호찌민시 2026 혁신 주간 개막, AI·양자기술에 초점"
+   },
+   "s": {
+    "vi": "Sự kiện WISE HCMC+ 2026 diễn ra từ 2 đến 4 tháng 12 với gần 300 gian trưng bày. Ban tổ chức dự kiến hơn 6.000 đại biểu và trên 300 nhà đầu tư, đối tác từ hơn 25 quốc gia và vùng lãnh thổ.",
+    "en": "WISE HCMC+ 2026 runs from December 2 to 4 with nearly 300 exhibition booths. Organizers expect over 6,000 delegates and more than 300 investors and partners from over 25 countries and territories.",
+    "zh": "WISE HCMC+ 2026于12月2日至4日举行，设有近300个展位。主办方预计将有6000多名代表以及来自25个以上国家和地区的300多家投资者和合作伙伴参加。",
+    "ko": "WISE HCMC+ 2026은 12월 2일부터 4일까지 열리며 부스가 약 300개입니다. 주최 측은 25개 이상 국가·지역에서 6,000명 넘는 대표단과 300곳 이상의 투자자·파트너가 참석할 것으로 예상합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "t": {
+    "vi": "Quỹ Planet A của Đức huy động 215 triệu USD, mở rộng ngoài công nghệ khí hậu",
+    "en": "Germany's Planet A raises $215 million, looking beyond climate tech",
+    "zh": "德国Planet A募资2.15亿美元，投资范围扩展至气候科技之外",
+    "ko": "독일 플래닛A, 2억1,500만 달러 펀드 조성…기후테크 넘어 확장"
+   },
+   "s": {
+    "vi": "Quỹ thứ hai trị giá 200 triệu euro, lớn hơn quỹ đầu 160 triệu euro, sẽ rót vào các công nghệ nền tảng ở châu Âu. Planet A dự kiến đầu tư khoảng 30 công ty và không đầu tư vào quốc phòng.",
+    "en": "The €200 million second fund, up from €160 million for the first, will back foundational technologies across Europe. Planet A plans about 30 investments and will not invest in defense.",
+    "zh": "第二期基金规模2亿欧元，高于首期的1.6亿欧元，将投资欧洲的基础技术。Planet A计划投资约30家公司，且不投国防领域。",
+    "ko": "두 번째 펀드는 2억 유로로 첫 펀드의 1억6천만 유로보다 크며 유럽의 기반 기술에 투자합니다. 플래닛A는 약 30곳에 투자할 계획이며 방위 산업에는 투자하지 않습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/khoa-hoc/chu-tich-hoi-dong-vinfuture-giai-ma-con-khat-nang-luong-cua-ai-20261202123210967.htm",
+   "t": {
+    "vi": "Chủ tịch Hội đồng VinFuture lý giải 'cơn khát' năng lượng của AI",
+    "en": "VinFuture Prize Council chair explains AI's hunger for energy",
+    "zh": "VinFuture奖理事会主席解读AI的能源饥渴",
+    "ko": "빈퓨처상 위원장, AI의 에너지 갈증을 설명하다"
+   },
+   "s": {
+    "vi": "Giáo sư Richard Friend cho biết một chip AI có thể tiêu thụ hơn 1 kW, trong khi bộ não người chỉ cần khoảng 20 W. Ông chỉ ra hướng đi như bán dẫn hữu cơ, chip 3D và pin mặt trời perovskite-silicon.",
+    "en": "Professor Richard Friend said one AI chip can draw over 1 kilowatt, while the human brain uses about 20 watts. He pointed to organic semiconductors, 3D chips and perovskite-silicon solar cells as ways forward.",
+    "zh": "理查德·弗兰德教授表示，一颗AI芯片功耗可超过1千瓦，而人脑仅约20瓦。他提出有机半导体、3D芯片和钙钛矿-硅太阳能电池等发展方向。",
+    "ko": "리처드 프렌드 교수는 AI 칩 하나가 1킬로와트 이상을 쓰는 반면 인간 뇌는 약 20와트만 쓴다고 말했습니다. 그는 유기 반도체, 3D 칩, 페로브스카이트-실리콘 태양전지를 대안으로 제시했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+   "t": {
+    "vi": "Disney+ và Hulu chính thức gộp thành một ứng dụng",
+    "en": "Disney+ and Hulu officially merge into one app",
+    "zh": "Disney+与Hulu正式合并为一个应用",
+    "ko": "디즈니플러스와 훌루, 하나의 앱으로 공식 통합"
+   },
+   "s": {
+    "vi": "Toàn bộ nội dung Hulu nay xem được ngay trong Disney+, kể cả hơn 100 kênh truyền hình trực tiếp cho thuê bao Hulu + Live TV. Ứng dụng và gói Hulu riêng vẫn tiếp tục tồn tại.",
+    "en": "All Hulu content is now available inside Disney+, including more than 100 live TV channels for Hulu + Live TV subscribers. The standalone Hulu app and plans remain available.",
+    "zh": "Hulu全部内容现可在Disney+内观看，Hulu + Live TV订户还可收看100多个直播频道。独立的Hulu应用和套餐仍将保留。",
+    "ko": "이제 훌루의 모든 콘텐츠를 디즈니플러스에서 볼 수 있으며, 훌루 + 라이브 TV 가입자는 100개 이상의 실시간 채널도 시청할 수 있습니다. 별도의 훌루 앱과 요금제도 계속 유지됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+   "t": {
+    "vi": "Meta chuẩn bị ra ứng dụng IRL khuyến khích người dùng gặp nhau ngoài đời",
+    "en": "Meta readies IRL, an app to get people offline",
+    "zh": "Meta筹备推出鼓励线下见面的应用IRL",
+    "ko": "메타, 오프라인 만남을 돕는 앱 'IRL' 준비"
+   },
+   "s": {
+    "vi": "Theo trang App Store, ứng dụng giúp tìm sự kiện quanh mình như nhạc sống, chợ phiên hay đêm đố vui và rủ bạn bè đi cùng. Ngày ra mắt dự kiến là 27/4/2027.",
+    "en": "According to its App Store listing, the app helps people find local events like live music, markets and trivia nights and make plans with friends. The expected launch date is April 27, 2027.",
+    "zh": "根据App Store页面，该应用帮助用户发现附近的现场音乐、市集和问答之夜等活动，并约朋友同行。预计上线日期为2027年4月27日。",
+    "ko": "앱스토어 정보에 따르면 이 앱은 라이브 음악, 장터, 퀴즈의 밤 같은 주변 행사를 찾고 친구와 약속을 잡도록 돕습니다. 출시 예정일은 2027년 4월 27일입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/12/2026",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026",
+   "t": {
+    "vi": "YouTube công bố danh sách nhà sáng tạo, bài hát và xu hướng nổi bật năm 2026",
+    "en": "YouTube reveals its top creators, songs and trends of 2026",
+    "zh": "YouTube公布2026年热门创作者、歌曲和趋势榜单",
+    "ko": "유튜브, 2026년 인기 크리에이터·노래·트렌드 발표"
+   },
+   "s": {
+    "vi": "Danh sách cuối năm gồm nhà sáng tạo, bài hát, nhạc Shorts và podcast hàng đầu. Tại Mỹ, trò chơi GTA VI và 'The Backrooms' nằm trong các chủ đề được xem nhiều nhất năm.",
+    "en": "The year-end lists cover top creators, songs, Shorts songs and podcasts. In the US, the game GTA VI and 'The Backrooms' were among the year's top trending topics.",
+    "zh": "年终榜单涵盖热门创作者、歌曲、Shorts歌曲和播客。在美国，游戏《GTA VI》和《The Backrooms》位列年度热门话题。",
+    "ko": "연말 목록에는 인기 크리에이터, 노래, 쇼츠 음악, 팟캐스트가 담겼습니다. 미국에서는 게임 GTA VI와 '더 백룸'이 올해 가장 인기 있는 주제에 포함됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
    "t": {
     "vi": "Amazon ra mắt Ergo, mô hình AI mở trọng số đầu tiên",
@@ -632,24 +830,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "Znews",
-   "url": "https://znews.vn/vu-khi-cuoi-cung-cua-dien-thoai-trung-quoc-post1699970.html",
-   "t": {
-    "vi": "Điện thoại Trung Quốc chuyển sang đua màn hình 240 Hz",
-    "en": "Chinese phone makers turn to 240 Hz screens as their next edge",
-    "zh": "中国手机厂商转向240Hz屏幕寻求新优势",
-    "ko": "중국 스마트폰 업체들, 240Hz 화면으로 새 경쟁력 모색"
-   },
-   "s": {
-    "vi": "Khi giá RAM và chip tăng làm mất lợi thế cấu hình, các hãng Trung Quốc chuyển sang đầu tư màn hình. TCL CSOT, Tianma, BOE và Visionox được cho là đang thử tấm nền 240 Hz, có thể xuất hiện trên điện thoại từ năm 2027.",
-    "en": "With rising RAM and chip prices eroding their spec advantage, Chinese brands are betting on displays. TCL CSOT, Tianma, BOE and Visionox are reportedly testing 240 Hz panels that could reach phones in 2027.",
-    "zh": "随着内存和芯片涨价削弱配置优势，中国品牌开始押注屏幕。据称TCL华星、天马、京东方和维信诺正在测试240Hz面板，最早可能在2027年用于手机。",
-    "ko": "램과 칩 가격 상승으로 사양 우위가 약해지자 중국 업체들이 디스플레이에 투자하고 있습니다. TCL CSOT, 톈마, BOE, 비전옥스가 240Hz 패널을 시험 중이며 2027년 스마트폰에 탑재될 수 있다고 합니다."
-   }
-  },
-  {
    "cat": "news",
    "d": "30/11/2026",
    "source": "Newsmax (Yahoo News)",
@@ -719,186 +899,6 @@
     "en": "Internal OpenAI documents cited by The New York Times show about 15% of ChatGPT conversations seek life advice, half of them about relationships. The trend raises questions about whether AI agrees with users too readily.",
     "zh": "《纽约时报》援引OpenAI内部文件称，约15%的ChatGPT对话是在寻求生活建议，其中一半涉及人际关系。这一趋势引发了AI是否过度迎合用户的讨论。",
     "ko": "뉴욕타임스가 인용한 오픈AI 내부 문서에 따르면 챗GPT 대화의 약 15%가 인생 조언 요청이며 그중 절반은 인간관계에 관한 것입니다. AI가 사용자에게 지나치게 동조하는지에 대한 의문도 제기됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/11/2026",
-   "source": "Znews",
-   "url": "https://znews.vn/buc-thu-gay-chan-dong-tu-nhan-vien-cu-openai-post1700041.html",
-   "t": {
-    "vi": "Thư gửi nhà đầu tư của cựu nhân viên OpenAI gây xôn xao giới công nghệ",
-    "en": "A former OpenAI researcher's investor letter stirs the tech world",
-    "zh": "前OpenAI研究员的投资者信函引发科技圈热议",
-    "ko": "전 오픈AI 연구원의 투자자 서한, 테크 업계 화제"
-   },
-   "s": {
-    "vi": "Leopold Aschenbrenner, nhà sáng lập quỹ Situational Awareness, viết thư dài 167 trang dự đoán AI sẽ làm đảo lộn giá trị tài sản và Anthropic có thể thành công ty sinh lời nhất thế giới vào cuối 2027. Theo WSJ, quỹ này mất 65% giá trị đầu tư trong quý III.",
-    "en": "Leopold Aschenbrenner, founder of the Situational Awareness fund, wrote a 167-page letter predicting AI will upend asset values and that Anthropic could be the world's most profitable company by late 2027. The WSJ says the fund lost 65% of its investment value in the third quarter.",
-    "zh": "Situational Awareness基金创始人阿申布伦纳撰写了167页的信函，预测AI将颠覆资产价值，Anthropic可能在2027年底成为全球最赚钱的公司。据《华尔街日报》报道，该基金第三季度投资价值下跌65%。",
-    "ko": "시추에이셔널 어웨어니스 펀드 창업자 레오폴드 아셴브레너는 167쪽 서한에서 AI가 자산 가치를 뒤흔들고 앤트로픽이 2027년 말 세계에서 가장 수익성 높은 기업이 될 수 있다고 전망했습니다. WSJ에 따르면 이 펀드는 3분기에 투자 가치의 65%를 잃었습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/11/2026",
-   "source": "Việt Giải Trí",
-   "url": "https://vietgiaitri.com/viet-nam-lai-co-mxh-moi-nhung-cau-hoi-tung-lam-kho-lotus-va-gapo-van-chua-co-loi-dap-20261130i7824694/",
-   "t": {
-    "vi": "Việt Nam có thêm mạng xã hội MAYogu nhắm tới Gen Z",
-    "en": "Vietnam gets a new social network, MAYogu, aimed at Gen Z",
-    "zh": "越南推出面向Z世代的新社交网络MAYogu",
-    "ko": "베트남, Z세대 겨냥한 새 소셜네트워크 MAYogu 등장"
-   },
-   "s": {
-    "vi": "Mạng xã hội MAYogu ra mắt trong tháng 11 với các cộng đồng do người dùng tạo gọi là Hẻm và phòng chat nhóm ngẫu nhiên, dành cho người từ 16 tuổi. Số người dùng, nguồn vốn và nơi lưu trữ dữ liệu chưa được công bố, gợi nhớ những khó khăn của Lotus và Gapo trước đây.",
-    "en": "MAYogu launched in November with user-created communities called Hem and random group chat rooms, for users aged 16 and up. Its user numbers, funding and data storage location have not been disclosed, recalling the struggles of Lotus and Gapo.",
-    "zh": "MAYogu于11月上线，提供名为Hem的用户自建社区和随机群聊，面向16岁以上用户。其用户数、融资和数据存储地点尚未公布，让人想起Lotus和Gapo此前的困境。",
-    "ko": "MAYogu는 11월 출시됐으며 '헴'이라는 사용자 커뮤니티와 무작위 그룹 채팅방을 제공하고 16세 이상이 대상입니다. 사용자 수, 투자 규모, 데이터 저장 위치는 공개되지 않아 과거 로터스와 가포의 어려움을 떠올리게 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/11/2026",
-   "source": "Kênh14",
-   "url": "https://kenh14.vn/cong-an-thong-bao-nhan-cuoc-goi-sau-khong-nen-bat-may-khong-ket-ban-zalo-215261130100428622.chn",
-   "t": {
-    "vi": "Công an cảnh báo chiêu dụ trẻ em qua Facebook, TikTok và Zalo",
-    "en": "Police warn of schemes luring minors via Facebook, TikTok and Zalo",
-    "zh": "越南警方警告不法分子借Facebook、TikTok和Zalo引诱未成年人",
-    "ko": "베트남 경찰, 페이스북·틱톡·잘로 통한 미성년자 유인 경고"
-   },
-   "s": {
-    "vi": "Công an tỉnh Khánh Hòa cảnh báo kẻ xấu dùng mạng xã hội mời trẻ vị thành niên làm việc nhẹ lương cao ở quán bar, karaoke, có thể dẫn tới mua bán người. Phụ huynh và các em được khuyên không kết bạn người lạ, không gửi ảnh giấy tờ và gọi đường dây 111 hoặc 113 khi cần.",
-    "en": "Khanh Hoa police warn that criminals use social media to offer minors easy, well-paid jobs at bars and karaoke venues, which can lead to trafficking. Families are advised not to befriend strangers or send ID photos, and to call hotlines 111 or 113 when needed.",
-    "zh": "庆和省警方警告，不法分子利用社交媒体以轻松高薪为诱饵，招揽未成年人到酒吧、卡拉OK工作，可能导致人口贩卖。警方建议不要添加陌生人、不要发送证件照片，必要时拨打111或113热线。",
-    "ko": "칸호아성 경찰은 범죄자들이 소셜미디어로 미성년자에게 바나 노래방의 고수익 일자리를 제안해 인신매매로 이어질 수 있다고 경고했습니다. 낯선 사람과 친구를 맺거나 신분증 사진을 보내지 말고 필요하면 111이나 113에 신고하라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/11/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-   "t": {
-    "vi": "Uber và Nuro thử xe tự lái trên đường phố San Francisco",
-    "en": "Uber and Nuro test driverless cars on San Francisco streets",
-    "zh": "Uber与Nuro在旧金山街头测试无人驾驶汽车",
-    "ko": "우버와 누로, 샌프란시스코 도로에서 자율주행차 시험"
-   },
-   "s": {
-    "vi": "Uber và Nuro bắt đầu chạy thử vài chục xe SUV Lucid Gravity không người lái tại San Francisco, dự kiến tăng lên hàng trăm xe khi mở dịch vụ thương mại vào năm sau. Đây là thách thức trực tiếp với Waymo ngay trên sân nhà.",
-    "en": "Uber and Nuro have begun testing a few dozen driverless Lucid Gravity SUVs in San Francisco, aiming for hundreds once paid service starts next year. It is a direct challenge to Waymo on its home turf.",
-    "zh": "Uber与Nuro已在旧金山开始测试数十辆无人驾驶Lucid Gravity SUV，计划明年商业服务启动后扩大到数百辆，直接挑战Waymo的大本营。",
-    "ko": "우버와 누로가 샌프란시스코에서 무인 루시드 그래비티 SUV 수십 대의 시험 운행을 시작했으며, 내년 상용 서비스 때 수백 대로 늘릴 계획입니다. 웨이모의 안방을 직접 겨냥한 행보입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/11/2026",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
-   "t": {
-    "vi": "Triều Tiên giới thiệu chatbot AI tự phát triển 'Suối nguồn trí tuệ'",
-    "en": "North Korea shows off its homegrown 'Fountain of Wisdom' AI chatbot",
-    "zh": "朝鲜展示自主研发的“智慧之泉”AI聊天机器人",
-    "ko": "북한, 자체 개발 AI 챗봇 '지혜의 샘' 공개"
-   },
-   "s": {
-    "vi": "Chatbot do Đại học Kim Il Sung phát triển, tập trung trả lời câu hỏi khoa học kỹ thuật và chặn các câu hỏi chính trị xã hội. Người dùng được cảnh báo phải tự chịu trách nhiệm về hậu quả khi sử dụng.",
-    "en": "Built by Kim Il Sung University, the chatbot focuses on science and technology questions and blocks socio-political ones. Users are warned they are fully responsible for any consequences.",
-    "zh": "该聊天机器人由金日成综合大学开发，专注于科技类问题，并屏蔽社会政治类提问。系统提醒用户须对使用后果承担全部责任。",
-    "ko": "김일성종합대학이 개발한 이 챗봇은 과학기술 질문에 집중하고 사회·정치 질문은 차단합니다. 사용자는 결과에 전적으로 책임진다는 경고를 받습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/11/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/sinh-vien-phat-trien-kinh-phien-dich-cho-nguoi-khiem-thinh-5147760.html",
-   "t": {
-    "vi": "Sinh viên Đà Nẵng làm kính AR phiên dịch cho người khiếm thính",
-    "en": "Da Nang students build AR glasses that translate for deaf people",
-    "zh": "岘港大学生研发为听障人士翻译的AR眼镜",
-    "ko": "다낭 대학생들, 청각장애인용 AR 통역 안경 개발"
-   },
-   "s": {
-    "vi": "Nhóm sinh viên Đại học Sư phạm Kỹ thuật Đà Nẵng phát triển kính SignSound, chuyển lời nói tiếng Việt thành nhân vật 3D làm ngôn ngữ ký hiệu với độ trễ dưới 0,2 giây. Nhóm đã thương mại hóa phần mềm và cung cấp bộ công cụ cho nhà phát triển.",
-    "en": "Students at the University of Technology and Education in Da Nang built SignSound glasses, which turn spoken Vietnamese into a 3D sign-language avatar with under 0.2 seconds of delay. The team already sells the software and offers a developer kit.",
-    "zh": "岘港理工师范大学的学生研发了SignSound眼镜，可将越南语语音转换为3D手语虚拟人物，延迟不到0.2秒。团队已将软件商业化，并提供开发工具包。",
-    "ko": "다낭 기술교육대 학생들이 베트남어 음성을 3D 수어 아바타로 바꿔 주는 SignSound 안경을 개발했으며, 지연 시간은 0.2초 미만입니다. 팀은 이미 소프트웨어를 판매하고 개발자 키트도 제공합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
-   "t": {
-    "vi": "Google dừng xây trung tâm dữ liệu AI ở Bỉ vì tranh chấp giấy phép",
-    "en": "Google halts its Belgian AI data centre over a permit dispute",
-    "zh": "谷歌因许可证纠纷暂停比利时AI数据中心建设",
-    "ko": "구글, 허가 분쟁으로 벨기에 AI 데이터센터 공사 중단"
-   },
-   "s": {
-    "vi": "Google đã ngừng thi công trung tâm dữ liệu AI trị giá khoảng 1 tỷ euro tại Farciennes sau khi chính quyền vùng Wallonia cho rằng dự án thiếu giấy phép hợp lệ. Google đang kháng cáo lên Hội đồng Nhà nước Bỉ.",
-    "en": "Google stopped work on its roughly one-billion-euro AI data centre in Farciennes after Wallonia officials said it lacked a valid permit. Google is appealing to Belgium's Council of State.",
-    "zh": "瓦隆大区官员称项目缺乏有效许可证后，谷歌暂停了位于法尔西安、价值约10亿欧元的AI数据中心施工。谷歌正向比利时国务委员会上诉。",
-    "ko": "왈로니아 당국이 유효한 허가가 없다고 밝히자 구글은 약 10억 유로 규모의 파르시엔 AI 데이터센터 공사를 멈췄습니다. 구글은 벨기에 국무원에 이의를 제기한 상태입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/11/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/khoi-cong-nha-may-chip-ban-dan-va-robot-tai-hung-yen-5150263.html",
-   "t": {
-    "vi": "Khởi công nhà máy chip bán dẫn và robot tại Hưng Yên",
-    "en": "Construction begins on chip and robot factories in Hung Yen",
-    "zh": "兴安省半导体芯片和机器人工厂动工",
-    "ko": "흥옌성에 반도체 칩·로봇 공장 착공"
-   },
-   "s": {
-    "vi": "Geleximco và hãng Chery khởi công nhà máy chip vốn giai đoạn đầu khoảng 70 triệu USD, công suất 47 triệu chip mỗi năm, cùng nhà máy robot khoảng 30 triệu USD. Nhà máy robot dự kiến hoạt động cuối năm 2027, nhà máy chip vào năm 2028.",
-    "en": "Geleximco and Chery broke ground on a chip plant with about 70 million dollars in first-phase investment and capacity of 47 million chips a year, plus a 30-million-dollar robot plant. The robot plant should open in late 2027 and the chip plant in 2028.",
-    "zh": "Geleximco与奇瑞动工建设一期投资约7000万美元、年产4700万颗芯片的工厂，以及投资约3000万美元的机器人工厂。机器人工厂预计2027年底投产，芯片工厂2028年投产。",
-    "ko": "게렉심코와 체리가 1단계 투자 약 7천만 달러, 연간 4,700만 개 생산 규모의 칩 공장과 3천만 달러 규모의 로봇 공장을 착공했습니다. 로봇 공장은 2027년 말, 칩 공장은 2028년 가동 예정입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/11/2026",
-   "source": "Unite.AI",
-   "url": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/",
-   "t": {
-    "vi": "Startup tạo ứng dụng bằng AI Rocket của Ấn Độ sắp đóng cửa",
-    "en": "Indian AI app builder Rocket is shutting down",
-    "zh": "印度AI应用构建初创公司Rocket即将关闭",
-    "ko": "인도 AI 앱 빌더 스타트업 로켓, 서비스 종료"
-   },
-   "s": {
-    "vi": "Rocket, đối thủ của Lovable và Replit, sẽ ngừng hoạt động ngày 31/12 sau khi nhà đầu tư hủy vòng gọi vốn. Người dùng chỉ còn được tạo ứng dụng đến ngày 5/12 và nên xuất dự án sớm.",
-    "en": "Rocket, a rival to Lovable and Replit, will close on December 31 after investors cancelled a planned funding round. Users can keep building only until December 5 and should export their projects.",
-    "zh": "作为Lovable和Replit的竞争对手，Rocket在投资方取消融资后将于12月31日停止运营。用户只能使用到12月5日，应尽早导出项目。",
-    "ko": "러버블·리플릿의 경쟁사인 로켓은 투자자들이 예정된 투자를 취소하면서 12월 31일 문을 닫습니다. 사용자는 12월 5일까지만 앱을 만들 수 있어 프로젝트를 미리 내보내야 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/11/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-   "t": {
-    "vi": "Người dùng bị Hinge cấm vì bí mật ghi âm buổi hẹn rồi nhờ AI phân tích",
-    "en": "Hinge bans a user who secretly recorded dates and had AI analyze them",
-    "zh": "一名用户偷录约会并让AI分析，遭Hinge封号",
-    "ko": "데이트 몰래 녹음해 AI로 분석한 사용자, 힌지서 퇴출"
-   },
-   "s": {
-    "vi": "Một quản lý quỹ ở New York dùng ứng dụng ghi chép để thu âm các buổi hẹn rồi nhờ chatbot viết báo cáo đánh giá. Anh bị ứng dụng hẹn hò Hinge khóa tài khoản, kéo theo các ứng dụng khác cùng tập đoàn Match.",
-    "en": "A New York fund manager used a transcription app to record his dates and asked a chatbot to write reports on them. He was banned from Hinge, which also locks him out of other Match Group apps.",
-    "zh": "纽约一名基金经理用转录应用录下约会内容，再让聊天机器人撰写评估报告。他被约会应用Hinge封号，同时无法使用Match集团旗下其他应用。",
-    "ko": "뉴욕의 한 펀드매니저가 기록 앱으로 데이트를 녹음하고 챗봇에 평가 보고서를 쓰게 했습니다. 그는 힌지에서 퇴출돼 매치 그룹의 다른 앱도 쓸 수 없게 됐습니다."
    }
   }
  ]
