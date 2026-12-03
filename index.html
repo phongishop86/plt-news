@@ -39,15 +39,19 @@ button{font-family:inherit}
 .wrap{max-width:var(--wrap); margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
 
 /* ---- Masthead ---- */
-.mast{padding-top:env(safe-area-inset-top,0px)}
+.mast{padding-top:env(safe-area-inset-top,0px); border-top:4px solid var(--accent)}
 .mast__in{display:flex; align-items:center; gap:16px; padding-block:14px}
-.logo{font-family:var(--font-head); font-weight:900; font-size:28px; letter-spacing:-.02em; line-height:1; white-space:nowrap; color:var(--fg)}
+.logo{font-family:var(--font-head); font-weight:900; font-size:31px; letter-spacing:-.02em; line-height:1; white-space:nowrap; color:var(--fg)}
 .logo b{color:var(--accent); font-weight:900}
 .logo i{color:var(--gold); font-style:normal}
 .mast__meta{display:flex; align-items:center; gap:12px; color:var(--muted); font-size:13px; min-width:0}
 .mast__meta .sep{width:1px; height:14px; background:var(--line)}
 .mast__meta span{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-.flags{margin-left:auto; display:flex; gap:4px}
+.search{margin-left:auto; display:flex; align-items:center; gap:6px; border:1px solid var(--line); border-radius:999px; padding:0 12px; height:34px; background:var(--soft); color:var(--muted); width:230px}
+.search:focus-within{border-color:var(--accent); background:var(--bg)}
+.search svg{width:16px; height:16px; flex:0 0 auto}
+.search input{border:none; background:transparent; outline:none; font:inherit; font-size:14px; color:var(--fg); width:100%; min-width:0}
+.flags{display:flex; gap:4px}
 .flagbtn{display:inline-flex; align-items:center; gap:5px; cursor:pointer; border:1px solid transparent; background:transparent; color:var(--muted);
   border-radius:4px; padding:4px 7px; font-size:12px; font-weight:600}
 .flagbtn svg{width:21px; height:14px; border-radius:2px; display:block; box-shadow:0 0 0 1px rgba(0,0,0,.1)}
@@ -129,9 +133,8 @@ button{font-family:inherit}
 .lead .ttl{font-size:27px; line-height:1.32; font-weight:900}
 .lead .sum{font-size:16.5px; line-height:1.6}
 .subs{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; border-bottom:1px solid var(--line); margin-bottom:22px}
-.subs article{padding:16px 16px 18px; border-left:1px solid var(--line)}
-.subs article:first-child{padding-left:0; border-left:none}
-.subs article:last-child{padding-right:0}
+.subs{column-gap:24px}
+.subs article{padding:16px 0 18px}
 .subs .ttl{font-size:16.5px; line-height:1.4}
 .subs .sum{font-size:14px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
 .list article{padding:16px 0; border-bottom:1px solid var(--line)}
@@ -143,6 +146,38 @@ button{font-family:inherit}
 .more{display:block; margin:18px auto 0; border:1px solid var(--line); background:var(--bg); color:var(--fg); font-weight:600; font-size:14px; padding:9px 22px; border-radius:3px; cursor:pointer}
 .more:hover{border-color:var(--accent); color:var(--accent)}
 .empty{color:var(--muted); padding:20px 0}
+
+/* Thumbnails */
+.thumb{display:block; position:relative; overflow:hidden; background:var(--soft); aspect-ratio:16/10; border-radius:3px}
+.thumb img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s ease}
+article:hover .thumb img{transform:scale(1.04)}
+.thumb.ph{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 26%,var(--soft)) 0%,var(--soft) 70%); display:grid; place-items:center}
+.thumb.ph span{font-family:var(--font-head); font-weight:900; color:var(--accent); font-size:14px; padding:8px; text-align:center; line-height:1.2}
+.thumb.ph img{display:none}
+.body{min-width:0}
+.lead{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:22px; align-items:start}
+.lead .thumb{aspect-ratio:3/2}
+.subs .thumb{margin-bottom:10px}
+.list article{display:grid; grid-template-columns:230px minmax(0,1fr); gap:18px; align-items:start}
+.list.press article{grid-template-columns:180px minmax(0,1fr); gap:16px}
+.list .sum{display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+/* Category blocks on the home page */
+.cblock{margin-top:30px}
+.sechead{display:flex; align-items:baseline; justify-content:space-between; gap:10px; border-bottom:1px solid var(--line)}
+.sechead .sec{border-bottom:none}
+.sechead .sec{flex:1 1 auto}
+.sechead .all{flex:0 0 auto; border:none; background:none; color:var(--accent); font-weight:700; font-size:13px; cursor:pointer; padding:0 0 9px; white-space:nowrap}
+.cgrid{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:22px; padding-top:14px}
+.cgrid .big .ttl{font-size:19px; line-height:1.38; margin-top:12px}
+.cgrid .big .sum{font-size:14.5px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.mini article{display:grid; grid-template-columns:118px minmax(0,1fr); gap:12px; padding:0 0 12px; margin-bottom:12px; border-bottom:1px solid var(--line); align-items:start}
+.mini article:last-child{border-bottom:none; margin-bottom:0}
+.mini .thumb{aspect-ratio:3/2}
+.mini .ttl{font-size:14.5px; line-height:1.4}
+.mini .meta{margin-top:5px}
+.mini .listen{padding:2px 6px; font-size:0; gap:0}
+.mini .listen svg{width:12px; height:12px}
+.results{font-size:14px; color:var(--muted); margin:0 0 6px}
 
 /* Right rail */
 .rail{position:sticky; top:118px}
@@ -166,6 +201,7 @@ button{font-family:inherit}
 /* ---- Tablet / mobile ---- */
 @media (max-width:980px){
   .grid{grid-template-columns:minmax(0,1fr)}
+  .search{width:180px}
   .rail{position:static}
 }
 @media (max-width:720px){
@@ -190,18 +226,27 @@ button{font-family:inherit}
   .controls{display:none; flex:0 0 100%; order:11; padding-top:2px}
   .player.open .controls{display:flex}
   .grid{padding-top:14px}
+  .lead{grid-template-columns:minmax(0,1fr); gap:12px}
   .lead .ttl{font-size:22px}
+  .list article,.list.press article{grid-template-columns:minmax(0,1fr) 112px; gap:12px}
+  .list article .thumb{order:2; aspect-ratio:1/1}
+  .list .sum{-webkit-line-clamp:2; font-size:14px}
+  .list .ttl{font-size:16.5px}
+  .cgrid{grid-template-columns:minmax(0,1fr); gap:14px}
+  .mini article{grid-template-columns:104px minmax(0,1fr)}
+  .mast__in{flex-wrap:wrap}
+  .search{order:5; flex:1 1 100%; width:auto; margin-left:0}
   .lead .sum{font-size:15.5px}
   .subs{grid-template-columns:minmax(0,1fr); border-bottom:none; margin-bottom:0}
-  .subs article{padding:14px 0; border-left:none; border-bottom:1px solid var(--line)}
+  .subs article{padding:14px 0; border-left:none; border-bottom:1px solid var(--line); display:grid; grid-template-columns:minmax(0,1fr) 112px; gap:12px}
+  .subs .thumb{order:2; margin:0; aspect-ratio:1/1}
+  .subs .sum{display:none!important}
   .subs article:first-child{padding-left:0}
-  .subs .sum{-webkit-line-clamp:unset; display:block}
-  .list .ttl{font-size:17px}
   .srcbar{flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none}
   .srcbar::-webkit-scrollbar{display:none}
   .srcbar button{flex:0 0 auto}
 }
-@media (max-width:480px){ .mast__meta{display:none} }
+@media (max-width:480px){ .mast__meta{display:none} .flags{margin-left:auto} }
 </style>
 </head>
 <body>
@@ -212,6 +257,7 @@ button{font-family:inherit}
       <span class="sep"></span><span id="today"></span>
       <span class="sep"></span><span class="tagline" id="brandTag">Tin công nghệ nghe được</span>
     </div>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Tìm tin…" aria-label="Tìm tin" autocomplete="off"></label>
     <nav class="flags" id="flags" aria-label="Chọn ngôn ngữ"></nav>
   </div>
 </header>
@@ -301,28 +347,28 @@ button{font-family:inherit}
 
   // UI strings per language
   var UI = {
-    vi:{more:"Xem thêm", vPick:"Tin tuyển chọn", vPress:"Điểm báo", allSrc:"Tất cả báo", min:"phút trước", hr:"giờ trước", day:"ngày trước", pressEmpty:"Đang cập nhật điểm báo, vui lòng quay lại sau ít phút.", ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Tin công nghệ nghe được", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
+    vi:{search:"Tìm tin…", more:"Xem thêm", vPick:"Tin tuyển chọn", vPress:"Điểm báo", allSrc:"Tất cả báo", min:"phút trước", hr:"giờ trước", day:"ngày trước", pressEmpty:"Đang cập nhật điểm báo, vui lòng quay lại sau ít phút.", ai:"✦ Giọng AI PLT", sysdef:"Giọng mặc định của máy", pick:"Chọn giọng", auto:"Tự động", sample:"Xin chào, đây là giọng đọc bản tin PLT News.", upd:"Cập nhật", tip:"Không nghe thấy tiếng? iPhone: gạt nút bên hông tắt chế độ Im lặng và tăng âm lượng; mở trang bằng Safari (không mở trong Zalo/Facebook). Android: cài giọng đọc Google cho ngôn ngữ này.", tag:"Tin công nghệ nghe được", voice:"Giọng", female:"Nữ", male:"Nam", speed:"Tốc độ",
         idle:"Nhấn PLAY để nghe bản tin", reading:"Đang đọc", stopped:"Đã dừng — nhấn PLAY để nghe tiếp",
         source:"Nguồn", listen:"Nghe", feedAll:"Tin mới cập nhật", home:"Trang chủ", latest:"Mới nhất", seeAll:"Xem tất cả điểm báo →", seePick:"Xem tin tuyển chọn →",
         aboutT:"Về PLT News", about:"Trang tin của Phát Lộc Tech. Mỗi tin có bản Việt, Anh, Trung, Hàn và giọng đọc AI — vừa cập nhật tin vừa luyện nghe ngoại ngữ.",
         foot:"PLT News · Phát Lộc Tech · Tin được tóm tắt lại và dẫn link bài gốc. Giọng đọc AI tạo sẵn; nếu chưa có thì dùng giọng của trình duyệt.",
         noVoice:"Máy của bạn chưa có giọng đọc cho ngôn ngữ này. Vẫn nghe được các tiếng khác.",
         noTTS:"Trình duyệt này chưa hỗ trợ đọc giọng. Hãy mở bằng Chrome, Edge hoặc Safari mới."},
-    en:{more:"Show more", vPick:"Curated", vPress:"Press review", allSrc:"All outlets", min:"min ago", hr:"h ago", day:"d ago", pressEmpty:"The press review is updating. Please check back in a few minutes.", ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Tech news you can listen to", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
+    en:{search:"Search news…", more:"Show more", vPick:"Curated", vPress:"Press review", allSrc:"All outlets", min:"min ago", hr:"h ago", day:"d ago", pressEmpty:"The press review is updating. Please check back in a few minutes.", ai:"✦ PLT AI voice", sysdef:"Device default voice", pick:"Pick voice", auto:"Automatic", sample:"Hello, this is the PLT News reading voice.", upd:"Updated", tip:"No sound? iPhone: turn off Silent mode with the side switch and raise the volume; open the page in Safari (not inside Zalo/Facebook). Android: install the Google voice for this language.", tag:"Tech news you can listen to", voice:"Voice", female:"Female", male:"Male", speed:"Speed",
         idle:"Press PLAY to listen", reading:"Now reading", stopped:"Stopped — press PLAY to continue",
         source:"Source", listen:"Listen", feedAll:"Latest stories", home:"Home", latest:"Latest", seeAll:"See the full press review →", seePick:"See curated stories →",
         aboutT:"About PLT News", about:"A news site by Phat Loc Tech. Every story comes in Vietnamese, English, Chinese and Korean with an AI voice — keep up with news and practise listening.",
         foot:"PLT News · Phat Loc Tech · Stories are summarised with a link to the original. Pre-generated AI voices; the browser voice is used as a fallback.",
         noVoice:"Your device has no voice for this language yet. Other languages still work.",
         noTTS:"This browser does not support speech. Please use a recent Chrome, Edge or Safari."},
-    zh:{more:"加载更多", vPick:"精选", vPress:"报刊速览", allSrc:"全部媒体", min:"分钟前", hr:"小时前", day:"天前", pressEmpty:"报刊速览正在更新，请稍后再来。", ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", voice:"声音", female:"女声", male:"男声", speed:"速度",
+    zh:{search:"搜索新闻…", more:"加载更多", vPick:"精选", vPress:"报刊速览", allSrc:"全部媒体", min:"分钟前", hr:"小时前", day:"天前", pressEmpty:"报刊速览正在更新，请稍后再来。", ai:"✦ PLT AI 声音", sysdef:"设备默认声音", pick:"选择声音", auto:"自动", sample:"你好，这是 PLT News 的播报声音。", upd:"更新", tip:"听不到声音？iPhone：用侧边开关关闭静音模式并调高音量；请用 Safari 打开（不要在 Zalo/Facebook 内打开）。Android：安装该语言的 Google 语音。", tag:"可收听的科技资讯", voice:"声音", female:"女声", male:"男声", speed:"速度",
         idle:"点击 PLAY 收听", reading:"正在播报", stopped:"已暂停 — 点击 PLAY 继续",
         source:"来源", listen:"收听", feedAll:"最新报道", home:"首页", latest:"最新", seeAll:"查看全部报刊速览 →", seePick:"查看精选 →",
         aboutT:"关于 PLT News", about:"发禄科技的新闻网站。每条新闻提供越、英、中、韩四种语言和AI朗读，边看新闻边练听力。",
         foot:"PLT News · 发禄科技 · 新闻为摘要并附原文链接。使用预生成的AI语音，无语音时改用浏览器朗读。",
         noVoice:"您的设备暂无此语言的语音。其他语言仍可收听。",
         noTTS:"此浏览器不支持语音朗读。请使用较新的 Chrome、Edge 或 Safari。"},
-    ko:{more:"더 보기", vPick:"엄선 뉴스", vPress:"언론 브리핑", allSrc:"전체 언론사", min:"분 전", hr:"시간 전", day:"일 전", pressEmpty:"언론 브리핑을 업데이트하는 중입니다. 잠시 후 다시 확인하세요.", ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", voice:"음성", female:"여성", male:"남성", speed:"속도",
+    ko:{search:"뉴스 검색…", more:"더 보기", vPick:"엄선 뉴스", vPress:"언론 브리핑", allSrc:"전체 언론사", min:"분 전", hr:"시간 전", day:"일 전", pressEmpty:"언론 브리핑을 업데이트하는 중입니다. 잠시 후 다시 확인하세요.", ai:"✦ PLT AI 음성", sysdef:"기기 기본 음성", pick:"음성 선택", auto:"자동", sample:"안녕하세요, PLT News 뉴스 읽기 음성입니다.", upd:"업데이트", tip:"소리가 안 들리나요? 아이폰: 측면 스위치로 무음 모드를 끄고 볼륨을 높이세요. Zalo/페이스북 안이 아닌 사파리로 여세요. 안드로이드: 이 언어의 구글 음성을 설치하세요.", tag:"들을 수 있는 기술 뉴스", voice:"음성", female:"여성", male:"남성", speed:"속도",
         idle:"PLAY를 눌러 들으세요", reading:"재생 중", stopped:"정지됨 — PLAY를 눌러 계속",
         source:"출처", listen:"듣기", feedAll:"최신 기사", home:"홈", latest:"최신", seeAll:"언론 브리핑 전체 보기 →", seePick:"엄선 뉴스 보기 →",
         aboutT:"PLT News 소개", about:"팟록테크의 뉴스 사이트입니다. 모든 기사를 베트남어·영어·중국어·한국어와 AI 음성으로 제공해 뉴스를 보며 듣기 연습을 할 수 있습니다.",
@@ -353,8 +399,9 @@ button{font-family:inherit}
 
   var prefs={}; try{ prefs=JSON.parse(localStorage.getItem("pltVoice")||"{}")||{}; }catch(e){ prefs={}; }
   var AUDIO={}, player=new Audio(); player.preload="auto";
-  var PICK=[], PRESS=[], pressAt=0;
-  var state = { view:"pick", src:"", lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
+  var PICK=[], PRESS=[], ALL=[], pressAt=0;
+  function rebuild(){ ALL=PICK.concat(PRESS); ALL.forEach(function(n,k){ n._id=k; }); }
+  var state = { q:"", view:"pick", src:"", lang:"vi", gender:"female", rate:1, cat:"all", index:-1, playing:false, queue:[] };
   var synth = window.speechSynthesis;
   var voices = [];
   var ttsOK = !!synth && typeof SpeechSynthesisUtterance !== "undefined";
@@ -420,10 +467,16 @@ button{font-family:inherit}
   function showTip(soft){ if(soft&&tipShown) return; showNote(u().tip); tipShown=true; }
   function hideNoteIfTip(){ if(tipShown&&!IOS) hideNote(); }
 
-  function filtered(){ return NEWS.map(function(n,i){return {n:n,i:i};}).filter(function(x){ return (state.cat==="all"||x.n.cat===state.cat)&&(!state.src||x.n.source===state.src); }); }
+  function norm(t){ return String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d"); }
+  function filtered(){
+    var q=norm(state.q).trim(), base=q?ALL:NEWS;
+    return base.map(function(n){return {n:n,i:n._id};}).filter(function(x){
+      if(q) return norm(x.n.t[state.lang]+" "+x.n.s[state.lang]+" "+x.n.source).indexOf(q)>=0;
+      return (state.cat==="all"||x.n.cat===state.cat)&&(!state.src||x.n.source===state.src); });
+  }
   // Press-review items (feed.json) adapted to the same shape as curated items
   function adapt(p){ var t={vi:p.title,en:p.title,zh:p.title,ko:p.title}, d={vi:p.desc||"",en:p.desc||"",zh:p.desc||"",ko:p.desc||""};
-    return {cat:p.topic, ts:p.ts, source:p.source, url:p.link, lang:p.lang, t:t, s:d, press:true}; }
+    return {cat:p.topic, ts:p.ts, source:p.source, url:p.link, lang:p.lang, img:p.img||"", t:t, s:d, press:true}; }
   function ago(ts){ var m=Math.max(1,Math.round((Date.now()/1000-ts)/60)), L=u();
     if(m<60) return m+" "+L.min; var h=Math.round(m/60); if(h<24) return h+" "+L.hr; return Math.round(h/24)+" "+L.day; }
 
@@ -480,55 +533,95 @@ button{font-family:inherit}
     });
   }
 
-  // One story block: variant = lead | sub | item
-  function story(x,variant){
+  // Thumbnail (hotlinked from the source; falls back to a branded placeholder)
+  function thumb(n){
+    var url=safeUrl(n.url), ph='<span>'+esc(n.source)+'</span>';
+    if(n.img&&/^https:\/\//.test(n.img)) return '<a class="thumb" href="'+url+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="'+esc(n.img)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>';
+    return '<a class="thumb ph" href="'+url+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">'+ph+'</a>';
+  }
+  document.addEventListener("error",function(e){
+    var t=e.target; if(t&&t.tagName==="IMG"&&t.parentNode&&t.parentNode.classList&&t.parentNode.classList.contains("thumb")){
+      var a=t.parentNode; if(a.classList.contains("ph")) return; a.classList.add("ph");
+      var card=a.closest("article"), src=card&&card.querySelector(".meta a"); var sp=document.createElement("span"); sp.textContent=src?src.textContent:"PLT News"; a.appendChild(sp); }
+  },true);
+
+  // One story block: variant = lead | sub | item | big | mini
+  function story(x,variant,queue){
     var n=x.n, i=x.i, on=state.index===i&&state.playing;
     var a=document.createElement("article"); if(on) a.className="on";
     if(n.lang) a.setAttribute("lang",n.lang);
-    var tag=(variant!=="item"||state.cat==="all")&&CATLABEL[n.cat]?'<span class="kicker">'+esc(CATLABEL[n.cat][state.lang])+'</span>':"";
+    var showTag=variant!=="mini"&&variant!=="big"&&(variant!=="item"||state.cat==="all"||state.q)&&CATLABEL[n.cat];
+    var tag=showTag?'<span class="kicker">'+esc(CATLABEL[n.cat][state.lang])+'</span>':"";
     var eq=on?' <span class="eq"><span></span><span></span><span></span></span>':"";
-    var H=variant==="lead"?"h2":"h3", sum=n.s[state.lang];
+    var H=variant==="lead"?"h2":"h3", sum=variant==="mini"?"":n.s[state.lang];
     var when=n.ts?esc(ago(n.ts)):n.d?esc(n.d):"";
-    a.innerHTML=tag+'<'+H+' class="ttl"><a href="'+safeUrl(n.url)+'" target="_blank" rel="noopener">'+esc(n.t[state.lang])+'</a>'+eq+'</'+H+'>'+
+    a.innerHTML=thumb(n)+'<div class="body">'+tag+'<'+H+' class="ttl"><a href="'+safeUrl(n.url)+'" target="_blank" rel="noopener">'+esc(n.t[state.lang])+'</a>'+eq+'</'+H+'>'+
       (sum?'<p class="sum">'+esc(sum)+'</p>':'')+
-      '<div class="meta"><button class="listen" type="button"><svg viewBox="0 0 24 24" fill="currentColor">'+(on?ICON_PAUSE:ICON_PLAY)+'</svg>'+esc(u().listen)+'</button>'+
+      '<div class="meta"><button class="listen" type="button" aria-label="'+esc(u().listen)+'"><svg viewBox="0 0 24 24" fill="currentColor">'+(on?ICON_PAUSE:ICON_PLAY)+'</svg>'+esc(u().listen)+'</button>'+
       (when?'<span class="date">'+when+'</span>':'')+
-      '<a href="'+safeUrl(n.url)+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div>';
+      '<a href="'+safeUrl(n.url)+'" target="_blank" rel="noopener">'+esc(n.source)+'</a></div></div>';
     a.querySelector(".listen").addEventListener("click",function(){
       if(state.index===i&&state.playing){ stop(); }
-      else { state.queue=filtered().map(function(q){return q.i;}); playAt(i); }
+      else { state.queue=queue||filtered().map(function(q){return q.i;}); playAt(i); }
     });
     return a;
   }
+  function secHead(title,count,onAll,allText){
+    var d=document.createElement("div"); d.className="sechead";
+    d.innerHTML='<h2 class="sec">'+esc(title)+(count?'<small>'+count+'</small>':'')+'</h2>';
+    if(onAll){ var b=document.createElement("button"); b.className="all"; b.type="button"; b.textContent=allText||u().more+" ›"; b.addEventListener("click",onAll); d.appendChild(b); }
+    return d;
+  }
+  // Home page: one block per press-review category (1 big story + 4 small)
+  function catBlocks(){
+    var frag=document.createDocumentFragment();
+    CATS_PRESS.forEach(function(c){
+      if(c==="all") return;
+      var items=PRESS.filter(function(n){ return n.cat===c; }); if(items.length<3) return;
+      var withImg=items.filter(function(n){return n.img;}), big=withImg[0]||items[0];
+      var rest=items.filter(function(n){return n!==big;}).slice(0,4), set=[big].concat(rest), q=set.map(function(n){return n._id;});
+      var sec=document.createElement("section"); sec.className="cblock";
+      sec.appendChild(secHead(CATLABEL[c][state.lang],0,function(){ setView("press"); state.cat=c; renderNav(); renderSrc(); renderFeed(); window.scrollTo(0,0); },u().more+" ›"));
+      var g=document.createElement("div"); g.className="cgrid";
+      var b=story({n:big,i:big._id},"big",q); b.classList.add("big"); g.appendChild(b);
+      var m=document.createElement("div"); m.className="mini";
+      rest.forEach(function(n){ m.appendChild(story({n:n,i:n._id},"mini",q)); }); g.appendChild(m);
+      sec.appendChild(g); frag.appendChild(sec);
+    });
+    return frag;
+  }
   function renderFeed(){
     el.feed.innerHTML="";
-    var fl=filtered(), press=state.view==="press";
-    if(!fl.length){ var e=document.createElement("p"); e.className="empty"; e.textContent=press?u().pressEmpty:"…"; el.feed.appendChild(e); return; }
-    var rest=fl, front=!press&&state.cat==="all"&&fl.length>4;
+    var fl=filtered(), press=state.view==="press", q=state.q.trim();
+    if(q){
+      var r=document.createElement("p"); r.className="results"; r.textContent=fl.length+" · “"+q+"”"; el.feed.appendChild(r);
+    }
+    if(!fl.length){ var e=document.createElement("p"); e.className="empty"; e.textContent=press&&!q?u().pressEmpty:"…"; el.feed.appendChild(e); return; }
+    var home=!q&&!press&&state.cat==="all", rest=fl, front=!q&&state.cat==="all"&&!state.src&&fl.length>4;
     if(front){
       var lead=story(fl[0],"lead"); lead.classList.add("lead"); el.feed.appendChild(lead);
       var subs=document.createElement("div"); subs.className="subs";
       fl.slice(1,4).forEach(function(x){ subs.appendChild(story(x,"sub")); }); el.feed.appendChild(subs);
       rest=fl.slice(4);
     }
-    var h=document.createElement("h2"); h.className="sec";
-    h.innerHTML=esc(state.cat==="all"?(press?u().vPress:u().feedAll):CATLABEL[state.cat][state.lang])+'<small>'+fl.length+'</small>';
-    el.feed.appendChild(h);
-    var lim=state.limit||(press?60:100), box=document.createElement("div"); box.className="list"+(press?" press":"");
+    var lim=state.limit||(home?8:press?40:30);
+    el.feed.appendChild(secHead(q?u().latest:state.cat==="all"?(press?u().vPress:u().feedAll):CATLABEL[state.cat][state.lang],fl.length));
+    var box=document.createElement("div"); box.className="list"+(press?" press":"");
     rest.slice(0,lim).forEach(function(x){ box.appendChild(story(x,"item")); });
     el.feed.appendChild(box);
     if(rest.length>lim){ var more=document.createElement("button"); more.className="more";
       more.textContent=u().more+" ("+(rest.length-lim)+")";
-      more.addEventListener("click",function(){ state.limit=lim+60; renderFeed(); }); el.feed.appendChild(more); }
+      more.addEventListener("click",function(){ state.limit=lim+(home?20:40); renderFeed(); }); el.feed.appendChild(more); }
+    if(home&&PRESS.length) el.feed.appendChild(catBlocks());
   }
   // Right rail: latest from the other view + about box
   function renderRail(){
     el.rail.innerHTML="";
     var other=state.view==="pick"?PRESS:PICK, box=document.createElement("section"); box.className="box";
     if(other.length){
-      box.innerHTML='<h2 class="sec">'+esc(state.view==="pick"?u().latest+" · "+u().vPress:u().vPick)+'</h2>';
+      box.innerHTML='<h2 class="sec">'+esc(state.view==="pick"?u().latest:u().vPick)+'</h2>';
       var ol=document.createElement("ol");
-      other.slice(0,8).forEach(function(n){
+      other.slice(0,10).forEach(function(n){
         var li=document.createElement("li"); if(n.lang) li.setAttribute("lang",n.lang);
         li.innerHTML='<div><a href="'+safeUrl(n.url)+'" target="_blank" rel="noopener">'+esc(n.t[state.lang])+'</a><span>'+esc(n.source)+(n.ts?' · '+esc(ago(n.ts)):n.d?' · '+esc(n.d):'')+'</span></div>';
         ol.appendChild(li);
@@ -546,6 +639,7 @@ button{font-family:inherit}
   function applyLangUI(){
     renderViews(); renderSrc(); renderToday();
     document.documentElement.setAttribute("lang", LANGS[state.lang].htmlLang);
+    var qi=document.getElementById("q"); if(qi){ qi.placeholder=u().search; qi.setAttribute("aria-label",u().search); }
     el.brandTag.textContent=u().tag;
     el.lblVoice.textContent=u().voice; el.lblSpeed.textContent=u().speed;
     el.lblPick.textContent=u().pick; renderVoiceSel(); el.gF.textContent=u().female; el.gM.textContent=u().male;
@@ -573,8 +667,8 @@ button{font-family:inherit}
   // Pre-generated AI voice files (audio/manifest.json, built by GitHub Actions)
   function aiKey(n){ return n.url+"|"+n.t.vi; }
   function aiSrc(i){
-    var pref=prefs[state.lang]||""; if(pref||NEWS[i].press) return null;
-    var m=AUDIO[aiKey(NEWS[i])]; return m&&m[state.lang]&&m[state.lang][state.gender]||null;
+    var pref=prefs[state.lang]||""; if(pref||ALL[i].press) return null;
+    var m=AUDIO[aiKey(ALL[i])]; return m&&m[state.lang]&&m[state.lang][state.gender]||null;
   }
   function hasAI(){ return Object.keys(AUDIO).length>0; }
   function playAt(i){
@@ -587,14 +681,14 @@ button{font-family:inherit}
       try{ if(ttsOK) synth.cancel(); }catch(e){}
       hideNoteIfTip();
       player.onended=function(){ if(my===token&&state.playing) next(true); };
-      player.onerror=function(){ if(my===token&&state.playing){ AUDIO[aiKey(NEWS[i])]=null; playAt(i); } };
+      player.onerror=function(){ if(my===token&&state.playing){ AUDIO[aiKey(ALL[i])]=null; playAt(i); } };
       player.src=src; player.playbackRate=state.rate;
       var p=player.play(); if(p&&p.catch) p.catch(function(){ if(my===token){ state.playing=false; reflect(); } });
       reflect(); return;
     }
     if(!ttsOK){ updateVoiceNote(); return; }
     var busy=false; try{ busy=synth.speaking||synth.pending; synth.cancel(); }catch(e){}
-    var list=chunks(speakText(NEWS[i])), k=0, lk=NEWS[i].lang||state.lang;
+    var list=chunks(speakText(ALL[i])), k=0, lk=ALL[i].lang||state.lang;
     var v=pickVoice(lk,state.gender);
     function say(){
       if(my!==token||!state.playing) return;
@@ -637,9 +731,9 @@ button{font-family:inherit}
     el.playIcon.innerHTML=state.playing?ICON_PAUSE:ICON_PLAY;
     var q=filtered().map(function(x){return x.i;}), total=q.length||1, pos=q.indexOf(state.index);
     el.progBar.style.width=(state.playing&&pos>=0)?Math.round(((pos+1)/total)*100)+"%":"0%";
-    if(state.index>=0&&NEWS[state.index]){
-      el.nowTitle.textContent=NEWS[state.index].t[state.lang];
-      var cl=CATLABEL[NEWS[state.index].cat];
+    if(state.index>=0&&ALL[state.index]){
+      el.nowTitle.textContent=ALL[state.index].t[state.lang];
+      var cl=CATLABEL[ALL[state.index].cat];
       el.nowLabel.textContent=state.playing?(u().reading+(cl?" · "+cl[state.lang]:"")):u().stopped;
     } else {
       el.nowTitle.textContent="PLT News"; el.nowLabel.textContent=u().idle;
@@ -647,6 +741,8 @@ button{font-family:inherit}
     renderFeed();
   }
 
+  var qEl=document.getElementById("q"), qT=null;
+  qEl.addEventListener("input",function(){ clearTimeout(qT); qT=setTimeout(function(){ state.q=qEl.value; state.limit=0; renderFeed(); },180); });
   el.playBtn.addEventListener("click", toggle);
   el.nextBtn.addEventListener("click", function(){ state.index<0?toggle():next(false); });
   el.prevBtn.addEventListener("click", function(){ state.index<0?toggle():prev(); });
@@ -682,7 +778,8 @@ button{font-family:inherit}
   }).catch(function(){});
   function loadPress(){
     return fetch("feed.json?v="+Date.now(),{cache:"no-store"}).then(function(r){ return r.ok?r.json():{items:[]}; }).then(function(j){
-      PRESS=(j.items||[]).map(adapt).sort(function(a,b){return b.ts-a.ts;}); pressAt=Date.now();
+      if(state.playing) return;
+      PRESS=(j.items||[]).map(adapt).sort(function(a,b){return b.ts-a.ts;}); pressAt=Date.now(); rebuild(); state.index=-1;
       if(state.view==="press"&&!state.playing){ NEWS=PRESS; renderNav(); renderSrc(); reflect(); }
       renderRail();
     }).catch(function(){});
@@ -691,7 +788,7 @@ button{font-family:inherit}
   setInterval(function(){ if(!state.playing&&!document.hidden) loadPress(); }, 10*60*1000);
   if(/[?&#]view=press/.test(location.href)) setTimeout(function(){ setView("press"); },0);
   fetch("news.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
-    PICK=sortNews(j.items||[]); if(state.view==="pick") NEWS=PICK; state.updated=j.updated||"";
+    PICK=sortNews(j.items||[]); if(state.view==="pick") NEWS=PICK; state.updated=j.updated||""; rebuild();
     applyLangUI(); renderNav(); reflect();
   }).catch(function(){ el.feed.textContent="⚠ news.json"; });
 })();

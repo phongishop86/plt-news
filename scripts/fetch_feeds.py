@@ -58,6 +58,37 @@ def when(e, tz_hours):
     return int(dt.timestamp())
 
 
+IMG_RE = re.compile(r'<img[^>]+(?:data-src|src)=["\']([^"\']+)["\']', re.I)
+
+
+def image(e):
+    """Ảnh đại diện của bài (media:content, media:thumbnail, enclosure, hoặc <img> đầu tiên trong mô tả)."""
+    cands = []
+    for m in (e.get("media_content") or []) + (e.get("media_thumbnail") or []):
+        if m.get("url") and (m.get("medium") in (None, "image") or "image" in (m.get("type") or "")):
+            cands.append(m["url"])
+    for l in (e.get("enclosures") or []) + (e.get("links") or []):
+        if "image" in (l.get("type") or "") and l.get("href"):
+            cands.append(l["href"])
+    for field in ("summary", "description"):
+        m = IMG_RE.search(e.get(field) or "")
+        if m:
+            cands.append(m.group(1))
+    for c in e.get("content") or []:
+        m = IMG_RE.search(c.get("value") or "")
+        if m:
+            cands.append(m.group(1))
+    for u in cands:
+        u = html.unescape(u.strip())
+        if u.startswith("//"):
+            u = "https:" + u
+        if u.startswith("http://"):
+            u = "https://" + u[7:]
+        if u.startswith("https://") and not re.search(r"(1x1|pixel|spacer|blank)\.(gif|png)", u, re.I):
+            return u
+    return ""
+
+
 def fetch(feed):
     try:
         d = feedparser.parse(get(feed["url"]))
@@ -71,7 +102,7 @@ def fetch(feed):
             if desc.rstrip(".… ").lower() == title.rstrip(". ").lower():
                 desc = ""  # một số báo lặp lại nguyên tiêu đề trong mô tả
             out.append({"title": title, "desc": desc, "link": link, "source": feed["source"],
-                        "topic": feed["topic"], "lang": feed["lang"], "ts": t})
+                        "topic": feed["topic"], "lang": feed["lang"], "ts": t, "img": image(e)})
         print(f"  {feed['source']:15} {feed['topic']:6} {len(out):3} tin" + ("" if out else f"  (lỗi/không có tin: {d.get('bozo_exception', '')})"))
         return out
     except Exception as ex:

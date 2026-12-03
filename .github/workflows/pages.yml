@@ -34,6 +34,9 @@ jobs:
           restore-keys: audio-
       - name: Tạo file MP3
         run: python3 scripts/build_audio.py
+      - name: Thêm ảnh cho tin tuyển chọn
+        run: python3 scripts/enrich_images.py site
+        continue-on-error: true
       - name: Gom điểm báo (RSS)
         run: python3 scripts/fetch_feeds.py site
         continue-on-error: true
