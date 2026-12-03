@@ -128,7 +128,7 @@ def main():
     json.dump({"generated": int(now), "items": items}, open(os.path.join(OUT, "feed.json"), "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))
     ok = sum(1 for r in results if r)
-    print(f"Xong: {len(items)} tin từ {ok}/{len(feeds)} nguồn")
+    print(f"Xong: {len(items)} tin từ {ok}/{len(feeds)} nguồn, {sum(1 for i in items if i.get('img'))} tin có ảnh")
 
 
 main()
