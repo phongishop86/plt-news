@@ -1,6 +1,222 @@
 {
- "updated": "03/12/2026",
+ "updated": "04/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "03/12/2026",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+   "t": {
+    "vi": "Apple, Google, Microsoft cùng 5 hãng lớn kêu gọi chuyển nhanh sang mã hóa hậu lượng tử",
+    "en": "Apple, Google, Microsoft and five other giants urge a fast switch to post-quantum encryption",
+    "zh": "苹果、谷歌、微软等八家巨头呼吁加快转向后量子加密",
+    "ko": "애플·구글·MS 등 8개 빅테크, 양자내성 암호로 신속 전환 촉구"
+   },
+   "s": {
+    "vi": "Tám công ty gồm Apple, Amazon, Anthropic, Cloudflare, Google, Microsoft, OpenAI và Oracle ra tuyên bố chung, ủng hộ hướng dẫn của Mỹ về việc áp dụng chuẩn mã hóa hậu lượng tử NIST càng sớm càng tốt. Động thái này diễn ra sau cảnh báo của NSA rằng các phát hiện mới từ AI có thể đe dọa hệ thống mã hóa hiện nay.",
+    "en": "Apple, Amazon, Anthropic, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing US guidance to adopt NIST post-quantum encryption standards as soon as possible. It follows an NSA warning that new AI-driven discoveries could threaten today's cryptography.",
+    "zh": "苹果、亚马逊、Anthropic、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，支持美国政府尽快采用NIST后量子加密标准的指导。此前美国国家安全局警告，AI带来的新发现可能威胁现有加密体系。",
+    "ko": "애플, 아마존, 앤트로픽, 클라우드플레어, 구글, MS, 오픈AI, 오라클이 공동 성명을 내고 NIST 양자내성 암호 표준을 최대한 빨리 도입하라는 미국 정부 지침을 지지했습니다. 이는 AI가 찾아낸 새로운 사실이 현재 암호 체계를 위협할 수 있다는 NSA 경고에 뒤이은 것입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "04/12/2026",
+   "source": "MacDailyNews (Counterpoint)",
+   "url": "https://macdailynews.com/2026/12/03/apples-iphone-captures-record-50-percent-of-global-smartphone-revenue-in-q3-2026",
+   "t": {
+    "vi": "iPhone chiếm kỷ lục 50% doanh thu smartphone toàn cầu quý III/2026",
+    "en": "iPhone takes a record 50% of global smartphone revenue in Q3 2026",
+    "zh": "2026年第三季度iPhone拿下全球智能手机收入的创纪录50%",
+    "ko": "아이폰, 2026년 3분기 전 세계 스마트폰 매출의 50% 차지 '역대 최고'"
+   },
+   "s": {
+    "vi": "Theo Counterpoint, Apple giành một nửa doanh thu smartphone thế giới trong quý III, tăng từ 44% cùng kỳ năm trước, dù lượng máy xuất xưởng toàn cầu giảm 19%. Giá bán trung bình của iPhone lần đầu vượt 1.000 USD trong một quý III.",
+    "en": "Counterpoint says Apple captured half of worldwide smartphone revenue in the third quarter, up from 44% a year earlier, even as global shipments fell 19%. The iPhone's average selling price topped $1,000 in a third quarter for the first time.",
+    "zh": "Counterpoint数据显示，苹果第三季度拿下全球智能手机一半的收入，高于去年同期的44%，而全球出货量下降了19%。iPhone平均售价首次在第三季度突破1000美元。",
+    "ko": "카운터포인트에 따르면 애플은 3분기 전 세계 스마트폰 매출의 절반을 차지해 1년 전 44%에서 크게 올랐습니다. 같은 기간 전체 출하량은 19% 줄었고, 아이폰 평균 판매가는 3분기 기준 처음으로 1,000달러를 넘었습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "03/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/he-lo-thoi-diem-gia-ram-co-the-ha-nhiet-som-hon-nhieu-so-voi-canh-bao-cua-cac-hang-165261203135600506.chn",
+   "t": {
+    "vi": "TrendForce: giá RAM có thể hạ nhiệt sớm hơn cảnh báo của các hãng",
+    "en": "TrendForce: RAM prices may cool sooner than makers warn",
+    "zh": "TrendForce：内存价格回落可能早于厂商预警",
+    "ko": "트렌드포스 \"램 가격, 업체 경고보다 일찍 안정될 수도\""
+   },
+   "s": {
+    "vi": "Trong khi một số hãng cảnh báo thiếu bộ nhớ kéo dài tới 2029-2030, TrendForce dự báo giá DRAM ổn định từ nửa cuối 2027 và giảm trong năm 2028. Nhu cầu mua đã chậm lại từ đầu quý IV, các nhà cung cấp đám mây Trung Quốc cũng cắt giảm đơn hàng.",
+    "en": "While some makers warn the memory shortage could last until 2029-2030, TrendForce expects DRAM prices to stabilise in the second half of 2027 and fall in 2028. Buying has slowed since early in the fourth quarter, and Chinese cloud providers have cut orders.",
+    "zh": "尽管部分厂商警告内存短缺可能持续到2029至2030年，TrendForce预计DRAM价格将在2027年下半年企稳，并于2028年下降。自第四季度初以来采购放缓，中国云服务商也削减了订单。",
+    "ko": "일부 업체는 메모리 부족이 2029~2030년까지 갈 수 있다고 경고하지만, 트렌드포스는 D램 가격이 2027년 하반기 안정되고 2028년 하락할 것으로 내다봤습니다. 4분기 초부터 구매가 둔화했고 중국 클라우드 업체들도 주문을 줄였습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "03/12/2026",
+   "source": "The Next Web (Reuters)",
+   "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+   "t": {
+    "vi": "Nghị sĩ Mỹ: Nvidia từng cam kết giữ công nghệ quan trọng ngoài nước Mỹ để mua Mellanox",
+    "en": "US lawmaker: Nvidia pledged to keep key tech outside the US to win Mellanox approval",
+    "zh": "美国议员称英伟达曾承诺将关键技术留在美国境外以获批收购Mellanox",
+    "ko": "미 하원의원 \"엔비디아, 멜라녹스 인수 승인 위해 핵심 기술 미국 밖에 두기로 약속\""
+   },
+   "s": {
+    "vi": "Chủ tịch Ủy ban đặc biệt về Trung Quốc của Hạ viện Mỹ, ông John Moolenaar, cho biết Nvidia đồng ý giữ một số công nghệ quan trọng bên ngoài nước Mỹ để Trung Quốc thông qua thương vụ Mellanox trị giá 7 tỷ USD năm 2020. Ông chưa nêu rõ đó là công nghệ nào và cam kết còn hiệu lực hay không.",
+    "en": "John Moolenaar, chair of the House Select Committee on China, said Nvidia agreed to keep certain key technology outside the US so China would approve its 7 billion dollar Mellanox deal in 2020. He did not say which technology was involved or whether the pledge still applies.",
+    "zh": "美国众议院中国问题特别委员会主席穆勒纳尔表示，英伟达曾同意将部分关键技术留在美国境外，以换取中国批准其2020年70亿美元收购Mellanox的交易。他未说明涉及哪些技术，也未说明该承诺是否仍然有效。",
+    "ko": "미 하원 중국특위 존 물레나 위원장은 엔비디아가 2020년 70억 달러 규모 멜라녹스 인수에 대한 중국 승인을 얻으려 일부 핵심 기술을 미국 밖에 두기로 했다고 밝혔습니다. 어떤 기술인지, 약속이 아직 유효한지는 밝히지 않았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "03/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html",
+   "t": {
+    "vi": "Bitcoin lao dốc xuống đáy hai năm vì lo ngại máy tính lượng tử",
+    "en": "Bitcoin plunges to a two-year low on quantum computing fears",
+    "zh": "受量子计算担忧影响，比特币跌至两年低点",
+    "ko": "비트코인, 양자컴퓨터 우려에 2년 만의 최저치로 급락"
+   },
+   "s": {
+    "vi": "Chiều 3/12, Bitcoin giảm hơn 12% trong 24 giờ, về quanh 52.100 USD, thấp nhất kể từ tháng 8/2024, còn Ether mất hơn 8%. Đợt bán tháo gắn với lo ngại máy tính lượng tử có thể phá mã hóa hiện nay, dù giới chuyên gia nói chưa có bằng chứng về một cuộc tấn công thực tế.",
+    "en": "On the afternoon of December 3, Bitcoin fell more than 12% in 24 hours to around 52,100 dollars, its lowest since August 2024, while Ether lost over 8%. The sell-off is tied to fears that quantum computers could break current encryption, though experts say there is no evidence of a real attack.",
+    "zh": "12月3日下午，比特币24小时内下跌超过12%，至约52100美元，为2024年8月以来最低，以太坊跌逾8%。抛售与量子计算机可能破解现有加密的担忧有关，但专家表示尚无实际攻击的证据。",
+    "ko": "12월 3일 오후 비트코인은 24시간 동안 12% 넘게 떨어져 약 5만2,100달러로 2024년 8월 이후 최저를 기록했고, 이더리움도 8% 이상 하락했습니다. 양자컴퓨터가 현재 암호를 깰 수 있다는 우려가 매도를 불렀지만, 전문가들은 실제 공격의 증거는 없다고 말합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "03/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/nguyen-chu-tich-google-tham-gia-tim-chu-nhan-giai-thuong-ai-26-ty-dong-cua-viet-nam-3-du-an-made-in-vietnam-lo-dien-165261203093724522.chn",
+   "t": {
+    "vi": "Eric Schmidt ngồi ghế giám khảo giải thưởng AI 26 tỷ đồng của Việt Nam",
+    "en": "Eric Schmidt joins the jury of Vietnam's 26-billion-dong AI prize",
+    "zh": "埃里克·施密特担任越南260亿越南盾AI大奖评委",
+    "ko": "에릭 슈밋, 베트남 260억 동 AI 상 심사위원 참여"
+   },
+   "s": {
+    "vi": "Cựu CEO Google Eric Schmidt tham gia hội đồng giám khảo Âu Lạc Grand Prize 2026, giải thưởng AI trị giá khoảng 1 triệu USD với hơn 400 bài dự thi. Ba dự án vào chung kết là ViCore, N2TP AI4Science và 1Robot; lễ trao giải dự kiến tối 5/1/2027.",
+    "en": "Former Google CEO Eric Schmidt sits on the jury of the Au Lac Grand Prize 2026, an AI award worth about one million dollars that drew more than 400 entries. The three finalists are ViCore, N2TP AI4Science and 1Robot, with the ceremony planned for January 5, 2027.",
+    "zh": "谷歌前CEO埃里克·施密特担任2026年瓯雒大奖评委，该AI奖项奖金约100万美元，共收到400多份参赛作品。进入决赛的三个项目是ViCore、N2TP AI4Science和1Robot，颁奖典礼预计于2027年1月5日举行。",
+    "ko": "전 구글 CEO 에릭 슈밋이 상금 약 100만 달러, 400여 개 작품이 응모한 AI 상 '어우락 그랑프리 2026' 심사위원으로 참여합니다. 결선 진출작은 ViCore, N2TP AI4Science, 1Robot이며 시상식은 2027년 1월 5일 열릴 예정입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "03/12/2026",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/anthropic-to-set-up-applied-ai-lab-in-india-by-early-2027-with-focus-on-focus-on-healthcare-agriculture-and-public-services-571061-2026-12-03",
+   "t": {
+    "vi": "Anthropic sẽ mở phòng thí nghiệm AI ứng dụng tại Ấn Độ đầu năm 2027",
+    "en": "Anthropic to open an applied AI lab in India in early 2027",
+    "zh": "Anthropic将于2027年初在印度设立应用AI实验室",
+    "ko": "앤트로픽, 2027년 초 인도에 응용 AI 연구소 연다"
+   },
+   "s": {
+    "vi": "Phòng thí nghiệm sẽ bắt đầu với một nhóm kỹ sư địa phương, tập trung vào y tế, nông nghiệp, giáo dục và dịch vụ công. Nhóm sẽ làm việc với cơ quan chính phủ, viện nghiên cứu và tổ chức phi lợi nhuận ở Ấn Độ.",
+    "en": "The lab will start with a small team of local engineers focused on healthcare, agriculture, education and public services. It will work with Indian government agencies, research institutes and non-profits.",
+    "zh": "该实验室将由一支本地工程师小团队起步，专注医疗、农业、教育和公共服务，并与印度政府机构、研究院所和非营利组织合作。",
+    "ko": "연구소는 현지 엔지니어 소규모 팀으로 시작해 의료, 농업, 교육, 공공 서비스에 집중합니다. 인도 정부 기관, 연구소, 비영리 단체와 협력할 계획입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "04/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+   "t": {
+    "vi": "Tesla dồn trung tâm dịch vụ cho Cybercab, khách hàng cũ có thể chịu thiệt",
+    "en": "Tesla shifts service centers toward the Cybercab, and existing owners may lose out",
+    "zh": "特斯拉调整服务中心以支持Cybercab，老车主或受影响",
+    "ko": "테슬라, 서비스센터를 사이버캡 중심으로 개편…기존 고객 불편 우려"
+   },
+   "s": {
+    "vi": "Tesla đang chuyển nguồn lực dịch vụ và giao xe ở bốn địa điểm tại Texas và Florida sang phục vụ xe tự lái Cybercab, kèm trạm sạc riêng mà chủ xe Tesla thường không dùng được. Hãng dự kiến bán Cybercab cho một số khách chọn lọc với giá 29.990 USD, kèm phí thuê bao 299 USD mỗi tháng.",
+    "en": "Tesla is moving service and delivery resources at four sites in Texas and Florida to support its Cybercab robotaxi, including dedicated chargers regular Tesla owners cannot use. It plans to sell Cybercabs to selected customers for 29,990 dollars plus a 299 dollar monthly subscription.",
+    "zh": "特斯拉正将德州和佛州四个地点的服务与交付资源转向支持Cybercab自动驾驶出租车，并设有普通特斯拉车主无法使用的专用充电桩。公司计划以29990美元向特定客户出售Cybercab，另需每月299美元订阅费。",
+    "ko": "테슬라는 텍사스와 플로리다 네 곳의 서비스·인도 인력을 자율주행 택시 사이버캡 지원으로 돌리고, 일반 테슬라 차주는 쓸 수 없는 전용 충전기도 설치합니다. 사이버캡은 선별 고객에게 2만9,990달러에 판매되며 월 299달러 구독료가 붙습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "03/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/de-xuat-thi-diem-giam-bao-bi-goi-hang-online-tu-nam-toi-5152051.html",
+   "t": {
+    "vi": "Bộ Công Thương đề xuất thí điểm giảm bao bì cho hàng mua online từ năm 2027",
+    "en": "Vietnam proposes piloting less packaging for online orders from 2027",
+    "zh": "越南工贸部提议自2027年试点减少网购包装",
+    "ko": "베트남, 2027년부터 온라인 주문 포장재 줄이기 시범 제안"
+   },
+   "s": {
+    "vi": "Bộ Công Thương đề xuất áp dụng tự nguyện bộ tiêu chí xanh cho đóng gói và giao hàng thương mại điện tử giai đoạn 2027-2028. Ngành này mỗi năm thải ra khoảng 332.000 tấn bao bì, trong đó hơn một nửa là nhựa.",
+    "en": "Vietnam's Ministry of Industry and Trade proposes a voluntary pilot of green criteria for e-commerce packaging and delivery in 2027-2028. The sector produces about 332,000 tonnes of packaging a year, more than half of it plastic.",
+    "zh": "越南工贸部提议在2027至2028年自愿试行电商包装与配送绿色标准。该行业每年产生约33.2万吨包装，其中一半以上是塑料。",
+    "ko": "베트남 산업통상부는 2027~2028년 전자상거래 포장·배송에 친환경 기준을 자율 시범 적용하자고 제안했습니다. 이 분야에서 해마다 약 33만2천 톤의 포장재가 나오며 절반 이상이 플라스틱입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "AP (KSAT)",
+   "url": "https://www.ksat.com/business/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/",
+   "t": {
+    "vi": "EU kết luận sơ bộ Meta chưa ngăn được quảng cáo lừa đảo trên Facebook và Instagram",
+    "en": "EU preliminarily finds Meta failed to stop scam ads on Facebook and Instagram",
+    "zh": "欧盟初步认定Meta未能阻止脸书和Instagram上的诈骗广告",
+    "ko": "EU \"메타, 페이스북·인스타그램 사기 광고 못 막아\" 예비 판단"
+   },
+   "s": {
+    "vi": "Ủy ban châu Âu cho rằng Meta vi phạm Đạo luật Dịch vụ số khi để hàng triệu quảng cáo lừa đảo tiếp cận người dùng, và có thể phạt tới 6% doanh thu toàn cầu nếu kết luận được xác nhận. Meta bác bỏ, cho biết đã gỡ 159 triệu quảng cáo và 16 triệu tài khoản lừa đảo trong năm qua.",
+    "en": "The European Commission says Meta breached the Digital Services Act by letting millions of scam ads reach users, and it could fine the company up to 6% of global revenue if the findings are confirmed. Meta rejects this, saying it removed 159 million ads and 16 million scam accounts in the past year.",
+    "zh": "欧盟委员会认为Meta让数百万条诈骗广告触达用户，违反了《数字服务法》，若最终确认，可处以最高全球营收6%的罚款。Meta予以否认，称过去一年已删除1.59亿条广告和1600万个诈骗账户。",
+    "ko": "유럽연합 집행위원회는 메타가 수백만 건의 사기 광고를 방치해 디지털서비스법을 위반했다고 보고, 확정되면 전 세계 매출의 최대 6%를 과징금으로 물릴 수 있다고 밝혔습니다. 메타는 지난 1년간 광고 1억5,900만 건과 사기 계정 1,600만 개를 삭제했다며 반박했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "04/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html",
+   "t": {
+    "vi": "Shopee, TikTok Shop và các sàn lớn phải cho người mua chọn đơn vị giao hàng từ 2027",
+    "en": "Shopee, TikTok Shop and other big platforms must let buyers pick their courier from 2027",
+    "zh": "Shopee、TikTok Shop等大型平台自2027年起须让买家自选快递",
+    "ko": "쇼피·틱톡숍 등 대형 플랫폼, 2027년부터 구매자에 배송업체 선택권 줘야"
+   },
+   "s": {
+    "vi": "Cục Thương mại điện tử yêu cầu các nền tảng có trên 3 triệu người dùng, như Shopee, TikTok Shop, Lazada và Zalo mini app, công khai và cho người mua tự chọn đơn vị vận chuyển từ ngày 1/1/2027. Thương mại điện tử bán lẻ Việt Nam năm nay dự kiến đạt khoảng 37 tỷ USD.",
+    "en": "Vietnam's E-commerce Department told platforms with over 3 million users, such as Shopee, TikTok Shop, Lazada and Zalo mini apps, to list their couriers and let buyers choose from January 1, 2027. Vietnam's online retail is expected to reach about 37 billion dollars this year.",
+    "zh": "越南电子商务局要求用户超过300万的平台，如Shopee、TikTok Shop、Lazada和Zalo小程序，自2027年1月1日起公开物流商并允许买家自选。越南今年网络零售额预计约370亿美元。",
+    "ko": "베트남 전자상거래국은 쇼피, 틱톡숍, 라자다, 잘로 미니앱 등 이용자 300만 명 이상 플랫폼이 2027년 1월 1일부터 배송업체를 공개하고 구매자가 고를 수 있게 하라고 요구했습니다. 올해 베트남 온라인 소매 규모는 약 370억 달러로 예상됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "Kenh14",
+   "url": "https://kenh14.vn/loi-khuyen-danh-cho-nhung-ai-hay-goi-video-bang-zalo-215261203085831697.chn",
+   "t": {
+    "vi": "Cảnh báo chiêu giả công an gọi video qua Zalo để lừa chuyển tiền",
+    "en": "Warning: scammers pose as police on Zalo video calls to steal savings",
+    "zh": "警惕：骗子冒充警察通过Zalo视频通话骗钱",
+    "ko": "주의: 잘로 영상통화로 경찰 사칭해 송금 유도하는 사기"
+   },
+   "s": {
+    "vi": "Công an Hà Tĩnh cho biết kẻ gian giả danh công an, kết bạn Zalo rồi gọi video với người mặc cảnh phục để ép một cụ bà chuyển tiền tiết kiệm. Công an nhắc người dân không chuyển tiền vào tài khoản cá nhân theo yêu cầu qua điện thoại, không chia sẻ mã OTP hay cài ứng dụng lạ.",
+    "en": "Ha Tinh police say scammers posing as officers added an elderly woman on Zalo and held a video call with a man in uniform to pressure her into moving her savings. Police remind people never to send money to personal accounts on phone requests, share OTP codes or install unknown apps.",
+    "zh": "河静省公安表示，骗子冒充警察添加一位老人的Zalo，并让身穿警服的男子与其视频通话，逼她转移存款。警方提醒民众不要按电话要求向个人账户转账，不要分享验证码或安装陌生应用。",
+    "ko": "하띤성 경찰은 경찰을 사칭한 사기범이 노인 여성을 잘로 친구로 추가한 뒤 제복 입은 남성과 영상통화를 시켜 예금 이체를 압박했다고 밝혔습니다. 경찰은 전화 요청에 따라 개인 계좌로 송금하거나 OTP를 알려주거나 낯선 앱을 설치하지 말라고 당부했습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "03/12/2026",
@@ -633,24 +849,6 @@
   },
   {
    "cat": "tech",
-   "d": "01/12/2026",
-   "source": "tbreak",
-   "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
-   "t": {
-    "vi": "AWS ra mắt công cụ kiểm soát luật lệ và chi phí cho tác tử AI",
-    "en": "AWS unveils tools to govern AI agents and cap their costs",
-    "zh": "AWS推出管控AI智能体规则与成本的新工具",
-    "ko": "AWS, AI 에이전트 규칙·비용 통제 도구 공개"
-   },
-   "s": {
-    "vi": "Tại hội nghị re:Invent, AWS giới thiệu Greenlight để áp quy tắc công ty lên tác tử AI mà tác tử không thể tự sửa, cùng Bedrock Gateway đặt hạn mức chi tiêu và tự chọn mô hình phù hợp. AWS nói cách định tuyến này giúp giảm 40 đến 50% chi phí.",
-    "en": "At re:Invent, AWS introduced Greenlight, which enforces company rules on AI agents from outside so they cannot change them, and Bedrock Gateway, which sets spending limits and routes each request to a suitable model. AWS says the routing cuts costs by 40 to 50 percent.",
-    "zh": "在re:Invent大会上，AWS推出Greenlight，从外部对AI智能体执行公司规则，智能体无法自行更改；还推出Bedrock Gateway，可设定支出上限并为每个请求自动选择合适模型。AWS称这可降低四到五成成本。",
-    "ko": "AWS는 re:Invent에서 에이전트가 스스로 바꿀 수 없도록 외부에서 회사 규칙을 적용하는 '그린라이트'와, 지출 한도를 정하고 요청마다 알맞은 모델을 고르는 '베드록 게이트웨이'를 공개했습니다. AWS는 비용을 40~50% 줄일 수 있다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "tech",
    "d": "02/12/2026",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
@@ -665,96 +863,6 @@
     "en": "By TechCrunch's estimate, if SpaceX meets its goal of putting one gigawatt of computing into orbit per year by late 2027, its chip bill could reach about 19 billion dollars a year. Nvidia's space system carries 72 Vera Rubin GPUs.",
     "zh": "据TechCrunch估算，如果SpaceX在2027年底前实现每年将1吉瓦算力送入轨道的目标，每年芯片支出可能约达190亿美元。英伟达的太空系统配备72颗Vera Rubin GPU。",
     "ko": "테크크런치 추산에 따르면 스페이스X가 2027년 말까지 매년 1기가와트의 컴퓨팅을 궤도에 올린다는 목표를 달성하면 칩 비용이 연간 약 190억 달러에 이를 수 있습니다. 엔비디아의 우주용 시스템에는 베라 루빈 GPU 72개가 들어갑니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/robot-hinh-nguoi-trung-quoc-lam-8-tieng-thay-pin-30-giay-5150973.html",
-   "t": {
-    "vi": "UBTech ra robot hình người làm việc 8 tiếng, thay pin trong 30 giây",
-    "en": "UBTech's new humanoid works 8 hours and swaps batteries in 30 seconds",
-    "zh": "优必选新款人形机器人可连续工作8小时，30秒换电",
-    "ko": "유비테크 새 휴머노이드, 8시간 작업에 배터리 교체 30초"
-   },
-   "s": {
-    "vi": "Robot công nghiệp Walker S3 của UBTech cao 1,74 mét, nặng khoảng 59 kg, chạy liên tục 8 tiếng và tự thay pin trong 30 giây. Hãng đã bán 921 robot hình người cỡ lớn trong nửa đầu năm.",
-    "en": "UBTech's industrial Walker S3 stands 1.74 meters tall, weighs about 59 kilograms, runs for 8 hours straight and swaps its battery in 30 seconds. The company sold 921 full-size humanoids in the first half of the year.",
-    "zh": "优必选工业机器人Walker S3身高1.74米，重约59公斤，可连续运行8小时，30秒完成换电。该公司上半年售出921台全尺寸人形机器人。",
-    "ko": "유비테크의 산업용 로봇 워커 S3는 키 1.74미터, 무게 약 59킬로그램으로 8시간 연속 작동하고 30초 만에 배터리를 교체합니다. 회사는 상반기에 대형 휴머노이드 921대를 판매했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
-   "t": {
-    "vi": "Trung Quốc yêu cầu giấy phép xuất khẩu robot chân tiên tiến",
-    "en": "China to require export licences for advanced legged robots",
-    "zh": "中国将对先进腿式机器人实行出口许可",
-    "ko": "중국, 첨단 보행 로봇 수출에 허가제 도입"
-   },
-   "s": {
-    "vi": "Từ ngày 29 tháng 12, một số robot đi bằng chân, khớp robot công suất lớn và phần mềm huấn luyện liên quan phải có giấy phép mới được xuất khẩu khỏi Trung Quốc. Cổ phiếu Unitree và UBTech giảm sau thông báo.",
-    "en": "From December 29, some legged robots, high-torque robot joints and related training software will need a licence to be exported from China. Shares of Unitree and UBTech fell after the announcement.",
-    "zh": "自12月29日起，部分腿式机器人、大扭矩机器人关节及相关训练软件出口需获得许可。消息公布后，宇树科技和优必选股价下跌。",
-    "ko": "12월 29일부터 일부 보행 로봇과 고토크 로봇 관절, 관련 학습 소프트웨어는 허가를 받아야 중국 밖으로 수출할 수 있습니다. 발표 이후 유니트리와 유비테크 주가가 하락했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/jensen-huang-ra-dieu-tran-truoc-quoc-hoi-my-5151197.html",
-   "t": {
-    "vi": "CEO Nvidia Jensen Huang ra điều trần kín trước Quốc hội Mỹ",
-    "en": "Nvidia CEO Jensen Huang testifies behind closed doors to US lawmakers",
-    "zh": "英伟达CEO黄仁勋在美国国会闭门作证",
-    "ko": "젠슨 황 엔비디아 CEO, 미 의회 비공개 증언"
-   },
-   "s": {
-    "vi": "Ông Jensen Huang trả lời lãnh đạo các ủy ban Hạ viện Mỹ trong phiên kín, khẳng định không chia sẻ thông tin nhạy cảm với cựu CEO công ty Megaspeed. Một phiên điều trần công khai tại Thượng viện dự kiến diễn ra ngày 3 tháng 12.",
-    "en": "Jensen Huang answered questions from US House committee leaders in a closed session, saying he did not share sensitive information with a former Megaspeed CEO. A public Senate hearing is scheduled for December 3.",
-    "zh": "黄仁勋在闭门会议上回答美国众议院委员会负责人的提问，表示未向Megaspeed前首席执行官透露敏感信息。参议院公开听证会定于12月3日举行。",
-    "ko": "젠슨 황은 비공개 회의에서 미 하원 위원회 지도부의 질문에 답하며 메가스피드 전 CEO와 민감한 정보를 공유하지 않았다고 밝혔습니다. 상원 공개 청문회는 12월 3일로 예정돼 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/sap-co-them-tuyen-cap-quang-bien-tu-nhan-tai-viet-nam-5150960.html",
-   "t": {
-    "vi": "Việt Nam sắp có tuyến cáp quang biển do doanh nghiệp tư nhân đầu tư",
-    "en": "Vietnam to get a privately invested submarine cable",
-    "zh": "越南将迎来民营企业投资的海底光缆",
-    "ko": "베트남, 민간 기업 투자 해저 광케이블 확보 예정"
-   },
-   "s": {
-    "vi": "Bộ Khoa học và Công nghệ cấp phép cho Stavian tham gia tuyến cáp MViSTA nối Việt Nam, Thái Lan, Malaysia và Singapore, dung lượng thiết kế 576 Tbps. Tuyến cáp dự kiến hoạt động năm 2029, cập bờ tại TP HCM.",
-    "en": "Vietnam's science ministry licensed Stavian to join the MViSTA cable linking Vietnam, Thailand, Malaysia and Singapore, with a design capacity of 576 terabits per second. The cable is expected to start service in 2029, landing in Ho Chi Minh City.",
-    "zh": "越南科技部向Stavian公司颁发许可，参与连接越南、泰国、马来西亚和新加坡的MViSTA海缆，设计容量576Tbps。该海缆预计2029年投入使用，在胡志明市登陆。",
-    "ko": "베트남 과학기술부는 스타비안에 베트남·태국·말레이시아·싱가포르를 잇는 MViSTA 케이블 참여 허가를 내줬습니다. 설계 용량은 576Tbps이며, 2029년 호찌민시 상륙 구간과 함께 가동될 예정입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
-   "t": {
-    "vi": "Amazon đóng cửa hàng sách điện tử Kindle tại Ấn Độ",
-    "en": "Amazon is closing its Kindle e-book store in India",
-    "zh": "亚马逊关闭印度Kindle电子书商店",
-    "ko": "아마존, 인도 킨들 전자책 스토어 폐쇄"
-   },
-   "s": {
-    "vi": "Từ ngày 27 tháng 2 năm 2027, người dùng Ấn Độ phải mua sách Kindle qua cửa hàng Mỹ và không thể trả bằng UPI. Amazon cũng ngừng nhận thuê bao Kindle Unlimited mới và dừng Prime Reading tại nước này.",
-    "en": "From February 27, 2027, Indian users must buy Kindle books through the US store and can no longer pay with UPI. Amazon is also halting new Kindle Unlimited sign-ups and ending Prime Reading in the country.",
-    "zh": "自2027年2月27日起，印度用户需通过美国商店购买Kindle电子书，且不能再用UPI付款。亚马逊还将停止接受新的Kindle Unlimited订阅，并在印度终止Prime Reading。",
-    "ko": "2027년 2월 27일부터 인도 이용자는 미국 스토어에서 킨들 책을 사야 하며 UPI 결제도 할 수 없습니다. 아마존은 킨들 언리미티드 신규 가입도 중단하고 인도에서 프라임 리딩을 종료합니다."
    }
   },
   {
@@ -776,60 +884,6 @@
    }
   },
   {
-   "cat": "trend",
-   "d": "01/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "t": {
-    "vi": "Google mở rộng công cụ cho nhà xuất bản khi lượt truy cập từ tìm kiếm giảm",
-    "en": "Google expands publisher tools as search traffic dries up",
-    "zh": "搜索流量萎缩之际，谷歌扩充面向出版商的工具",
-    "ko": "검색 유입 줄자 구글, 언론사용 도구 확대"
-   },
-   "s": {
-    "vi": "Google đổi tên tính năng 'Nguồn ưu tiên' thành 'Yêu thích' và bổ sung công cụ giúp độc giả theo dõi báo mình thích. Theo một khảo sát, 73% nhà xuất bản thấy lượng truy cập từ Google giảm trong năm qua.",
-    "en": "Google renamed its Preferred Sources feature to Favorites and added tools that help readers follow outlets they like. One survey found 73 percent of publishers saw Google traffic fall over the past year.",
-    "zh": "谷歌将“首选来源”功能更名为“收藏”，并增加帮助读者关注喜爱媒体的工具。一项调查显示，73%的出版商过去一年来自谷歌的流量下降。",
-    "ko": "구글은 '선호 출처' 기능 이름을 '즐겨찾기'로 바꾸고 독자가 좋아하는 매체를 팔로우하도록 돕는 도구를 추가했습니다. 한 조사에서는 언론사의 73%가 지난 1년간 구글 유입이 줄었다고 답했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/58-doanh-nghiep-tung-gap-su-co-bao-mat-dien-toan-dam-may-5151077.html",
-   "t": {
-    "vi": "58% doanh nghiệp Việt từng gặp sự cố bảo mật điện toán đám mây",
-    "en": "58% of Vietnamese firms have faced a cloud security incident",
-    "zh": "58%的越南企业曾遭遇云安全事件",
-    "ko": "베트남 기업 58%, 클라우드 보안 사고 경험"
-   },
-   "s": {
-    "vi": "Khảo sát của công ty bảo mật VSEC cho thấy 58,1% tổ chức gặp sự cố bảo mật đám mây trong 12 tháng qua, lo ngại hàng đầu là rò rỉ dữ liệu và mã độc tống tiền. Khoảng một phần tư cho rằng AI tạo sinh làm tăng bề mặt tấn công.",
-    "en": "A survey by security firm VSEC found 58.1 percent of organizations had a cloud security incident in the past 12 months, with data leaks and ransomware the top worries. About a quarter said generative AI widens the attack surface.",
-    "zh": "安全公司VSEC的调查显示，58.1%的机构在过去12个月遭遇云安全事件，最担心的是数据泄露和勒索软件。约四分之一认为生成式AI扩大了攻击面。",
-    "ko": "보안업체 VSEC 조사에서 조직의 58.1%가 지난 12개월간 클라우드 보안 사고를 겪었고, 가장 큰 우려는 데이터 유출과 랜섬웨어였습니다. 약 4분의 1은 생성형 AI가 공격 범위를 넓힌다고 답했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
-   "t": {
-    "vi": "Threads cho mọi người dùng đề cử chủ đề để lập cộng đồng mới",
-    "en": "Threads lets any user nominate topics for new communities",
-    "zh": "Threads允许所有用户提名话题创建新社区",
-    "ko": "스레드, 모든 이용자가 새 커뮤니티 주제 추천 가능"
-   },
-   "s": {
-    "vi": "Từ nay, người dùng Threads có thể đề xuất một chủ đề; nếu đủ người bình chọn và được Meta duyệt, chủ đề sẽ thành cộng đồng có bảng tin riêng. Threads đã vượt mốc 500 triệu người dùng trong năm nay.",
-    "en": "Threads users can now propose a topic; if enough people vote for it and Meta approves, it becomes a community with its own feed. Threads passed 500 million users this year.",
-    "zh": "Threads用户现在可以提议一个话题，若获得足够投票并经Meta批准，即可成为拥有独立信息流的社区。Threads今年用户已突破5亿。",
-    "ko": "이제 스레드 이용자는 주제를 제안할 수 있고, 충분한 투표와 메타 승인을 얻으면 별도 피드를 가진 커뮤니티가 됩니다. 스레드는 올해 이용자 5억 명을 넘었습니다."
-   }
-  },
-  {
    "cat": "social",
    "d": "02/12/2026",
    "source": "MacRumors",
@@ -845,60 +899,6 @@
     "en": "The recap shows each viewer's most-watched channels, top interests and viewing habits by time of day, with interactive quiz questions. It is available in the YouTube app and on the web.",
     "zh": "年度回顾展示每位用户最常看的频道、兴趣主题和不同时段的观看习惯，还有互动问答。用户可在YouTube应用或网页上查看。",
     "ko": "리캡은 이용자가 가장 많이 본 채널과 관심 주제, 시간대별 시청 습관을 보여 주며 인터랙티브 퀴즈도 담았습니다. 유튜브 앱이나 웹에서 확인할 수 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "01/12/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
-   "t": {
-    "vi": "Apple cáo buộc OpenAI lấy 481 bí mật thương mại",
-    "en": "Apple alleges OpenAI took 481 trade secrets",
-    "zh": "苹果指控OpenAI窃取481项商业机密",
-    "ko": "애플, 오픈AI가 영업비밀 481건을 빼갔다고 주장"
-   },
-   "s": {
-    "vi": "Trong đơn kiện sửa đổi, Apple nói đã xác định ít nhất 481 bí mật thương mại mà OpenAI có được qua các nhân viên chuyển việc, phần lớn liên quan cựu phó chủ tịch phần cứng Tang Tan. Đơn kiện được nộp vài ngày sau khi OpenAI kiện ngược Apple.",
-    "en": "In an amended complaint, Apple says it has identified at least 481 trade secrets OpenAI obtained through former employees, many tied to ex-hardware executive Tang Tan. The filing comes days after OpenAI countersued Apple.",
-    "zh": "苹果在修改后的诉状中称，已确认OpenAI通过跳槽员工获取了至少481项商业机密，其中许多与前硬件高管唐谭有关。此前几天，OpenAI刚对苹果提起反诉。",
-    "ko": "애플은 수정 소장에서 오픈AI가 이직한 직원들을 통해 최소 481건의 영업비밀을 확보했으며, 상당수가 전 하드웨어 임원 탕 탄과 관련돼 있다고 밝혔습니다. 오픈AI가 애플을 맞고소한 지 며칠 만입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "01/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-   "t": {
-    "vi": "Eight Sleep thay miễn phí thiết bị bị hỏng do bản cập nhật",
-    "en": "Eight Sleep offers free replacements after an update bricked older devices",
-    "zh": "Eight Sleep为因更新变砖的旧设备免费更换",
-    "ko": "에이트 슬립, 업데이트로 먹통 된 구형 기기 무상 교체"
-   },
-   "s": {
-    "vi": "Hãng đệm thông minh Eight Sleep xác nhận một bản cập nhật phần mềm đã làm hỏng một số bộ điều khiển Pod đời cũ và không thể sửa từ xa. Công ty sẽ sửa hoặc thay miễn phí, kể cả máy đã hết bảo hành.",
-    "en": "Smart mattress maker Eight Sleep confirmed a software update disabled some older Pod hubs that cannot be fixed remotely. The company will repair or replace them for free, even out of warranty.",
-    "zh": "智能床垫公司Eight Sleep证实，一次软件更新导致部分旧款Pod主机损坏且无法远程修复。公司将免费维修或更换，过保设备也包括在内。",
-    "ko": "스마트 매트리스 업체 에이트 슬립은 소프트웨어 업데이트로 일부 구형 포드 허브가 고장 나 원격 복구가 불가능하다고 확인했습니다. 보증 기간이 지난 제품도 무상 수리 또는 교체해 줍니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "01/12/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/may-tinh-luong-tu-con-chua-pho-bien-claude-ai-da-phat-hien-diem-yeu-trong-cong-nghe-ma-hoa-hau-luong-tu-165261201061505563.chn",
-   "t": {
-    "vi": "Claude AI được cho là tìm ra điểm yếu trong mã hóa hậu lượng tử",
-    "en": "Claude AI reportedly finds a weakness in post-quantum encryption",
-    "zh": "据报Claude AI发现后量子加密的弱点",
-    "ko": "클로드 AI, 양자내성 암호의 약점 찾아낸 것으로 알려져"
-   },
-   "s": {
-    "vi": "Theo các báo quốc tế, Anthropic được cho là đã tìm ra một hướng tấn công vào chuẩn mã hóa hậu lượng tử ML-KEM nhờ trợ giúp của Claude. Giới chuyên gia cho biết chưa rõ đây là điểm yếu lý thuyết hay thực tế, còn mã hóa RSA không bị ảnh hưởng.",
-    "en": "According to international reports, Anthropic reportedly found a line of attack on the ML-KEM post-quantum encryption standard with help from Claude. Experts say it is not yet clear whether the weakness is theoretical or practical, and RSA is not affected.",
-    "zh": "据国际媒体报道，Anthropic借助Claude找到了针对后量子加密标准ML-KEM的一种攻击思路。专家表示，目前尚不清楚这一弱点是理论上的还是实际可利用的，RSA加密不受影响。",
-    "ko": "해외 보도에 따르면 앤트로픽이 클로드의 도움으로 양자내성 암호 표준 ML-KEM을 공격할 방법을 찾아낸 것으로 알려졌습니다. 전문가들은 이론적 약점인지 실제 위협인지는 아직 불분명하며 RSA는 영향이 없다고 말합니다."
    }
   }
  ]
