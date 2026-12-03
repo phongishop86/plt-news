@@ -4,6 +4,222 @@
   {
    "cat": "tech",
    "d": "03/12/2026",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "t": {
+    "vi": "Google ra mắt Gemini 4 Live, trả lời bằng giọng nói chỉ sau 0,39 giây",
+    "en": "Google launches Gemini 4 Live, answering by voice in 0.39 seconds",
+    "zh": "谷歌发布Gemini 4 Live，语音回应仅需0.39秒",
+    "ko": "구글, 0.39초 만에 음성으로 답하는 '제미나이 4 라이브' 출시"
+   },
+   "s": {
+    "vi": "Mô hình giọng nói mới phản hồi nhanh gấp hơn ba lần bản trước, kèm bản Live Translate dịch trực tiếp hơn 70 ngôn ngữ. Gemini 4 Live đã có trong ứng dụng Gemini và sẽ lên kính AI của Google từ ngày 10/12.",
+    "en": "The new voice model responds more than three times faster than its predecessor, and a Live Translate version handles over 70 languages in real time. Gemini 4 Live is already in the Gemini app and comes to Google's AI glasses from December 10.",
+    "zh": "新语音模型的响应速度比上一代快三倍以上，另有Live Translate版本可实时翻译70多种语言。Gemini 4 Live已上线Gemini应用，并将于12月10日登陆谷歌AI眼镜。",
+    "ko": "새 음성 모델은 이전 버전보다 세 배 이상 빠르게 반응하며, 70개 이상 언어를 실시간 통역하는 라이브 트랜슬레이트도 함께 나왔습니다. 제미나이 4 라이브는 이미 제미나이 앱에 적용됐고 12월 10일부터 구글 AI 안경에도 탑재됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "Tribune (Philippines)",
+   "url": "https://tribune.net.ph/2026/12/03/tiktok-contributes-p237b-to-ph-economy",
+   "t": {
+    "vi": "TikTok đóng góp khoảng 237 tỷ peso cho kinh tế Philippines năm 2026",
+    "en": "TikTok adds about 237 billion pesos to the Philippine economy in 2026",
+    "zh": "TikTok2026年为菲律宾经济贡献约2370亿比索",
+    "ko": "틱톡, 2026년 필리핀 경제에 약 2370억 페소 기여"
+   },
+   "s": {
+    "vi": "Báo cáo do TikTok thực hiện cùng Kearney ước tính nền tảng hỗ trợ khoảng 393.000 việc làm tại Philippines. Phần lớn người bán khảo sát ở ngoài thủ đô Manila, cho thấy bán hàng qua video và livestream đang lan rộng.",
+    "en": "A report TikTok produced with Kearney estimates the platform supports around 393,000 jobs in the Philippines. Most surveyed sellers are based outside Metro Manila, showing how video and livestream selling is spreading.",
+    "zh": "TikTok与科尔尼联合发布的报告估计，该平台在菲律宾支撑约39.3万个就业岗位。多数受访商家位于马尼拉大都会以外，显示视频和直播带货正在扩散。",
+    "ko": "틱톡이 커니와 함께 낸 보고서는 이 플랫폼이 필리핀에서 약 39만3천 개 일자리를 떠받치고 있다고 추정했습니다. 조사 대상 판매자 대부분이 마닐라 수도권 밖에 있어 영상·라이브 판매가 확산되고 있음을 보여줍니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "03/12/2026",
+   "source": "Nhân Dân",
+   "url": "https://nhandan.vn/bao-ve-va-trao-quyen-cho-the-he-tre-tren-khong-gian-so-post1007279.html",
+   "t": {
+    "vi": "Hội thảo tại Hà Nội bàn cách bảo vệ và trao quyền cho người trẻ trên không gian số",
+    "en": "Hanoi seminar discusses protecting and empowering young people online",
+    "zh": "河内研讨会探讨如何在网络空间保护并赋能年轻人",
+    "ko": "하노이 세미나, 디지털 공간에서 청소년 보호·역량 강화 방안 논의"
+   },
+   "s": {
+    "vi": "Các chuyên gia cho rằng không nên cấm hay đẩy người trẻ ra khỏi công nghệ, mà cần giúp các em bước vào môi trường số an toàn. Hội thảo đề nghị nền tảng mạng chịu trách nhiệm hơn, xử lý nhanh nội dung độc hại và bảo vệ dữ liệu cá nhân của trẻ em.",
+    "en": "Experts argued that young people should not be banned from technology but helped to enter the digital world safely. The seminar called for more platform responsibility, faster removal of harmful content and stronger protection of children's personal data.",
+    "zh": "专家认为不应禁止或把年轻人推离科技，而应帮助他们安全进入数字世界。研讨会呼吁平台承担更多责任，迅速处理有害内容，并加强对儿童个人数据的保护。",
+    "ko": "전문가들은 청소년을 기술에서 막거나 밀어낼 것이 아니라 디지털 세계에 안전하게 들어서도록 도와야 한다고 강조했습니다. 세미나는 플랫폼의 책임 강화, 유해 콘텐츠의 신속한 처리, 아동 개인정보 보호를 촉구했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "03/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
+   "t": {
+    "vi": "Khảo sát: hơn một nửa doanh nghiệp Việt chưa có kế hoạch dùng AI",
+    "en": "Survey: over half of Vietnamese firms have no plan to use AI",
+    "zh": "调查：超过一半的越南企业尚无使用AI的计划",
+    "ko": "조사: 베트남 기업 절반 이상, AI 도입 계획 없어"
+   },
+   "s": {
+    "vi": "Khảo sát hơn 1.500 tổ chức của VinUni và cơ quan thống kê cho thấy chỉ 7,4% đã ứng dụng AI rộng rãi, còn 55,9% chưa có kế hoạch. Chi phí đầu tư là rào cản lớn nhất, tiếp theo là thiếu nhân lực có kỹ năng.",
+    "en": "A survey of more than 1,500 organizations by VinUni and the statistics office found only 7.4% use AI widely, while 55.9% have no plan to. Investment cost is the biggest barrier, followed by a lack of skilled staff.",
+    "zh": "VinUni与统计机构对1500多家机构的调查显示，仅7.4%广泛应用AI，55.9%尚无计划。投资成本是最大障碍，其次是缺乏技术人才。",
+    "ko": "빈유니와 통계 당국이 1,500여 개 조직을 조사한 결과 AI를 폭넓게 쓰는 곳은 7.4%에 그쳤고 55.9%는 계획이 없었습니다. 가장 큰 걸림돌은 투자 비용이었고 숙련 인력 부족이 뒤를 이었습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "03/12/2026",
+   "source": "Gotrade News",
+   "url": "https://www.heygotrade.com/en/news/snowflake-q3-fiscal-2027-earnings/",
+   "t": {
+    "vi": "Doanh thu sản phẩm của Snowflake tăng 45% nhờ nhu cầu AI",
+    "en": "Snowflake product revenue jumps 45% on AI demand",
+    "zh": "受AI需求推动，Snowflake产品收入增长45%",
+    "ko": "AI 수요에 스노우플레이크 제품 매출 45% 급증"
+   },
+   "s": {
+    "vi": "Công ty dữ liệu đám mây Snowflake báo doanh thu sản phẩm quý vừa qua đạt 1,68 tỷ USD. Hãng nâng dự báo doanh thu sản phẩm cả năm lên khoảng 6,23 tỷ USD.",
+    "en": "Cloud data company Snowflake reported quarterly product revenue of 1.68 billion dollars. It raised its full-year product revenue forecast to about 6.23 billion dollars.",
+    "zh": "云数据公司Snowflake公布季度产品收入为16.8亿美元，并将全年产品收入预期上调至约62.3亿美元。",
+    "ko": "클라우드 데이터 기업 스노우플레이크는 분기 제품 매출이 16억8천만 달러라고 밝혔습니다. 연간 제품 매출 전망도 약 62억3천만 달러로 올렸습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "03/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/dien-thoai-samsung-nao-con-duoc-cap-nhat-den-nam-2033-185261202225848311.htm",
+   "t": {
+    "vi": "Bảy mẫu Galaxy ra mắt năm 2026 sẽ được Samsung cập nhật đến năm 2033",
+    "en": "Seven 2026 Galaxy phones will get Samsung updates until 2033",
+    "zh": "三星2026年推出的七款Galaxy手机将获更新至2033年",
+    "ko": "삼성 2026년형 갤럭시 7종, 2033년까지 업데이트 지원"
+   },
+   "s": {
+    "vi": "Danh sách gồm dòng Galaxy S26, Z Fold8, Z Flip8 và S26 FE, với bản vá bảo mật cuối cùng vào năm 2033. Samsung hiện cam kết bảy năm cập nhật cho điện thoại cao cấp.",
+    "en": "The list covers the Galaxy S26 series, Z Fold8, Z Flip8 and S26 FE, with final security patches in 2033. Samsung now promises seven years of updates for its flagship phones.",
+    "zh": "名单包括Galaxy S26系列、Z Fold8、Z Flip8和S26 FE，最后一次安全补丁将在2033年推出。三星目前为旗舰手机承诺七年更新。",
+    "ko": "대상은 갤럭시 S26 시리즈, Z 폴드8, Z 플립8, S26 FE로 마지막 보안 패치는 2033년에 제공됩니다. 삼성은 현재 플래그십 폰에 7년 업데이트를 약속하고 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/",
+   "t": {
+    "vi": "Instagram cho thiếu niên Mỹ tắt thuật toán đề xuất",
+    "en": "Instagram lets US teens opt out of algorithmic recommendations",
+    "zh": "Instagram允许美国青少年关闭算法推荐",
+    "ko": "인스타그램, 미국 10대에 알고리즘 추천 끄기 허용"
+   },
+   "s": {
+    "vi": "Tài khoản tuổi teen ở hầu hết các bang Mỹ sẽ có bảng tin theo thứ tự thời gian và lời nhắc thời gian dùng mỗi 15 phút. Đây là bước đầu trong thỏa thuận giữa Meta với các tổng chưởng lý bang, sẽ có thêm giới hạn vào năm 2027.",
+    "en": "Teen accounts in most US states get a chronological feed option and screen-time reminders every 15 minutes. It is the first step under Meta's settlement with state attorneys general, with more limits due in 2027.",
+    "zh": "美国大多数州的青少年账户将可选择按时间顺序的信息流，并每15分钟收到一次使用时长提醒。这是Meta与各州总检察长和解协议的第一步，2027年还将有更多限制。",
+    "ko": "미국 대부분 주의 10대 계정은 시간순 피드를 선택할 수 있고 15분마다 사용 시간 알림을 받습니다. 메타와 주 법무장관들 간 합의의 첫 단계로, 2027년에 추가 제한이 이어집니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
+   "t": {
+    "vi": "Facebook Dating thêm trợ lý AI có trí nhớ và liên kết Instagram",
+    "en": "Facebook Dating adds an AI assistant with memory and Instagram links",
+    "zh": "Facebook Dating新增具记忆功能的AI助手并可关联Instagram",
+    "ko": "페이스북 데이팅, 기억하는 AI 비서·인스타그램 연동 추가"
+   },
+   "s": {
+    "vi": "Người dùng có thể gắn tài khoản Instagram vào hồ sơ hẹn hò, còn trợ lý AI ghi nhớ sở thích lâu dài và có thêm các bài trắc nghiệm. Meta cho biết Facebook Dating có hơn 6,5 triệu người dùng mỗi ngày tại Mỹ.",
+    "en": "Users can link an Instagram account to their dating profile, and the AI assistant now remembers preferences long term and offers quizzes. Meta says Facebook Dating has over 6.5 million daily users in the US.",
+    "zh": "用户可将Instagram账户关联到交友资料，AI助手还能长期记住偏好并提供测验。Meta表示，Facebook Dating在美国每日用户超过650万。",
+    "ko": "사용자는 인스타그램 계정을 데이팅 프로필에 연결할 수 있고, AI 비서는 취향을 장기간 기억하며 퀴즈도 제공합니다. 메타는 페이스북 데이팅의 미국 일일 사용자가 650만 명을 넘는다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "03/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/twitch-ceo-dan-clancy-to-exit-with-no-successor-named/",
+   "t": {
+    "vi": "CEO Twitch Dan Clancy sắp rời ghế sau gần bốn năm",
+    "en": "Twitch CEO Dan Clancy to step down after nearly four years",
+    "zh": "Twitch首席执行官丹·克兰西将在近四年后卸任",
+    "ko": "트위치 CEO 댄 클랜시, 약 4년 만에 물러나"
+   },
+   "s": {
+    "vi": "Ông Clancy thông báo trên blog Twitch rằng sẽ ở lại đến khi có người kế nhiệm rồi hỗ trợ bàn giao. Nền tảng livestream thuộc Amazon chưa công bố ai sẽ thay thế.",
+    "en": "Clancy said on Twitch's blog that he will stay until a successor arrives and then help with the handover. The Amazon-owned livestreaming platform has not named a replacement.",
+    "zh": "克兰西在Twitch博客上表示，他将留任至继任者到位并协助交接。这家亚马逊旗下的直播平台尚未公布接替人选。",
+    "ko": "클랜시는 트위치 블로그에서 후임자가 올 때까지 남아 인수인계를 돕겠다고 밝혔습니다. 아마존 소유의 이 라이브 스트리밍 플랫폼은 아직 후임을 발표하지 않았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/12/2026",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "t": {
+    "vi": "Google đầu tư 17 tỷ USD xây khu trung tâm dữ liệu mới ở Georgia, Mỹ",
+    "en": "Google invests 17 billion dollars in a new Georgia data center campus",
+    "zh": "谷歌投资170亿美元在美国佐治亚州建设新数据中心园区",
+    "ko": "구글, 미국 조지아주에 170억 달러 데이터센터 단지 건설"
+   },
+   "s": {
+    "vi": "Khu trung tâm dữ liệu tại hạt Columbia sẽ tạo khoảng 450 việc làm lâu dài. Google cũng nâng quỹ hỗ trợ giảm hóa đơn điện cho người dân bang lên 15 triệu USD.",
+    "en": "The Columbia County campus will create about 450 long-term jobs. Google is also raising its fund to help lower residents' energy bills in the state to 15 million dollars.",
+    "zh": "位于哥伦比亚县的园区将创造约450个长期岗位。谷歌还将帮助该州居民降低电费的基金增至1500万美元。",
+    "ko": "컬럼비아 카운티 단지는 약 450개의 장기 일자리를 만듭니다. 구글은 주민 전기요금 절감을 돕는 기금도 1,500만 달러로 늘립니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/phan-mem-gian-diep-qua-mat-app-store-suot-nua-nam-185261202142532654.htm",
+   "t": {
+    "vi": "Phần mềm gián điệp giả ứng dụng chẩn đoán mạng lọt App Store gần nửa năm",
+    "en": "Spyware posing as a network tool slipped past the App Store for months",
+    "zh": "伪装成网络诊断工具的间谍软件在App Store潜伏近半年",
+    "ko": "네트워크 진단 앱으로 위장한 스파이웨어, 앱스토어에 반년 가까이 노출"
+   },
+   "s": {
+    "vi": "Các nhà nghiên cứu phát hiện phần mềm UltraMob nằm trên App Store từ tháng 4 đến tháng 9 với dưới 5.000 lượt tải. Apple đã gỡ ứng dụng sau cảnh báo của nhóm nghiên cứu và Ân xá Quốc tế.",
+    "en": "Researchers found the UltraMob spyware sat in the App Store from April to September with fewer than 5,000 downloads. Apple removed the app after warnings from researchers and Amnesty International.",
+    "zh": "研究人员发现，间谍软件UltraMob从4月到9月一直在App Store上架，下载量不足5000次。苹果在研究人员和国际特赦组织发出警告后下架了该应用。",
+    "ko": "연구진은 스파이웨어 '울트라몹'이 4월부터 9월까지 앱스토어에 올라 있었고 다운로드는 5천 회 미만이었다고 밝혔습니다. 애플은 연구진과 국제앰네스티의 경고 후 앱을 삭제했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/ma-doc-android-gia-mao-google-chrome-de-theo-doi-man-hinh-185261202151439377.htm",
+   "t": {
+    "vi": "Mã độc Android giả Google Chrome để theo dõi màn hình người dùng",
+    "en": "Android malware poses as Google Chrome to spy on users' screens",
+    "zh": "安卓恶意软件伪装成谷歌Chrome监视用户屏幕",
+    "ko": "구글 크롬으로 위장해 화면을 엿보는 안드로이드 악성코드"
+   },
+   "s": {
+    "vi": "ESET phát hiện mã độc TZRat, phát tán ngoài Google Play, có thể truyền hình ảnh màn hình và ghi lại mã PIN khi người dùng cấp quyền trợ năng. Chuyên gia khuyên chỉ cài ứng dụng từ kho chính thức.",
+    "en": "ESET found the TZRat malware, spread outside Google Play, which can stream the screen and capture PINs once users grant accessibility permissions. Experts advise installing apps only from official stores.",
+    "zh": "ESET发现在谷歌商店之外传播的TZRat恶意软件，用户一旦授予无障碍权限，它就能传输屏幕画面并窃取PIN码。专家建议只从官方商店安装应用。",
+    "ko": "ESET는 구글 플레이 밖에서 퍼지는 악성코드 TZRat을 발견했습니다. 사용자가 접근성 권한을 주면 화면을 전송하고 PIN을 가로챌 수 있어, 전문가들은 공식 스토어 앱만 설치하라고 권고합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "03/12/2026",
    "source": "Android Headlines",
    "url": "https://www.androidheadlines.com/2026/12/google-gemini-tasks-free-expansion-190-countries.html",
    "t": {
@@ -683,222 +899,6 @@
     "en": "According to international reports, Anthropic reportedly found a line of attack on the ML-KEM post-quantum encryption standard with help from Claude. Experts say it is not yet clear whether the weakness is theoretical or practical, and RSA is not affected.",
     "zh": "据国际媒体报道，Anthropic借助Claude找到了针对后量子加密标准ML-KEM的一种攻击思路。专家表示，目前尚不清楚这一弱点是理论上的还是实际可利用的，RSA加密不受影响。",
     "ko": "해외 보도에 따르면 앤트로픽이 클로드의 도움으로 양자내성 암호 표준 ML-KEM을 공격할 방법을 찾아낸 것으로 알려졌습니다. 전문가들은 이론적 약점인지 실제 위협인지는 아직 불분명하며 RSA는 영향이 없다고 말합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-12-5150394.html",
-   "t": {
-    "vi": "Từ tháng 12, nhân tài dữ liệu và AI được thỏa thuận mức lương",
-    "en": "From December, data and AI talent can negotiate their pay",
-    "zh": "12月起越南数据与AI人才可协商薪资",
-    "ko": "12월부터 베트남 데이터·AI 인재 급여 협상 가능"
-   },
-   "s": {
-    "vi": "Nghị định 386/2026 có hiệu lực từ 1/12 cho phép trả lương theo thỏa thuận với nhân tài dữ liệu và trí tuệ nhân tạo từ 16 đến 35 tuổi. Từ 15/12, chung cư phải bố trí khu sạc xe điện riêng, có phòng cháy và chữa cháy tự động.",
-    "en": "Decree 386/2026, effective December 1, allows negotiated salaries for data and AI talent aged 16 to 35. From December 15, apartment buildings must set up separate electric vehicle charging zones with fire protection and automatic suppression.",
-    "zh": "越南第386/2026号议定自12月1日起生效，允许与16至35岁的数据和人工智能人才协商薪资。自12月15日起，公寓楼须设置独立的电动车充电区，并配备防火和自动灭火设施。",
-    "ko": "12월 1일 시행된 베트남 정령 386/2026호는 16~35세 데이터·인공지능 인재에게 협상 급여를 허용합니다. 12월 15일부터는 아파트에 화재 방호와 자동 소화 설비를 갖춘 전기차 전용 충전 구역을 둬야 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "01/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/khong-kha-dung-voi-kieu-bao-5150944.html",
-   "t": {
-    "vi": "Kiều bào gặp khó khi dùng ứng dụng thuế eTax Mobile ở nước ngoài",
-    "en": "Overseas Vietnamese struggle to use the eTax Mobile tax app abroad",
-    "zh": "海外越南人在国外难以使用eTax Mobile税务应用",
-    "ko": "해외 베트남 교민, 세금 앱 eTax Mobile 이용에 어려움"
-   },
-   "s": {
-    "vi": "Bộ Ngoại giao khuyên kiều bào kiểm tra nghĩa vụ thuế qua eTax Mobile trước khi về nước, nhưng ứng dụng này không tải được trên Google Play ở một số nước. Người dùng iPhone tải được thì lại khó đăng nhập vì chưa có mã số thuế gắn với căn cước mới hoặc không dùng được VNeID.",
-    "en": "Vietnam's Foreign Ministry advises overseas Vietnamese to check their tax status via eTax Mobile before returning, but the app is unavailable on Google Play in some countries. iPhone users who can install it often cannot log in without a tax code linked to the new ID or access to VNeID.",
-    "zh": "越南外交部建议海外侨胞回国前通过eTax Mobile核查纳税情况，但该应用在部分国家的Google Play上无法下载。能在iPhone上安装的用户，也常因没有与新身份证绑定的税号或无法使用VNeID而无法登录。",
-    "ko": "베트남 외교부는 교민들에게 귀국 전 eTax Mobile로 납세 의무를 확인하라고 권하지만, 일부 국가의 구글 플레이에서는 앱을 받을 수 없습니다. 아이폰 사용자도 새 신분증과 연결된 세금 코드가 없거나 VNeID를 쓸 수 없어 로그인하지 못하는 경우가 많습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "01/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "t": {
-    "vi": "Chính phủ Ấn Độ dẫn đầu vòng gọi vốn 27 triệu USD cho startup AI Soket",
-    "en": "India's government leads a $27M round for AI startup Soket",
-    "zh": "印度政府领投AI初创公司Soket的2700万美元融资",
-    "ko": "인도 정부, AI 스타트업 소켓에 2700만 달러 투자 주도"
-   },
-   "s": {
-    "vi": "Startup Soket AI ở Bengaluru nhận 27 triệu USD, trong đó khoảng 21 triệu là hỗ trợ năng lực tính toán từ chương trình IndiaAI của chính phủ. Công ty đã phát hành mô hình Eka-1 mã nguồn mở và dự định ra mô hình 120 tỷ tham số vào đầu năm 2027.",
-    "en": "Bengaluru-based Soket AI raised $27 million, about $21 million of it as computing support from the government's IndiaAI Mission. The company has released its open Eka-1 model and plans a 120-billion-parameter model in early 2027.",
-    "zh": "总部位于班加罗尔的Soket AI获得2700万美元融资，其中约2100万美元是印度政府IndiaAI计划提供的算力支持。该公司已发布开源模型Eka-1，并计划于2027年初推出1200亿参数模型。",
-    "ko": "벵갈루루의 소켓 AI가 2700만 달러를 유치했으며, 이 중 약 2100만 달러는 정부 IndiaAI 미션의 컴퓨팅 지원입니다. 회사는 오픈 모델 Eka-1을 공개했고 2027년 초 1200억 매개변수 모델을 내놓을 계획입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "01/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "t": {
-    "vi": "Startup mua lại phần mềm bằng AI Aries Global nhận 500 triệu USD",
-    "en": "AI rollup startup Aries Global lands $500M from General Catalyst",
-    "zh": "AI整合型初创公司Aries Global获General Catalyst 5亿美元资金",
-    "ko": "AI 기반 인수 스타트업 에리즈 글로벌, 5억 달러 확보"
-   },
-   "s": {
-    "vi": "Aries Global của Anh, chuyên mua lại các công ty phần mềm doanh nghiệp rồi dùng AI để cải thiện, nhận 500 triệu USD vốn không pha loãng từ quỹ General Catalyst. Công ty đã mua hơn 10 doanh nghiệp và đang đàm phán thương vụ lớn hơn nhiều.",
-    "en": "UK-based Aries Global, which buys business software companies and improves them with AI, received $500 million in non-dilutive financing from General Catalyst. It has acquired more than 10 companies and is reportedly in talks for a much larger deal.",
-    "zh": "英国公司Aries Global专门收购企业软件公司并用AI加以改进，获得General Catalyst提供的5亿美元非稀释性融资。该公司已收购十余家企业，据报正在洽谈规模大得多的交易。",
-    "ko": "기업용 소프트웨어 회사를 인수해 AI로 개선하는 영국의 에리즈 글로벌이 제너럴 카탈리스트로부터 5억 달러의 비희석성 자금을 받았습니다. 이미 10곳 넘게 인수했으며 훨씬 큰 거래도 협상 중인 것으로 알려졌습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2331893/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/",
-   "t": {
-    "vi": "Từ của năm 2026 theo Oxford là 'slopaganda'",
-    "en": "Oxford names 'slopaganda' its word of the year",
-    "zh": "牛津年度词汇为“slopaganda”",
-    "ko": "옥스퍼드 올해의 단어는 '슬로파간다'"
-   },
-   "s": {
-    "vi": "Oxford chọn 'slopaganda', chỉ nội dung tuyên truyền kém chất lượng do AI tạo ra và lan truyền trên mạng xã hội, làm từ của năm. Danh sách rút gọn còn có doomerism, microdrama và post-literate.",
-    "en": "Oxford chose 'slopaganda', meaning low-quality propaganda made with generative AI and spread on social media, as its word of the year. The shortlist also included doomerism, microdrama and post-literate.",
-    "zh": "牛津将“slopaganda”选为年度词汇，指用生成式AI制作、在社交媒体上广泛传播的低质量宣传内容。入围词汇还有doomerism、microdrama和post-literate。",
-    "ko": "옥스퍼드는 생성형 AI로 만들어 소셜미디어에 퍼지는 저품질 선전물을 뜻하는 '슬로파간다'를 올해의 단어로 선정했습니다. 후보에는 둠머리즘, 마이크로드라마, 포스트 리터럿도 올랐습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/brazil-flags-86-176-illegal-betting-sites-and-profiles-in-two-months/",
-   "t": {
-    "vi": "Brazil phát hiện hơn 86.000 trang và tài khoản cá cược bất hợp pháp",
-    "en": "Brazil flags more than 86,000 illegal betting sites and profiles",
-    "zh": "巴西两个月内查出8.6万多个非法博彩网站和账号",
-    "ko": "브라질, 두 달간 불법 도박 사이트·계정 8만6천여 건 적발"
-   },
-   "s": {
-    "vi": "Bộ Tư pháp Brazil cho biết đã xác định 86.176 trang web, trang Facebook, nhóm Telegram và tài khoản liên quan cá cược trái phép trong hai tháng. Cơ quan này cũng yêu cầu gỡ 348 tài khoản người có ảnh hưởng với tổng cộng hơn 150 triệu người theo dõi.",
-    "en": "Brazil's Justice Ministry says it identified 86,176 websites, Facebook profiles, Telegram groups and accounts tied to illegal betting in two months. It also asked for the removal of 348 influencer profiles with more than 150 million followers in total.",
-    "zh": "巴西司法部表示，两个月内共查出86176个与非法博彩有关的网站、Facebook主页、Telegram群组和账号，并要求删除348个网红账号，其粉丝总数超过1.5亿。",
-    "ko": "브라질 법무부는 두 달 동안 불법 도박과 연관된 웹사이트, 페이스북 프로필, 텔레그램 그룹 등 86,176건을 찾아냈다고 밝혔습니다. 또 팔로워 합계 1억5천만 명이 넘는 인플루언서 계정 348개의 삭제를 요청했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "Kênh14",
-   "url": "https://kenh14.vn/cong-an-canh-bao-nguoi-dan-xem-phim-ngan-ai-tren-facebook-tiktok-215261201062353384.chn",
-   "t": {
-    "vi": "Công an cảnh báo bẫy lừa đảo qua phim ngắn AI trên Facebook, TikTok",
-    "en": "Police warn of scams using AI short films on Facebook and TikTok",
-    "zh": "越南警方提醒警惕脸书和TikTok上的AI短剧骗局",
-    "ko": "베트남 경찰, 페이스북·틱톡 AI 숏드라마 사기 경고"
-   },
-   "s": {
-    "vi": "Kẻ gian đăng các đoạn phim ngắn AI gây tò mò rồi để đường link xem trọn bộ ở phần bình luận, bấm vào có thể bị cài mã độc, mất tài khoản và tiền ngân hàng. Công an khuyên không bấm link lạ và không chia sẻ mã OTP, mật khẩu.",
-    "en": "Scammers post catchy AI short films and leave links to the full series in the comments; clicking them can install malware and lead to stolen accounts and bank funds. Police advise not clicking unknown links and never sharing OTP codes or passwords.",
-    "zh": "骗子发布吸引眼球的AI短剧，并在评论区留下“观看全集”链接，点击后可能被植入恶意软件，导致账号和银行存款被盗。警方建议不要点击陌生链接，也不要泄露验证码和密码。",
-    "ko": "사기범들은 호기심을 끄는 AI 숏드라마를 올리고 댓글에 전편 보기 링크를 남기는데, 누르면 악성코드가 설치돼 계정과 은행 돈을 잃을 수 있습니다. 경찰은 모르는 링크를 누르지 말고 OTP와 비밀번호를 공유하지 말라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/ngan-ngam-trao-luu-phim-ngan-bang-giay-o-trung-quoc-qua-so-rac-ai-roi-165261201090531056.chn",
-   "t": {
-    "vi": "Trung Quốc nở rộ trào lưu 'phim ngắn bằng giấy' từ phim AI",
-    "en": "China sees a craze for 'paper short dramas' made from AI clips",
-    "zh": "中国兴起由AI短剧制成的“纸质短剧”潮流",
-    "ko": "중국서 AI 숏드라마로 만든 '종이 숏드라마' 유행"
-   },
-   "s": {
-    "vi": "Ở Trung Quốc, các dải giấy in ảnh chụp và lời thoại từ phim ngắn do AI tạo, gấp lại giống điện thoại, được bán chỉ từ 1 nhân dân tệ trước cổng trường. Ước tính 90 đến 95% phim ngắn mới năm 2026 được làm hoàn toàn bằng AI.",
-    "en": "In China, paper strips printed with screenshots and dialogue from AI-made short dramas, folded to look like a phone, sell for as little as 1 yuan outside schools. An estimated 90 to 95 percent of new short dramas in 2026 were made entirely with AI.",
-    "zh": "在中国，印有AI短剧截图和台词、折成手机模样的纸条在校门口售价低至1元。据估计，2026年新上线短剧中有90%至95%完全由AI制作。",
-    "ko": "중국에서는 AI 숏드라마 장면과 대사를 인쇄해 휴대폰처럼 접은 종이가 학교 앞에서 1위안부터 팔리고 있습니다. 2026년 새 숏드라마의 90~95%가 전부 AI로 제작된 것으로 추정됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "01/12/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-   "t": {
-    "vi": "Công cụ lập trình AI Cursor chính thức đổi tên thành Grok Build",
-    "en": "AI coding tool Cursor is officially rebranded as Grok Build",
-    "zh": "AI编程工具Cursor正式更名为Grok Build",
-    "ko": "AI 코딩 도구 커서, 공식적으로 '그록 빌드'로 이름 변경"
-   },
-   "s": {
-    "vi": "Sau khi mua lại Cursor hồi tháng 8, SpaceX gộp các công cụ lập trình AI của mình dưới tên Grok Build, giữ nguyên tính năng và giao diện được cho là phản hồi nhanh hơn ba lần. Từ ngày 7/12, người dùng sẽ gọi @Build thay cho @Cursor trong Slack và GitHub.",
-    "en": "After acquiring Cursor in August, SpaceX is consolidating its AI coding tools under the Grok Build name, keeping existing features with an interface said to be three times more responsive. From December 7, users will tag @Build instead of @Cursor in Slack and GitHub.",
-    "zh": "SpaceX在8月收购Cursor后，将旗下AI编程工具统一更名为Grok Build，保留原有功能，界面响应据称快三倍。自12月7日起，用户在Slack和GitHub中需改用@Build。",
-    "ko": "8월 커서를 인수한 스페이스X가 AI 코딩 도구를 '그록 빌드'로 통합했습니다. 기존 기능은 유지되고 인터페이스는 세 배 빨라졌으며, 12월 7일부터 슬랙과 깃허브에서는 @Cursor 대신 @Build를 써야 합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "01/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/doubleverify-exits-the-stock-market-as-nielsen-pays-13-60-a-share/",
-   "t": {
-    "vi": "Nielsen hoàn tất mua lại công ty xác minh quảng cáo DoubleVerify",
-    "en": "Nielsen completes its acquisition of ad verifier DoubleVerify",
-    "zh": "尼尔森完成收购广告验证公司DoubleVerify",
-    "ko": "닐슨, 광고 검증업체 더블베리파이 인수 완료"
-   },
-   "s": {
-    "vi": "Nielsen đã trả 13,60 USD mỗi cổ phiếu bằng tiền mặt, đưa DoubleVerify rời sàn chứng khoán New York sau 116 ngày kể từ khi ký thỏa thuận. Thương hiệu DV được giữ lại và hoạt động độc lập với Nielsen.",
-    "en": "Nielsen paid 13.60 dollars per share in cash, taking DoubleVerify off the New York Stock Exchange 116 days after the deal was signed. The DV brand stays and will operate independently from Nielsen.",
-    "zh": "尼尔森以每股13.60美元现金完成交易，DoubleVerify在签约116天后从纽约证券交易所退市。DV品牌将保留，并独立于尼尔森运营。",
-    "ko": "닐슨은 주당 13.60달러를 현금으로 지급해 계약 116일 만에 더블베리파이를 뉴욕증권거래소에서 상장폐지했습니다. DV 브랜드는 유지되며 닐슨과 독립적으로 운영됩니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/meta-tiktok-snap-and-youtube-still-face-australian-probes-over-under-16s/",
-   "t": {
-    "vi": "Úc vẫn điều tra Meta, TikTok, Snap và YouTube về tài khoản người dưới 16 tuổi",
-    "en": "Australia still probing Meta, TikTok, Snap and YouTube over under-16 accounts",
-    "zh": "澳大利亚仍在调查Meta、TikTok、Snap和YouTube的16岁以下账户问题",
-    "ko": "호주, 16세 미만 계정 문제로 메타·틱톡·스냅·유튜브 조사 지속"
-   },
-   "s": {
-    "vi": "Cơ quan an toàn mạng Úc cho biết năm cuộc điều tra mở từ tháng 3 về quy định cấm tài khoản dưới 16 tuổi vẫn chưa có kết luận. Mức phạt dân sự tối đa có thể lên khoảng 49,5 triệu đô la Úc.",
-    "en": "Australia's eSafety regulator says five investigations opened in March into its under-16 account rules still have no outcome. Civil penalties can reach about 49.5 million Australian dollars.",
-    "zh": "澳大利亚网络安全专员表示，3月启动的五项关于16岁以下账户禁令的调查仍无结论。民事罚款最高可达约4950万澳元。",
-    "ko": "호주 eSafety 위원회는 3월 시작한 16세 미만 계정 규정 관련 조사 5건이 아직 결론나지 않았다고 밝혔습니다. 민사 벌금은 최대 약 4,950만 호주달러에 이를 수 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "01/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels",
-   "t": {
-    "vi": "Creatify biến sản phẩm cửa hàng Wix thành video quảng cáo AI cho TikTok và Reels",
-    "en": "Creatify turns Wix store products into AI video ads for TikTok and Reels",
-    "zh": "Creatify将Wix店铺商品转成适用于TikTok和Reels的AI视频广告",
-    "ko": "크리에이티파이, 윅스 쇼핑몰 상품을 틱톡·릴스용 AI 영상 광고로 제작"
-   },
-   "s": {
-    "vi": "Ứng dụng mới trên Wix cho phép người bán chọn một sản phẩm để AI tự tạo video quảng cáo ngắn kiểu người dùng tự quay cho TikTok, Reels và YouTube Shorts. Gói miễn phí có 10 lượt mỗi tháng, gói trả phí từ 10 USD.",
-    "en": "A new Wix app lets merchants pick a product and have AI generate a short user-style video ad for TikTok, Reels and YouTube Shorts. The free plan includes 10 credits a month, with paid plans from 10 dollars.",
-    "zh": "Wix上的新应用让商家选择一款商品，由AI自动生成适用于TikTok、Reels和YouTube Shorts的用户风格短视频广告。免费版每月10个点数，付费版每月10美元起。",
-    "ko": "윅스의 새 앱은 판매자가 상품을 고르면 AI가 틱톡·릴스·유튜브 쇼츠용 사용자 제작 스타일의 짧은 영상 광고를 만들어 줍니다. 무료 요금제는 월 10크레딧, 유료는 10달러부터입니다."
    }
   }
  ]
