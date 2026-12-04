@@ -36,6 +36,8 @@ async def main():
     for f in KEEP:
         if os.path.exists(f):
             shutil.copy(f, SITE)
+    if os.path.isdir("assets"):
+        shutil.copytree("assets", os.path.join(SITE, "assets"))
     items = json.load(open("news.json", encoding="utf-8"))["items"]
     sem = asyncio.Semaphore(4)
     jobs, plan = [], []

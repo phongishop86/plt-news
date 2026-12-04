@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PLT News</title>
+<title>PLT News – Tin công nghệ nghe được | Phát Lộc Tech</title>
 <meta name="description" content="PLT News của Phát Lộc Tech — tin công nghệ, thời sự, xu hướng và mạng xã hội, bấm nghe bằng giọng AI bằng 4 thứ tiếng.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/logo-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0a7d55">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PLT News – Phát Lộc Tech">
+<meta property="og:title" content="PLT News – Tin công nghệ nghe được">
+<meta property="og:description" content="Tin công nghệ, thời sự, mạng xã hội cập nhật liên tục, nghe bằng giọng AI 4 thứ tiếng. Một sản phẩm của Phát Lộc Tech.">
+<meta property="og:url" content="https://news.phatloctech.vn/">
+<meta property="og:image" content="https://news.phatloctech.vn/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Arimo:wght@400;500;600;700&display=swap">
@@ -39,10 +51,20 @@ button{font-family:inherit}
 .wrap{max-width:var(--wrap); margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
 
 /* ---- Masthead ---- */
-.mast{padding-top:env(safe-area-inset-top,0px); border-top:4px solid var(--accent)}
+.mast{padding-top:env(safe-area-inset-top,0px); position:relative}
+.mast::before{content:""; display:block; height:4px; background:linear-gradient(90deg,#f28a24,#e8432a 25%,#6aae2e 50%,#2a4f9f 75%,#6a2c8f)}
 .mast__in{display:flex; align-items:center; gap:16px; padding-block:14px}
 .logo{font-family:var(--font-head); font-weight:900; font-size:31px; letter-spacing:-.02em; line-height:1; white-space:nowrap; color:var(--fg)}
-.logo b{color:var(--accent); font-weight:900}
+.logo{display:inline-flex; align-items:center; gap:10px}
+.logo .mark{width:48px; height:48px; flex:0 0 auto; display:block; border-radius:50%; background:#fff}
+.lockup{display:flex; flex-direction:column; line-height:1}
+.logo .sub{font-family:var(--font-body); font-size:10.5px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-top:5px}
+.brand{font-weight:900}
+.brand span{-webkit-background-clip:text; background-clip:text; color:transparent}
+.bp{background-image:linear-gradient(160deg,#f28a24,#e8432a 55%,#d81f3a)}
+.bl{background-image:linear-gradient(200deg,#b5e83a,#6aae2e 60%,#4f8a3a)}
+.bt{background-image:linear-gradient(160deg,#2a2d6e,#2a4f9f 60%,#2f78c4)}
+@media (prefers-color-scheme:dark){.bt{background-image:linear-gradient(160deg,#6f7ee0,#4f8fe0)}}
 .logo i{color:var(--gold); font-style:normal}
 .mast__meta{display:flex; align-items:center; gap:12px; color:var(--muted); font-size:13px; min-width:0}
 .mast__meta .sep{width:1px; height:14px; background:var(--line)}
@@ -195,7 +217,8 @@ article:hover .thumb img{transform:scale(1.04)}
 /* Footer */
 .foot{border-top:1px solid var(--line); background:var(--soft); color:var(--muted); font-size:12.5px}
 .foot__in{display:flex; flex-wrap:wrap; gap:8px 24px; align-items:baseline; padding-block:18px 26px}
-.foot .logo{font-size:20px}
+.foot .logo{font-size:20px; gap:8px}
+.foot .logo .mark{width:36px; height:36px}
 .foot p{margin:0; flex:1 1 320px}
 
 /* ---- Tablet / mobile ---- */
@@ -206,7 +229,9 @@ article:hover .thumb img{transform:scale(1.04)}
 }
 @media (max-width:720px){
   .mast__in{padding-block:10px; gap:10px}
-  .logo{font-size:23px}
+  .logo{font-size:23px; gap:8px}
+  .logo .mark{width:40px; height:40px}
+  .logo .sub{font-size:9px; margin-top:4px}
   .mast__meta .tagline,.mast__meta .sep{display:none}
   .mast__meta{font-size:12px}
   .flagbtn .cc{display:none}
@@ -252,7 +277,7 @@ article:hover .thumb img{transform:scale(1.04)}
 <body>
 <header class="mast">
   <div class="wrap mast__in">
-    <a class="logo" href="./" aria-label="PLT News"><b>PLT</b> News<i>.</i></a>
+    <a class="logo" href="./" aria-label="PLT News – Phát Lộc Tech"><img class="mark" src="assets/logo-160.webp" width="48" height="48" alt="Logo PLT - Phát Lộc Tech"><span class="lockup"><span class="word"><span class="brand"><span class="bp">P</span><span class="bl">L</span><span class="bt">T</span></span> News<i>.</i></span><span class="sub">Phát Lộc Tech</span></span></a>
     <div class="mast__meta">
       <span class="sep"></span><span id="today"></span>
       <span class="sep"></span><span class="tagline" id="brandTag">Tin công nghệ nghe được</span>
@@ -314,7 +339,7 @@ article:hover .thumb img{transform:scale(1.04)}
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <span class="logo"><b>PLT</b> News<i>.</i></span>
+    <span class="logo"><img class="mark" src="assets/logo-160.webp" width="36" height="36" alt="Logo PLT - Phát Lộc Tech"><span class="word"><span class="brand"><span class="bp">P</span><span class="bl">L</span><span class="bt">T</span></span> News<i>.</i></span></span>
     <p id="foot"></p>
   </div>
 </footer>
