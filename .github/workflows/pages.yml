@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "7,37 * * * *"   # gom điểm báo 30 phút/lần
+    - cron: "7 */3 * * *"   # dự phòng; nhịp chính 30 phút do ticker.yml gọi
 
 permissions:
   contents: read

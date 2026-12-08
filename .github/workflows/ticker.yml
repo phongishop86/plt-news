@@ -1,0 +1,34 @@
+name: Nhịp cập nhật điểm báo (30 phút/lần)
+# Lịch "schedule" của GitHub hay bị giãn tới vài tiếng, nên dùng job này làm đồng hồ:
+# cứ 30 phút gọi lại workflow đăng trang (pages.yml) để gom RSS mới.
+# Mỗi lượt chạy ~5,5 giờ rồi tự gọi lượt kế tiếp. Lịch 6 tiếng bên dưới chỉ để khởi động lại nếu chuỗi bị đứt.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: ticker
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Gọi đăng trang mỗi 30 phút
+        run: |
+          for i in $(seq 1 11); do
+            gh workflow run pages.yml -R "$REPO" --ref main && echo "Lượt $i: đã gọi cập nhật lúc $(TZ=Asia/Ho_Chi_Minh date '+%H:%M %d/%m')"
+            sleep 1800
+          done
+      - name: Nối lượt kế tiếp
+        if: always()
+        run: gh workflow run ticker.yml -R "$REPO" --ref main

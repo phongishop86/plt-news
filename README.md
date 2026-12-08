@@ -33,4 +33,4 @@ chạy `python3 scripts/validate_news.py` rồi commit lên `main`.
 Sửa giao diện thì sửa `index.html`; thêm/bớt tin thì chỉ sửa `news.json`.
 
 ## Điểm báo
-GitHub Actions chạy 30 phút/lần (`.github/workflows/pages.yml`): `scripts/fetch_feeds.py` đọc RSS các báo trong `scripts/feeds.json`, giữ tin 72 giờ qua (tối đa 1500 tin, bỏ trùng) và tạo `feed.json` khi đăng trang — file này không lưu vào repo. Chỉ lấy tiêu đề, mô tả ngắn và link bài gốc. Thêm/bớt báo: sửa `scripts/feeds.json`.
+GitHub Actions chạy 30 phút/lần (`.github/workflows/ticker.yml` gọi `.github/workflows/pages.yml`): `scripts/fetch_feeds.py` đọc RSS các báo trong `scripts/feeds.json`, giữ tin 72 giờ qua (tối đa 1500 tin, bỏ trùng) và tạo `feed.json` khi đăng trang — file này không lưu vào repo. Chỉ lấy tiêu đề, mô tả ngắn và link bài gốc. Thêm/bớt báo: sửa `scripts/feeds.json`.
