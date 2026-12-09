@@ -1,6 +1,204 @@
 {
- "updated": "09/12/2026",
+ "updated": "10/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "09/12/2026",
+   "source": "AP (ABC News)",
+   "url": "https://abcnews.com/Technology/wireStory/samsung-electronics-acquire-data-center-cooling-tech-company-138778120",
+   "t": {
+    "vi": "Samsung chi 14,5 tỷ USD mua hãng làm mát trung tâm dữ liệu Modexus",
+    "en": "Samsung to buy data center cooling firm Modexus for $14.5 billion",
+    "zh": "三星斥资145亿美元收购数据中心冷却企业Modexus",
+    "ko": "삼성전자, 데이터센터 냉각 기업 모덱서스 145억 달러에 인수"
+   },
+   "s": {
+    "vi": "Đây là thương vụ mua lại nước ngoài lớn nhất từ trước tới nay của một công ty Hàn Quốc, giúp Samsung mở rộng mảng làm mát cho trung tâm dữ liệu AI. Thương vụ dự kiến hoàn tất vào giữa năm 2027.",
+    "en": "It is the largest overseas acquisition ever by a South Korean company, expanding Samsung's cooling business for AI data centers. The deal is expected to close in mid-2027.",
+    "zh": "这是韩国企业有史以来规模最大的海外收购，将扩大三星在AI数据中心冷却领域的业务。交易预计于2027年年中完成。",
+    "ko": "한국 기업 사상 최대 규모의 해외 인수로, 삼성은 AI 데이터센터 냉각 사업을 확대하게 됩니다. 거래는 2027년 중반 마무리될 예정입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "09/12/2026",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+   "t": {
+    "vi": "Woolworths tạm dừng bán hàng online sau sự cố an ninh mạng thứ hai",
+    "en": "Woolworths halts online shopping after a second cyber incident",
+    "zh": "Woolworths遭第二次网络安全事件后暂停网购服务",
+    "ko": "울워스, 두 번째 사이버 사고 후 온라인 쇼핑 중단"
+   },
+   "s": {
+    "vi": "Chuỗi siêu thị lớn của Úc đã tắt mua sắm trực tuyến và chương trình tích điểm sau hai sự cố trong bốn ngày. Một nhóm tin tặc rao bán 93 GB dữ liệu được cho là của khách hàng, Woolworths cho biết chưa xác minh.",
+    "en": "The major Australian retailer shut down online shopping and its rewards program after two incidents in four days. A hacker group is offering 93 GB of alleged customer data, which Woolworths says it has not verified.",
+    "zh": "这家澳大利亚大型零售商在四天内遭遇两起事件后，关闭了网购和会员积分计划。一个黑客组织正在兜售据称93GB的客户数据，Woolworths表示尚未核实。",
+    "ko": "호주 대형 유통업체가 4일 사이 두 차례 사고를 겪은 뒤 온라인 쇼핑과 포인트 프로그램을 중단했습니다. 한 해커 집단이 고객 정보라며 93GB 데이터를 팔고 있으나, 회사는 아직 확인하지 않았다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "VTV",
+   "url": "https://vtv.vn/cong-nghe-luong-tu-dat-ra-thach-thuc-moi-cho-nganh-ngan-hang-100261209113247504.htm",
+   "t": {
+    "vi": "Công nghệ lượng tử đặt ra thách thức bảo mật mới cho ngân hàng",
+    "en": "Quantum computing poses new security challenges for banks",
+    "zh": "量子技术给银行业带来新的安全挑战",
+    "ko": "양자 기술, 은행권에 새로운 보안 과제"
+   },
+   "s": {
+    "vi": "Ngân hàng toàn cầu có thể phải chi tới 25 tỷ USD để nâng cấp bảo mật trước rủi ro từ AI và máy tính lượng tử. Khảo sát ở châu Âu cho thấy chỉ 8% ngân hàng đã có lộ trình chuyển sang mã hóa hậu lượng tử.",
+    "en": "Global banks may need to spend up to $25 billion upgrading security against AI and quantum computing risks. A European survey found only 8% of banks have a roadmap to post-quantum cryptography.",
+    "zh": "全球银行可能需要花费高达250亿美元升级安全体系，以应对AI和量子计算带来的风险。欧洲一项调查显示，仅8%的银行制定了后量子密码迁移路线图。",
+    "ko": "전 세계 은행들이 AI와 양자 컴퓨터 위험에 대비해 보안 강화에 최대 250억 달러를 써야 할 수 있습니다. 유럽 조사에서는 양자내성암호 전환 계획을 세운 은행이 8%에 불과했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "CafeF (Thời báo Ngân hàng)",
+   "url": "https://cafef.vn/ngan-hang-san-sang-cho-quy-dinh-moi-ve-thanh-toan-188261209223704429.chn",
+   "t": {
+    "vi": "Ngân hàng chuẩn bị cho quy định mới về thanh toán không tiền mặt",
+    "en": "Banks prepare for new cashless payment rules",
+    "zh": "银行为非现金支付新规做准备",
+    "ko": "은행권, 비현금 결제 새 규정 준비"
+   },
+   "s": {
+    "vi": "Nghị định 436 sửa quy định thanh toán không dùng tiền mặt, có hiệu lực từ 1/3/2027, yêu cầu đơn vị chuyển mạch xử lý tối thiểu 25 triệu giao dịch mỗi ngày. Hệ thống SIMO đã giúp ngân hàng chặn khoảng 1,9 triệu giao dịch đáng ngờ.",
+    "en": "Decree 436 updates Vietnam's cashless payment rules from March 1, 2027, requiring switching providers to handle at least 25 million transactions a day. The SIMO system has helped banks stop about 1.9 million suspicious transactions.",
+    "zh": "越南第436号法令修订非现金支付规定，自2027年3月1日起生效，要求清算转接机构每天至少处理2500万笔交易。SIMO系统已帮助银行拦截约190万笔可疑交易。",
+    "ko": "베트남 시행령 436호가 2027년 3월 1일부터 비현금 결제 규정을 바꾸며, 결제 중계기관은 하루 최소 2,500만 건을 처리해야 합니다. SIMO 시스템은 의심 거래 약 190만 건을 막는 데 도움을 줬습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/gian-doi-huong-uu-dai-ai-va-ban-dan-co-the-bi-phat-200-trieu-dong-post1701780.html",
+   "t": {
+    "vi": "Gian dối để hưởng ưu đãi AI và bán dẫn có thể bị phạt 200 triệu đồng",
+    "en": "False claims for AI and chip incentives may draw fines of 200 million VND",
+    "zh": "骗取AI与半导体优惠或被罚款2亿越南盾",
+    "ko": "AI·반도체 혜택 부정 신청 시 최대 2억 동 벌금"
+   },
+   "s": {
+    "vi": "Nghị định 401 có hiệu lực từ 22/12 phạt tổ chức 150 đến 200 triệu đồng nếu khai sai hoặc dùng giấy tờ không hợp lệ để xin ưu đãi cho dự án trung tâm dữ liệu AI và bán dẫn.",
+    "en": "Decree 401, effective December 22, fines organizations 150 to 200 million VND for false information or invalid documents when applying for AI data center and chip project incentives.",
+    "zh": "将于12月22日生效的第401号法令规定，组织在申请AI数据中心和半导体项目优惠时提供虚假信息或无效文件，将被罚款1.5亿至2亿越南盾。",
+    "ko": "12월 22일 시행되는 시행령 401호는 AI 데이터센터·반도체 프로젝트 혜택 신청 시 허위 정보나 무효 서류를 낸 기관에 1억5천만~2억 동의 벌금을 부과합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "09/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "t": {
+    "vi": "Google ra mắt 'Minis', trợ lý AI nhỏ hỗ trợ công việc trong Workspace",
+    "en": "Google launches Gemini 'Minis', small AI helpers for work",
+    "zh": "谷歌推出Gemini“Minis”办公小助手",
+    "ko": "구글, 업무용 소형 AI 비서 '미니스' 출시"
+   },
+   "s": {
+    "vi": "Mỗi Mini là một tác nhân AI có địa chỉ email và Drive riêng, dùng cho cá nhân hoặc cả nhóm. Google cũng nâng cấp Gemini cho doanh nghiệp, cho phép chọn mô hình theo từng việc.",
+    "en": "Each Mini is an AI agent with its own email address and Drive, for individuals or teams. Google also upgraded enterprise Gemini so users can pick a model for each task.",
+    "zh": "每个Mini都是拥有独立邮箱和云端硬盘的AI代理，可供个人或团队使用。谷歌还升级了企业版Gemini，可按任务选择模型。",
+    "ko": "각 미니는 자체 이메일과 드라이브를 가진 AI 에이전트로, 개인이나 팀이 쓸 수 있습니다. 구글은 기업용 제미나이도 개선해 작업별로 모델을 고를 수 있게 했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "09/12/2026",
+   "source": "Harness (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise-302961743.html",
+   "t": {
+    "vi": "Khảo sát: 81% doanh nghiệp từng gặp sự cố bảo mật do tác nhân AI",
+    "en": "Survey: 81% of companies had security incidents involving AI agents",
+    "zh": "调查：81%的企业曾遭遇AI代理引发的安全事件",
+    "ko": "조사: 기업 81%가 AI 에이전트 관련 보안 사고 겪어"
+   },
+   "s": {
+    "vi": "Báo cáo của Harness khảo sát 700 chuyên gia bảo mật cho thấy 62% tổ chức có tác nhân AI truy cập dữ liệu vượt phạm vi cho phép. Nhiều nơi gặp lại cùng một lỗi nhiều lần.",
+    "en": "A Harness survey of 700 security professionals found 62% of organizations had an AI agent access data beyond its intended scope. Many saw the same problem happen repeatedly.",
+    "zh": "Harness对700名安全专业人士的调查显示，62%的组织曾出现AI代理越权访问数据的情况，许多企业同类问题反复发生。",
+    "ko": "하네스가 보안 전문가 700명을 조사한 결과, 62%의 조직에서 AI 에이전트가 허용 범위를 넘어 데이터에 접근했습니다. 같은 문제가 반복된 곳도 많았습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "09/12/2026",
+   "source": "Dun & Bradstreet (PR Newswire)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dun-bradstreet-launches-d-b-143100986.html",
+   "t": {
+    "vi": "Dun & Bradstreet đưa dữ liệu doanh nghiệp vào tác nhân Gemini để hỗ trợ bán hàng",
+    "en": "Dun & Bradstreet brings business data to Gemini agents for sales teams",
+    "zh": "邓白氏为Gemini代理推出销售增长插件",
+    "ko": "던앤브래드스트리트, 제미나이 에이전트용 영업 플러그인 출시"
+   },
+   "s": {
+    "vi": "Plugin mới kết nối dữ liệu doanh nghiệp của Dun & Bradstreet với tác nhân Gemini của Google Cloud, giúp đội bán hàng và marketing chuẩn bị cuộc gọi và kế hoạch tiếp cận khách hàng.",
+    "en": "The new plugin links Dun & Bradstreet's company data to Google Cloud's Gemini agent, helping sales and marketing teams prepare calls and account plans.",
+    "zh": "新插件将邓白氏的企业数据接入谷歌云Gemini代理，帮助销售和营销团队准备通话和客户拓展计划。",
+    "ko": "새 플러그인은 던앤브래드스트리트의 기업 데이터를 구글 클라우드 제미나이 에이전트와 연결해 영업·마케팅팀의 통화 준비와 고객 계획 수립을 돕습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "09/12/2026",
+   "source": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/youtube/have-you-ever-been-deep-faked-youtube-seems-to-think-its-a-big-enough-issue-to-be-worth-tackling",
+   "t": {
+    "vi": "YouTube mở tính năng phát hiện video giả mạo khuôn mặt cho mọi người dùng",
+    "en": "YouTube opens deepfake likeness detection to all users",
+    "zh": "YouTube向所有用户开放肖像深度伪造检测",
+    "ko": "유튜브, 얼굴 딥페이크 탐지 기능 전체 사용자로 확대"
+   },
+   "s": {
+    "vi": "Trước đây chỉ dành cho nhà sáng tạo, nay ai đăng nhập YouTube trên điện thoại cũng có thể bật tính năng này bằng giấy tờ tùy thân và một video ngắn. Hiện công cụ mới nhận diện hình ảnh, chưa nhận diện giọng nói.",
+    "en": "Once limited to creators, it is now available to any signed-in mobile user who verifies with a photo ID and a short video. For now it detects images only, not voices.",
+    "zh": "该功能此前仅限创作者使用，现在所有登录的手机用户都可通过身份证件和短视频验证后开启。目前只能识别图像，尚不能识别声音。",
+    "ko": "이전엔 크리에이터 전용이었지만, 이제 로그인한 모바일 사용자 누구나 신분증과 짧은 영상으로 인증해 켤 수 있습니다. 현재는 이미지만 탐지하고 음성은 아직입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "09/12/2026",
+   "source": "CBC (Yahoo News)",
+   "url": "https://ca.news.yahoo.com/tiktok-shop-available-canada-next-150000284.html",
+   "t": {
+    "vi": "TikTok Shop sẽ có mặt tại Canada trong năm 2027",
+    "en": "TikTok Shop is coming to Canada in 2027",
+    "zh": "TikTok Shop将于2027年登陆加拿大",
+    "ko": "틱톡샵, 2027년 캐나다 진출"
+   },
+   "s": {
+    "vi": "TikTok cho biết nền tảng mua sắm sẽ mở trên toàn Canada trong nửa đầu năm 2027, chưa có ngày cụ thể. Giới bán lẻ lo ngại cạnh tranh và tình trạng mua sắm bốc đồng.",
+    "en": "TikTok says its shopping platform will launch across Canada in the first half of 2027, with no exact date yet. Retail groups raised concerns about competition and impulse buying.",
+    "zh": "TikTok表示，其购物平台将于2027年上半年在加拿大全面上线，具体日期未定。零售界担心竞争加剧和冲动消费。",
+    "ko": "틱톡은 쇼핑 플랫폼을 2027년 상반기 캐나다 전역에 출시한다고 밝혔으며 정확한 날짜는 미정입니다. 유통업계는 경쟁과 충동구매를 우려했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "09/12/2026",
+   "source": "ABC News (Úc)",
+   "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
+   "t": {
+    "vi": "Úc phạt TikTok 364.000 AUD theo luật cấm mạng xã hội dưới 16 tuổi",
+    "en": "Australia fines TikTok A$364,000 under its under-16 social media law",
+    "zh": "澳大利亚依据16岁以下社媒禁令对TikTok罚款36.4万澳元",
+    "ko": "호주, 16세 미만 SNS 금지법으로 틱톡에 36만4천 호주달러 벌금"
+   },
+   "s": {
+    "vi": "Đây là khoản phạt đầu tiên theo luật mới, vì TikTok bị cho là không cung cấp tài liệu cho cơ quan an toàn mạng. Meta, Snapchat và YouTube cũng đang bị xem xét.",
+    "en": "It is the first penalty under the new law, issued because TikTok allegedly failed to provide documents to the eSafety regulator. Meta, Snapchat and YouTube are also under review.",
+    "zh": "这是新法下的首张罚单，原因是TikTok被指未向网络安全监管机构提交文件。Meta、Snapchat和YouTube也在接受审查。",
+    "ko": "새 법에 따른 첫 벌금으로, 틱톡이 온라인안전 당국에 자료를 내지 않은 혐의입니다. 메타, 스냅챗, 유튜브도 조사를 받고 있습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "08/12/2026",
