@@ -4,6 +4,222 @@
   {
    "cat": "tech",
    "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "t": {
+    "vi": "Anthropic cấm dùng Claude để tìm cách phá mã hóa phổ biến",
+    "en": "Anthropic bars Claude from research into breaking widely used encryption",
+    "zh": "Anthropic禁止用Claude研究破解常用加密",
+    "ko": "Anthropic, 널리 쓰이는 암호 해독 연구에 Claude 사용 금지"
+   },
+   "s": {
+    "vi": "Anthropic vừa cập nhật chính sách, không cho phép dùng Claude để nghiên cứu cách bẻ khóa các thuật toán mã hóa phổ biến, kể cả mã hóa hậu lượng tử. Quy định áp dụng cho mọi người dùng, kể cả chương trình dành cho chuyên gia bảo mật.",
+    "en": "Anthropic updated its policy to prohibit using Claude to research ways of breaking common cryptography, including post-quantum algorithms. The rule applies to all users, including its security researcher program.",
+    "zh": "Anthropic更新政策，禁止使用Claude研究破解常用加密算法的方法，包括后量子加密。该规定适用于所有用户，包括其安全研究人员计划。",
+    "ko": "Anthropic은 정책을 개정해 양자내성 암호를 포함한 주요 암호 알고리즘 해독 연구에 Claude를 쓰지 못하게 했다. 보안 연구자 프로그램을 포함한 모든 사용자에게 적용된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "t": {
+    "vi": "Google ra mắt Nano Banana 3, sửa ảnh AI theo từng lớp",
+    "en": "Google launches Nano Banana 3 with layer-based AI image editing",
+    "zh": "谷歌发布Nano Banana 3，支持分图层AI修图",
+    "ko": "구글, 레이어 편집 지원하는 Nano Banana 3 공개"
+   },
+   "s": {
+    "vi": "Mẫu tạo ảnh mới của Google tách ảnh thành nhiều lớp, hỗ trợ nền trong suốt và xuất file SVG. Công cụ có mặt trong ứng dụng Gemini, Google Search và nhiều phần mềm thiết kế như Adobe, Figma.",
+    "en": "Google's new image model splits pictures into layers, supports transparent backgrounds and exports SVG files. It is available in the Gemini app, Google Search and design tools such as Adobe and Figma.",
+    "zh": "谷歌的新图像模型可将图片拆分为多个图层，支持透明背景并可导出SVG文件。它已登陆Gemini应用、谷歌搜索以及Adobe、Figma等设计工具。",
+    "ko": "구글의 새 이미지 모델은 사진을 여러 레이어로 나누고 투명 배경과 SVG 내보내기를 지원한다. Gemini 앱, 구글 검색, Adobe·Figma 같은 디자인 도구에서 쓸 수 있다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+   "t": {
+    "vi": "TeamViewer kêu gọi cập nhật gấp vì lỗi cho phép điều khiển máy từ xa",
+    "en": "TeamViewer urges an urgent update over a flaw allowing remote takeover",
+    "zh": "TeamViewer敦促立即更新，漏洞可致设备被远程控制",
+    "ko": "TeamViewer, 원격 장악 가능한 취약점에 긴급 업데이트 촉구"
+   },
+   "s": {
+    "vi": "Một lỗ hổng nghiêm trọng có thể giúp tin tặc xem màn hình máy tính từ xa mà không cần mật khẩu. TeamViewer chưa thấy dấu hiệu bị khai thác nhưng khuyên tạm tắt ứng dụng cho đến khi cập nhật xong.",
+    "en": "A critical flaw could let attackers view a computer remotely without a password. TeamViewer has seen no active exploitation but advises stopping the app until devices are updated.",
+    "zh": "一个严重漏洞可能让攻击者无需密码即可远程查看电脑。TeamViewer称尚未发现被利用迹象，但建议在更新前先停用该软件。",
+    "ko": "심각한 취약점으로 공격자가 비밀번호 없이 원격으로 화면을 볼 수 있다. TeamViewer는 실제 악용 정황은 없지만 업데이트 전까지 앱을 중지하라고 권고했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+   "t": {
+    "vi": "Startup nhiệt hạch Realta đạt plasma nóng hơn lõi Mặt Trời",
+    "en": "Fusion startup Realta creates plasma hotter than the Sun's core",
+    "zh": "核聚变初创公司Realta制造出比太阳核心更热的等离子体",
+    "ko": "핵융합 스타트업 Realta, 태양 중심보다 뜨거운 플라즈마 달성"
+   },
+   "s": {
+    "vi": "Realta Fusion cho biết đã tạo plasma vượt 23 triệu độ C, đỉnh khoảng 31 triệu độ, và nhận 1,25 triệu USD từ Bộ Năng lượng Mỹ. Công ty đặt mục tiêu xây nhà máy điện nhiệt hạch đầu tiên vào đầu thập niên 2030.",
+    "en": "Realta Fusion says it produced plasma above 23 million degrees Celsius, peaking near 31 million, earning 1.25 million dollars from the US Energy Department. It aims for its first fusion power plant in the early 2030s.",
+    "zh": "Realta Fusion称其等离子体温度超过2300万摄氏度，峰值约3100万度，并因此获得美国能源部125万美元。公司计划在2030年代初建成首座聚变电站。",
+    "ko": "Realta Fusion은 섭씨 2300만 도 이상, 최고 약 3100만 도의 플라즈마를 만들어 미국 에너지부로부터 125만 달러를 받았다고 밝혔다. 2030년대 초 첫 핵융합 발전소가 목표다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/techfest-2026-ban-cach-giu-chan-ky-lan-cong-nghe-viet-5153213.html",
+   "t": {
+    "vi": "Techfest 2026 bàn cách giữ chân kỳ lân công nghệ Việt",
+    "en": "Techfest 2026 to discuss keeping Vietnam's tech unicorns at home",
+    "zh": "Techfest 2026将探讨如何留住越南科技独角兽",
+    "ko": "Techfest 2026, 베트남 기술 유니콘 붙잡기 방안 논의"
+   },
+   "s": {
+    "vi": "Techfest Việt Nam 2026 diễn ra tại Hà Nội từ 11 đến 13/12, dự kiến đón 50.000 đến 60.000 khách. Một đề xuất đáng chú ý là Nhà nước dành 1–2% ngân sách mua sắm cho công nghệ của startup.",
+    "en": "Techfest Vietnam 2026 runs in Hanoi from December 11 to 13 and expects 50,000 to 60,000 visitors. One proposal is for the state to spend 1 to 2 percent of its procurement budget on startup technology.",
+    "zh": "越南Techfest 2026将于12月11日至13日在河内举行，预计接待5万至6万名访客。一项建议是国家将1%至2%的采购预算用于初创企业技术。",
+    "ko": "Techfest 베트남 2026은 12월 11~13일 하노이에서 열리며 5만~6만 명이 찾을 전망이다. 정부 조달 예산의 1~2%를 스타트업 기술에 쓰자는 제안이 나왔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "09/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/dau-truong-cong-nghe-da-nang-hoi-tu-gan-1200-thi-sinh-tranh-tai-tin-hoc-ai-185261209144727729.htm",
+   "t": {
+    "vi": "Gần 1.200 thí sinh tranh tài tin học và AI tại Đà Nẵng",
+    "en": "Nearly 1,200 students compete in programming and AI in Da Nang",
+    "zh": "近1200名选手在岘港参加信息学与AI竞赛",
+    "ko": "다낭서 약 1200명, 정보학·AI 경연"
+   },
+   "s": {
+    "vi": "Chuỗi thi đấu tại Trường Đại học CNTT và Truyền thông Việt – Hàn gồm ICPC châu Á Đà Nẵng 2026 với 136 đội, cùng Olympic Tin học và Olympic AI sinh viên. Thí sinh đến từ 83 trường đại học, cao đẳng và 22 trường chuyên.",
+    "en": "The contests at the Vietnam-Korea University of ICT include ICPC Asia Danang 2026 with 136 teams, plus national student olympiads in informatics and AI. Contestants come from 83 universities and colleges and 22 specialized high schools.",
+    "zh": "比赛在越韩信息通信技术大学举行，包括有136支队伍参加的ICPC亚洲岘港赛区2026，以及全国大学生信息学和AI奥林匹克。选手来自83所高校和22所重点高中。",
+    "ko": "베트남-한국 정보통신기술대학에서 열리는 대회에는 136개 팀이 참가한 ICPC 아시아 다낭 2026과 대학생 정보·AI 올림피아드가 포함된다. 83개 대학과 22개 영재고에서 참가했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "t": {
+    "vi": "Canva ra mắt trợ lý AI Cora làm poster, web, slide",
+    "en": "Canva launches Cora, an AI assistant for posters, sites and slides",
+    "zh": "Canva推出AI助手Cora，可制作海报、网站和幻灯片",
+    "ko": "Canva, 포스터·웹·슬라이드 만드는 AI 비서 Cora 출시"
+   },
+   "s": {
+    "vi": "Cora tạo được poster, trang web, bảng tính, bài thuyết trình và biểu đồ, triển khai cho cả người dùng miễn phí lẫn trả phí từ tuần này. Canva nói chạy trên mô hình riêng giúp giảm 90% chi phí AI.",
+    "en": "Cora can build posters, websites, spreadsheets, presentations and charts, rolling out to free and paid users this week. Canva says running its own models cuts AI costs by 90 percent.",
+    "zh": "Cora可制作海报、网站、表格、演示文稿和图表，本周起向免费和付费用户推出。Canva称使用自研模型使AI成本降低90%。",
+    "ko": "Cora는 포스터, 웹사이트, 스프레드시트, 프레젠테이션, 차트를 만들 수 있으며 이번 주부터 무료·유료 사용자에게 제공된다. Canva는 자체 모델로 AI 비용을 90% 줄였다고 밝혔다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "t": {
+    "vi": "Startup Concept gọi vốn 18 triệu USD để dạy AI làm đồng nghiệp tốt",
+    "en": "Concept raises 18 million dollars to make AI agents better coworkers",
+    "zh": "Concept融资1800万美元，教AI智能体成为好同事",
+    "ko": "Concept, AI 에이전트를 좋은 동료로 만드는 데 1800만 달러 유치"
+   },
+   "s": {
+    "vi": "Vòng vốn hạt giống do Andreessen Horowitz dẫn đầu. Sản phẩm Operator là tác tử AI cần được 'đào tạo hội nhập' như nhân viên mới và đã được dùng tại công ty Mecka.",
+    "en": "The seed round was led by Andreessen Horowitz. Its product, Operator, is an AI agent onboarded like a new hire and is already in use at Mecka.",
+    "zh": "本轮种子融资由Andreessen Horowitz领投。其产品Operator是一款需要像新员工一样入职培训的AI智能体，已在Mecka公司使用。",
+    "ko": "이번 시드 투자는 앤드리슨 호로위츠가 주도했다. 제품 Operator는 신입 직원처럼 온보딩하는 AI 에이전트로, 이미 Mecka에서 쓰이고 있다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "09/12/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/nam-thu-9-tro-lai-zalo-ai-summit-2026-ban-ve-chu-de-ai-tac-nhan-post1702230.html",
+   "t": {
+    "vi": "Zalo AI Summit 2026 bàn về làn sóng AI tác nhân",
+    "en": "Zalo AI Summit 2026 to focus on the agentic AI wave",
+    "zh": "Zalo AI峰会2026聚焦智能体AI浪潮",
+    "ko": "Zalo AI 서밋 2026, 에이전트 AI 물결 조명"
+   },
+   "s": {
+    "vi": "Hội nghị diễn ra ngày 12/12 tại TP.HCM, dự kiến thu hút hơn 400 kỹ sư AI. Cuộc thi Zalo AI Challenge năm nay có hơn 2.300 đội với hai đề bài về tác nhân giọng nói và tác nhân dữ liệu.",
+    "en": "The summit takes place on December 12 in Ho Chi Minh City and expects over 400 AI engineers. This year's Zalo AI Challenge drew more than 2,300 teams on voice agents and data agents.",
+    "zh": "峰会将于12月12日在胡志明市举行，预计吸引400多名AI工程师。今年的Zalo AI挑战赛有2300多支队伍参赛，题目涉及语音智能体和数据智能体。",
+    "ko": "서밋은 12월 12일 호찌민시에서 열리며 AI 엔지니어 400명 이상이 참석할 예정이다. 올해 Zalo AI 챌린지에는 음성·데이터 에이전트 과제에 2300개 이상 팀이 참가했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "08/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "t": {
+    "vi": "Roblox đưa công cụ tạo game bằng AI 'Build' tới Mỹ",
+    "en": "Roblox brings its AI game-making tool Build to the US",
+    "zh": "Roblox将AI游戏创作工具Build推向美国",
+    "ko": "로블록스, AI 게임 제작 도구 'Build' 미국 출시"
+   },
+   "s": {
+    "vi": "Build cho phép tạo trò chơi đơn giản trên điện thoại chỉ bằng câu lệnh chữ, không cần lập trình. Hơn 1,3 triệu người đã dùng để tạo trên 300.000 game, và Roblox dự định phát hành toàn cầu năm sau.",
+    "en": "Build lets users create simple mobile games from text prompts without coding. Over 1.3 million players have made more than 300,000 games, and Roblox plans a global release next year.",
+    "zh": "Build让用户无需编程，只用文字提示就能在手机上制作简单游戏。已有超过130万玩家制作了30多万款游戏，Roblox计划明年全球推出。",
+    "ko": "Build는 코딩 없이 텍스트 명령만으로 모바일에서 간단한 게임을 만들게 해준다. 130만 명 이상이 30만 개 넘는 게임을 만들었고, 로블록스는 내년 전 세계 출시를 계획한다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "09/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/cac-bay-lua-trong-nhom-san-ma-giam-gia-shopee-tiktok-shop-5153901.html",
+   "t": {
+    "vi": "Cảnh báo bẫy lừa trong nhóm 'săn mã giảm giá' Shopee, TikTok Shop",
+    "en": "Police warn of scams in Shopee and TikTok Shop discount-code groups",
+    "zh": "警方提醒Shopee、TikTok Shop“抢优惠码”群组骗局",
+    "ko": "쇼피·틱톡숍 '할인코드 사냥' 단체방 사기 주의보"
+   },
+   "s": {
+    "vi": "Công an Hưng Yên cảnh báo các nhóm trên Facebook, Zalo, Telegram mời chào mã giảm 50–80% để lừa đảo. Thủ đoạn gồm link giả lấy OTP, ứng dụng 'tự săn mã' chứa mã độc và nhận cọc rồi biến mất.",
+    "en": "Hung Yen police warn that Facebook, Zalo and Telegram groups offering 50 to 80 percent discount codes are used for fraud. Tricks include fake links stealing OTPs, malware-laden code-hunting apps and deposits taken before scammers vanish.",
+    "zh": "兴安省公安提醒，Facebook、Zalo和Telegram上以五至八折优惠码为诱饵的群组存在诈骗。手法包括窃取验证码的假链接、带恶意软件的“自动抢码”应用以及收取定金后失联。",
+    "ko": "흥옌성 경찰은 페이스북·잘로·텔레그램에서 50~80% 할인코드를 미끼로 한 사기를 경고했다. OTP를 빼가는 가짜 링크, 악성코드가 든 '자동 코드 수집' 앱, 선금을 받고 잠적하는 수법 등이다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "09/12/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/lenh-cam-mang-xa-hoi-nghiem-ngat-nhat-the-gioi-post1702118.html",
+   "t": {
+    "vi": "Anh cấm trẻ dưới 16 tuổi dùng mạng xã hội từ tháng 5/2027",
+    "en": "UK to bar under-16s from social media from May 2027",
+    "zh": "英国将从2027年5月起禁止16岁以下青少年使用社交媒体",
+    "ko": "영국, 2027년 5월부터 16세 미만 SNS 이용 금지"
+   },
+   "s": {
+    "vi": "Trẻ dưới 16 tuổi ở Anh sẽ không được dùng các mạng xã hội phổ biến như YouTube, Instagram, có thể ảnh hưởng khoảng 200 nền tảng. Cơ quan Ofcom sẽ công bố danh sách và giám sát thực thi.",
+    "en": "Children under 16 in the UK will be barred from popular platforms such as YouTube and Instagram, potentially affecting about 200 services. Regulator Ofcom will publish the list and enforce the rules.",
+    "zh": "英国16岁以下儿童将被禁止使用YouTube、Instagram等热门平台，可能涉及约200个服务。监管机构Ofcom将公布名单并负责执法。",
+    "ko": "영국의 16세 미만 아동은 유튜브, 인스타그램 등 주요 플랫폼을 쓸 수 없게 되며 약 200개 서비스가 영향을 받을 수 있다. 규제기관 오프콤이 대상 목록을 공개하고 단속한다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "08/12/2026",
    "source": "The Next Web",
    "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
    "t": {
