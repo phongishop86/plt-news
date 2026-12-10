@@ -1,6 +1,168 @@
 {
- "updated": "10/12/2026",
+ "updated": "11/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "11/12/2026",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
+   "t": {
+    "vi": "Jensen Huang trình bày biện pháp kiểm soát xuất khẩu mới trước Ủy ban Tình báo Hạ viện Mỹ",
+    "en": "Jensen Huang outlines new export controls to the US House Intelligence Committee",
+    "zh": "黄仁勋向美国众议院情报委员会阐述新的出口管制措施",
+    "ko": "젠슨 황, 미 하원 정보위원회에 새 수출 통제 방안 설명"
+   },
+   "s": {
+    "vi": "Trong phiên điều trần kín, ông Huang cho biết Nvidia đang áp dụng quy trình kiểm soát mới để ngăn chip bị buôn lậu sang Trung Quốc. Nvidia cũng sẽ giữ quyền sở hữu hệ thống cung cấp cho các nhà cung cấp đám mây khu vực để kiểm soát từ đầu đến cuối.",
+    "en": "At a closed-door hearing, Huang said Nvidia is rolling out new controls to stop its chips from being smuggled into China. Nvidia will also keep ownership of systems it supplies to regional cloud providers for end-to-end oversight.",
+    "zh": "在闭门听证会上，黄仁勋表示英伟达正在实施新的管控措施，防止芯片被走私到中国。英伟达还将保留其提供给区域云服务商的系统所有权，实现端到端监管。",
+    "ko": "비공개 청문회에서 황은 엔비디아가 칩의 중국 밀반입을 막기 위한 새 통제 절차를 도입한다고 밝혔습니다. 엔비디아는 지역 클라우드 업체에 공급하는 시스템의 소유권도 직접 유지해 전 과정을 관리할 계획입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "10/12/2026",
+   "source": "Yahoo News",
+   "url": "https://yahoo.com/news/us/article/times-person-of-the-year-2026-is-dario-amodei-the-co-founder-and-ceo-of-ai-company-anthropic-124631561.html",
+   "t": {
+    "vi": "Tạp chí Time chọn CEO Anthropic Dario Amodei là Nhân vật của năm 2026",
+    "en": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+    "zh": "《时代》周刊评选Anthropic首席执行官达里奥·阿莫代伊为2026年度人物",
+    "ko": "타임, 앤트로픽 CEO 다리오 아모데이를 2026 올해의 인물로 선정"
+   },
+   "s": {
+    "vi": "Tạp chí Time vinh danh nhà đồng sáng lập kiêm CEO của công ty AI Anthropic. Bài chân dung được xây dựng từ phỏng vấn hơn 40 người.",
+    "en": "Time honored the co-founder and chief executive of AI company Anthropic. Its profile draws on interviews with more than 40 people.",
+    "zh": "《时代》周刊表彰了人工智能公司Anthropic的联合创始人兼首席执行官。人物报道基于对40多人的采访。",
+    "ko": "타임은 AI 기업 앤트로픽의 공동 창업자이자 CEO를 올해의 인물로 선정했습니다. 인물 기사는 40명 이상과의 인터뷰를 바탕으로 작성됐습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "10/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/vnexpress-dat-xuat-sac-trong-chuyen-doi-so-nam-2026-5154731.html",
+   "t": {
+    "vi": "29 cơ quan báo chí đạt mức xuất sắc về chuyển đổi số năm 2026",
+    "en": "29 Vietnamese media outlets rated excellent in 2026 digital transformation",
+    "zh": "越南29家新闻机构获评2026年数字化转型优秀",
+    "ko": "베트남 언론사 29곳, 2026 디지털 전환 '우수' 등급"
+   },
+   "s": {
+    "vi": "Bộ Văn hóa, Thể thao và Du lịch xếp 29 cơ quan báo chí, phát thanh truyền hình, trong đó có VnExpress, ở mức xuất sắc về mức độ trưởng thành chuyển đổi số. Thêm 25 đơn vị đạt mức tốt và 9 đơn vị đạt mức khá.",
+    "en": "Vietnam's culture ministry rated 29 press and broadcast bodies, including VnExpress, as excellent in digital transformation maturity. Another 25 were rated good and 9 fair.",
+    "zh": "越南文化体育旅游部将包括VnExpress在内的29家报刊和广播电视机构评为数字化转型成熟度优秀，另有25家为良好，9家为中等。",
+    "ko": "베트남 문화체육관광부는 VnExpress를 포함한 언론·방송 기관 29곳을 디지털 전환 성숙도 '우수'로 평가했습니다. 25곳은 '양호', 9곳은 '보통' 등급을 받았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "10/12/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/nguoi-dan-co-tai-khoan-ngan-hang-chu-y-thong-bao-moi-nhat-cua-cong-an-188261209222558972.chn",
+   "t": {
+    "vi": "Công an cảnh báo chiêu giả danh 'tích hợp' tài khoản ngân hàng để nhận lương hưu",
+    "en": "Police warn of scams posing as staff 'linking' bank accounts for pension payments",
+    "zh": "警方提醒：谨防冒充工作人员以“绑定”银行账户领取养老金为名的诈骗",
+    "ko": "경찰, 연금 수령용 은행 계좌 '연동' 사칭 사기 경고"
+   },
+   "s": {
+    "vi": "Kẻ gian giả danh công an, bảo hiểm xã hội hoặc nhân viên ngân hàng để lấy thông tin căn cước, mật khẩu, mã OTP hoặc dụ cài ứng dụng lạ. Công an khuyên người dân chỉ làm thủ tục qua kênh chính thức.",
+    "en": "Fraudsters pose as police, social insurance or bank staff to obtain ID details, passwords and OTP codes, or to push victims into installing unknown apps. Police advise using only official channels.",
+    "zh": "骗子冒充警察、社保或银行工作人员，骗取身份证信息、密码和验证码，或诱导受害者安装不明应用。警方建议只通过官方渠道办理。",
+    "ko": "사기범들은 경찰, 사회보험, 은행 직원을 사칭해 신분증 정보, 비밀번호, OTP를 빼내거나 출처 불명 앱 설치를 유도합니다. 경찰은 공식 채널만 이용하라고 당부했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "10/12/2026",
+   "source": "Profound (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419153/0/en/profound-launches-ai-coding-agent-experience-to-help-companies-win-more-product-recommendations.html",
+   "t": {
+    "vi": "Profound giúp doanh nghiệp biết cách AI lập trình chọn sản phẩm nào",
+    "en": "Profound shows brands how AI coding agents pick products",
+    "zh": "Profound帮助品牌了解AI编程助手如何挑选产品",
+    "ko": "Profound, AI 코딩 에이전트의 제품 선택 방식 분석 서비스 출시"
+   },
+   "s": {
+    "vi": "Công cụ mới cho thấy các trợ lý AI lập trình tìm và đánh giá sản phẩm ra sao. Theo Profound, lượt truy cập từ AI đã chiếm khoảng 78% lưu lượng trên các trang tài liệu mà hãng khảo sát.",
+    "en": "The new tool shows how AI coding assistants discover and evaluate products. Profound says AI agents now make up about 78% of traffic on the documentation sites it studied.",
+    "zh": "新工具展示AI编程助手如何发现和评估产品。Profound称，在其研究的文档网站上，AI代理的访问量已占约78%。",
+    "ko": "새 도구는 AI 코딩 도우미가 제품을 찾고 평가하는 방식을 보여줍니다. Profound에 따르면 조사한 문서 사이트 트래픽의 약 78%가 AI 에이전트에서 나왔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "10/12/2026",
+   "source": "SalesCloser (PR Newswire)",
+   "url": "https://www.stockhouse.com/news/press-releases/2026/12/10/salescloser-launches-self-learning-ai-sales-agents-designed-to-improve-on-their",
+   "t": {
+    "vi": "SalesCloser ra mắt trợ lý bán hàng AI tự học từ cuộc gọi",
+    "en": "SalesCloser launches AI sales agents that learn from their own calls",
+    "zh": "SalesCloser推出可从通话中自我学习的AI销售助手",
+    "ko": "SalesCloser, 통화에서 스스로 배우는 AI 영업 에이전트 출시"
+   },
+   "s": {
+    "vi": "Trợ lý AI tự rút kinh nghiệm sau mỗi cuộc gọi, khách hàng có thể xem và chỉnh từng bài học. Thử nghiệm nội bộ cho thấy tỷ lệ sửa câu trả lời sai tăng khoảng gấp đôi.",
+    "en": "The agents draw lessons from every call, and customers can review and edit each one. The company's internal test showed roughly double the rate of fixing wrong replies.",
+    "zh": "这些AI助手会从每次通话中总结经验，客户可查看并修改每条经验。公司内部测试显示，纠正错误回答的比例约提高一倍。",
+    "ko": "에이전트는 매 통화에서 교훈을 얻고, 고객은 각 내용을 확인하고 수정할 수 있습니다. 회사 내부 테스트에서 잘못된 답변을 바로잡는 비율이 약 두 배로 늘었습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
+   "t": {
+    "vi": "YouTube cho nhà sáng tạo dùng tới 3 ảnh thu nhỏ cho một video",
+    "en": "YouTube lets creators use up to three thumbnails per video",
+    "zh": "YouTube允许创作者为一个视频上传最多三张缩略图",
+    "ko": "유튜브, 영상 하나에 썸네일 최대 3개 사용 허용"
+   },
+   "s": {
+    "vi": "Tính năng Dynamic Thumbnails cho phép tải tối đa 3 ảnh thu nhỏ kèm tiêu đề, YouTube tự chọn phiên bản phù hợp nhất với từng người xem. Hiện chỉ áp dụng cho video dài trên máy tính, chưa có cho Shorts và livestream.",
+    "en": "Dynamic Thumbnails lets creators upload up to three thumbnails with matching titles, and YouTube shows each viewer the best fit. It covers long videos on desktop only, not Shorts or live streams.",
+    "zh": "“动态缩略图”功能允许上传最多三张缩略图及对应标题，YouTube会为每位观众展示最合适的版本。目前仅适用于电脑端长视频，不含Shorts和直播。",
+    "ko": "다이내믹 썸네일 기능으로 썸네일과 제목을 최대 3개까지 올리면 유튜브가 시청자마다 가장 알맞은 것을 보여줍니다. 현재는 데스크톱의 긴 영상에만 적용되며 쇼츠와 라이브는 제외됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/vietnam-icontent-2026-san-sang-don-cong-dong-sang-tao-so-5154114.html",
+   "t": {
+    "vi": "Vietnam iContent 2026 sẵn sàng đón cộng đồng sáng tạo nội dung số",
+    "en": "Vietnam iContent 2026 ready to welcome digital content creators",
+    "zh": "Vietnam iContent 2026准备迎接数字内容创作者",
+    "ko": "베트남 iContent 2026, 디지털 크리에이터 맞이 준비 완료"
+   },
+   "s": {
+    "vi": "Sự kiện diễn ra ngày 11/12, dự kiến đón khoảng 5.000 người, với lễ trao giải tôn vinh nhà sáng tạo nội dung số vào buổi tối. Chương trình do FPT Online và VnExpress tổ chức.",
+    "en": "The event runs on December 11 and expects about 5,000 visitors, with an evening awards gala honoring digital creators. It is organized by FPT Online and VnExpress.",
+    "zh": "活动于12月11日举行，预计吸引约5000人，晚间将举行表彰数字内容创作者的颁奖典礼。活动由FPT Online和VnExpress主办。",
+    "ko": "행사는 12월 11일 열리며 약 5천 명이 찾을 것으로 예상되고, 저녁에는 디지털 크리에이터 시상식이 열립니다. FPT 온라인과 VnExpress가 주최합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/nguoi-dan-tung-giao-dich-chuyen-khoan-voi-noi-dung-sau-nhanh-den-cong-an-trinh-bao-18826120921405778.chn",
+   "t": {
+    "vi": "Cảnh báo lừa đảo tuyển cộng tác viên bán hàng qua Zalo",
+    "en": "Warning over fake sales-collaborator scams on Zalo",
+    "zh": "警惕通过Zalo招聘销售合作者的诈骗",
+    "ko": "잘로 통한 판매 협력자 모집 사기 주의보"
+   },
+   "s": {
+    "vi": "Kẻ gian dụ làm cộng tác viên hưởng hoa hồng cao, đòi đặt cọc rồi viện cớ chuyển khoản sai nội dung để bắt chuyển thêm tiền. Công an khuyên xác minh qua kênh chính thức và không chuyển tiền cho người lạ.",
+    "en": "Scammers lure victims with high-commission sales jobs, demand a deposit, then claim a transfer had the wrong note to extract more money. Police advise verifying through official channels and not paying strangers.",
+    "zh": "骗子以高佣金招聘为诱饵，先要求交押金，再谎称转账备注有误，诱骗继续汇款。警方建议通过官方渠道核实，不要给陌生人转账。",
+    "ko": "사기범들은 높은 수수료를 미끼로 보증금을 요구한 뒤 송금 메모가 틀렸다며 추가 송금을 유도합니다. 경찰은 공식 채널로 확인하고 낯선 사람에게 돈을 보내지 말라고 당부했습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "10/12/2026",
@@ -737,60 +899,6 @@
     "en": "The GCBES 2026 forum in Da Nang is expected to draw over 500 delegates from more than 10 countries and territories. Participants are discussing links between digital trade, technology, logistics and investment.",
     "zh": "岘港GCBES 2026论坛预计吸引来自10多个国家和地区的500多名代表，讨论数字贸易、技术、物流和投资合作的对接。",
     "ko": "다낭에서 열린 GCBES 2026 포럼에는 10여 개국·지역에서 500명 이상이 참석할 전망이다. 디지털 무역, 기술, 물류, 투자 협력 연계를 논의한다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "08/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/instagrams-new-sextortion-alert-goes-to-the-parent-not-just-the-teen/",
-   "t": {
-    "vi": "Instagram báo cho phụ huynh khi con bị tài khoản nghi tống tiền liên hệ",
-    "en": "Instagram now alerts parents when teens are contacted by suspected extortion accounts",
-    "zh": "Instagram在青少年被疑似敲诈账户接触时通知家长",
-    "ko": "인스타그램, 자녀가 협박 의심 계정과 접촉하면 부모에게 알림"
-   },
-   "s": {
-    "vi": "Từ ngày 8/12, Instagram gửi cảnh báo cho phụ huynh đang bật chế độ giám sát ở Mỹ, Anh, Canada và Úc khi con họ tương tác với tài khoản bị Meta nghi lừa đảo tống tiền. Trước đó Meta cho biết đã gỡ hơn 1,8 triệu tài khoản đáng ngờ trong ba tháng.",
-    "en": "From December 8, Instagram alerts supervising parents in the US, UK, Canada and Australia when their teen interacts with an account Meta suspects of extortion. Meta earlier said it removed over 1.8 million suspicious accounts in three months.",
-    "zh": "自12月8日起，Instagram会在美国、英国、加拿大和澳大利亚开启监护功能的家长的孩子与Meta怀疑的敲诈账户互动时发出提醒。Meta此前称三个月内删除了180多万个可疑账户。",
-    "ko": "12월 8일부터 인스타그램은 미국·영국·캐나다·호주에서 감독 기능을 켠 부모에게 자녀가 메타가 협박을 의심하는 계정과 접촉하면 알린다. 메타는 앞서 3개월간 의심 계정 180만 개 이상을 삭제했다고 밝혔다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "08/12/2026",
-   "source": "Kenh14",
-   "url": "https://kenh14.vn/tat-ca-nguoi-dung-tiktok-chu-y-thong-tin-quan-trong-lien-quan-den-cccd--can-cuoc-215261208212502035.chn",
-   "t": {
-    "vi": "Cảnh báo lộ thông tin căn cước khi làm video TikTok theo mẫu CapCut",
-    "en": "Warning: CapCut-template TikTok videos are exposing ID card details",
-    "zh": "警告：用CapCut模板制作的TikTok视频泄露身份证信息",
-    "ko": "캡컷 템플릿 틱톡 영상, 신분증 정보 노출 경고"
-   },
-   "s": {
-    "vi": "Cục An ninh mạng cảnh báo nhiều video TikTok dùng mẫu CapCut để lộ họ tên, ngày sinh, quê quán và một phần số căn cước. Che vài chữ số là chưa đủ, và xóa video cũng không thu hồi được các bản người khác đã lưu.",
-    "en": "Vietnam's cybersecurity department warned that many TikTok videos made with CapCut templates reveal names, birth dates, hometowns and partial ID numbers. Hiding a few digits is not enough, and deleting a video does not remove copies others saved.",
-    "zh": "越南网络安全局警告，许多用CapCut模板制作的TikTok视频暴露了姓名、出生日期、籍贯和部分身份证号。只遮挡几位数字并不够，删除视频也无法收回他人保存的副本。",
-    "ko": "베트남 사이버보안국은 캡컷 템플릿으로 만든 틱톡 영상이 이름, 생년월일, 고향, 신분증 번호 일부를 노출한다고 경고했다. 숫자 몇 개를 가려도 부족하며 영상을 지워도 남이 저장한 사본은 남는다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "08/12/2026",
-   "source": "CafeBiz",
-   "url": "https://cafebiz.vn/don-suc-mua-cuoi-nam-tiktok-shop-ket-noi-nguoi-ban-voi-agency-va-nha-sang-tao-176261208171353239.chn",
-   "t": {
-    "vi": "TikTok Shop kết nối người bán với agency và nhà sáng tạo đón mùa mua sắm Tết",
-    "en": "TikTok Shop links sellers with agencies and creators ahead of the Tet shopping season",
-    "zh": "TikTok Shop为春节购物季牵线卖家、代理商与创作者",
-    "ko": "틱톡숍, 설 쇼핑 시즌 앞두고 판매자·에이전시·크리에이터 연결"
-   },
-   "s": {
-    "vi": "Sự kiện của TikTok Shop tại TP.HCM quy tụ 100 thương hiệu và nhà bán, 10 agency cùng nhiều nhà sáng tạo nội dung. TikTok cho biết đã có 150 kết nối mới giữa agency và người bán, trong khi nhu cầu tìm hàng Tết trên nền tảng tăng từ cuối tháng 11.",
-    "en": "TikTok Shop's event in Ho Chi Minh City gathered 100 brands and sellers, 10 agencies and many creators. TikTok reported 150 new agency-seller connections, as Tet shopping interest on the platform has grown since late November.",
-    "zh": "TikTok Shop在胡志明市的活动汇集了100个品牌和卖家、10家代理商及众多创作者。TikTok称促成了150个新的代理商与卖家合作，平台上的春节购物兴趣自11月底以来持续上升。",
-    "ko": "호찌민시에서 열린 틱톡숍 행사에 브랜드·판매자 100곳, 에이전시 10곳과 크리에이터들이 모였다. 틱톡은 에이전시와 판매자 간 신규 연결 150건이 성사됐으며 11월 말부터 설 쇼핑 관심이 늘었다고 밝혔다."
    }
   }
  ]
