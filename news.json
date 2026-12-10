@@ -3,6 +3,204 @@
  "items": [
   {
    "cat": "tech",
+   "d": "10/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "t": {
+    "vi": "Nvidia giảm lương CEO Jensen Huang xuống còn 1 USD",
+    "en": "Nvidia cuts CEO Jensen Huang's salary to $1",
+    "zh": "英伟达将CEO黄仁勋的薪水降至1美元",
+    "ko": "엔비디아, 젠슨 황 CEO 연봉 1달러로 삭감"
+   },
+   "s": {
+    "vi": "Theo hồ sơ nộp cơ quan chứng khoán Mỹ, lương cơ bản của ông Huang chỉ còn 1 USD đến hết năm tài chính 2028, không có thưởng tiền mặt hay cổ phiếu mới. Giám đốc tài chính Colette Kress được thưởng thêm vì từng làm CEO tạm quyền.",
+    "en": "A regulatory filing shows Huang's base salary drops to $1 through fiscal 2028, with no cash bonus or new stock awards. CFO Colette Kress received extra pay for serving as interim CEO.",
+    "zh": "据提交给美国证券监管机构的文件，黄仁勋的基本工资将降至1美元直至2028财年结束，且没有现金奖金或新的股票奖励。首席财务官科莱特·克雷斯因曾担任临时CEO而获得额外报酬。",
+    "ko": "미국 증권당국 제출 서류에 따르면 황 CEO의 기본급은 2028 회계연도 말까지 1달러로 줄고 현금 보너스나 신규 주식 보상도 없습니다. 콜레트 크레스 CFO는 임시 CEO를 맡은 데 대한 추가 보상을 받았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "10/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nvidia-lan-dau-tiet-lo-so-tien-ban-chip-tai-trung-quoc-5154455.html",
+   "t": {
+    "vi": "Nvidia lần đầu công bố doanh thu bán chip tại Trung Quốc: 2,4 tỷ USD",
+    "en": "Nvidia discloses China chip revenue for the first time: $2.4 billion",
+    "zh": "英伟达首次披露在华芯片收入：24亿美元",
+    "ko": "엔비디아, 중국 칩 매출 처음 공개…24억 달러"
+   },
+   "s": {
+    "vi": "Báo cáo quý mới của Nvidia cho thấy doanh thu tại Trung Quốc đạt 2,4 tỷ USD, chủ yếu từ chip H200, kèm khoản lỗ 400 triệu USD do tồn kho. Doanh số quốc tế chiếm 37% tổng doanh thu quý.",
+    "en": "Nvidia's latest quarterly report shows $2.4 billion in China revenue, mostly from the H200 chip, plus a $400 million inventory loss. International sales made up 37% of quarterly revenue.",
+    "zh": "英伟达最新季度报告显示，其在华收入为24亿美元，主要来自H200芯片，另有4亿美元的库存损失。国际销售额占季度总收入的37%。",
+    "ko": "엔비디아의 최신 분기 보고서에 따르면 중국 매출은 24억 달러로 대부분 H200 칩에서 나왔고, 재고 관련 손실 4억 달러도 발생했습니다. 해외 매출은 분기 매출의 37%를 차지했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "09/12/2026",
+   "source": "SamMobile",
+   "url": "https://sammobile.com/news/galaxy-s26-gets-december-2026-security-update",
+   "t": {
+    "vi": "Galaxy S26 nhận bản vá bảo mật tháng 12, sửa 49 lỗ hổng",
+    "en": "Galaxy S26 gets December security patch fixing 49 flaws",
+    "zh": "Galaxy S26获推12月安全补丁，修复49个漏洞",
+    "ko": "갤럭시 S26, 12월 보안 패치로 취약점 49개 수정"
+   },
+   "s": {
+    "vi": "Samsung bắt đầu phát hành bản cập nhật bảo mật tháng 12 cho Galaxy S26, S26+ và S26 Ultra, khởi đầu tại Hàn Quốc. Người dùng vào Cài đặt, Cập nhật phần mềm để kiểm tra.",
+    "en": "Samsung has started rolling out the December security update to the Galaxy S26, S26+ and S26 Ultra, beginning in South Korea. Users can check under Settings, Software update.",
+    "zh": "三星开始为Galaxy S26、S26+和S26 Ultra推送12月安全更新，首先在韩国上线。用户可在“设置-软件更新”中检查。",
+    "ko": "삼성전자가 갤럭시 S26, S26+, S26 울트라에 12월 보안 업데이트 배포를 한국부터 시작했습니다. 설정의 소프트웨어 업데이트에서 확인할 수 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "10/12/2026",
+   "source": "ABC News (Úc)",
+   "url": "https://abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+   "t": {
+    "vi": "Úc triệu tập khẩn ngân hàng, doanh nghiệp họp về rủi ro an ninh mạng",
+    "en": "Australia calls banks and firms to urgent cyber risk briefing",
+    "zh": "澳大利亚紧急召集银行和企业举行网络风险简报会",
+    "ko": "호주, 은행·기업 대상 긴급 사이버 위험 브리핑 소집"
+   },
+   "s": {
+    "vi": "Cơ quan tình báo tín hiệu Úc cùng các cơ quan quản lý tài chính mời hàng trăm tổ chức họp bàn về mã hóa hậu lượng tử và AI tiên tiến. Cuộc họp diễn ra sau loạt vụ tấn công mạng nhắm vào Woolworths, Australia Post và ngân hàng NAB.",
+    "en": "Australia's signals agency and financial regulators gathered hundreds of entities to discuss post-quantum cryptography and frontier AI. The briefing follows a string of cyberattacks hitting Woolworths, Australia Post and NAB.",
+    "zh": "澳大利亚信号局与金融监管机构召集数百家机构，讨论后量子密码和前沿AI。此前Woolworths、澳大利亚邮政和澳大利亚国民银行接连遭受网络攻击。",
+    "ko": "호주 신호정보국과 금융당국이 수백 개 기관을 모아 양자내성암호와 첨단 AI를 논의했습니다. 울워스, 호주우정공사, NAB 은행이 잇따라 사이버 공격을 받은 뒤 열린 자리입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "10/12/2026",
+   "source": "Vietstock",
+   "url": "https://vietstock.vn/2026/12/nganh-ngan-hang-dat-muc-tieu-100-nha-bang-tiem-can-chuan-basel-iii-vao-2030-757-1522633.htm",
+   "t": {
+    "vi": "Ngành ngân hàng đặt mục tiêu 100% nhà băng tiệm cận chuẩn Basel III vào 2030",
+    "en": "Vietnam's banks aim to approach Basel III standards fully by 2030",
+    "zh": "越南银行业目标2030年全部银行接近巴塞尔协议III标准",
+    "ko": "베트남 은행권, 2030년까지 전 은행 바젤III 근접 목표"
+   },
+   "s": {
+    "vi": "Ngân hàng Nhà nước vừa duyệt kế hoạch hành động, đặt mục tiêu đến 2030 mọi ngân hàng thương mại áp dụng tỷ lệ an toàn gần chuẩn Basel III. Đến năm 2028 sẽ có hạ tầng thanh toán hiện đại, tự chủ và kết nối quốc tế.",
+    "en": "The State Bank of Vietnam approved an action plan so that by 2030 all commercial banks apply safety ratios close to Basel III. A modern, self-reliant payment infrastructure linked internationally is targeted by 2028.",
+    "zh": "越南国家银行批准行动计划，目标到2030年所有商业银行采用接近巴塞尔协议III的安全比率，并在2028年前建成现代、自主且与国际互联的支付基础设施。",
+    "ko": "베트남 중앙은행은 2030년까지 모든 상업은행이 바젤III에 가까운 건전성 비율을 적용하도록 하는 실행계획을 승인했습니다. 2028년까지 현대적이고 자립적인 국제 연계 결제 인프라도 구축할 계획입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "10/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/ho-tro-50-lai-suat-cho-doanh-nghiep-vay-von-doi-moi-cong-nghe-5154720.html",
+   "t": {
+    "vi": "Nhà nước hỗ trợ 50% lãi suất cho doanh nghiệp vay vốn đổi mới công nghệ",
+    "en": "Vietnam covers 50% of interest for firms borrowing to upgrade technology",
+    "zh": "越南为企业技术创新贷款补贴50%利息",
+    "ko": "베트남, 기술혁신 대출 기업에 이자 50% 지원"
+   },
+   "s": {
+    "vi": "Quỹ Đổi mới công nghệ quốc gia nhận hồ sơ đợt 3, hỗ trợ một nửa lãi vay, tối đa 6% mỗi năm trong 5 năm. Ngân hàng đối tác gồm VPBank, BIDV và HDBank, hạn nộp đến 31/12.",
+    "en": "The National Technology Innovation Fund is accepting a third round of applications, covering half the loan interest, up to 6% a year for five years. Partner banks are VPBank, BIDV and HDBank, with a December 31 deadline.",
+    "zh": "国家技术创新基金开始受理第三批申请，补贴一半贷款利息，每年最高6%，期限5年。合作银行包括VPBank、BIDV和HDBank，截止日期为12月31日。",
+    "ko": "국가기술혁신기금이 3차 신청을 받고 있으며, 대출 이자의 절반을 연 최대 6%까지 5년간 지원합니다. 협력 은행은 VP뱅크, BIDV, HD뱅크이며 마감은 12월 31일입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "10/12/2026",
+   "source": "The Tribune (ANI)",
+   "url": "https://www.tribuneindia.com/news/business/indian-businesses-to-raise-ai-marketing-investments-despite-adoption-challenges-mckinsey/",
+   "t": {
+    "vi": "McKinsey: Hơn nửa doanh nghiệp châu Á sẽ tăng chi cho AI marketing",
+    "en": "McKinsey: Over half of Asian firms to boost AI marketing spend",
+    "zh": "麦肯锡：超半数亚太企业将增加AI营销投入",
+    "ko": "맥킨지: 아시아 기업 절반 이상 AI 마케팅 투자 확대"
+   },
+   "s": {
+    "vi": "Khảo sát 613 lãnh đạo tại 10 thị trường châu Á - Thái Bình Dương cho thấy 54% dự định tăng chi cho công cụ AI trong 12 tháng tới. Tuy vậy, phần lớn doanh nghiệp vẫn chỉ dùng AI ở mức thử nghiệm.",
+    "en": "A survey of 613 leaders across 10 Asia-Pacific markets found 54% plan to spend more on AI tools over the next 12 months. Still, most companies remain at the pilot stage.",
+    "zh": "一项覆盖亚太10个市场613名高管的调查显示，54%计划在未来12个月增加AI工具支出，但多数企业仍停留在试点阶段。",
+    "ko": "아시아태평양 10개 시장 리더 613명을 조사한 결과 54%가 향후 12개월간 AI 도구 지출을 늘릴 계획입니다. 다만 대부분 기업은 아직 시범 단계에 머물러 있습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "10/12/2026",
+   "source": "VietnamPlus",
+   "url": "https://vietnamplus.vn/viet-nam-va-tiem-nang-tro-thanh-diem-den-moi-cua-dong-von-dau-tu-ha-tang-so-post1153764.vnp",
+   "t": {
+    "vi": "Việt Nam có lợi thế chi phí để hút vốn đầu tư trung tâm dữ liệu",
+    "en": "Vietnam's cost edge draws data center investment",
+    "zh": "越南凭成本优势吸引数据中心投资",
+    "ko": "베트남, 비용 경쟁력으로 데이터센터 투자 유치"
+   },
+   "s": {
+    "vi": "Theo Cushman & Wakefield, chi phí xây trung tâm dữ liệu tại Việt Nam khoảng 7,2 triệu USD mỗi MW, thấp hơn Malaysia và Thái Lan. Việt Nam đặt mục tiêu trở thành trung tâm dữ liệu của ASEAN vào năm 2030.",
+    "en": "According to Cushman & Wakefield, building a data center in Vietnam costs about $7.2 million per MW, below Malaysia and Thailand. Vietnam aims to become ASEAN's data center hub by 2030.",
+    "zh": "据高纬环球数据，越南数据中心建设成本约为每兆瓦720万美元，低于马来西亚和泰国。越南目标是到2030年成为东盟数据中心枢纽。",
+    "ko": "쿠시먼앤웨이크필드에 따르면 베트남의 데이터센터 건설비는 MW당 약 720만 달러로 말레이시아와 태국보다 낮습니다. 베트남은 2030년까지 아세안 데이터센터 허브가 되는 것을 목표로 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "t": {
+    "vi": "Trợ lý AI Muse của Meta có mặt trên Messenger",
+    "en": "Meta's Muse AI agent arrives on Messenger",
+    "zh": "Meta的AI助手Muse登陆Messenger",
+    "ko": "메타 AI 에이전트 '뮤즈', 메신저에 탑재"
+   },
+   "s": {
+    "vi": "Sau Instagram, trợ lý Muse nay đã dùng được trong ứng dụng Messenger, với hơn 10 triệu người dùng, chủ yếu để hỗ trợ mua sắm. Cuộc đua đưa AI vào ứng dụng nhắn tin ngày càng nóng.",
+    "en": "After Instagram, the Muse agent is now available in Messenger and has over 10 million users, mostly for shopping help. The race to put AI into messaging apps is heating up.",
+    "zh": "继Instagram之后，Muse助手现已可在Messenger中使用，用户超过1000万，主要用于购物。将AI引入聊天应用的竞争日趋激烈。",
+    "ko": "인스타그램에 이어 뮤즈 에이전트가 이제 메신저에서도 제공되며, 사용자는 1천만 명을 넘었고 주로 쇼핑에 활용됩니다. 메신저 앱에 AI를 넣는 경쟁이 뜨거워지고 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "The Star (Bloomberg)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
+   "t": {
+    "vi": "Sau một năm cấm, trẻ em Úc dùng Instagram, TikTok còn nhiều hơn",
+    "en": "A year into ban, more Australian kids use Instagram and TikTok",
+    "zh": "禁令实施一年后，更多澳大利亚儿童使用Instagram和TikTok",
+    "ko": "금지 1년 뒤 호주 아동 인스타그램·틱톡 이용 오히려 증가"
+   },
+   "s": {
+    "vi": "Khảo sát của cơ quan an toàn mạng Úc cho thấy trẻ 10 đến 15 tuổi dùng nhiều hơn 8 trên 10 nền tảng bị hạn chế so với trước lệnh cấm. Tỷ lệ trẻ có tài khoản riêng giảm từ 49% xuống 42%.",
+    "en": "A survey by Australia's eSafety Commissioner found 10- to 15-year-olds used eight of 10 restricted platforms more than before the ban. The share of kids holding their own account fell from 49% to 42%.",
+    "zh": "澳大利亚网络安全专员的调查显示，10至15岁儿童对10个受限平台中8个的使用比禁令前更多，但拥有自己账户的比例从49%降至42%。",
+    "ko": "호주 온라인안전위원회 조사에서 10~15세 아동의 제한 플랫폼 10곳 중 8곳 이용이 금지 전보다 늘었습니다. 본인 계정을 가진 비율은 49%에서 42%로 줄었습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "Nhân Dân",
+   "url": "https://nhandan.vn/online-friday-2026-mo-man-chuoi-hoat-dong-huong-ung-ngay-1212-post1009069.html",
+   "t": {
+    "vi": "Khai mạc Online Friday 2026, đón Ngày Thương mại điện tử quốc gia 12/12",
+    "en": "Online Friday 2026 opens ahead of Vietnam's first National E-commerce Day",
+    "zh": "Online Friday 2026开幕，迎接越南首个国家电商日",
+    "ko": "온라인 프라이데이 2026 개막…베트남 첫 전자상거래의 날 맞이"
+   },
+   "s": {
+    "vi": "Tuần lễ thương mại điện tử diễn ra từ 10 đến 16/12, cao điểm ngày 12/12, với sự tham gia của TikTok Shop và Vietcombank. Đây là năm đầu tiên 12/12 trở thành Ngày Thương mại điện tử quốc gia.",
+    "en": "The e-commerce week runs December 10 to 16, peaking on December 12, with TikTok Shop and Vietcombank taking part. It is the first year December 12 is Vietnam's National E-commerce Day.",
+    "zh": "电商周于12月10日至16日举行，12月12日为高峰，TikTok Shop和越南外贸银行参与。今年是12月12日首次成为越南国家电商日。",
+    "ko": "전자상거래 주간은 12월 10~16일 열리며 12일이 절정이고, 틱톡샵과 베트콤뱅크가 참여합니다. 12월 12일이 베트남 국가 전자상거래의 날이 된 첫해입니다."
+   }
+  },
+  {
+   "cat": "tech",
    "d": "09/12/2026",
    "source": "AP (ABC News)",
    "url": "https://abcnews.com/Technology/wireStory/samsung-electronics-acquire-data-center-cooling-tech-company-138778120",
