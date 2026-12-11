@@ -4,6 +4,204 @@
   {
    "cat": "tech",
    "d": "11/12/2026",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "t": {
+    "vi": "Microsoft tung bản vá khẩn cho lỗ hổng IIS đang bị khai thác",
+    "en": "Microsoft ships emergency fix for an exploited IIS flaw",
+    "zh": "微软紧急修复正被利用的IIS漏洞",
+    "ko": "마이크로소프트, 악용 중인 IIS 취약점 긴급 패치"
+   },
+   "s": {
+    "vi": "Microsoft phát hành bản vá ngoài lịch cho lỗ hổng CVE-2026-105519 trên máy chủ web IIS, cho phép vượt qua giới hạn truy cập. Đây là lỗi IIS thứ ba trong ba ngày, quản trị viên nên cập nhật ngay.",
+    "en": "Microsoft released an out-of-band patch for CVE-2026-105519 in its IIS web server, a flaw that lets attackers bypass access restrictions. It is the third IIS bug in three days, so admins should update right away.",
+    "zh": "微软为IIS网络服务器漏洞CVE-2026-105519发布了计划外补丁，该漏洞可让攻击者绕过访问限制。这是三天内第三个IIS漏洞，管理员应尽快更新。",
+    "ko": "마이크로소프트가 접근 제한을 우회할 수 있는 IIS 웹 서버 취약점 CVE-2026-105519에 대해 정기 일정 외 패치를 내놓았습니다. 사흘 새 세 번째 IIS 결함이라 관리자는 즉시 업데이트해야 합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "10/12/2026",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/ai-platforms-assistants/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know",
+   "t": {
+    "vi": "OpenAI khai tử chế độ giọng nói cũ của ChatGPT, chuyển sang Live",
+    "en": "OpenAI retires ChatGPT's old voice modes in favor of Live",
+    "zh": "OpenAI停用ChatGPT旧版语音模式，改用Live",
+    "ko": "오픈AI, 챗GPT 기존 음성 모드 종료하고 라이브로 전환"
+   },
+   "s": {
+    "vi": "Từ ngày 11/12, chế độ giọng nói Standard và Advanced của ChatGPT ngừng hoạt động, người dùng được chuyển sang trải nghiệm giọng nói Live mới. Tính năng đọc to văn bản vẫn được giữ lại.",
+    "en": "From December 11, ChatGPT's Standard and Advanced voice modes are switched off and users move to the new Live voice experience. The Read Aloud feature stays.",
+    "zh": "自12月11日起，ChatGPT的标准和高级语音模式停止服务，用户将转用全新的Live语音体验。朗读功能仍然保留。",
+    "ko": "12월 11일부터 챗GPT의 스탠더드·어드밴스드 음성 모드가 종료되고 사용자는 새 라이브 음성 기능으로 옮겨갑니다. 소리 내어 읽기 기능은 유지됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "10/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+   "t": {
+    "vi": "Trợ lý AI Instinct có mặt trên Google Messages qua RCS",
+    "en": "Instinct brings its AI agent to Google Messages via RCS",
+    "zh": "Instinct的AI助手通过RCS登陆Google Messages",
+    "ko": "인스팅트 AI 에이전트, RCS로 구글 메시지 지원"
+   },
+   "s": {
+    "vi": "Nhờ hợp tác với Google, trợ lý AI của startup Instinct giờ dùng được ngay trong ứng dụng nhắn tin mặc định trên cả iPhone và Android. Tính năng triển khai trước tại Mỹ, sắp mở rộng toàn cầu.",
+    "en": "Through a Google partnership, startup Instinct's AI agent now works inside the default texting app on both iPhone and Android. It launches first in the US, with global support coming soon.",
+    "zh": "通过与谷歌合作，初创公司Instinct的AI助手现在可直接在iPhone和安卓的默认短信应用中使用。该功能先在美国推出，很快将扩展到全球。",
+    "ko": "구글과의 협력으로 스타트업 인스팅트의 AI 에이전트를 아이폰과 안드로이드 기본 문자 앱에서 바로 쓸 수 있게 됐습니다. 미국에서 먼저 시작하고 곧 전 세계로 확대됩니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "11/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "t": {
+    "vi": "Nghị sĩ Mỹ: Vụ tấn công FBI làm lộ dữ liệu của 100.000 người",
+    "en": "US lawmaker: FBI breach exposed data of 100,000 people",
+    "zh": "美国议员：FBI数据泄露涉及10万人个人信息",
+    "ko": "미 하원의원 \"FBI 해킹으로 10만 명 개인정보 유출\""
+   },
+   "s": {
+    "vi": "Theo một nghị sĩ Mỹ, vụ tấn công mạng vào cổng tuyển dụng của FBI hồi tháng 9 đã làm lộ tên, địa chỉ và số an sinh xã hội của ít nhất 100.000 người. FBI cho biết đã thông báo cho Quốc hội đúng hạn.",
+    "en": "A US lawmaker says a September cyberattack on the FBI's careers portal exposed names, addresses and Social Security numbers of at least 100,000 people. The FBI says it notified Congress on time.",
+    "zh": "一名美国议员表示，9月针对FBI招聘门户的网络攻击泄露了至少10万人的姓名、地址和社会安全号码。FBI称已按时通知国会。",
+    "ko": "한 미국 하원의원은 지난 9월 FBI 채용 포털 해킹으로 최소 10만 명의 이름, 주소, 사회보장번호가 유출됐다고 밝혔습니다. FBI는 기한 내에 의회에 통보했다고 설명했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "11/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/khoa-hoc/thu-tuong-doi-moi-sang-tao-la-khoan-dau-tu-chien-luoc-cho-tuong-lai-20261211161719611.htm",
+   "t": {
+    "vi": "Techfest Việt Nam 2026 khai mạc, ngân sách khoa học công nghệ tăng mạnh",
+    "en": "Techfest Vietnam 2026 opens as science and tech budget rises",
+    "zh": "2026越南创新创业节开幕，科技预算大幅增加",
+    "ko": "테크페스트 베트남 2026 개막, 과학기술 예산 대폭 증가"
+   },
+   "s": {
+    "vi": "Tại lễ khai mạc Techfest ở Hà Nội, Thủ tướng nhấn mạnh đổi mới sáng tạo là động lực tăng trưởng chính. Ngân sách khoa học công nghệ dự kiến tăng từ 95.000 tỷ đồng năm 2026 lên khoảng 120.000 tỷ đồng năm 2027.",
+    "en": "Opening Techfest in Hanoi, Vietnam's Prime Minister called innovation a key growth driver. The science and technology budget is set to rise from 95 trillion dong in 2026 to about 120 trillion in 2027.",
+    "zh": "越南总理在河内创新创业节开幕式上强调，创新是主要增长动力。科技预算预计将从2026年的95万亿越南盾增至2027年的约120万亿越南盾。",
+    "ko": "베트남 총리는 하노이 테크페스트 개막식에서 혁신이 핵심 성장 동력이라고 강조했습니다. 과학기술 예산은 2026년 95조 동에서 2027년 약 120조 동으로 늘어날 예정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "11/12/2026",
+   "source": "VietnamPlus",
+   "url": "https://vietnamplus.vn/vietinbank-nhan-giai-thuong-best-bank-digital-transformation-vietnam-2026-post1153961.vnp",
+   "t": {
+    "vi": "VietinBank nhận giải ngân hàng chuyển đổi số tốt nhất Việt Nam 2026",
+    "en": "VietinBank named Vietnam's best bank for digital transformation 2026",
+    "zh": "越南工商银行获评2026年越南最佳数字化转型银行",
+    "ko": "비에틴은행, 2026 베트남 최우수 디지털 전환 은행 선정"
+   },
+   "s": {
+    "vi": "VietinBank lần đầu nhận giải Best Bank Digital Transformation từ tạp chí Global Banking & Finance Review. Hơn 99% giao dịch thanh toán của ngân hàng đã diễn ra trên kênh số.",
+    "en": "VietinBank won the Best Bank Digital Transformation award from Global Banking & Finance Review for the first time. Over 99% of the bank's payment transactions now go through digital channels.",
+    "zh": "越南工商银行首次荣获《全球银行与金融评论》颁发的最佳数字化转型银行奖。该行超过99%的支付交易已通过数字渠道完成。",
+    "ko": "비에틴은행이 글로벌 뱅킹 앤 파이낸스 리뷰의 최우수 디지털 전환 은행상을 처음 수상했습니다. 이 은행의 결제 거래 99% 이상이 디지털 채널로 이뤄지고 있습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "10/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "t": {
+    "vi": "Trợ lý AI Muse của Meta kết nối thêm Adobe, HubSpot cho doanh nghiệp",
+    "en": "Meta's Muse AI agent adds Adobe, HubSpot and other business tools",
+    "zh": "Meta的Muse AI助手新增Adobe、HubSpot等企业工具",
+    "ko": "메타 뮤즈 AI, 어도비·허브스팟 등 업무 도구 연동"
+   },
+   "s": {
+    "vi": "Muse nay kết nối với Adobe, Airtable, Hootsuite, HubSpot, Xero và Zendesk, bên cạnh Shopify và Slack. Meta cũng sẽ thử nghiệm Muse trong gói Meta One cho doanh nghiệp, giá từ 14,99 USD mỗi tháng.",
+    "en": "Muse now connects with Adobe, Airtable, Hootsuite, HubSpot, Xero and Zendesk, alongside Shopify and Slack. Meta will also test Muse in Meta One business plans starting at $14.99 a month.",
+    "zh": "Muse现已接入Adobe、Airtable、Hootsuite、HubSpot、Xero和Zendesk，此前已支持Shopify和Slack。Meta还将在每月14.99美元起的Meta One商业套餐中测试Muse。",
+    "ko": "뮤즈는 이제 쇼피파이, 슬랙에 더해 어도비, 에어테이블, 훗스위트, 허브스팟, 제로, 젠데스크와 연동됩니다. 메타는 월 14.99달러부터인 메타 원 비즈니스 요금제에서도 뮤즈를 시험할 계획입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "11/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "t": {
+    "vi": "Startup AI tài chính Rogo được định giá 3,75 tỷ USD",
+    "en": "AI fintech Rogo reaches a $3.75 billion valuation",
+    "zh": "AI金融科技公司Rogo估值达37.5亿美元",
+    "ko": "AI 핀테크 로고, 기업가치 37억5천만 달러 도달"
+   },
+   "s": {
+    "vi": "Rogo, công ty làm AI cho ngân hàng đầu tư, vừa gọi vốn 400 triệu USD chỉ 8 tháng sau vòng trước. Doanh thu định kỳ đã vượt 100 triệu USD với hơn 500 khách hàng như Lazard, Jefferies và Nomura.",
+    "en": "Rogo, which builds AI for investment banks, raised $400 million just eight months after its previous round. Its recurring revenue has passed $100 million with over 500 clients including Lazard, Jefferies and Nomura.",
+    "zh": "为投资银行开发AI的Rogo在上一轮融资仅8个月后又筹集了4亿美元。其经常性收入已超过1亿美元，客户逾500家，包括Lazard、Jefferies和野村。",
+    "ko": "투자은행용 AI를 만드는 로고가 직전 투자 8개월 만에 4억 달러를 유치했습니다. 반복 매출은 1억 달러를 넘었고 라자드, 제프리스, 노무라 등 500곳 이상이 고객입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "11/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "t": {
+    "vi": "Runlayer gọi vốn 90 triệu USD để bảo mật tác tử AI doanh nghiệp",
+    "en": "Runlayer raises $90 million to secure enterprise AI agents",
+    "zh": "Runlayer融资9000万美元，保障企业AI代理安全",
+    "ko": "런레이어, 기업 AI 에이전트 보안으로 9천만 달러 유치"
+   },
+   "s": {
+    "vi": "Startup bảo mật tác tử AI Runlayer huy động 90 triệu USD, được định giá 850 triệu USD, với sự tham gia của Satya Nadella và Mustafa Suleyman. Đây là vòng gọi vốn thứ ba của công ty trong một năm.",
+    "en": "AI agent security startup Runlayer raised $90 million at an $850 million valuation, with Satya Nadella and Mustafa Suleyman among its backers. It is the company's third funding round in a year.",
+    "zh": "AI代理安全初创公司Runlayer融资9000万美元，估值8.5亿美元，投资者包括萨提亚·纳德拉和穆斯塔法·苏莱曼。这是该公司一年内的第三轮融资。",
+    "ko": "AI 에이전트 보안 스타트업 런레이어가 기업가치 8억5천만 달러로 9천만 달러를 유치했으며, 사티아 나델라와 무스타파 술레이만도 참여했습니다. 1년 새 세 번째 투자 유치입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "10/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+   "t": {
+    "vi": "Ứng dụng dựng video Edits của Meta ra gói trả phí 4,99 USD",
+    "en": "Meta's Edits video app adds a $4.99 paid plan",
+    "zh": "Meta视频剪辑应用Edits推出4.99美元付费方案",
+    "ko": "메타 영상 편집 앱 에디츠, 월 4.99달러 유료 요금제 출시"
+   },
+   "s": {
+    "vi": "Gói Edits Plus giá 4,99 USD mỗi tháng có 200GB lưu trữ và giới hạn cao hơn cho các tính năng AI như chuyển cảnh tự động. Gói miễn phí mới có 10GB, nhằm cạnh tranh với CapCut.",
+    "en": "The Edits Plus plan costs $4.99 a month with 200GB of storage and higher limits on AI features like auto transitions. A new free tier offers 10GB, aimed at competing with CapCut.",
+    "zh": "Edits Plus方案每月4.99美元，提供200GB存储空间和更高的AI功能额度，如自动转场。新的免费方案提供10GB，意在与CapCut竞争。",
+    "ko": "에디츠 플러스는 월 4.99달러에 200GB 저장 공간과 자동 전환 같은 AI 기능의 더 높은 한도를 제공합니다. 새 무료 요금제는 10GB로, 캡컷과 경쟁하려는 행보입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "11/12/2026",
+   "source": "Báo Công lý",
+   "url": "https://doanhnhan.congly.vn/viet-nam-muon-day-manh-quang-ba-du-lich-qua-tiktok-truoc-apec-2027.html",
+   "t": {
+    "vi": "Việt Nam muốn hợp tác với TikTok quảng bá du lịch trước APEC 2027",
+    "en": "Vietnam seeks TikTok partnership to promote tourism before APEC 2027",
+    "zh": "越南拟与TikTok合作在APEC 2027前推广旅游",
+    "ko": "베트남, APEC 2027 앞두고 틱톡과 관광 홍보 협력 추진"
+   },
+   "s": {
+    "vi": "Bộ Văn hóa, Thể thao và Du lịch đề nghị xây dựng chương trình hợp tác với TikTok để thu hút khách quốc tế. Bộ cũng muốn nghiên cứu gian hàng TikTok Shop cho sản phẩm thủ công Việt.",
+    "en": "Vietnam's culture and tourism ministry wants a cooperation program with TikTok to attract international visitors. It also plans to study a TikTok Shop storefront for Vietnamese handicrafts.",
+    "zh": "越南文化体育旅游部提议与TikTok建立合作计划，以吸引国际游客。该部还计划研究为越南手工艺品开设TikTok Shop店铺。",
+    "ko": "베트남 문화체육관광부는 해외 관광객 유치를 위해 틱톡과 협력 프로그램을 마련하자고 제안했습니다. 베트남 수공예품을 위한 틱톡숍 매장도 검토할 계획입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "11/12/2026",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
    "t": {
@@ -596,24 +794,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-   "t": {
-    "vi": "TeamViewer kêu gọi cập nhật gấp vì lỗi cho phép điều khiển máy từ xa",
-    "en": "TeamViewer urges an urgent update over a flaw allowing remote takeover",
-    "zh": "TeamViewer敦促立即更新，漏洞可致设备被远程控制",
-    "ko": "TeamViewer, 원격 장악 가능한 취약점에 긴급 업데이트 촉구"
-   },
-   "s": {
-    "vi": "Một lỗ hổng nghiêm trọng có thể giúp tin tặc xem màn hình máy tính từ xa mà không cần mật khẩu. TeamViewer chưa thấy dấu hiệu bị khai thác nhưng khuyên tạm tắt ứng dụng cho đến khi cập nhật xong.",
-    "en": "A critical flaw could let attackers view a computer remotely without a password. TeamViewer has seen no active exploitation but advises stopping the app until devices are updated.",
-    "zh": "一个严重漏洞可能让攻击者无需密码即可远程查看电脑。TeamViewer称尚未发现被利用迹象，但建议在更新前先停用该软件。",
-    "ko": "심각한 취약점으로 공격자가 비밀번호 없이 원격으로 화면을 볼 수 있다. TeamViewer는 실제 악용 정황은 없지만 업데이트 전까지 앱을 중지하라고 권고했다."
-   }
-  },
-  {
    "cat": "news",
    "d": "09/12/2026",
    "source": "TechCrunch",
@@ -669,42 +849,6 @@
   },
   {
    "cat": "trend",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "t": {
-    "vi": "Canva ra mắt trợ lý AI Cora làm poster, web, slide",
-    "en": "Canva launches Cora, an AI assistant for posters, sites and slides",
-    "zh": "Canva推出AI助手Cora，可制作海报、网站和幻灯片",
-    "ko": "Canva, 포스터·웹·슬라이드 만드는 AI 비서 Cora 출시"
-   },
-   "s": {
-    "vi": "Cora tạo được poster, trang web, bảng tính, bài thuyết trình và biểu đồ, triển khai cho cả người dùng miễn phí lẫn trả phí từ tuần này. Canva nói chạy trên mô hình riêng giúp giảm 90% chi phí AI.",
-    "en": "Cora can build posters, websites, spreadsheets, presentations and charts, rolling out to free and paid users this week. Canva says running its own models cuts AI costs by 90 percent.",
-    "zh": "Cora可制作海报、网站、表格、演示文稿和图表，本周起向免费和付费用户推出。Canva称使用自研模型使AI成本降低90%。",
-    "ko": "Cora는 포스터, 웹사이트, 스프레드시트, 프레젠테이션, 차트를 만들 수 있으며 이번 주부터 무료·유료 사용자에게 제공된다. Canva는 자체 모델로 AI 비용을 90% 줄였다고 밝혔다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "t": {
-    "vi": "Startup Concept gọi vốn 18 triệu USD để dạy AI làm đồng nghiệp tốt",
-    "en": "Concept raises 18 million dollars to make AI agents better coworkers",
-    "zh": "Concept融资1800万美元，教AI智能体成为好同事",
-    "ko": "Concept, AI 에이전트를 좋은 동료로 만드는 데 1800만 달러 유치"
-   },
-   "s": {
-    "vi": "Vòng vốn hạt giống do Andreessen Horowitz dẫn đầu. Sản phẩm Operator là tác tử AI cần được 'đào tạo hội nhập' như nhân viên mới và đã được dùng tại công ty Mecka.",
-    "en": "The seed round was led by Andreessen Horowitz. Its product, Operator, is an AI agent onboarded like a new hire and is already in use at Mecka.",
-    "zh": "本轮种子融资由Andreessen Horowitz领投。其产品Operator是一款需要像新员工一样入职培训的AI智能体，已在Mecka公司使用。",
-    "ko": "이번 시드 투자는 앤드리슨 호로위츠가 주도했다. 제품 Operator는 신입 직원처럼 온보딩하는 AI 에이전트로, 이미 Mecka에서 쓰이고 있다."
-   }
-  },
-  {
-   "cat": "trend",
    "d": "09/12/2026",
    "source": "Znews",
    "url": "https://znews.vn/nam-thu-9-tro-lai-zalo-ai-summit-2026-ban-ve-chu-de-ai-tac-nhan-post1702230.html",
@@ -719,24 +863,6 @@
     "en": "The summit takes place on December 12 in Ho Chi Minh City and expects over 400 AI engineers. This year's Zalo AI Challenge drew more than 2,300 teams on voice agents and data agents.",
     "zh": "峰会将于12月12日在胡志明市举行，预计吸引400多名AI工程师。今年的Zalo AI挑战赛有2300多支队伍参赛，题目涉及语音智能体和数据智能体。",
     "ko": "서밋은 12월 12일 호찌민시에서 열리며 AI 엔지니어 400명 이상이 참석할 예정이다. 올해 Zalo AI 챌린지에는 음성·데이터 에이전트 과제에 2300개 이상 팀이 참가했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "t": {
-    "vi": "Roblox đưa công cụ tạo game bằng AI 'Build' tới Mỹ",
-    "en": "Roblox brings its AI game-making tool Build to the US",
-    "zh": "Roblox将AI游戏创作工具Build推向美国",
-    "ko": "로블록스, AI 게임 제작 도구 'Build' 미국 출시"
-   },
-   "s": {
-    "vi": "Build cho phép tạo trò chơi đơn giản trên điện thoại chỉ bằng câu lệnh chữ, không cần lập trình. Hơn 1,3 triệu người đã dùng để tạo trên 300.000 game, và Roblox dự định phát hành toàn cầu năm sau.",
-    "en": "Build lets users create simple mobile games from text prompts without coding. Over 1.3 million players have made more than 300,000 games, and Roblox plans a global release next year.",
-    "zh": "Build让用户无需编程，只用文字提示就能在手机上制作简单游戏。已有超过130万玩家制作了30多万款游戏，Roblox计划明年全球推出。",
-    "ko": "Build는 코딩 없이 텍스트 명령만으로 모바일에서 간단한 게임을 만들게 해준다. 130만 명 이상이 30만 개 넘는 게임을 만들었고, 로블록스는 내년 전 세계 출시를 계획한다."
    }
   },
   {
@@ -773,132 +899,6 @@
     "en": "Children under 16 in the UK will be barred from popular platforms such as YouTube and Instagram, potentially affecting about 200 services. Regulator Ofcom will publish the list and enforce the rules.",
     "zh": "英国16岁以下儿童将被禁止使用YouTube、Instagram等热门平台，可能涉及约200个服务。监管机构Ofcom将公布名单并负责执法。",
     "ko": "영국의 16세 미만 아동은 유튜브, 인스타그램 등 주요 플랫폼을 쓸 수 없게 되며 약 200개 서비스가 영향을 받을 수 있다. 규제기관 오프콤이 대상 목록을 공개하고 단속한다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
-   "t": {
-    "vi": "New York Times kiện đơn vị AI của SpaceX vì dùng bài báo để huấn luyện Grok",
-    "en": "The New York Times sues SpaceX's AI unit over Grok training on its articles",
-    "zh": "《纽约时报》起诉SpaceX旗下AI部门，指其用报道训练Grok",
-    "ko": "뉴욕타임스, 기사 무단 학습 이유로 SpaceX AI 부문 상대 소송"
-   },
-   "s": {
-    "vi": "Báo New York Times đã nộp đơn kiện tại tòa liên bang ở San Francisco, cáo buộc chatbot Grok được huấn luyện trên hàng triệu bài viết của báo mà không xin phép. Báo đòi bồi thường, yêu cầu ngừng sử dụng và hủy các mô hình có dùng nội dung của mình.",
-    "en": "The Times filed suit in federal court in San Francisco, alleging Grok was trained on millions of its articles without permission. It seeks damages, an injunction and the destruction of models built with its content.",
-    "zh": "《纽约时报》在旧金山联邦法院提起诉讼，指控Grok未经许可使用其数百万篇文章进行训练。报社要求赔偿、禁令，并销毁使用其内容的模型。",
-    "ko": "뉴욕타임스는 샌프란시스코 연방법원에 소송을 내고, 그록이 허락 없이 자사 기사 수백만 건으로 학습했다고 주장했다. 손해배상과 사용 금지, 해당 모델 폐기를 요구했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "ThePrint (Financial Times)",
-   "url": "https://theprint.in/tech/chinese-smugglers-use-europe-to-send-nvidia-ai-chips-to-china-amid-us-crackdown-financial-times-report/3120740/",
-   "t": {
-    "vi": "FT: Chip AI Nvidia bị tuồn sang Trung Quốc qua đường châu Âu",
-    "en": "FT: Nvidia AI chips are being smuggled to China via Europe",
-    "zh": "英国《金融时报》：英伟达AI芯片经欧洲走私至中国",
-    "ko": "FT \"엔비디아 AI 칩, 유럽 경유해 중국으로 밀반입\""
-   },
-   "s": {
-    "vi": "Theo Financial Times, khi tuyến Đông Nam Á bị Mỹ siết chặt, các nhóm buôn lậu chuyển sang mua chip Nvidia ở Anh, Pháp, Đức, Đan Mạch rồi chuyển về Trung Quốc qua Hồng Kông. Giá chợ đen của card RTX 5090 đã tăng từ 20.000 lên 50.000 nhân dân tệ trong năm tháng.",
-    "en": "According to the Financial Times, as US pressure squeezed Southeast Asian routes, smugglers began buying Nvidia chips in the UK, France, Germany and Denmark and shipping them to China via Hong Kong. The black-market price of the RTX 5090 rose from 20,000 to 50,000 yuan in five months.",
-    "zh": "据《金融时报》报道，在美国收紧东南亚渠道后，走私者转而在英国、法国、德国和丹麦购买英伟达芯片，再经香港运往中国内地。RTX 5090黑市价五个月内从2万元涨至5万元。",
-    "ko": "FT에 따르면 미국이 동남아 경로를 단속하자 밀수업자들이 영국·프랑스·독일·덴마크에서 엔비디아 칩을 사 홍콩을 거쳐 중국으로 보내고 있다. RTX 5090의 암시장 가격은 5개월 새 2만 위안에서 5만 위안으로 올랐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Nothing-launches-Ear-note-with-a-16-feet-AI-recorder-built-into-the-case.1471989.0.html",
-   "t": {
-    "vi": "Nothing ra mắt tai nghe Ear (note) có hộp sạc kiêm máy ghi âm AI",
-    "en": "Nothing launches Ear (note) earbuds with an AI recorder built into the case",
-    "zh": "Nothing发布Ear (note)耳机，充电盒内置AI录音功能",
-    "ko": "낫싱, 케이스에 AI 녹음기 품은 이어폰 '이어 (노트)' 출시"
-   },
-   "s": {
-    "vi": "Tai nghe Ear (note) giá 199 USD có hộp sạc ghi âm được giọng nói trong phạm vi khoảng 5 mét, lưu tới 53 giờ mà không cần điện thoại. Bản ghi được ứng dụng Essential chép lời và nhận diện người nói, bán theo danh sách chờ từ ngày 15/12.",
-    "en": "The $199 Ear (note) has a charging case that records voices up to about 5 meters away and stores up to 53 hours without a phone. The Essential app transcribes recordings and identifies speakers, with waitlist sales starting December 15.",
-    "zh": "售价199美元的Ear (note)充电盒可录制约5米范围内的人声，无需手机即可存储最多53小时录音。Essential应用负责转写并识别说话人，12月15日起向候补用户开售。",
-    "ko": "199달러인 이어 (노트)는 충전 케이스가 약 5m 거리의 음성을 녹음하고 휴대폰 없이 최대 53시간 저장한다. 에센셜 앱이 받아쓰기와 화자 구분을 해 주며 12월 15일부터 대기자에게 판매된다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "08/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/eu-siet-quy-dinh-canh-tranh-ve-dien-toan-dam-may-voi-amazon-va-microsoft-post1153283.vnp",
-   "t": {
-    "vi": "EU siết luật cạnh tranh với dịch vụ đám mây của Amazon và Microsoft",
-    "en": "EU tightens competition rules on Amazon and Microsoft cloud services",
-    "zh": "欧盟收紧对亚马逊和微软云服务的竞争监管",
-    "ko": "EU, 아마존·MS 클라우드에 경쟁 규제 강화"
-   },
-   "s": {
-    "vi": "Ủy ban châu Âu quyết định áp dụng các nghĩa vụ chặt chẽ hơn theo Đạo luật Thị trường số với AWS và Microsoft Azure, cho hai hãng 6 tháng để tuân thủ. AWS cho biết sẽ kháng cáo, còn Microsoft phản đối quyết định này.",
-    "en": "The European Commission will apply stricter Digital Markets Act obligations to AWS and Microsoft Azure, giving both six months to comply. AWS said it will appeal, while Microsoft criticized the decision.",
-    "zh": "欧盟委员会决定依据《数字市场法》对AWS和微软Azure施加更严格的义务，给予两家公司6个月时间合规。AWS表示将上诉，微软则批评该决定。",
-    "ko": "유럽연합 집행위원회는 디지털시장법에 따라 AWS와 마이크로소프트 애저에 더 엄격한 의무를 부과하고 6개월의 준수 기간을 줬다. AWS는 항소하겠다고 밝혔고 MS는 결정을 비판했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "08/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/techfest-hung-yen-2026-ket-noi-cong-nghe-khoi-thong-nguon-luc-doi-moi-sang-tao-post1153069.vnp",
-   "t": {
-    "vi": "Khai mạc TECHFEST Hưng Yên 2026 với 162 gian hàng công nghệ",
-    "en": "TECHFEST Hung Yen 2026 opens with 162 technology booths",
-    "zh": "2026年兴安创新科技节开幕，设162个展位",
-    "ko": "'테크페스트 흥옌 2026' 개막…기술 부스 162개"
-   },
-   "s": {
-    "vi": "Ngày hội khởi nghiệp đổi mới sáng tạo TECHFEST Hưng Yên 2026 diễn ra trong hai ngày 7 và 8/12 với 110 tổ chức tham gia. Sự kiện nhằm kết nối các bài toán phát triển của địa phương với giải pháp công nghệ.",
-    "en": "TECHFEST Hung Yen 2026 ran on December 7 and 8 with 110 participating organizations. The event aims to match local development problems with technology solutions.",
-    "zh": "2026年兴安创新创业节于12月7日至8日举行，共有110家机构参加。活动旨在将地方发展难题与技术解决方案对接。",
-    "ko": "테크페스트 흥옌 2026은 12월 7~8일 110개 기관이 참가한 가운데 열렸다. 지역 발전 과제와 기술 해법을 연결하는 것이 목적이다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "08/12/2026",
-   "source": "Alliance for Audited Media",
-   "url": "https://blog.auditedmedia.com/newsviews/2027-publisher-survey",
-   "t": {
-    "vi": "Khảo sát: 84% nhà xuất bản đã dùng hoặc thử nghiệm AI trong năm 2026",
-    "en": "Survey: 84% of publishers used or tested AI in 2026",
-    "zh": "调查：84%的出版商在2026年使用或测试了AI",
-    "ko": "조사: 출판사 84%가 2026년 AI 활용·시험"
-   },
-   "s": {
-    "vi": "Khảo sát thường niên của Liên minh Truyền thông Kiểm toán cho thấy 84% nhà xuất bản đang dùng hoặc thử AI, trong đó 51% dùng thường xuyên. Gần một nửa coi quảng cáo là cơ hội tăng trưởng lớn nhất năm 2027.",
-    "en": "The Alliance for Audited Media's annual survey found 84% of publishers using or testing AI, with 51% using it regularly. Nearly half named advertising as their biggest growth opportunity for 2027.",
-    "zh": "审计媒体联盟年度调查显示，84%的出版商正在使用或测试AI，其中51%经常使用。近一半受访者认为广告是2027年最大的增长机会。",
-    "ko": "감사미디어연합의 연례 조사에서 출판사 84%가 AI를 쓰거나 시험 중이며 51%는 정기적으로 사용했다. 절반 가까이는 2027년 최대 성장 기회로 광고를 꼽았다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "08/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/da-nang-khai-mac-dien-dan-thuong-mai-dien-tu-xuyen-bien-gioi-2026-post1153135.vnp",
-   "t": {
-    "vi": "Đà Nẵng khai mạc diễn đàn thương mại điện tử xuyên biên giới 2026",
-    "en": "Da Nang opens 2026 cross-border e-commerce forum",
-    "zh": "岘港举办2026年跨境电商论坛",
-    "ko": "다낭, 2026 국경 간 전자상거래 포럼 개막"
-   },
-   "s": {
-    "vi": "Diễn đàn GCBES 2026 tại Đà Nẵng dự kiến thu hút hơn 500 đại biểu từ trên 10 quốc gia và vùng lãnh thổ. Các bên bàn cách kết nối thương mại số, công nghệ, logistics và hợp tác đầu tư.",
-    "en": "The GCBES 2026 forum in Da Nang is expected to draw over 500 delegates from more than 10 countries and territories. Participants are discussing links between digital trade, technology, logistics and investment.",
-    "zh": "岘港GCBES 2026论坛预计吸引来自10多个国家和地区的500多名代表，讨论数字贸易、技术、物流和投资合作的对接。",
-    "ko": "다낭에서 열린 GCBES 2026 포럼에는 10여 개국·지역에서 500명 이상이 참석할 전망이다. 디지털 무역, 기술, 물류, 투자 협력 연계를 논의한다."
    }
   }
  ]
