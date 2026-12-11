@@ -1,6 +1,150 @@
 {
- "updated": "11/12/2026",
+ "updated": "12/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+   "t": {
+    "vi": "SpaceX xây tường cao 20 mét quanh trung tâm dữ liệu để giảm tiếng ồn",
+    "en": "SpaceX builds a 64-foot wall around its data center to cut noise",
+    "zh": "SpaceX在数据中心周围修建20米高墙以降低噪音",
+    "ko": "SpaceX, 소음 줄이려 데이터센터 주변에 20m 높이 벽 건설"
+   },
+   "s": {
+    "vi": "SpaceX đang xây bức tường cao sáu tầng quanh nhà máy điện cấp cho trung tâm dữ liệu Colossus ở bang Mississippi, dự kiến xong cuối tháng 1. Người dân quanh đó vẫn lo về khí thải, vì tường chỉ giảm được tiếng ồn.",
+    "en": "SpaceX is building a six-story wall around the power plant feeding its Colossus data centers in Mississippi, due by late January. Neighbors remain worried about emissions, since a wall only reduces noise.",
+    "zh": "SpaceX正在密西西比州为Colossus数据中心供电的电厂周围修建六层楼高的围墙，预计1月底完工。附近居民仍担心废气排放，因为围墙只能减少噪音。",
+    "ko": "SpaceX가 미시시피주 콜로서스 데이터센터에 전력을 공급하는 발전소 주변에 6층 높이 벽을 짓고 있으며 1월 말 완공 예정입니다. 벽은 소음만 줄일 수 있어 주민들은 여전히 배출가스를 우려합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "11/12/2026",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332487/20261211/google-gemini-glasses-go-sale-five-features-require-pixel-galaxy-phones.htm",
+   "t": {
+    "vi": "Kính thông minh Gemini của Google lên kệ, giá từ 395 USD",
+    "en": "Google's Gemini smart glasses go on sale from $395",
+    "zh": "谷歌Gemini智能眼镜开售，起价395美元",
+    "ko": "구글 제미나이 스마트 안경 출시, 395달러부터"
+   },
+   "s": {
+    "vi": "Kính AI do Google và Samsung phát triển đã bán tại Mỹ và Hàn Quốc qua Warby Parker và Gentle Monster. Một số tính năng như tóm tắt tin nhắn chỉ chạy với điện thoại Pixel hoặc Galaxy.",
+    "en": "The AI glasses built by Google and Samsung are now sold in the US and South Korea through Warby Parker and Gentle Monster. Some features, like message summaries, only work with Pixel or Galaxy phones.",
+    "zh": "谷歌与三星合作的AI眼镜已通过Warby Parker和Gentle Monster在美国和韩国销售。消息摘要等部分功能仅支持Pixel或Galaxy手机。",
+    "ko": "구글과 삼성이 만든 AI 안경이 워비 파커와 젠틀몬스터를 통해 미국과 한국에서 판매됩니다. 메시지 요약 등 일부 기능은 픽셀이나 갤럭시 폰에서만 작동합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "11/12/2026",
+   "source": "CafeF",
+   "url": "https://cafef.vn/nhung-ai-co-tai-khoan-tien-gui-tiet-kiem-so-du-lon-chu-y-thong-bao-quan-trong-tu-cong-an-188261211111502515.chn",
+   "t": {
+    "vi": "Công an cảnh báo chiêu chiếm SIM, dùng deepfake rút tiền tiết kiệm",
+    "en": "Police warn of SIM-swap scams using deepfakes to drain savings",
+    "zh": "警方提醒：骗子劫持SIM卡并用深度伪造盗取存款",
+    "ko": "경찰, 유심 탈취와 딥페이크로 예금 빼가는 사기 경고"
+   },
+   "s": {
+    "vi": "Kẻ gian giả nhân viên nhà mạng dụ đổi SIM, chiếm số điện thoại để lấy mã OTP và dùng ảnh mặt giả bằng AI vượt xác thực sinh trắc học. Người dân không nên làm theo yêu cầu đổi SIM lạ và cần báo ngay nhà mạng, ngân hàng nếu điện thoại bỗng mất sóng.",
+    "en": "Scammers pose as telecom staff to swap SIM cards, take over phone numbers to get OTP codes, and use AI-faked faces to pass biometric checks. People should refuse unknown SIM requests and call their carrier and bank if their phone suddenly loses signal.",
+    "zh": "骗子冒充电信员工诱导换SIM卡，夺取手机号获取验证码，并用AI伪造人脸通过生物识别。民众应拒绝陌生的换卡要求，手机突然无信号时立即联系运营商和银行。",
+    "ko": "사기범은 통신사 직원을 사칭해 유심을 바꾸게 한 뒤 OTP를 가로채고 AI 가짜 얼굴로 생체 인증을 통과합니다. 낯선 유심 교체 요청을 거절하고 휴대폰 신호가 갑자기 끊기면 통신사와 은행에 바로 알려야 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "11/12/2026",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/mo-rong-chinh-sach-ho-tro-thuc-day-doanh-nghiep-khoa-hoc-va-cong-nghe-post1154099.vnp",
+   "t": {
+    "vi": "Việt Nam có 993 doanh nghiệp khoa học công nghệ, mở rộng chính sách hỗ trợ",
+    "en": "Vietnam has 993 science and tech firms as support policies expand",
+    "zh": "越南拥有993家科技企业，扶持政策扩大",
+    "ko": "베트남 과학기술 기업 993곳, 지원 정책 확대"
+   },
+   "s": {
+    "vi": "Tại Techfest 2026, cơ quan quản lý cho biết cả nước có 993 doanh nghiệp khoa học công nghệ, nhiều nhất ở Hà Nội. Quỹ Đổi mới công nghệ quốc gia giới thiệu các gói hỗ trợ vốn, hỗ trợ lãi vay cùng các ngân hàng đối tác.",
+    "en": "At Techfest 2026, officials said Vietnam has 993 certified science and technology firms, led by Hanoi. The National Technology Innovation Fund outlined funding and loan-interest support with partner banks.",
+    "zh": "在2026年科技节上，主管部门表示越南共有993家科技企业，河内最多。国家技术创新基金介绍了与合作银行的资金和贷款贴息支持。",
+    "ko": "테크페스트 2026에서 당국은 베트남 과학기술 기업이 993곳이며 하노이가 가장 많다고 밝혔습니다. 국가기술혁신기금은 협력 은행과 함께 자금 및 대출 이자 지원을 소개했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "t": {
+    "vi": "Đồng sáng lập Anthropic tặng cổ phần trị giá 2,4 tỷ USD cho trẻ em Mỹ",
+    "en": "Anthropic co-founder gives $2.4 billion in stock to American kids",
+    "zh": "Anthropic联合创始人向美国儿童捐赠价值24亿美元股份",
+    "ko": "앤트로픽 공동창업자, 미국 아이들에게 24억 달러 주식 기부"
+   },
+   "s": {
+    "vi": "Tom Brown và vợ sẽ chia một phần cổ phiếu Anthropic cho gần 20 triệu trẻ em Mỹ sinh từ 2022 đến 2026 qua tài khoản tiết kiệm dành cho trẻ. Món quà chiếm khoảng 8% số cổ phần ông nắm giữ sau khi công ty lên sàn.",
+    "en": "Tom Brown and his wife will share part of their Anthropic stock with nearly 20 million American children born from 2022 to 2026 via children's savings accounts. The gift is about 8% of his shares after the IPO.",
+    "zh": "汤姆·布朗夫妇将通过儿童储蓄账户，把部分Anthropic股票分给2022至2026年出生的近2000万美国儿童。这约占他上市后持股的8%。",
+    "ko": "톰 브라운 부부는 아동 저축 계좌를 통해 2022~2026년생 미국 어린이 약 2천만 명에게 앤트로픽 주식 일부를 나눠 줍니다. 이는 상장 후 그의 보유 지분의 약 8%입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "11/12/2026",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
+   "t": {
+    "vi": "Nhà đầu tư dè dặt với cổ phiếu AI, quỹ mạo hiểm vẫn rót vốn mạnh",
+    "en": "Investors grow wary of AI stocks while VCs keep funding startups",
+    "zh": "投资者对AI股趋于谨慎，风投仍大举投资",
+    "ko": "투자자는 AI 주식 경계, 벤처캐피털은 투자 지속"
+   },
+   "s": {
+    "vi": "Chỉ số Dow và Nasdaq cùng giảm khoảng 3% khi lo ngại lãi suất cao làm khó việc xây trung tâm dữ liệu AI. Dù vậy, các vòng gọi vốn trên 100 triệu USD cho startup AI vẫn tăng trong tuần.",
+    "en": "The Dow and Nasdaq each fell about 3% as rate worries weighed on AI data center funding. Even so, $100 million-plus rounds for AI startups surged this week.",
+    "zh": "道指和纳指均下跌约3%，利率担忧影响AI数据中心融资。尽管如此，本周AI初创公司过亿美元融资仍明显增加。",
+    "ko": "금리 우려로 AI 데이터센터 자금 조달이 부담되며 다우와 나스닥이 약 3% 하락했습니다. 그럼에도 이번 주 AI 스타트업의 1억 달러 이상 투자는 크게 늘었습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+   "t": {
+    "vi": "Threads ra mắt tính năng Bạn thân giống Instagram",
+    "en": "Threads launches its own Close Friends feature",
+    "zh": "Threads推出类似Instagram的“密友”功能",
+    "ko": "스레드, 인스타그램 같은 '친한 친구' 기능 출시"
+   },
+   "s": {
+    "vi": "Người dùng Threads có thể đăng bài chỉ cho danh sách tối đa 50 bạn bè, bài đăng được đánh dấu ngôi sao xanh. Tính năng hướng tới các chia sẻ riêng tư hơn thay vì nhắn tin.",
+    "en": "Threads users can now post only to a Friends list of up to 50 people, marked with a green star. The feature targets more personal sharing rather than messaging.",
+    "zh": "Threads用户现在可以只向最多50人的好友名单发帖，帖子带绿色星标。该功能面向更私密的分享，而非私信。",
+    "ko": "스레드 사용자는 이제 최대 50명의 친구 목록에만 게시물을 올릴 수 있으며 초록색 별로 표시됩니다. 메시지가 아닌 더 개인적인 공유를 위한 기능입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "11/12/2026",
+   "source": "Inside Retail Asia",
+   "url": "https://insideretail.asia/2026/12/11/tiktok-shop-to-launch-in-south-korea-next-year",
+   "t": {
+    "vi": "TikTok Shop sẽ có mặt tại Hàn Quốc từ tháng 3 năm sau",
+    "en": "TikTok Shop to launch in South Korea next March",
+    "zh": "TikTok Shop明年3月登陆韩国",
+    "ko": "틱톡샵, 내년 3월 한국 진출"
+   },
+   "s": {
+    "vi": "TikTok Shop cho biết sẽ chính thức hoạt động ở Hàn Quốc, bán hàng qua video ngắn, livestream và gian hàng. Nhà sáng tạo nội dung Hàn Quốc sẽ có thêm cách kiếm tiền, giống mô hình đang chạy ở Việt Nam.",
+    "en": "TikTok Shop says it will officially launch in South Korea, selling through short videos, livestreams and a marketplace. Korean creators will gain new ways to earn, similar to the model already running in Vietnam.",
+    "zh": "TikTok Shop表示将正式进入韩国，通过短视频、直播和商城销售。韩国创作者将获得新的变现方式，与越南现有模式类似。",
+    "ko": "틱톡샵은 숏폼 영상, 라이브 방송, 마켓플레이스로 판매하는 서비스를 한국에서 정식 출시한다고 밝혔습니다. 한국 크리에이터는 베트남에서 운영 중인 모델처럼 새로운 수익 기회를 얻게 됩니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "11/12/2026",
@@ -755,150 +899,6 @@
     "en": "It is the first penalty under the new law, issued because TikTok allegedly failed to provide documents to the eSafety regulator. Meta, Snapchat and YouTube are also under review.",
     "zh": "这是新法下的首张罚单，原因是TikTok被指未向网络安全监管机构提交文件。Meta、Snapchat和YouTube也在接受审查。",
     "ko": "새 법에 따른 첫 벌금으로, 틱톡이 온라인안전 당국에 자료를 내지 않은 혐의입니다. 메타, 스냅챗, 유튜브도 조사를 받고 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "t": {
-    "vi": "Anthropic cấm dùng Claude để tìm cách phá mã hóa phổ biến",
-    "en": "Anthropic bars Claude from research into breaking widely used encryption",
-    "zh": "Anthropic禁止用Claude研究破解常用加密",
-    "ko": "Anthropic, 널리 쓰이는 암호 해독 연구에 Claude 사용 금지"
-   },
-   "s": {
-    "vi": "Anthropic vừa cập nhật chính sách, không cho phép dùng Claude để nghiên cứu cách bẻ khóa các thuật toán mã hóa phổ biến, kể cả mã hóa hậu lượng tử. Quy định áp dụng cho mọi người dùng, kể cả chương trình dành cho chuyên gia bảo mật.",
-    "en": "Anthropic updated its policy to prohibit using Claude to research ways of breaking common cryptography, including post-quantum algorithms. The rule applies to all users, including its security researcher program.",
-    "zh": "Anthropic更新政策，禁止使用Claude研究破解常用加密算法的方法，包括后量子加密。该规定适用于所有用户，包括其安全研究人员计划。",
-    "ko": "Anthropic은 정책을 개정해 양자내성 암호를 포함한 주요 암호 알고리즘 해독 연구에 Claude를 쓰지 못하게 했다. 보안 연구자 프로그램을 포함한 모든 사용자에게 적용된다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "08/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "t": {
-    "vi": "Google ra mắt Nano Banana 3, sửa ảnh AI theo từng lớp",
-    "en": "Google launches Nano Banana 3 with layer-based AI image editing",
-    "zh": "谷歌发布Nano Banana 3，支持分图层AI修图",
-    "ko": "구글, 레이어 편집 지원하는 Nano Banana 3 공개"
-   },
-   "s": {
-    "vi": "Mẫu tạo ảnh mới của Google tách ảnh thành nhiều lớp, hỗ trợ nền trong suốt và xuất file SVG. Công cụ có mặt trong ứng dụng Gemini, Google Search và nhiều phần mềm thiết kế như Adobe, Figma.",
-    "en": "Google's new image model splits pictures into layers, supports transparent backgrounds and exports SVG files. It is available in the Gemini app, Google Search and design tools such as Adobe and Figma.",
-    "zh": "谷歌的新图像模型可将图片拆分为多个图层，支持透明背景并可导出SVG文件。它已登陆Gemini应用、谷歌搜索以及Adobe、Figma等设计工具。",
-    "ko": "구글의 새 이미지 모델은 사진을 여러 레이어로 나누고 투명 배경과 SVG 내보내기를 지원한다. Gemini 앱, 구글 검색, Adobe·Figma 같은 디자인 도구에서 쓸 수 있다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-   "t": {
-    "vi": "Startup nhiệt hạch Realta đạt plasma nóng hơn lõi Mặt Trời",
-    "en": "Fusion startup Realta creates plasma hotter than the Sun's core",
-    "zh": "核聚变初创公司Realta制造出比太阳核心更热的等离子体",
-    "ko": "핵융합 스타트업 Realta, 태양 중심보다 뜨거운 플라즈마 달성"
-   },
-   "s": {
-    "vi": "Realta Fusion cho biết đã tạo plasma vượt 23 triệu độ C, đỉnh khoảng 31 triệu độ, và nhận 1,25 triệu USD từ Bộ Năng lượng Mỹ. Công ty đặt mục tiêu xây nhà máy điện nhiệt hạch đầu tiên vào đầu thập niên 2030.",
-    "en": "Realta Fusion says it produced plasma above 23 million degrees Celsius, peaking near 31 million, earning 1.25 million dollars from the US Energy Department. It aims for its first fusion power plant in the early 2030s.",
-    "zh": "Realta Fusion称其等离子体温度超过2300万摄氏度，峰值约3100万度，并因此获得美国能源部125万美元。公司计划在2030年代初建成首座聚变电站。",
-    "ko": "Realta Fusion은 섭씨 2300만 도 이상, 최고 약 3100만 도의 플라즈마를 만들어 미국 에너지부로부터 125만 달러를 받았다고 밝혔다. 2030년대 초 첫 핵융합 발전소가 목표다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/techfest-2026-ban-cach-giu-chan-ky-lan-cong-nghe-viet-5153213.html",
-   "t": {
-    "vi": "Techfest 2026 bàn cách giữ chân kỳ lân công nghệ Việt",
-    "en": "Techfest 2026 to discuss keeping Vietnam's tech unicorns at home",
-    "zh": "Techfest 2026将探讨如何留住越南科技独角兽",
-    "ko": "Techfest 2026, 베트남 기술 유니콘 붙잡기 방안 논의"
-   },
-   "s": {
-    "vi": "Techfest Việt Nam 2026 diễn ra tại Hà Nội từ 11 đến 13/12, dự kiến đón 50.000 đến 60.000 khách. Một đề xuất đáng chú ý là Nhà nước dành 1–2% ngân sách mua sắm cho công nghệ của startup.",
-    "en": "Techfest Vietnam 2026 runs in Hanoi from December 11 to 13 and expects 50,000 to 60,000 visitors. One proposal is for the state to spend 1 to 2 percent of its procurement budget on startup technology.",
-    "zh": "越南Techfest 2026将于12月11日至13日在河内举行，预计接待5万至6万名访客。一项建议是国家将1%至2%的采购预算用于初创企业技术。",
-    "ko": "Techfest 베트남 2026은 12월 11~13일 하노이에서 열리며 5만~6만 명이 찾을 전망이다. 정부 조달 예산의 1~2%를 스타트업 기술에 쓰자는 제안이 나왔다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/dau-truong-cong-nghe-da-nang-hoi-tu-gan-1200-thi-sinh-tranh-tai-tin-hoc-ai-185261209144727729.htm",
-   "t": {
-    "vi": "Gần 1.200 thí sinh tranh tài tin học và AI tại Đà Nẵng",
-    "en": "Nearly 1,200 students compete in programming and AI in Da Nang",
-    "zh": "近1200名选手在岘港参加信息学与AI竞赛",
-    "ko": "다낭서 약 1200명, 정보학·AI 경연"
-   },
-   "s": {
-    "vi": "Chuỗi thi đấu tại Trường Đại học CNTT và Truyền thông Việt – Hàn gồm ICPC châu Á Đà Nẵng 2026 với 136 đội, cùng Olympic Tin học và Olympic AI sinh viên. Thí sinh đến từ 83 trường đại học, cao đẳng và 22 trường chuyên.",
-    "en": "The contests at the Vietnam-Korea University of ICT include ICPC Asia Danang 2026 with 136 teams, plus national student olympiads in informatics and AI. Contestants come from 83 universities and colleges and 22 specialized high schools.",
-    "zh": "比赛在越韩信息通信技术大学举行，包括有136支队伍参加的ICPC亚洲岘港赛区2026，以及全国大学生信息学和AI奥林匹克。选手来自83所高校和22所重点高中。",
-    "ko": "베트남-한국 정보통신기술대학에서 열리는 대회에는 136개 팀이 참가한 ICPC 아시아 다낭 2026과 대학생 정보·AI 올림피아드가 포함된다. 83개 대학과 22개 영재고에서 참가했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "09/12/2026",
-   "source": "Znews",
-   "url": "https://znews.vn/nam-thu-9-tro-lai-zalo-ai-summit-2026-ban-ve-chu-de-ai-tac-nhan-post1702230.html",
-   "t": {
-    "vi": "Zalo AI Summit 2026 bàn về làn sóng AI tác nhân",
-    "en": "Zalo AI Summit 2026 to focus on the agentic AI wave",
-    "zh": "Zalo AI峰会2026聚焦智能体AI浪潮",
-    "ko": "Zalo AI 서밋 2026, 에이전트 AI 물결 조명"
-   },
-   "s": {
-    "vi": "Hội nghị diễn ra ngày 12/12 tại TP.HCM, dự kiến thu hút hơn 400 kỹ sư AI. Cuộc thi Zalo AI Challenge năm nay có hơn 2.300 đội với hai đề bài về tác nhân giọng nói và tác nhân dữ liệu.",
-    "en": "The summit takes place on December 12 in Ho Chi Minh City and expects over 400 AI engineers. This year's Zalo AI Challenge drew more than 2,300 teams on voice agents and data agents.",
-    "zh": "峰会将于12月12日在胡志明市举行，预计吸引400多名AI工程师。今年的Zalo AI挑战赛有2300多支队伍参赛，题目涉及语音智能体和数据智能体。",
-    "ko": "서밋은 12월 12일 호찌민시에서 열리며 AI 엔지니어 400명 이상이 참석할 예정이다. 올해 Zalo AI 챌린지에는 음성·데이터 에이전트 과제에 2300개 이상 팀이 참가했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "09/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/cac-bay-lua-trong-nhom-san-ma-giam-gia-shopee-tiktok-shop-5153901.html",
-   "t": {
-    "vi": "Cảnh báo bẫy lừa trong nhóm 'săn mã giảm giá' Shopee, TikTok Shop",
-    "en": "Police warn of scams in Shopee and TikTok Shop discount-code groups",
-    "zh": "警方提醒Shopee、TikTok Shop“抢优惠码”群组骗局",
-    "ko": "쇼피·틱톡숍 '할인코드 사냥' 단체방 사기 주의보"
-   },
-   "s": {
-    "vi": "Công an Hưng Yên cảnh báo các nhóm trên Facebook, Zalo, Telegram mời chào mã giảm 50–80% để lừa đảo. Thủ đoạn gồm link giả lấy OTP, ứng dụng 'tự săn mã' chứa mã độc và nhận cọc rồi biến mất.",
-    "en": "Hung Yen police warn that Facebook, Zalo and Telegram groups offering 50 to 80 percent discount codes are used for fraud. Tricks include fake links stealing OTPs, malware-laden code-hunting apps and deposits taken before scammers vanish.",
-    "zh": "兴安省公安提醒，Facebook、Zalo和Telegram上以五至八折优惠码为诱饵的群组存在诈骗。手法包括窃取验证码的假链接、带恶意软件的“自动抢码”应用以及收取定金后失联。",
-    "ko": "흥옌성 경찰은 페이스북·잘로·텔레그램에서 50~80% 할인코드를 미끼로 한 사기를 경고했다. OTP를 빼가는 가짜 링크, 악성코드가 든 '자동 코드 수집' 앱, 선금을 받고 잠적하는 수법 등이다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "09/12/2026",
-   "source": "Znews",
-   "url": "https://znews.vn/lenh-cam-mang-xa-hoi-nghiem-ngat-nhat-the-gioi-post1702118.html",
-   "t": {
-    "vi": "Anh cấm trẻ dưới 16 tuổi dùng mạng xã hội từ tháng 5/2027",
-    "en": "UK to bar under-16s from social media from May 2027",
-    "zh": "英国将从2027年5月起禁止16岁以下青少年使用社交媒体",
-    "ko": "영국, 2027년 5월부터 16세 미만 SNS 이용 금지"
-   },
-   "s": {
-    "vi": "Trẻ dưới 16 tuổi ở Anh sẽ không được dùng các mạng xã hội phổ biến như YouTube, Instagram, có thể ảnh hưởng khoảng 200 nền tảng. Cơ quan Ofcom sẽ công bố danh sách và giám sát thực thi.",
-    "en": "Children under 16 in the UK will be barred from popular platforms such as YouTube and Instagram, potentially affecting about 200 services. Regulator Ofcom will publish the list and enforce the rules.",
-    "zh": "英国16岁以下儿童将被禁止使用YouTube、Instagram等热门平台，可能涉及约200个服务。监管机构Ofcom将公布名单并负责执法。",
-    "ko": "영국의 16세 미만 아동은 유튜브, 인스타그램 등 주요 플랫폼을 쓸 수 없게 되며 약 200개 서비스가 영향을 받을 수 있다. 규제기관 오프콤이 대상 목록을 공개하고 단속한다."
    }
   }
  ]
