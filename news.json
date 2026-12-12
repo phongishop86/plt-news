@@ -4,6 +4,150 @@
   {
    "cat": "tech",
    "d": "12/12/2026",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "t": {
+    "vi": "OpenAI ra mắt GPT-6.3 Astra, mô hình chủ lực mới của ChatGPT",
+    "en": "OpenAI launches GPT-6.3 Astra as ChatGPT's new flagship model",
+    "zh": "OpenAI发布GPT-6.3 Astra，成为ChatGPT新旗舰模型",
+    "ko": "OpenAI, 챗GPT 새 주력 모델 GPT-6.3 Astra 출시"
+   },
+   "s": {
+    "vi": "GPT-6.3 Astra có mặt trên ChatGPT và Codex, hiểu trực tiếp âm thanh, video và có chế độ làm việc liên tục. Người dùng Plus, Pro và Business được dùng gấp ba lần so với bản trước.",
+    "en": "GPT-6.3 Astra is rolling out in ChatGPT and Codex, understands audio and video natively and adds a persistent mode. Plus, Pro and Business users get three times the usage of the previous model.",
+    "zh": "GPT-6.3 Astra已在ChatGPT和Codex上线，可直接理解音频和视频，并新增持续模式。Plus、Pro和Business用户的使用额度是上一代的三倍。",
+    "ko": "GPT-6.3 Astra가 챗GPT와 Codex에 배포되며 음성과 영상을 직접 이해하고 지속 모드를 지원합니다. Plus, Pro, Business 사용자는 이전 모델보다 세 배 많이 쓸 수 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn",
+   "t": {
+    "vi": "Giá RAM tăng vì AI, máy tính phổ thông có thể bị giảm cấu hình",
+    "en": "AI pushes RAM prices up, budget PCs may get downgraded",
+    "zh": "AI推高内存价格，中低端电脑或将降配",
+    "ko": "AI 탓에 램 가격 상승, 보급형 PC 사양 하향 가능성"
+   },
+   "s": {
+    "vi": "TrendForce dự báo giá DRAM quý 4 tăng 10 đến 15%, khiến một số máy tính tầm trung có thể giảm từ 16GB xuống 8GB RAM. Có tin card RTX 3070 Ti cũ sẽ được sản xuất lại, nhưng Nvidia chưa xác nhận.",
+    "en": "TrendForce expects fourth-quarter DRAM prices to rise 10 to 15 percent, so some mid-range PCs may drop from 16GB to 8GB of RAM. Rumors also say the older RTX 3070 Ti may return to production, though Nvidia has not confirmed it.",
+    "zh": "TrendForce预计第四季度DRAM价格上涨10%至15%，部分中端电脑可能从16GB内存降到8GB。另有传闻称旧款RTX 3070 Ti将恢复生产，但英伟达尚未证实。",
+    "ko": "트렌드포스는 4분기 D램 가격이 10~15% 오를 것으로 전망해, 일부 중급 PC의 램이 16GB에서 8GB로 줄 수 있습니다. 구형 RTX 3070 Ti 재생산 소문도 있지만 엔비디아는 확인하지 않았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "12/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhieu-cong-nghe-dung-lai-truoc-khi-den-doanh-nghiep-vi-thieu-kinh-phi-kiem-chung-5155427.html",
+   "t": {
+    "vi": "Nhiều công nghệ Việt không đến được doanh nghiệp vì thiếu tiền làm mẫu thử",
+    "en": "Many Vietnamese technologies never reach businesses for lack of prototype funding",
+    "zh": "越南许多技术因缺乏样机验证资金而难以进入企业",
+    "ko": "베트남 기술 상당수, 시제품 자금 부족으로 기업에 못 닿아"
+   },
+   "s": {
+    "vi": "Tại Techfest 2026 ở Hà Nội, các nhà khoa học cho biết nhóm nghiên cứu thường thiếu kinh phí làm mẫu thử nên khó bán công nghệ cho doanh nghiệp. Tỷ lệ thương mại hóa bằng sáng chế ở Việt Nam chỉ khoảng 0,1%, thế giới khoảng 5%.",
+    "en": "At Techfest 2026 in Hanoi, scientists said research teams often lack money to build prototypes, making it hard to sell technology to companies. Vietnam's patent commercialization rate is about 0.1 percent, versus about 5 percent worldwide.",
+    "zh": "在河内举行的2026年Techfest上，科学家表示研究团队常缺乏制作样机的经费，难以向企业转让技术。越南专利商业化率仅约0.1%，而全球约为5%。",
+    "ko": "하노이 테크페스트 2026에서 과학자들은 연구팀이 시제품 제작 자금이 부족해 기업에 기술을 팔기 어렵다고 밝혔습니다. 베트남의 특허 상용화율은 약 0.1%로 세계 평균 약 5%에 크게 못 미칩니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "12/12/2026",
+   "source": "Modern Diplomacy (Reuters)",
+   "url": "https://moderndiplomacy.eu/2026/12/12/ryanair-and-wizz-air-among-european-airlines-hit-by-data-breaches",
+   "t": {
+    "vi": "Hơn 575.000 hành khách Ryanair, Wizz Air, Jet2 bị lộ dữ liệu",
+    "en": "Data of over 575,000 Ryanair, Wizz Air and Jet2 passengers exposed",
+    "zh": "瑞安航空、威兹航空和Jet2逾57.5万名乘客数据泄露",
+    "ko": "라이언에어·위즈에어·제트2 승객 57만5천여 명 정보 유출"
+   },
+   "s": {
+    "vi": "Các vụ tấn công qua đơn vị xử lý thanh toán APEXX làm lộ tên, liên lạc và mã đặt chỗ của khoảng 500.000 khách Ryanair, cùng 75.000 khách Jet2. Wizz Air cho biết một số tài khoản bị truy cập trái phép nhưng không lộ mật khẩu hay thẻ.",
+    "en": "Attacks through payment processor APEXX exposed names, contact details and booking codes of about 500,000 Ryanair passengers and 75,000 Jet2 customers. Wizz Air said some accounts were accessed without permission, but no passwords or cards were exposed.",
+    "zh": "通过支付服务商APEXX发起的攻击泄露了约50万名瑞安航空乘客和7.5万名Jet2客户的姓名、联系方式和订票码。威兹航空称部分账户遭未授权访问，但密码和银行卡信息未泄露。",
+    "ko": "결제 대행사 APEXX를 통한 공격으로 라이언에어 승객 약 50만 명과 제트2 고객 7만5천 명의 이름, 연락처, 예약 번호가 유출됐습니다. 위즈에어는 일부 계정이 무단 접속됐지만 비밀번호나 카드 정보는 유출되지 않았다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang",
+   "t": {
+    "vi": "Anthropic nhận 10 tỷ USD từ Nvidia nhưng vẫn ủng hộ hạn chế bán chip cho Trung Quốc",
+    "en": "Anthropic took $10 billion from Nvidia but still backs China chip limits",
+    "zh": "Anthropic获英伟达100亿美元投资，仍支持限制对华芯片出口",
+    "ko": "앤트로픽, 엔비디아 100억 달러 투자 받고도 대중 칩 수출 제한 지지"
+   },
+   "s": {
+    "vi": "Chủ tịch Anthropic Daniela Amodei cho biết công ty vẫn coi kiểm soát xuất khẩu chip là chính sách đúng, dù Nvidia vừa đầu tư 10 tỷ USD. Khoản này nằm trong đợt phát hành riêng lẻ 26 tỷ USD đi kèm đợt IPO của Anthropic.",
+    "en": "Anthropic president Daniela Amodei said the company still sees chip export controls as good policy, even after Nvidia invested 10 billion dollars. The stake was part of a 26 billion dollar private placement alongside Anthropic's IPO.",
+    "zh": "Anthropic总裁丹妮拉·阿莫迪表示，尽管英伟达刚投资100亿美元，公司仍认为芯片出口管制是正确的政策。这笔投资是Anthropic上市时260亿美元私募配售的一部分。",
+    "ko": "앤트로픽 다니엘라 아모데이 사장은 엔비디아가 100억 달러를 투자했지만 칩 수출 통제는 여전히 옳은 정책이라고 밝혔습니다. 이 투자는 앤트로픽 상장과 함께 진행된 260억 달러 규모 사모 배정의 일부입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "VietnamPlus",
+   "url": "https://vietnamplus.vn/thanh-nien-chau-phi-lo-ngai-tac-dong-cua-ai-doi-voi-co-hoi-viec-lam-post1154136.vnp",
+   "t": {
+    "vi": "Gần một nửa thanh niên châu Phi cho rằng AI khiến tìm việc khó hơn",
+    "en": "Nearly half of young Africans say AI makes job hunting harder",
+    "zh": "近半非洲青年认为AI让求职更难",
+    "ko": "아프리카 청년 절반 가까이 \"AI로 구직 더 어려워져\""
+   },
+   "s": {
+    "vi": "Khảo sát gần 5.000 người trẻ tại 16 nước châu Phi cho thấy 35% dùng AI mỗi ngày và 46% nói AI làm việc tìm kiếm việc làm khó hơn. 81% cho rằng kiếm việc ở nước mình rất khó.",
+    "en": "A survey of nearly 5,000 young people in 16 African countries found 35 percent use AI daily and 46 percent say it makes finding work harder. 81 percent said jobs are hard to find in their country.",
+    "zh": "一项覆盖16个非洲国家近5000名青年的调查显示，35%的人每天使用AI，46%认为AI让找工作更难。81%表示在本国很难找到工作。",
+    "ko": "아프리카 16개국 청년 약 5천 명 조사에서 35%가 매일 AI를 쓰고, 46%는 AI 때문에 구직이 더 어려워졌다고 답했습니다. 81%는 자국에서 일자리 찾기가 어렵다고 했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "ABC7 (Yahoo News)",
+   "url": "https://yahoo.com/news/us/articles/24-orange-county-schools-sue-193100257.html",
+   "t": {
+    "vi": "24 khu học chánh ở California kiện Meta, TikTok, YouTube, Snapchat",
+    "en": "24 California school districts sue Meta, TikTok, YouTube and Snapchat",
+    "zh": "加州24个学区起诉Meta、TikTok、YouTube和Snapchat",
+    "ko": "캘리포니아 24개 교육구, 메타·틱톡·유튜브·스냅챗 제소"
+   },
+   "s": {
+    "vi": "24 trên 28 khu học chánh ở quận Orange, Mỹ đã tham gia vụ kiện liên bang, cáo buộc các mạng xã hội góp phần gây khủng hoảng sức khỏe tinh thần học sinh. Hơn 1.000 khu học chánh trên cả nước đang là nguyên đơn.",
+    "en": "Twenty-four of Orange County's 28 school districts joined a federal lawsuit accusing social media companies of fueling a student mental health crisis. More than 1,000 districts nationwide are plaintiffs.",
+    "zh": "美国橙县28个学区中有24个加入联邦诉讼，指控社交媒体公司加剧学生心理健康危机。全美已有1000多个学区成为原告。",
+    "ko": "미국 오렌지카운티 28개 교육구 중 24곳이 소셜미디어 기업이 학생 정신건강 위기를 키웠다는 연방 소송에 합류했습니다. 전국적으로 1천 개가 넘는 교육구가 원고로 참여하고 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/sap-bay-ai-livestream-hon-400-ty-dong-boc-hoi-post1902243.tpo",
+   "t": {
+    "vi": "Ứng dụng 'AI livestream bán hàng' lừa hơn 400 tỷ đồng",
+    "en": "'AI livestream sales' app scam takes over 400 billion dong",
+    "zh": "“AI直播带货”应用诈骗逾4000亿越南盾",
+    "ko": "'AI 라이브 판매' 앱 사기로 4천억 동 넘게 피해"
+   },
+   "s": {
+    "vi": "Công an Nghệ An cho biết nhóm vận hành ứng dụng TATAO LIVE hứa trả hoa hồng khi dùng AI livestream bán hàng, rồi khóa rút tiền từ tháng 4. Thiệt hại ban đầu hơn 400 tỷ đồng, 7 bị can đã bị khởi tố.",
+    "en": "Nghe An police said the group behind the TATAO LIVE app promised commissions for AI livestream selling, then froze withdrawals in April. Initial losses exceed 400 billion dong, and seven suspects have been charged.",
+    "zh": "乂安省警方称，TATAO LIVE应用的运营团伙以AI直播带货佣金为诱饵，4月起冻结提现。初步损失超过4000亿越南盾，7名嫌疑人已被起诉。",
+    "ko": "응에안성 경찰은 TATAO LIVE 앱 운영 조직이 AI 라이브 판매 수수료를 미끼로 투자를 받은 뒤 4월부터 출금을 막았다고 밝혔습니다. 피해액은 4천억 동이 넘고 7명이 기소됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
    "t": {
@@ -755,150 +899,6 @@
     "en": "Global banks may need to spend up to $25 billion upgrading security against AI and quantum computing risks. A European survey found only 8% of banks have a roadmap to post-quantum cryptography.",
     "zh": "全球银行可能需要花费高达250亿美元升级安全体系，以应对AI和量子计算带来的风险。欧洲一项调查显示，仅8%的银行制定了后量子密码迁移路线图。",
     "ko": "전 세계 은행들이 AI와 양자 컴퓨터 위험에 대비해 보안 강화에 최대 250억 달러를 써야 할 수 있습니다. 유럽 조사에서는 양자내성암호 전환 계획을 세운 은행이 8%에 불과했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "CafeF (Thời báo Ngân hàng)",
-   "url": "https://cafef.vn/ngan-hang-san-sang-cho-quy-dinh-moi-ve-thanh-toan-188261209223704429.chn",
-   "t": {
-    "vi": "Ngân hàng chuẩn bị cho quy định mới về thanh toán không tiền mặt",
-    "en": "Banks prepare for new cashless payment rules",
-    "zh": "银行为非现金支付新规做准备",
-    "ko": "은행권, 비현금 결제 새 규정 준비"
-   },
-   "s": {
-    "vi": "Nghị định 436 sửa quy định thanh toán không dùng tiền mặt, có hiệu lực từ 1/3/2027, yêu cầu đơn vị chuyển mạch xử lý tối thiểu 25 triệu giao dịch mỗi ngày. Hệ thống SIMO đã giúp ngân hàng chặn khoảng 1,9 triệu giao dịch đáng ngờ.",
-    "en": "Decree 436 updates Vietnam's cashless payment rules from March 1, 2027, requiring switching providers to handle at least 25 million transactions a day. The SIMO system has helped banks stop about 1.9 million suspicious transactions.",
-    "zh": "越南第436号法令修订非现金支付规定，自2027年3月1日起生效，要求清算转接机构每天至少处理2500万笔交易。SIMO系统已帮助银行拦截约190万笔可疑交易。",
-    "ko": "베트남 시행령 436호가 2027년 3월 1일부터 비현금 결제 규정을 바꾸며, 결제 중계기관은 하루 최소 2,500만 건을 처리해야 합니다. SIMO 시스템은 의심 거래 약 190만 건을 막는 데 도움을 줬습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "Znews",
-   "url": "https://znews.vn/gian-doi-huong-uu-dai-ai-va-ban-dan-co-the-bi-phat-200-trieu-dong-post1701780.html",
-   "t": {
-    "vi": "Gian dối để hưởng ưu đãi AI và bán dẫn có thể bị phạt 200 triệu đồng",
-    "en": "False claims for AI and chip incentives may draw fines of 200 million VND",
-    "zh": "骗取AI与半导体优惠或被罚款2亿越南盾",
-    "ko": "AI·반도체 혜택 부정 신청 시 최대 2억 동 벌금"
-   },
-   "s": {
-    "vi": "Nghị định 401 có hiệu lực từ 22/12 phạt tổ chức 150 đến 200 triệu đồng nếu khai sai hoặc dùng giấy tờ không hợp lệ để xin ưu đãi cho dự án trung tâm dữ liệu AI và bán dẫn.",
-    "en": "Decree 401, effective December 22, fines organizations 150 to 200 million VND for false information or invalid documents when applying for AI data center and chip project incentives.",
-    "zh": "将于12月22日生效的第401号法令规定，组织在申请AI数据中心和半导体项目优惠时提供虚假信息或无效文件，将被罚款1.5亿至2亿越南盾。",
-    "ko": "12월 22일 시행되는 시행령 401호는 AI 데이터센터·반도체 프로젝트 혜택 신청 시 허위 정보나 무효 서류를 낸 기관에 1억5천만~2억 동의 벌금을 부과합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "09/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "t": {
-    "vi": "Google ra mắt 'Minis', trợ lý AI nhỏ hỗ trợ công việc trong Workspace",
-    "en": "Google launches Gemini 'Minis', small AI helpers for work",
-    "zh": "谷歌推出Gemini“Minis”办公小助手",
-    "ko": "구글, 업무용 소형 AI 비서 '미니스' 출시"
-   },
-   "s": {
-    "vi": "Mỗi Mini là một tác nhân AI có địa chỉ email và Drive riêng, dùng cho cá nhân hoặc cả nhóm. Google cũng nâng cấp Gemini cho doanh nghiệp, cho phép chọn mô hình theo từng việc.",
-    "en": "Each Mini is an AI agent with its own email address and Drive, for individuals or teams. Google also upgraded enterprise Gemini so users can pick a model for each task.",
-    "zh": "每个Mini都是拥有独立邮箱和云端硬盘的AI代理，可供个人或团队使用。谷歌还升级了企业版Gemini，可按任务选择模型。",
-    "ko": "각 미니는 자체 이메일과 드라이브를 가진 AI 에이전트로, 개인이나 팀이 쓸 수 있습니다. 구글은 기업용 제미나이도 개선해 작업별로 모델을 고를 수 있게 했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "09/12/2026",
-   "source": "Harness (PR Newswire)",
-   "url": "https://www.prnewswire.com/news-releases/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise-302961743.html",
-   "t": {
-    "vi": "Khảo sát: 81% doanh nghiệp từng gặp sự cố bảo mật do tác nhân AI",
-    "en": "Survey: 81% of companies had security incidents involving AI agents",
-    "zh": "调查：81%的企业曾遭遇AI代理引发的安全事件",
-    "ko": "조사: 기업 81%가 AI 에이전트 관련 보안 사고 겪어"
-   },
-   "s": {
-    "vi": "Báo cáo của Harness khảo sát 700 chuyên gia bảo mật cho thấy 62% tổ chức có tác nhân AI truy cập dữ liệu vượt phạm vi cho phép. Nhiều nơi gặp lại cùng một lỗi nhiều lần.",
-    "en": "A Harness survey of 700 security professionals found 62% of organizations had an AI agent access data beyond its intended scope. Many saw the same problem happen repeatedly.",
-    "zh": "Harness对700名安全专业人士的调查显示，62%的组织曾出现AI代理越权访问数据的情况，许多企业同类问题反复发生。",
-    "ko": "하네스가 보안 전문가 700명을 조사한 결과, 62%의 조직에서 AI 에이전트가 허용 범위를 넘어 데이터에 접근했습니다. 같은 문제가 반복된 곳도 많았습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "09/12/2026",
-   "source": "Dun & Bradstreet (PR Newswire)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/dun-bradstreet-launches-d-b-143100986.html",
-   "t": {
-    "vi": "Dun & Bradstreet đưa dữ liệu doanh nghiệp vào tác nhân Gemini để hỗ trợ bán hàng",
-    "en": "Dun & Bradstreet brings business data to Gemini agents for sales teams",
-    "zh": "邓白氏为Gemini代理推出销售增长插件",
-    "ko": "던앤브래드스트리트, 제미나이 에이전트용 영업 플러그인 출시"
-   },
-   "s": {
-    "vi": "Plugin mới kết nối dữ liệu doanh nghiệp của Dun & Bradstreet với tác nhân Gemini của Google Cloud, giúp đội bán hàng và marketing chuẩn bị cuộc gọi và kế hoạch tiếp cận khách hàng.",
-    "en": "The new plugin links Dun & Bradstreet's company data to Google Cloud's Gemini agent, helping sales and marketing teams prepare calls and account plans.",
-    "zh": "新插件将邓白氏的企业数据接入谷歌云Gemini代理，帮助销售和营销团队准备通话和客户拓展计划。",
-    "ko": "새 플러그인은 던앤브래드스트리트의 기업 데이터를 구글 클라우드 제미나이 에이전트와 연결해 영업·마케팅팀의 통화 준비와 고객 계획 수립을 돕습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "09/12/2026",
-   "source": "Android Central",
-   "url": "https://www.androidcentral.com/apps-software/youtube/have-you-ever-been-deep-faked-youtube-seems-to-think-its-a-big-enough-issue-to-be-worth-tackling",
-   "t": {
-    "vi": "YouTube mở tính năng phát hiện video giả mạo khuôn mặt cho mọi người dùng",
-    "en": "YouTube opens deepfake likeness detection to all users",
-    "zh": "YouTube向所有用户开放肖像深度伪造检测",
-    "ko": "유튜브, 얼굴 딥페이크 탐지 기능 전체 사용자로 확대"
-   },
-   "s": {
-    "vi": "Trước đây chỉ dành cho nhà sáng tạo, nay ai đăng nhập YouTube trên điện thoại cũng có thể bật tính năng này bằng giấy tờ tùy thân và một video ngắn. Hiện công cụ mới nhận diện hình ảnh, chưa nhận diện giọng nói.",
-    "en": "Once limited to creators, it is now available to any signed-in mobile user who verifies with a photo ID and a short video. For now it detects images only, not voices.",
-    "zh": "该功能此前仅限创作者使用，现在所有登录的手机用户都可通过身份证件和短视频验证后开启。目前只能识别图像，尚不能识别声音。",
-    "ko": "이전엔 크리에이터 전용이었지만, 이제 로그인한 모바일 사용자 누구나 신분증과 짧은 영상으로 인증해 켤 수 있습니다. 현재는 이미지만 탐지하고 음성은 아직입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "09/12/2026",
-   "source": "CBC (Yahoo News)",
-   "url": "https://ca.news.yahoo.com/tiktok-shop-available-canada-next-150000284.html",
-   "t": {
-    "vi": "TikTok Shop sẽ có mặt tại Canada trong năm 2027",
-    "en": "TikTok Shop is coming to Canada in 2027",
-    "zh": "TikTok Shop将于2027年登陆加拿大",
-    "ko": "틱톡샵, 2027년 캐나다 진출"
-   },
-   "s": {
-    "vi": "TikTok cho biết nền tảng mua sắm sẽ mở trên toàn Canada trong nửa đầu năm 2027, chưa có ngày cụ thể. Giới bán lẻ lo ngại cạnh tranh và tình trạng mua sắm bốc đồng.",
-    "en": "TikTok says its shopping platform will launch across Canada in the first half of 2027, with no exact date yet. Retail groups raised concerns about competition and impulse buying.",
-    "zh": "TikTok表示，其购物平台将于2027年上半年在加拿大全面上线，具体日期未定。零售界担心竞争加剧和冲动消费。",
-    "ko": "틱톡은 쇼핑 플랫폼을 2027년 상반기 캐나다 전역에 출시한다고 밝혔으며 정확한 날짜는 미정입니다. 유통업계는 경쟁과 충동구매를 우려했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "09/12/2026",
-   "source": "ABC News (Úc)",
-   "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
-   "t": {
-    "vi": "Úc phạt TikTok 364.000 AUD theo luật cấm mạng xã hội dưới 16 tuổi",
-    "en": "Australia fines TikTok A$364,000 under its under-16 social media law",
-    "zh": "澳大利亚依据16岁以下社媒禁令对TikTok罚款36.4万澳元",
-    "ko": "호주, 16세 미만 SNS 금지법으로 틱톡에 36만4천 호주달러 벌금"
-   },
-   "s": {
-    "vi": "Đây là khoản phạt đầu tiên theo luật mới, vì TikTok bị cho là không cung cấp tài liệu cho cơ quan an toàn mạng. Meta, Snapchat và YouTube cũng đang bị xem xét.",
-    "en": "It is the first penalty under the new law, issued because TikTok allegedly failed to provide documents to the eSafety regulator. Meta, Snapchat and YouTube are also under review.",
-    "zh": "这是新法下的首张罚单，原因是TikTok被指未向网络安全监管机构提交文件。Meta、Snapchat和YouTube也在接受审查。",
-    "ko": "새 법에 따른 첫 벌금으로, 틱톡이 온라인안전 당국에 자료를 내지 않은 혐의입니다. 메타, 스냅챗, 유튜브도 조사를 받고 있습니다."
    }
   }
  ]
