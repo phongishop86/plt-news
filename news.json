@@ -1,6 +1,186 @@
 {
- "updated": "12/12/2026",
+ "updated": "13/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+   "t": {
+    "vi": "Huawei bán hơn 1 triệu sản phẩm AI Ascend trong năm 2026",
+    "en": "Huawei shipped over 1 million Ascend AI products in 2026",
+    "zh": "华为2026年昇腾AI产品出货量超100万",
+    "ko": "화웨이, 2026년 어센드 AI 제품 100만 개 넘게 출하"
+   },
+   "s": {
+    "vi": "Chủ tịch luân phiên Eric Xu cho biết lượng xuất xưởng vượt kỳ vọng và dự báo doanh số Ascend tăng gấp mười trong 5 năm tới, dù nguồn cung vẫn là điểm nghẽn. Huawei ước doanh thu năm nay khoảng 1.000 tỷ nhân dân tệ.",
+    "en": "Rotating chairman Eric Xu said shipments beat expectations and forecast Ascend sales growing tenfold over five years, with supply still the main bottleneck. Huawei expects about 1 trillion yuan in revenue this year.",
+    "zh": "轮值董事长徐直军表示出货量超出预期，预计未来五年昇腾销量增长十倍，但供应仍是主要瓶颈。华为预计今年营收约1万亿元人民币。",
+    "ko": "에릭 쉬 순환회장은 출하량이 기대를 넘었으며 향후 5년간 어센드 판매가 10배 늘 것으로 내다봤습니다. 다만 공급이 가장 큰 병목이며, 화웨이는 올해 매출을 약 1조 위안으로 예상합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/apple-health-data-is-headed-for-googles-gemini-and-search",
+   "t": {
+    "vi": "Gemini thêm 7 ứng dụng kết nối, sắp hỗ trợ dữ liệu Apple Health",
+    "en": "Gemini adds seven connected apps, with Apple Health coming next",
+    "zh": "Gemini新增7款互联应用，Apple健康数据即将接入",
+    "ko": "제미나이, 연결 앱 7종 추가…애플 건강 데이터도 곧 지원"
+   },
+   "s": {
+    "vi": "Google đưa thêm các ứng dụng như Calm, Realtor.com, GoDaddy vào Gemini, nâng tổng số lên hơn 70. Hãng cho biết dữ liệu Apple Health cũng sẽ đến với Gemini và Google Search, chưa rõ thời điểm.",
+    "en": "Google added apps such as Calm, Realtor.com and GoDaddy to Gemini, bringing the total to more than 70. It says Apple Health data will also come to Gemini and Search, with no date yet.",
+    "zh": "谷歌为Gemini新增Calm、Realtor.com、GoDaddy等应用，总数超过70款。谷歌表示Apple健康数据也将接入Gemini和搜索，但尚未公布时间。",
+    "ko": "구글은 Calm, Realtor.com, GoDaddy 등을 제미나이에 추가해 연결 앱이 70개를 넘었습니다. 애플 건강 데이터도 제미나이와 검색에 연결될 예정이지만 시기는 미정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "12/12/2026",
+   "source": "CafeBiz",
+   "url": "https://cafebiz.vn/chan-dung-3-ky-lan-cong-nghe-ty-do-cua-viet-nam-vua-duoc-vinh-danh-tai-le-khai-mac-techfest-viet-nam-2026-176261212114732469.chn",
+   "t": {
+    "vi": "MoMo, VNPay và Sky Mavis được vinh danh kỳ lân tại TECHFEST 2026",
+    "en": "MoMo, VNPay and Sky Mavis honored as unicorns at TECHFEST 2026",
+    "zh": "MoMo、VNPay和Sky Mavis在越南TECHFEST 2026上获评独角兽",
+    "ko": "MoMo·VNPay·스카이 마비스, 테크페스트 2026서 유니콘 선정"
+   },
+   "s": {
+    "vi": "Bộ Khoa học và Công nghệ vinh danh ba doanh nghiệp tỷ đô được WIPO ghi nhận năm 2026. Mục tiêu đến năm 2030 Việt Nam có ít nhất 5 kỳ lân công nghệ.",
+    "en": "Vietnam's science ministry honored three billion-dollar startups recognized by WIPO in 2026. The country aims for at least five tech unicorns by 2030.",
+    "zh": "越南科技部表彰了三家获世界知识产权组织认可的十亿美元级企业。越南目标是到2030年至少拥有5家科技独角兽。",
+    "ko": "베트남 과학기술부는 2026년 WIPO가 인정한 기업가치 10억 달러 기업 3곳을 표창했습니다. 베트남은 2030년까지 기술 유니콘 5곳 이상을 목표로 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "12/12/2026",
+   "source": "HTV",
+   "url": "https://htv.vn/lan-dau-tien-to-chuc-ngay-thuong-mai-dien-tu-quoc-gia-voi-thong-diep-khong-khoang-cach-222261212163258965.htm",
+   "t": {
+    "vi": "Việt Nam lần đầu tổ chức Ngày Thương mại điện tử quốc gia 12/12",
+    "en": "Vietnam marks its first official National E-commerce Day on 12/12",
+    "zh": "越南首次举办12月12日国家电子商务日",
+    "ko": "베트남, 12월 12일 첫 '국가 전자상거래의 날' 개최"
+   },
+   "s": {
+    "vi": "Bộ Công Thương kích hoạt ngày hội với thông điệp \"Không khoảng cách\", lần đầu theo quy định của Chính phủ. Tuần lễ mua sắm trực tuyến kéo dài từ 10 đến 16/12 với gần 100 gian hàng tại Bảo tàng Hà Nội.",
+    "en": "The trade ministry launched the day under the message \"No distance\", the first held under a government decree. The online shopping week runs Dec 10–16, with nearly 100 booths at the Hanoi Museum.",
+    "zh": "越南工贸部以\"无距离\"为主题启动该节日，这是首次依据政府规定举办。网购周持续至12月16日，河内博物馆设有近100个展位。",
+    "ko": "산업무역부는 '거리 없는 전자상거래'를 주제로 행사를 열었으며, 정부 규정에 따른 첫 개최입니다. 온라인 쇼핑 주간은 12월 10~16일 열리고 하노이 박물관에 약 100개 부스가 마련됐습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "13/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+   "t": {
+    "vi": "OpenAI được cho là hụt phần lớn mục tiêu doanh thu tháng 11",
+    "en": "OpenAI reportedly missed most of its November revenue targets",
+    "zh": "报道称OpenAI未完成11月大部分营收目标",
+    "ko": "오픈AI, 11월 매출 목표 대부분 미달 보도"
+   },
+   "s": {
+    "vi": "Theo Wall Street Journal, mảng bán cho doanh nghiệp hụt mục tiêu tới 42%, thuê bao cá nhân cũng không đạt. Tăng trưởng chậm lại rõ rệt so với mùa hè.",
+    "en": "According to The Wall Street Journal, enterprise sales fell 42% short of target and consumer subscriptions also missed. Growth slowed sharply from the summer.",
+    "zh": "据《华尔街日报》报道，企业销售比目标低42%，个人订阅也未达标，增长较夏季明显放缓。",
+    "ko": "월스트리트저널에 따르면 기업 판매가 목표보다 42% 부족했고 개인 구독도 목표에 못 미쳤습니다. 여름 이후 성장세가 크게 둔화됐습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "Znews",
+   "url": "https://znews.vn/zalo-ai-summit-2026-viec-don-gian-de-ai-giai-quyet-theo-cach-don-gian-post1703000.html",
+   "t": {
+    "vi": "Zalo AI Summit 2026: AI giúp tự động hóa kiểm thử tăng từ 43% lên 85%",
+    "en": "Zalo AI Summit 2026: AI lifts automated testing from 43% to 85%",
+    "zh": "Zalo AI峰会2026：AI将自动化测试比例从43%提升至85%",
+    "ko": "잘로 AI 서밋 2026: AI로 자동화 테스트 43%→85%"
+   },
+   "s": {
+    "vi": "Hội nghị thu hút hơn 450 kỹ sư AI, xoay quanh AI tác nhân trong doanh nghiệp. Trợ lý phân tích dữ liệu của Zalo đạt độ chính xác 99,2%, rút thời gian làm báo cáo từ 3 ngày xuống vài phút.",
+    "en": "The summit drew over 450 AI engineers and focused on agentic AI at work. Zalo's data-analysis assistant hit 99.2% accuracy, cutting report time from three days to minutes.",
+    "zh": "峰会吸引450多名AI工程师，聚焦企业中的智能体AI。Zalo的数据分析助手准确率达99.2%，报告时间从3天缩短到几分钟。",
+    "ko": "450명 이상의 AI 엔지니어가 참석해 기업용 에이전트 AI를 논의했습니다. 잘로의 데이터 분석 도우미는 정확도 99.2%로 보고서 작성 시간을 3일에서 몇 분으로 줄였습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "TechJuice",
+   "url": "https://www.techjuice.pk/meta-muse-ai-whatsapp-messages/",
+   "t": {
+    "vi": "Trợ lý AI Muse của Meta sắp có thể tự gửi tin nhắn WhatsApp",
+    "en": "Meta's Muse AI agent may soon send WhatsApp messages for you",
+    "zh": "Meta的Muse AI智能体或将代用户发送WhatsApp消息",
+    "ko": "메타 AI 에이전트 '뮤즈', 곧 왓츠앱 메시지 대신 보낼 듯"
+   },
+   "s": {
+    "vi": "Mã nguồn WhatsApp Android bản thử nghiệm cho thấy Muse có thể gửi tin, tạo bình chọn, lập nhóm và xóa ảnh hàng loạt. Meta chưa công bố và chưa có ngày ra mắt.",
+    "en": "Code in a WhatsApp Android build shows Muse may send texts, create polls and groups, and bulk-delete media. Meta has not announced the features or a release date.",
+    "zh": "WhatsApp安卓测试版代码显示，Muse或可发送消息、创建投票和群组、批量删除媒体。Meta尚未官宣，也无上线日期。",
+    "ko": "왓츠앱 안드로이드 코드에서 뮤즈가 메시지 전송, 투표·그룹 생성, 미디어 일괄 삭제를 할 수 있는 기능이 발견됐습니다. 메타는 아직 공식 발표나 출시일을 밝히지 않았습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "PPC Land",
+   "url": "https://ppc.land/tiktok-shop-books-canada-for-2027-with-creators-on-commission",
+   "t": {
+    "vi": "TikTok Shop sẽ mở tại Canada năm 2027, có chương trình tiếp thị liên kết",
+    "en": "TikTok Shop heads to Canada in 2027 with an affiliate program",
+    "zh": "TikTok Shop将于2027年进入加拿大，推出达人佣金计划",
+    "ko": "틱톡샵, 2027년 캐나다 진출…크리에이터 제휴 수수료 도입"
+   },
+   "s": {
+    "vi": "TikTok Shop dự kiến ra mắt Canada trong nửa đầu 2027 với video mua sắm, livestream bán hàng và hoa hồng cho nhà sáng tạo. Phí và quy định cho người bán chưa được công bố.",
+    "en": "TikTok Shop plans to launch in Canada in the first half of 2027 with shoppable videos, live selling and creator commissions. Seller fees and rules have not been announced.",
+    "zh": "TikTok Shop计划于2027年上半年在加拿大上线，提供购物视频、直播带货和达人佣金。卖家费用和规则尚未公布。",
+    "ko": "틱톡샵은 2027년 상반기 캐나다에서 쇼핑 영상, 라이브 판매, 크리에이터 수수료 제도와 함께 출시할 계획입니다. 판매자 수수료와 규정은 아직 발표되지 않았습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "VietNamNet",
+   "url": "https://vietnamnet.vn/zalopay-ra-mat-tinh-nang-mua-sam-hoan-tien-2584527.html",
+   "t": {
+    "vi": "Zalopay ra mắt tính năng Mua sắm hoàn tiền tới 30%",
+    "en": "Zalopay launches cashback shopping of up to 30%",
+    "zh": "Zalopay推出最高30%返现购物功能",
+    "ko": "잘로페이, 최대 30% 캐시백 쇼핑 기능 출시"
+   },
+   "s": {
+    "vi": "Người dùng dán đường link sản phẩm từ Shopee, TikTok Shop hoặc Lazada vào ứng dụng để nhận hoàn tiền. Tính năng do Accesstrade phát triển, kèm ưu đãi dịp 12/12.",
+    "en": "Users paste product links from Shopee, TikTok Shop or Lazada into the app to earn cashback. The feature is built by Accesstrade and comes with 12/12 deals.",
+    "zh": "用户将Shopee、TikTok Shop或Lazada的商品链接粘贴到应用中即可获得返现。该功能由Accesstrade开发，并推出12·12优惠。",
+    "ko": "쇼피, 틱톡샵, 라자다 상품 링크를 앱에 붙여 넣으면 캐시백을 받습니다. Accesstrade가 개발했으며 12·12 할인 혜택도 제공됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/kinh-doanh/bi-thu-xa-livestream-ban-cam-nong-san-vung-cao-tap-nap-len-song-20261212170105409.htm",
+   "t": {
+    "vi": "Bí thư xã livestream bán cam, nông sản vùng cao lên sóng ngày 12/12",
+    "en": "Commune leader livestreams oranges as highland farm goods go online on 12/12",
+    "zh": "越南乡党委书记直播卖橙，高山农产品12·12上线",
+    "ko": "베트남 면 서기, 12·12에 오렌지 라이브 판매"
+   },
+   "s": {
+    "vi": "Bí thư xã Vân Sơn (Phú Thọ) livestream trên Facebook từ 8 giờ sáng đến 6 giờ chiều, có lúc gần 1.000 người xem cùng lúc và hơn 2.700 bình luận đặt hàng. Ninh Bình cũng livestream giới thiệu 40 sản phẩm OCOP.",
+    "en": "The Party secretary of Van Son commune in Phu Tho streamed on Facebook from 8am to 6pm, peaking near 1,000 viewers with over 2,700 order comments. Ninh Binh also streamed 40 local specialty products.",
+    "zh": "富寿省云山乡党委书记从早8点到晚6点在Facebook直播，同时在线峰值近1000人，下单评论超2700条。宁平省也直播推介40款特产。",
+    "ko": "푸토성 반선면 서기가 오전 8시부터 오후 6시까지 페이스북 라이브를 진행해 동시 시청자 약 1,000명, 주문 댓글 2,700개 이상을 기록했습니다. 닌빈성도 특산품 40종을 라이브로 소개했습니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "12/12/2026",
@@ -686,24 +866,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "09/12/2026",
-   "source": "SamMobile",
-   "url": "https://sammobile.com/news/galaxy-s26-gets-december-2026-security-update",
-   "t": {
-    "vi": "Galaxy S26 nhận bản vá bảo mật tháng 12, sửa 49 lỗ hổng",
-    "en": "Galaxy S26 gets December security patch fixing 49 flaws",
-    "zh": "Galaxy S26获推12月安全补丁，修复49个漏洞",
-    "ko": "갤럭시 S26, 12월 보안 패치로 취약점 49개 수정"
-   },
-   "s": {
-    "vi": "Samsung bắt đầu phát hành bản cập nhật bảo mật tháng 12 cho Galaxy S26, S26+ và S26 Ultra, khởi đầu tại Hàn Quốc. Người dùng vào Cài đặt, Cập nhật phần mềm để kiểm tra.",
-    "en": "Samsung has started rolling out the December security update to the Galaxy S26, S26+ and S26 Ultra, beginning in South Korea. Users can check under Settings, Software update.",
-    "zh": "三星开始为Galaxy S26、S26+和S26 Ultra推送12月安全更新，首先在韩国上线。用户可在“设置-软件更新”中检查。",
-    "ko": "삼성전자가 갤럭시 S26, S26+, S26 울트라에 12월 보안 업데이트 배포를 한국부터 시작했습니다. 설정의 소프트웨어 업데이트에서 확인할 수 있습니다."
-   }
-  },
-  {
    "cat": "news",
    "d": "10/12/2026",
    "source": "ABC News (Úc)",
@@ -737,168 +899,6 @@
     "en": "The State Bank of Vietnam approved an action plan so that by 2030 all commercial banks apply safety ratios close to Basel III. A modern, self-reliant payment infrastructure linked internationally is targeted by 2028.",
     "zh": "越南国家银行批准行动计划，目标到2030年所有商业银行采用接近巴塞尔协议III的安全比率，并在2028年前建成现代、自主且与国际互联的支付基础设施。",
     "ko": "베트남 중앙은행은 2030년까지 모든 상업은행이 바젤III에 가까운 건전성 비율을 적용하도록 하는 실행계획을 승인했습니다. 2028년까지 현대적이고 자립적인 국제 연계 결제 인프라도 구축할 계획입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/ho-tro-50-lai-suat-cho-doanh-nghiep-vay-von-doi-moi-cong-nghe-5154720.html",
-   "t": {
-    "vi": "Nhà nước hỗ trợ 50% lãi suất cho doanh nghiệp vay vốn đổi mới công nghệ",
-    "en": "Vietnam covers 50% of interest for firms borrowing to upgrade technology",
-    "zh": "越南为企业技术创新贷款补贴50%利息",
-    "ko": "베트남, 기술혁신 대출 기업에 이자 50% 지원"
-   },
-   "s": {
-    "vi": "Quỹ Đổi mới công nghệ quốc gia nhận hồ sơ đợt 3, hỗ trợ một nửa lãi vay, tối đa 6% mỗi năm trong 5 năm. Ngân hàng đối tác gồm VPBank, BIDV và HDBank, hạn nộp đến 31/12.",
-    "en": "The National Technology Innovation Fund is accepting a third round of applications, covering half the loan interest, up to 6% a year for five years. Partner banks are VPBank, BIDV and HDBank, with a December 31 deadline.",
-    "zh": "国家技术创新基金开始受理第三批申请，补贴一半贷款利息，每年最高6%，期限5年。合作银行包括VPBank、BIDV和HDBank，截止日期为12月31日。",
-    "ko": "국가기술혁신기금이 3차 신청을 받고 있으며, 대출 이자의 절반을 연 최대 6%까지 5년간 지원합니다. 협력 은행은 VP뱅크, BIDV, HD뱅크이며 마감은 12월 31일입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "10/12/2026",
-   "source": "The Tribune (ANI)",
-   "url": "https://www.tribuneindia.com/news/business/indian-businesses-to-raise-ai-marketing-investments-despite-adoption-challenges-mckinsey/",
-   "t": {
-    "vi": "McKinsey: Hơn nửa doanh nghiệp châu Á sẽ tăng chi cho AI marketing",
-    "en": "McKinsey: Over half of Asian firms to boost AI marketing spend",
-    "zh": "麦肯锡：超半数亚太企业将增加AI营销投入",
-    "ko": "맥킨지: 아시아 기업 절반 이상 AI 마케팅 투자 확대"
-   },
-   "s": {
-    "vi": "Khảo sát 613 lãnh đạo tại 10 thị trường châu Á - Thái Bình Dương cho thấy 54% dự định tăng chi cho công cụ AI trong 12 tháng tới. Tuy vậy, phần lớn doanh nghiệp vẫn chỉ dùng AI ở mức thử nghiệm.",
-    "en": "A survey of 613 leaders across 10 Asia-Pacific markets found 54% plan to spend more on AI tools over the next 12 months. Still, most companies remain at the pilot stage.",
-    "zh": "一项覆盖亚太10个市场613名高管的调查显示，54%计划在未来12个月增加AI工具支出，但多数企业仍停留在试点阶段。",
-    "ko": "아시아태평양 10개 시장 리더 613명을 조사한 결과 54%가 향후 12개월간 AI 도구 지출을 늘릴 계획입니다. 다만 대부분 기업은 아직 시범 단계에 머물러 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "10/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://vietnamplus.vn/viet-nam-va-tiem-nang-tro-thanh-diem-den-moi-cua-dong-von-dau-tu-ha-tang-so-post1153764.vnp",
-   "t": {
-    "vi": "Việt Nam có lợi thế chi phí để hút vốn đầu tư trung tâm dữ liệu",
-    "en": "Vietnam's cost edge draws data center investment",
-    "zh": "越南凭成本优势吸引数据中心投资",
-    "ko": "베트남, 비용 경쟁력으로 데이터센터 투자 유치"
-   },
-   "s": {
-    "vi": "Theo Cushman & Wakefield, chi phí xây trung tâm dữ liệu tại Việt Nam khoảng 7,2 triệu USD mỗi MW, thấp hơn Malaysia và Thái Lan. Việt Nam đặt mục tiêu trở thành trung tâm dữ liệu của ASEAN vào năm 2030.",
-    "en": "According to Cushman & Wakefield, building a data center in Vietnam costs about $7.2 million per MW, below Malaysia and Thailand. Vietnam aims to become ASEAN's data center hub by 2030.",
-    "zh": "据高纬环球数据，越南数据中心建设成本约为每兆瓦720万美元，低于马来西亚和泰国。越南目标是到2030年成为东盟数据中心枢纽。",
-    "ko": "쿠시먼앤웨이크필드에 따르면 베트남의 데이터센터 건설비는 MW당 약 720만 달러로 말레이시아와 태국보다 낮습니다. 베트남은 2030년까지 아세안 데이터센터 허브가 되는 것을 목표로 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "t": {
-    "vi": "Trợ lý AI Muse của Meta có mặt trên Messenger",
-    "en": "Meta's Muse AI agent arrives on Messenger",
-    "zh": "Meta的AI助手Muse登陆Messenger",
-    "ko": "메타 AI 에이전트 '뮤즈', 메신저에 탑재"
-   },
-   "s": {
-    "vi": "Sau Instagram, trợ lý Muse nay đã dùng được trong ứng dụng Messenger, với hơn 10 triệu người dùng, chủ yếu để hỗ trợ mua sắm. Cuộc đua đưa AI vào ứng dụng nhắn tin ngày càng nóng.",
-    "en": "After Instagram, the Muse agent is now available in Messenger and has over 10 million users, mostly for shopping help. The race to put AI into messaging apps is heating up.",
-    "zh": "继Instagram之后，Muse助手现已可在Messenger中使用，用户超过1000万，主要用于购物。将AI引入聊天应用的竞争日趋激烈。",
-    "ko": "인스타그램에 이어 뮤즈 에이전트가 이제 메신저에서도 제공되며, 사용자는 1천만 명을 넘었고 주로 쇼핑에 활용됩니다. 메신저 앱에 AI를 넣는 경쟁이 뜨거워지고 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "The Star (Bloomberg)",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
-   "t": {
-    "vi": "Sau một năm cấm, trẻ em Úc dùng Instagram, TikTok còn nhiều hơn",
-    "en": "A year into ban, more Australian kids use Instagram and TikTok",
-    "zh": "禁令实施一年后，更多澳大利亚儿童使用Instagram和TikTok",
-    "ko": "금지 1년 뒤 호주 아동 인스타그램·틱톡 이용 오히려 증가"
-   },
-   "s": {
-    "vi": "Khảo sát của cơ quan an toàn mạng Úc cho thấy trẻ 10 đến 15 tuổi dùng nhiều hơn 8 trên 10 nền tảng bị hạn chế so với trước lệnh cấm. Tỷ lệ trẻ có tài khoản riêng giảm từ 49% xuống 42%.",
-    "en": "A survey by Australia's eSafety Commissioner found 10- to 15-year-olds used eight of 10 restricted platforms more than before the ban. The share of kids holding their own account fell from 49% to 42%.",
-    "zh": "澳大利亚网络安全专员的调查显示，10至15岁儿童对10个受限平台中8个的使用比禁令前更多，但拥有自己账户的比例从49%降至42%。",
-    "ko": "호주 온라인안전위원회 조사에서 10~15세 아동의 제한 플랫폼 10곳 중 8곳 이용이 금지 전보다 늘었습니다. 본인 계정을 가진 비율은 49%에서 42%로 줄었습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "Nhân Dân",
-   "url": "https://nhandan.vn/online-friday-2026-mo-man-chuoi-hoat-dong-huong-ung-ngay-1212-post1009069.html",
-   "t": {
-    "vi": "Khai mạc Online Friday 2026, đón Ngày Thương mại điện tử quốc gia 12/12",
-    "en": "Online Friday 2026 opens ahead of Vietnam's first National E-commerce Day",
-    "zh": "Online Friday 2026开幕，迎接越南首个国家电商日",
-    "ko": "온라인 프라이데이 2026 개막…베트남 첫 전자상거래의 날 맞이"
-   },
-   "s": {
-    "vi": "Tuần lễ thương mại điện tử diễn ra từ 10 đến 16/12, cao điểm ngày 12/12, với sự tham gia của TikTok Shop và Vietcombank. Đây là năm đầu tiên 12/12 trở thành Ngày Thương mại điện tử quốc gia.",
-    "en": "The e-commerce week runs December 10 to 16, peaking on December 12, with TikTok Shop and Vietcombank taking part. It is the first year December 12 is Vietnam's National E-commerce Day.",
-    "zh": "电商周于12月10日至16日举行，12月12日为高峰，TikTok Shop和越南外贸银行参与。今年是12月12日首次成为越南国家电商日。",
-    "ko": "전자상거래 주간은 12월 10~16일 열리며 12일이 절정이고, 틱톡샵과 베트콤뱅크가 참여합니다. 12월 12일이 베트남 국가 전자상거래의 날이 된 첫해입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "09/12/2026",
-   "source": "AP (ABC News)",
-   "url": "https://abcnews.com/Technology/wireStory/samsung-electronics-acquire-data-center-cooling-tech-company-138778120",
-   "t": {
-    "vi": "Samsung chi 14,5 tỷ USD mua hãng làm mát trung tâm dữ liệu Modexus",
-    "en": "Samsung to buy data center cooling firm Modexus for $14.5 billion",
-    "zh": "三星斥资145亿美元收购数据中心冷却企业Modexus",
-    "ko": "삼성전자, 데이터센터 냉각 기업 모덱서스 145억 달러에 인수"
-   },
-   "s": {
-    "vi": "Đây là thương vụ mua lại nước ngoài lớn nhất từ trước tới nay của một công ty Hàn Quốc, giúp Samsung mở rộng mảng làm mát cho trung tâm dữ liệu AI. Thương vụ dự kiến hoàn tất vào giữa năm 2027.",
-    "en": "It is the largest overseas acquisition ever by a South Korean company, expanding Samsung's cooling business for AI data centers. The deal is expected to close in mid-2027.",
-    "zh": "这是韩国企业有史以来规模最大的海外收购，将扩大三星在AI数据中心冷却领域的业务。交易预计于2027年年中完成。",
-    "ko": "한국 기업 사상 최대 규모의 해외 인수로, 삼성은 AI 데이터센터 냉각 사업을 확대하게 됩니다. 거래는 2027년 중반 마무리될 예정입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "09/12/2026",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
-   "t": {
-    "vi": "Woolworths tạm dừng bán hàng online sau sự cố an ninh mạng thứ hai",
-    "en": "Woolworths halts online shopping after a second cyber incident",
-    "zh": "Woolworths遭第二次网络安全事件后暂停网购服务",
-    "ko": "울워스, 두 번째 사이버 사고 후 온라인 쇼핑 중단"
-   },
-   "s": {
-    "vi": "Chuỗi siêu thị lớn của Úc đã tắt mua sắm trực tuyến và chương trình tích điểm sau hai sự cố trong bốn ngày. Một nhóm tin tặc rao bán 93 GB dữ liệu được cho là của khách hàng, Woolworths cho biết chưa xác minh.",
-    "en": "The major Australian retailer shut down online shopping and its rewards program after two incidents in four days. A hacker group is offering 93 GB of alleged customer data, which Woolworths says it has not verified.",
-    "zh": "这家澳大利亚大型零售商在四天内遭遇两起事件后，关闭了网购和会员积分计划。一个黑客组织正在兜售据称93GB的客户数据，Woolworths表示尚未核实。",
-    "ko": "호주 대형 유통업체가 4일 사이 두 차례 사고를 겪은 뒤 온라인 쇼핑과 포인트 프로그램을 중단했습니다. 한 해커 집단이 고객 정보라며 93GB 데이터를 팔고 있으나, 회사는 아직 확인하지 않았다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "09/12/2026",
-   "source": "VTV",
-   "url": "https://vtv.vn/cong-nghe-luong-tu-dat-ra-thach-thuc-moi-cho-nganh-ngan-hang-100261209113247504.htm",
-   "t": {
-    "vi": "Công nghệ lượng tử đặt ra thách thức bảo mật mới cho ngân hàng",
-    "en": "Quantum computing poses new security challenges for banks",
-    "zh": "量子技术给银行业带来新的安全挑战",
-    "ko": "양자 기술, 은행권에 새로운 보안 과제"
-   },
-   "s": {
-    "vi": "Ngân hàng toàn cầu có thể phải chi tới 25 tỷ USD để nâng cấp bảo mật trước rủi ro từ AI và máy tính lượng tử. Khảo sát ở châu Âu cho thấy chỉ 8% ngân hàng đã có lộ trình chuyển sang mã hóa hậu lượng tử.",
-    "en": "Global banks may need to spend up to $25 billion upgrading security against AI and quantum computing risks. A European survey found only 8% of banks have a roadmap to post-quantum cryptography.",
-    "zh": "全球银行可能需要花费高达250亿美元升级安全体系，以应对AI和量子计算带来的风险。欧洲一项调查显示，仅8%的银行制定了后量子密码迁移路线图。",
-    "ko": "전 세계 은행들이 AI와 양자 컴퓨터 위험에 대비해 보안 강화에 최대 250억 달러를 써야 할 수 있습니다. 유럽 조사에서는 양자내성암호 전환 계획을 세운 은행이 8%에 불과했습니다."
    }
   }
  ]
