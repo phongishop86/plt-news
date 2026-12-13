@@ -1,6 +1,168 @@
 {
- "updated": "13/12/2026",
+ "updated": "14/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "t": {
+    "vi": "Apple có thể ra kính thông minh và hàng loạt iPhone trong năm 2027",
+    "en": "Apple could launch smart glasses and many iPhones in 2027",
+    "zh": "苹果2027年或推出智能眼镜和多款iPhone",
+    "ko": "애플, 2027년 스마트 안경과 다수의 아이폰 출시 가능성"
+   },
+   "s": {
+    "vi": "Theo Bloomberg, năm iPhone tròn 20 tuổi, Apple dự kiến ra iPhone 18, iPhone Air 2, iPhone 20 Pro và iPhone Duo 2. Kính thông minh đầu tiên của hãng có thể xuất hiện tại WWDC 2027.",
+    "en": "According to Bloomberg, for the iPhone's 20th anniversary Apple plans the iPhone 18, iPhone Air 2, iPhone 20 Pro and iPhone Duo 2. Its first smart glasses could debut at WWDC 2027.",
+    "zh": "据彭博社报道，在iPhone二十周年之际，苹果计划推出iPhone 18、iPhone Air 2、iPhone 20 Pro和iPhone Duo 2。其首款智能眼镜可能在2027年WWDC亮相。",
+    "ko": "블룸버그에 따르면 아이폰 20주년을 맞아 애플은 아이폰 18, 아이폰 에어 2, 아이폰 20 프로, 아이폰 듀오 2를 준비 중입니다. 첫 스마트 안경은 WWDC 2027에서 공개될 수 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "13/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/di-bo-ve-ban-do-cho-apple-kiem-hon-800000-dong-gio-165261213025814242.chn",
+   "t": {
+    "vi": "Đi bộ đeo camera vẽ bản đồ cho Apple, thu nhập hơn 800.000 đồng mỗi giờ",
+    "en": "Walking with cameras to map for Apple pays over 30 USD an hour",
+    "zh": "背着相机为苹果地图步行采集，时薪超30美元",
+    "ko": "카메라 메고 걸으며 애플 지도 제작, 시급 30달러 이상"
+   },
+   "s": {
+    "vi": "Apple Maps thuê người đeo ba lô gắn camera đi bộ theo tuyến để thu thập dữ liệu bản đồ. Tin tuyển dụng tại Mỹ trả tới 31 USD mỗi giờ, thường qua công ty đối tác.",
+    "en": "Apple Maps hires people to walk set routes wearing camera backpacks to collect map data. US job listings pay up to 31 dollars an hour, usually through contractors.",
+    "zh": "苹果地图雇人背着装有相机的背包按路线步行采集地图数据。美国招聘信息显示时薪最高31美元，通常通过外包公司招聘。",
+    "ko": "애플 지도는 카메라 배낭을 멘 사람들이 정해진 경로를 걸으며 지도 데이터를 수집하게 합니다. 미국 채용 공고의 시급은 최대 31달러이며 주로 협력업체를 통해 채용됩니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "t": {
+    "vi": "Tổ chức C4ADS: vụ chuyển hướng chip Nvidia qua Megaspeed mới là phần nổi",
+    "en": "C4ADS says the Megaspeed Nvidia chip diversion case is just the tip of the iceberg",
+    "zh": "C4ADS称Megaspeed英伟达芯片转运案只是冰山一角",
+    "ko": "C4ADS \"메가스피드 엔비디아 칩 우회 사건은 빙산의 일각\""
+   },
+   "s": {
+    "vi": "Tổ chức phi lợi nhuận C4ADS ở Washington đã giúp lần ra mạng lưới sở hữu của Megaspeed, công ty Singapore nhập 4,6 tỷ USD chip Nvidia. Megaspeed phủ nhận sai phạm.",
+    "en": "Washington nonprofit C4ADS helped trace the ownership network of Megaspeed, a Singapore firm that imported 4.6 billion dollars of Nvidia chips. Megaspeed denies wrongdoing.",
+    "zh": "华盛顿非营利组织C4ADS协助追查了新加坡公司Megaspeed的股权网络，该公司进口了46亿美元的英伟达芯片。Megaspeed否认有不当行为。",
+    "ko": "워싱턴 비영리단체 C4ADS가 46억 달러 규모 엔비디아 칩을 수입한 싱가포르 기업 메가스피드의 소유 구조 추적을 도왔습니다. 메가스피드는 위법 행위를 부인합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/startup-co-the-ket-noi-voi-nha-dau-tu-qua-nen-tang-du-lieu-chung-5155676.html",
+   "t": {
+    "vi": "Startup Việt sắp kết nối nhà đầu tư qua nền tảng dữ liệu chung",
+    "en": "Vietnamese startups to connect with investors via a shared data platform",
+    "zh": "越南初创企业将通过共享数据平台对接投资者",
+    "ko": "베트남 스타트업, 공동 데이터 플랫폼으로 투자자와 연결"
+   },
+   "s": {
+    "vi": "Cơ sở dữ liệu hệ sinh thái khởi nghiệp quốc gia đã xong giai đoạn đầu, kết nối startup, nhà đầu tư và chuyên gia. Việt Nam ước có khoảng 4.000 startup, số liệu chính xác dự kiến có từ đầu năm 2027.",
+    "en": "Vietnam's national startup ecosystem database finished its first phase, linking startups, investors and experts. The country has an estimated 4,000 startups, with accurate figures expected in early 2027.",
+    "zh": "越南国家创业生态数据库完成第一阶段，连接初创企业、投资者和专家。越南约有4000家初创企业，准确数据预计2027年初公布。",
+    "ko": "베트남 국가 스타트업 생태계 데이터베이스가 1단계를 마쳐 스타트업, 투자자, 전문가를 연결합니다. 베트남에는 약 4천 개 스타트업이 있으며 정확한 수치는 2027년 초 나올 예정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/toi-pham-mang-dung-ai-vuot-sinh-trac-hoc-chuyen-gia-khuyen-nghi-bao-mat-ung-dung-tu-goc-100261213144236708.htm",
+   "t": {
+    "vi": "Tội phạm mạng dùng AI vượt sinh trắc học, chuyên gia khuyên bảo mật app từ gốc",
+    "en": "Cybercriminals use AI to bypass biometrics; experts urge security by design",
+    "zh": "网络犯罪利用AI绕过生物识别，专家建议应用从源头加强安全",
+    "ko": "사이버 범죄자 AI로 생체인증 우회, 전문가 \"앱 설계 단계부터 보안\""
+   },
+   "s": {
+    "vi": "Kaspersky ghi nhận hơn 92.000 vụ tấn công giả dạng dịch vụ AI trong vài tháng đầu năm 2026. Ngân hàng Nhà nước từng cảnh báo kẻ gian dùng giọng nói, hình ảnh AI để vượt xác thực sinh trắc học.",
+    "en": "Kaspersky recorded over 92,000 attacks disguised as AI services in early 2026. Vietnam's central bank has warned that criminals use AI voices and images to bypass biometric checks.",
+    "zh": "卡巴斯基记录到2026年初有超过9.2万起伪装成AI服务的攻击。越南国家银行曾警告犯罪分子利用AI语音和图像绕过生物识别验证。",
+    "ko": "카스퍼스키는 2026년 초 AI 서비스로 위장한 공격을 9만 2천 건 이상 탐지했습니다. 베트남 중앙은행은 범죄자들이 AI 음성과 이미지로 생체인증을 우회한다고 경고했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "13/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "t": {
+    "vi": "Rivian ra mắt robotaxi D2 cho Uber, trợ lý xe tích hợp GPT và Claude",
+    "en": "Rivian unveils D2 robotaxi for Uber, adds GPT and Claude to its assistant",
+    "zh": "Rivian为Uber推出D2无人驾驶出租车，车载助手接入GPT和Claude",
+    "ko": "리비안, 우버용 로보택시 D2 공개…차량 비서에 GPT·클로드 탑재"
+   },
+   "s": {
+    "vi": "Rivian giới thiệu robotaxi D2 dựa trên mẫu R2, dự kiến chạy trên mạng Uber từ 2028, Uber có thể rót tới 1,25 tỷ USD. Tính năng lái rảnh tay Point to Point sẽ đến tay khách hàng sớm từ tuần tới.",
+    "en": "Rivian showed the D2 robotaxi based on the R2, set for Uber's network from 2028, with Uber able to invest up to 1.25 billion dollars. Its hands-off Point to Point feature reaches early customers next week.",
+    "zh": "Rivian展示基于R2的D2无人驾驶出租车，计划2028年接入Uber网络，Uber最多可投资12.5亿美元。其免手扶Point to Point功能下周向早期用户开放。",
+    "ko": "리비안은 R2 기반 로보택시 D2를 공개했으며 2028년부터 우버 네트워크에 투입되고 우버는 최대 12억 5천만 달러를 투자할 수 있습니다. 핸즈오프 기능 Point to Point는 다음 주 얼리 고객에게 제공됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "13/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/ky-lan-viet-hien-ke-phat-trien-the-he-startup-ky-lan-moi-5155652.html",
+   "t": {
+    "vi": "CEO Sky Mavis: Việt Nam chỉ còn 2-3 năm để bắt kịp làn sóng AI",
+    "en": "Sky Mavis CEO: Vietnam has only 2-3 years to catch the AI wave",
+    "zh": "Sky Mavis首席执行官：越南只剩2至3年时间抓住AI浪潮",
+    "ko": "스카이 마비스 CEO \"베트남, AI 물결 잡을 시간 2~3년뿐\""
+   },
+   "s": {
+    "vi": "Tại diễn đàn kỳ lân công nghệ ở TECHFEST 2026, lãnh đạo Sky Mavis, MoMo, VNPay hiến kế phát triển startup. Họ đề xuất Nhà nước làm khách hàng đầu tiên và rút ngắn thủ tục cấp phép.",
+    "en": "At a TECHFEST 2026 unicorn forum, leaders of Sky Mavis, MoMo and VNPay shared ideas to grow startups. They urged the state to act as a first customer and speed up licensing.",
+    "zh": "在2026年TECHFEST独角兽论坛上，Sky Mavis、MoMo和VNPay负责人为初创企业发展建言，建议政府充当首位客户并缩短审批流程。",
+    "ko": "TECHFEST 2026 유니콘 포럼에서 스카이 마비스, 모모, VNPay 경영진이 스타트업 육성 방안을 제시했습니다. 정부가 첫 고객이 되고 인허가 절차를 단축할 것을 제안했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "13/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn",
+   "t": {
+    "vi": "Chủ tịch Microsoft cảnh báo tác tử AI trao đổi bằng ngôn ngữ con người khó hiểu",
+    "en": "Microsoft president warns AI agents exchange information in machine language",
+    "zh": "微软总裁警告AI智能体用人类难懂的机器语言交流",
+    "ko": "마이크로소프트 사장 \"AI 에이전트가 인간이 이해 못하는 언어로 소통\" 경고"
+   },
+   "s": {
+    "vi": "Ông Brad Smith cho rằng AI tiến nhanh hơn các biện pháp an toàn của xã hội, khi tác tử AI bắt đầu tìm và trao đổi với nhau. Một số chuyên gia vẫn hoài nghi và lo quản lý quá chặt.",
+    "en": "Brad Smith said AI is advancing faster than society's safeguards as agents begin to find and talk to each other. Some experts remain skeptical and worry about overly strict regulation.",
+    "zh": "布拉德·史密斯表示，随着AI智能体开始相互寻找并交流，AI发展速度已超过社会的安全防护。部分专家仍持怀疑态度，担心监管过严。",
+    "ko": "브래드 스미스는 AI 에이전트들이 서로 찾아 소통하기 시작하면서 AI가 사회의 안전장치보다 빠르게 발전한다고 말했습니다. 일부 전문가는 회의적이며 과도한 규제를 우려합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "13/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "t": {
+    "vi": "Video AI chủ đề Viking lan khắp TikTok và Spotify",
+    "en": "AI-made Viking videos spread across TikTok and Spotify",
+    "zh": "AI生成的维京题材视频在TikTok和Spotify上走红",
+    "ko": "AI 바이킹 영상, 틱톡과 스포티파이에 확산"
+   },
+   "s": {
+    "vi": "Nhân vật AI Bjorn Bonebreaker có hơn 850.000 người nghe hằng tháng trên Spotify và gần nửa triệu người theo dõi TikTok. Các nhà sử học lo trào lưu này làm sai lệch lịch sử.",
+    "en": "The AI persona Bjorn Bonebreaker has over 850,000 monthly Spotify listeners and nearly half a million TikTok followers. Historians worry the trend distorts history.",
+    "zh": "AI角色Bjorn Bonebreaker在Spotify月听众超85万，TikTok粉丝近50万。历史学家担心这一潮流歪曲历史。",
+    "ko": "AI 캐릭터 비요른 본브레이커는 스포티파이 월 청취자 85만 명, 틱톡 팔로워 약 50만 명을 보유하고 있습니다. 역사학자들은 이 유행이 역사를 왜곡한다고 우려합니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "12/12/2026",
@@ -668,42 +830,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "10/12/2026",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know",
-   "t": {
-    "vi": "OpenAI khai tử chế độ giọng nói cũ của ChatGPT, chuyển sang Live",
-    "en": "OpenAI retires ChatGPT's old voice modes in favor of Live",
-    "zh": "OpenAI停用ChatGPT旧版语音模式，改用Live",
-    "ko": "오픈AI, 챗GPT 기존 음성 모드 종료하고 라이브로 전환"
-   },
-   "s": {
-    "vi": "Từ ngày 11/12, chế độ giọng nói Standard và Advanced của ChatGPT ngừng hoạt động, người dùng được chuyển sang trải nghiệm giọng nói Live mới. Tính năng đọc to văn bản vẫn được giữ lại.",
-    "en": "From December 11, ChatGPT's Standard and Advanced voice modes are switched off and users move to the new Live voice experience. The Read Aloud feature stays.",
-    "zh": "自12月11日起，ChatGPT的标准和高级语音模式停止服务，用户将转用全新的Live语音体验。朗读功能仍然保留。",
-    "ko": "12월 11일부터 챗GPT의 스탠더드·어드밴스드 음성 모드가 종료되고 사용자는 새 라이브 음성 기능으로 옮겨갑니다. 소리 내어 읽기 기능은 유지됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "10/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-   "t": {
-    "vi": "Trợ lý AI Instinct có mặt trên Google Messages qua RCS",
-    "en": "Instinct brings its AI agent to Google Messages via RCS",
-    "zh": "Instinct的AI助手通过RCS登陆Google Messages",
-    "ko": "인스팅트 AI 에이전트, RCS로 구글 메시지 지원"
-   },
-   "s": {
-    "vi": "Nhờ hợp tác với Google, trợ lý AI của startup Instinct giờ dùng được ngay trong ứng dụng nhắn tin mặc định trên cả iPhone và Android. Tính năng triển khai trước tại Mỹ, sắp mở rộng toàn cầu.",
-    "en": "Through a Google partnership, startup Instinct's AI agent now works inside the default texting app on both iPhone and Android. It launches first in the US, with global support coming soon.",
-    "zh": "通过与谷歌合作，初创公司Instinct的AI助手现在可直接在iPhone和安卓的默认短信应用中使用。该功能先在美国推出，很快将扩展到全球。",
-    "ko": "구글과의 협력으로 스타트업 인스팅트의 AI 에이전트를 아이폰과 안드로이드 기본 문자 앱에서 바로 쓸 수 있게 됐습니다. 미국에서 먼저 시작하고 곧 전 세계로 확대됩니다."
-   }
-  },
-  {
    "cat": "news",
    "d": "11/12/2026",
    "source": "TechCrunch",
@@ -759,24 +885,6 @@
   },
   {
    "cat": "trend",
-   "d": "10/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "t": {
-    "vi": "Trợ lý AI Muse của Meta kết nối thêm Adobe, HubSpot cho doanh nghiệp",
-    "en": "Meta's Muse AI agent adds Adobe, HubSpot and other business tools",
-    "zh": "Meta的Muse AI助手新增Adobe、HubSpot等企业工具",
-    "ko": "메타 뮤즈 AI, 어도비·허브스팟 등 업무 도구 연동"
-   },
-   "s": {
-    "vi": "Muse nay kết nối với Adobe, Airtable, Hootsuite, HubSpot, Xero và Zendesk, bên cạnh Shopify và Slack. Meta cũng sẽ thử nghiệm Muse trong gói Meta One cho doanh nghiệp, giá từ 14,99 USD mỗi tháng.",
-    "en": "Muse now connects with Adobe, Airtable, Hootsuite, HubSpot, Xero and Zendesk, alongside Shopify and Slack. Meta will also test Muse in Meta One business plans starting at $14.99 a month.",
-    "zh": "Muse现已接入Adobe、Airtable、Hootsuite、HubSpot、Xero和Zendesk，此前已支持Shopify和Slack。Meta还将在每月14.99美元起的Meta One商业套餐中测试Muse。",
-    "ko": "뮤즈는 이제 쇼피파이, 슬랙에 더해 어도비, 에어테이블, 훗스위트, 허브스팟, 제로, 젠데스크와 연동됩니다. 메타는 월 14.99달러부터인 메타 원 비즈니스 요금제에서도 뮤즈를 시험할 계획입니다."
-   }
-  },
-  {
-   "cat": "trend",
    "d": "11/12/2026",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
@@ -791,114 +899,6 @@
     "en": "Rogo, which builds AI for investment banks, raised $400 million just eight months after its previous round. Its recurring revenue has passed $100 million with over 500 clients including Lazard, Jefferies and Nomura.",
     "zh": "为投资银行开发AI的Rogo在上一轮融资仅8个月后又筹集了4亿美元。其经常性收入已超过1亿美元，客户逾500家，包括Lazard、Jefferies和野村。",
     "ko": "투자은행용 AI를 만드는 로고가 직전 투자 8개월 만에 4억 달러를 유치했습니다. 반복 매출은 1억 달러를 넘었고 라자드, 제프리스, 노무라 등 500곳 이상이 고객입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "11/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-   "t": {
-    "vi": "Runlayer gọi vốn 90 triệu USD để bảo mật tác tử AI doanh nghiệp",
-    "en": "Runlayer raises $90 million to secure enterprise AI agents",
-    "zh": "Runlayer融资9000万美元，保障企业AI代理安全",
-    "ko": "런레이어, 기업 AI 에이전트 보안으로 9천만 달러 유치"
-   },
-   "s": {
-    "vi": "Startup bảo mật tác tử AI Runlayer huy động 90 triệu USD, được định giá 850 triệu USD, với sự tham gia của Satya Nadella và Mustafa Suleyman. Đây là vòng gọi vốn thứ ba của công ty trong một năm.",
-    "en": "AI agent security startup Runlayer raised $90 million at an $850 million valuation, with Satya Nadella and Mustafa Suleyman among its backers. It is the company's third funding round in a year.",
-    "zh": "AI代理安全初创公司Runlayer融资9000万美元，估值8.5亿美元，投资者包括萨提亚·纳德拉和穆斯塔法·苏莱曼。这是该公司一年内的第三轮融资。",
-    "ko": "AI 에이전트 보안 스타트업 런레이어가 기업가치 8억5천만 달러로 9천만 달러를 유치했으며, 사티아 나델라와 무스타파 술레이만도 참여했습니다. 1년 새 세 번째 투자 유치입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-   "t": {
-    "vi": "Ứng dụng dựng video Edits của Meta ra gói trả phí 4,99 USD",
-    "en": "Meta's Edits video app adds a $4.99 paid plan",
-    "zh": "Meta视频剪辑应用Edits推出4.99美元付费方案",
-    "ko": "메타 영상 편집 앱 에디츠, 월 4.99달러 유료 요금제 출시"
-   },
-   "s": {
-    "vi": "Gói Edits Plus giá 4,99 USD mỗi tháng có 200GB lưu trữ và giới hạn cao hơn cho các tính năng AI như chuyển cảnh tự động. Gói miễn phí mới có 10GB, nhằm cạnh tranh với CapCut.",
-    "en": "The Edits Plus plan costs $4.99 a month with 200GB of storage and higher limits on AI features like auto transitions. A new free tier offers 10GB, aimed at competing with CapCut.",
-    "zh": "Edits Plus方案每月4.99美元，提供200GB存储空间和更高的AI功能额度，如自动转场。新的免费方案提供10GB，意在与CapCut竞争。",
-    "ko": "에디츠 플러스는 월 4.99달러에 200GB 저장 공간과 자동 전환 같은 AI 기능의 더 높은 한도를 제공합니다. 새 무료 요금제는 10GB로, 캡컷과 경쟁하려는 행보입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "11/12/2026",
-   "source": "Báo Công lý",
-   "url": "https://doanhnhan.congly.vn/viet-nam-muon-day-manh-quang-ba-du-lich-qua-tiktok-truoc-apec-2027.html",
-   "t": {
-    "vi": "Việt Nam muốn hợp tác với TikTok quảng bá du lịch trước APEC 2027",
-    "en": "Vietnam seeks TikTok partnership to promote tourism before APEC 2027",
-    "zh": "越南拟与TikTok合作在APEC 2027前推广旅游",
-    "ko": "베트남, APEC 2027 앞두고 틱톡과 관광 홍보 협력 추진"
-   },
-   "s": {
-    "vi": "Bộ Văn hóa, Thể thao và Du lịch đề nghị xây dựng chương trình hợp tác với TikTok để thu hút khách quốc tế. Bộ cũng muốn nghiên cứu gian hàng TikTok Shop cho sản phẩm thủ công Việt.",
-    "en": "Vietnam's culture and tourism ministry wants a cooperation program with TikTok to attract international visitors. It also plans to study a TikTok Shop storefront for Vietnamese handicrafts.",
-    "zh": "越南文化体育旅游部提议与TikTok建立合作计划，以吸引国际游客。该部还计划研究为越南手工艺品开设TikTok Shop店铺。",
-    "ko": "베트남 문화체육관광부는 해외 관광객 유치를 위해 틱톡과 협력 프로그램을 마련하자고 제안했습니다. 베트남 수공예품을 위한 틱톡숍 매장도 검토할 계획입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "11/12/2026",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
-   "t": {
-    "vi": "Jensen Huang trình bày biện pháp kiểm soát xuất khẩu mới trước Ủy ban Tình báo Hạ viện Mỹ",
-    "en": "Jensen Huang outlines new export controls to the US House Intelligence Committee",
-    "zh": "黄仁勋向美国众议院情报委员会阐述新的出口管制措施",
-    "ko": "젠슨 황, 미 하원 정보위원회에 새 수출 통제 방안 설명"
-   },
-   "s": {
-    "vi": "Trong phiên điều trần kín, ông Huang cho biết Nvidia đang áp dụng quy trình kiểm soát mới để ngăn chip bị buôn lậu sang Trung Quốc. Nvidia cũng sẽ giữ quyền sở hữu hệ thống cung cấp cho các nhà cung cấp đám mây khu vực để kiểm soát từ đầu đến cuối.",
-    "en": "At a closed-door hearing, Huang said Nvidia is rolling out new controls to stop its chips from being smuggled into China. Nvidia will also keep ownership of systems it supplies to regional cloud providers for end-to-end oversight.",
-    "zh": "在闭门听证会上，黄仁勋表示英伟达正在实施新的管控措施，防止芯片被走私到中国。英伟达还将保留其提供给区域云服务商的系统所有权，实现端到端监管。",
-    "ko": "비공개 청문회에서 황은 엔비디아가 칩의 중국 밀반입을 막기 위한 새 통제 절차를 도입한다고 밝혔습니다. 엔비디아는 지역 클라우드 업체에 공급하는 시스템의 소유권도 직접 유지해 전 과정을 관리할 계획입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "10/12/2026",
-   "source": "Yahoo News",
-   "url": "https://yahoo.com/news/us/article/times-person-of-the-year-2026-is-dario-amodei-the-co-founder-and-ceo-of-ai-company-anthropic-124631561.html",
-   "t": {
-    "vi": "Tạp chí Time chọn CEO Anthropic Dario Amodei là Nhân vật của năm 2026",
-    "en": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-    "zh": "《时代》周刊评选Anthropic首席执行官达里奥·阿莫代伊为2026年度人物",
-    "ko": "타임, 앤트로픽 CEO 다리오 아모데이를 2026 올해의 인물로 선정"
-   },
-   "s": {
-    "vi": "Tạp chí Time vinh danh nhà đồng sáng lập kiêm CEO của công ty AI Anthropic. Bài chân dung được xây dựng từ phỏng vấn hơn 40 người.",
-    "en": "Time honored the co-founder and chief executive of AI company Anthropic. Its profile draws on interviews with more than 40 people.",
-    "zh": "《时代》周刊表彰了人工智能公司Anthropic的联合创始人兼首席执行官。人物报道基于对40多人的采访。",
-    "ko": "타임은 AI 기업 앤트로픽의 공동 창업자이자 CEO를 올해의 인물로 선정했습니다. 인물 기사는 40명 이상과의 인터뷰를 바탕으로 작성됐습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/vnexpress-dat-xuat-sac-trong-chuyen-doi-so-nam-2026-5154731.html",
-   "t": {
-    "vi": "29 cơ quan báo chí đạt mức xuất sắc về chuyển đổi số năm 2026",
-    "en": "29 Vietnamese media outlets rated excellent in 2026 digital transformation",
-    "zh": "越南29家新闻机构获评2026年数字化转型优秀",
-    "ko": "베트남 언론사 29곳, 2026 디지털 전환 '우수' 등급"
-   },
-   "s": {
-    "vi": "Bộ Văn hóa, Thể thao và Du lịch xếp 29 cơ quan báo chí, phát thanh truyền hình, trong đó có VnExpress, ở mức xuất sắc về mức độ trưởng thành chuyển đổi số. Thêm 25 đơn vị đạt mức tốt và 9 đơn vị đạt mức khá.",
-    "en": "Vietnam's culture ministry rated 29 press and broadcast bodies, including VnExpress, as excellent in digital transformation maturity. Another 25 were rated good and 9 fair.",
-    "zh": "越南文化体育旅游部将包括VnExpress在内的29家报刊和广播电视机构评为数字化转型成熟度优秀，另有25家为良好，9家为中等。",
-    "ko": "베트남 문화체육관광부는 VnExpress를 포함한 언론·방송 기관 29곳을 디지털 전환 성숙도 '우수'로 평가했습니다. 25곳은 '양호', 9곳은 '보통' 등급을 받았습니다."
    }
   }
  ]
