@@ -4,6 +4,186 @@
   {
    "cat": "tech",
    "d": "12/12/2026",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
+   "t": {
+    "vi": "Googlebook nhận bản cập nhật tháng 12 với 4 tính năng mới",
+    "en": "Googlebook gets four new features in December update",
+    "zh": "Googlebook 12月更新带来四项新功能",
+    "ko": "구글북 12월 업데이트로 4가지 새 기능 추가"
+   },
+   "s": {
+    "vi": "Google đang dần phát hành bản cập nhật cho Googlebook, gồm ứng dụng Text làm mới, ghim thư mục và hỗ trợ ổ mạng SMB, hỗ trợ tay cầm chơi game và giao diện chuyển màn hình ảo mới.",
+    "en": "Google is gradually rolling out a Googlebook update with a revamped Text app, folder pinning and SMB network shares, gamepad support and a redesigned virtual desktop switcher.",
+    "zh": "谷歌正逐步推送Googlebook更新，包括改版的文本应用、文件夹固定与SMB网络共享、游戏手柄支持以及全新的虚拟桌面切换界面。",
+    "ko": "구글이 구글북 업데이트를 순차 배포 중이며, 새로워진 텍스트 앱, 폴더 고정과 SMB 네트워크 공유, 게임패드 지원, 새 가상 데스크톱 전환 화면이 포함됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "13/12/2026",
+   "source": "Sammy Fans",
+   "url": "https://sammyfans.com/2026/12/13/samsung-december-2026-security-update-tracker",
+   "t": {
+    "vi": "Samsung bắt đầu phát hành bản vá bảo mật tháng 12 cho Galaxy S26, S25",
+    "en": "Samsung starts December security patch rollout for Galaxy S26 and S25",
+    "zh": "三星开始为Galaxy S26、S25推送12月安全补丁",
+    "ko": "삼성, 갤럭시 S26·S25에 12월 보안 패치 배포 시작"
+   },
+   "s": {
+    "vi": "Bản vá bảo mật tháng 12 đã đến dòng Galaxy S26 tại Hàn Quốc, châu Âu, Ấn Độ và dòng S25 tại Hàn Quốc, châu Âu, Mỹ; máy tính bảng Tab S9 nhận trước ở Hàn Quốc.",
+    "en": "The December patch has reached the Galaxy S26 series in Korea, Europe and India and the S25 series in Korea, Europe and the US, with the Tab S9 line starting in Korea.",
+    "zh": "12月补丁已推送至韩国、欧洲和印度的Galaxy S26系列，以及韩国、欧洲和美国的S25系列，Tab S9平板率先在韩国获得更新。",
+    "ko": "12월 패치가 한국·유럽·인도의 갤럭시 S26 시리즈와 한국·유럽·미국의 S25 시리즈에 배포됐고, 탭 S9은 한국에서 먼저 시작됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "13/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/diem-tuan-iphone-21-galaxy-s27-lo-thong-tin-moi-20261213004443726.htm",
+   "t": {
+    "vi": "Lượng điện thoại xuất xưởng quý III giảm kỷ lục 21%",
+    "en": "Q3 smartphone shipments fall a record 21%",
+    "zh": "第三季度智能手机出货量创纪录下滑21%",
+    "ko": "3분기 스마트폰 출하량 사상 최대 21% 감소"
+   },
+   "s": {
+    "vi": "Theo IDC, điện thoại xuất xưởng quý III còn khoảng 258 triệu máy, giảm 21,2% so với cùng kỳ do giá chip nhớ tăng mạnh; tại Việt Nam, Starlink giảm 50% giá bộ thiết bị.",
+    "en": "IDC says Q3 smartphone shipments fell 21.2% to about 258 million units as memory prices soared, while Starlink halved its kit price in Vietnam.",
+    "zh": "IDC数据显示，受内存价格飙升影响，第三季度智能手机出货量降至约2.58亿部，同比下降21.2%；Starlink在越南将设备套件价格减半。",
+    "ko": "IDC에 따르면 메모리 가격 급등으로 3분기 스마트폰 출하량이 약 2억 5,800만 대로 21.2% 줄었고, 스타링크는 베트남에서 장비 가격을 절반으로 내렸습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nghin-nguoi-dan-trai-nghiem-cong-nghe-tai-trien-lam-techfest-5155601.html",
+   "t": {
+    "vi": "Hàng nghìn người trải nghiệm công nghệ tại triển lãm Techfest quanh hồ Gươm",
+    "en": "Thousands try out technology at Techfest exhibition by Hoan Kiem Lake",
+    "zh": "数千人在还剑湖畔Techfest展会体验科技",
+    "ko": "호안끼엠 호수 테크페스트 전시회에서 수천 명이 기술 체험"
+   },
+   "s": {
+    "vi": "Triển lãm ngoài trời Techfest Việt Nam 2026 với hơn 400 gian hàng trên phố đi bộ hồ Gươm thu hút đông đảo người dân trong ngày cuối, 13/12.",
+    "en": "The open-air Techfest Vietnam 2026 exhibition, with over 400 booths on Hanoi's lakeside walking street, drew big crowds on its final day, December 13.",
+    "zh": "越南2026科技节户外展览在河内还剑湖步行街设有400多个展位，于12月13日最后一天吸引大批民众。",
+    "ko": "하노이 호안끼엠 보행자 거리에 400여 개 부스를 둔 테크페스트 베트남 2026 야외 전시회가 마지막 날인 12월 13일 많은 시민을 끌어모았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "GenK",
+   "url": "https://genk.vn/tu-hom-nay-13-12-loat-dien-thoai-se-khong-the-dang-nhap-ung-dung-ngan-hang-nay-de-chuyen-khoan-nap-rut-tien-165261213171746536.chn",
+   "t": {
+    "vi": "Từ 13/12, BIDV SmartBanking yêu cầu cập nhật, máy đời cũ có thể bị gián đoạn",
+    "en": "From Dec 13, BIDV SmartBanking requires update; older phones may be cut off",
+    "zh": "自12月13日起BIDV手机银行要求更新，旧手机或无法交易",
+    "ko": "12월 13일부터 BIDV 스마트뱅킹 업데이트 필수, 구형 폰은 거래 중단 가능"
+   },
+   "s": {
+    "vi": "BIDV yêu cầu khách dùng bản 5.3.17 trên iOS hoặc 5.3.16 trên Android, máy tối thiểu iOS 15 hoặc Android 9; bản cũ sẽ bị nhắc cập nhật hoặc gián đoạn giao dịch.",
+    "en": "BIDV requires app version 5.3.17 on iOS or 5.3.16 on Android, running at least iOS 15 or Android 9; older versions will be prompted to update or face disrupted transactions.",
+    "zh": "BIDV要求iOS使用5.3.17版、安卓使用5.3.16版，系统至少为iOS 15或安卓9；旧版本将被提示更新或交易中断。",
+    "ko": "BIDV는 iOS 5.3.17, 안드로이드 5.3.16 버전과 최소 iOS 15 또는 안드로이드 9를 요구하며, 구버전은 업데이트 안내를 받거나 거래가 중단될 수 있습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "13/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/khoa-hoc/ha-noi-ra-mat-quy-phat-trien-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-20261213074503208.htm",
+   "t": {
+    "vi": "Hà Nội ra mắt quỹ phát triển khoa học công nghệ và siêu ứng dụng iHanoi",
+    "en": "Hanoi launches science and innovation fund and iHanoi super app",
+    "zh": "河内推出科技创新发展基金和iHanoi超级应用",
+    "ko": "하노이, 과학기술혁신 기금과 iHanoi 슈퍼앱 출범"
+   },
+   "s": {
+    "vi": "Tối 12/12, Hà Nội ra mắt Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo HANSTIF, cùng siêu ứng dụng iHanoi và cổng chính sách HanoiNext.",
+    "en": "On the evening of December 12, Hanoi launched its HANSTIF science, technology and innovation fund, along with the iHanoi super app and the HanoiNext policy portal.",
+    "zh": "12月12日晚，河内推出HANSTIF科技与创新发展基金，同时发布iHanoi超级应用和HanoiNext政策门户。",
+    "ko": "12월 12일 저녁 하노이는 HANSTIF 과학기술혁신 발전기금과 함께 iHanoi 슈퍼앱, HanoiNext 정책 포털을 선보였습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "t": {
+    "vi": "Google được cho là tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor",
+    "en": "Google reportedly pauses work with data-labeling startup Mercor",
+    "zh": "据报道谷歌暂停与数据标注初创公司Mercor合作",
+    "ko": "구글, 데이터 라벨링 스타트업 머코어와 협업 일시 중단 보도"
+   },
+   "s": {
+    "vi": "Theo Forbes, Google, một trong những khách hàng lớn nhất của Mercor, đã tạm ngừng hợp tác; Mercor đang vướng cáo buộc giúp công ty AI Trung Quốc nhưng CEO phủ nhận.",
+    "en": "Forbes reports that Google, one of Mercor's biggest customers, has paused work with it; Mercor faces claims it helped Chinese AI firms, which its CEO denies.",
+    "zh": "据《福布斯》报道，Mercor最大客户之一谷歌已暂停合作；Mercor被指帮助中国AI企业，其CEO予以否认。",
+    "ko": "포브스에 따르면 머코어의 최대 고객 중 하나인 구글이 협업을 중단했으며, 머코어는 중국 AI 기업을 도왔다는 의혹을 받고 있으나 CEO는 이를 부인했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "13/12/2026",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/kinh-doanh/ai-co-the-de-doa-tuong-lai-cua-bitcoin-ra-sao-20261213062831387.htm",
+   "t": {
+    "vi": "Nỗi lo AI phá mã hóa đè nặng lên bitcoin",
+    "en": "Fears of AI cracking encryption weigh on bitcoin",
+    "zh": "AI破解加密的担忧拖累比特币",
+    "ko": "AI 암호 해독 우려에 비트코인 압박"
+   },
+   "s": {
+    "vi": "Bitcoin rơi từ hơn 126.000 USD xuống khoảng 41.000 USD đầu tháng 12, giữa lo ngại AI và máy tính lượng tử đe dọa mật mã; một số chuyên gia cho rằng rủi ro trước mắt vẫn chỉ là lý thuyết.",
+    "en": "Bitcoin fell from over $126,000 to about $41,000 in early December amid fears AI and quantum computing threaten its cryptography, though some experts call the near-term risk theoretical.",
+    "zh": "比特币从12.6万美元以上跌至12月初约4.1万美元，市场担忧AI和量子计算威胁其密码学安全，但部分专家认为近期风险仍属理论层面。",
+    "ko": "비트코인이 AI와 양자컴퓨터의 암호 위협 우려 속에 12만 6천 달러 이상에서 12월 초 약 4만 1천 달러로 떨어졌지만, 일부 전문가는 단기 위험은 이론적이라고 봅니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "12/12/2026",
+   "source": "Not a Tesla App",
+   "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
+   "t": {
+    "vi": "Trợ lý Grok trên xe Tesla có thể đọc và trả lời tin nhắn bằng giọng nói",
+    "en": "Grok in Tesla cars can now read and reply to texts by voice",
+    "zh": "特斯拉车载Grok可语音读取并回复短信",
+    "ko": "테슬라 차량 속 그록, 음성으로 문자 읽고 답장"
+   },
+   "s": {
+    "vi": "Bản cập nhật mùa lễ 2026 của Tesla cho Grok đọc to tin nhắn đến và soạn trả lời bằng giọng nói, có bước xác nhận trước khi gửi; Grok cũng lần đầu có trên xe dùng chip Intel.",
+    "en": "Tesla's 2026 holiday update lets Grok read incoming texts aloud and draft voice replies with a confirmation step, and brings Grok to Intel-based cars for the first time.",
+    "zh": "特斯拉2026假日更新让Grok朗读来信并语音起草回复，发送前需确认；Grok也首次登陆搭载英特尔芯片的车型。",
+    "ko": "테슬라 2026 홀리데이 업데이트로 그록이 수신 문자를 읽어주고 음성으로 답장 초안을 만들며, 전송 전 확인 단계를 거칩니다. 인텔 기반 차량에도 처음 탑재됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "12/12/2026",
+   "source": "Biometric Update",
+   "url": "https://www.biometricupdate.com/202612/what-alabama-got-from-tiktok-that-doj-left-out-of-its-300m-deal",
+   "t": {
+    "vi": "Bang Alabama buộc TikTok siết chuẩn ước tính tuổi người dùng",
+    "en": "Alabama makes TikTok tighten user age-estimation standards",
+    "zh": "美国阿拉巴马州要求TikTok收紧用户年龄估算标准",
+    "ko": "앨라배마주, 틱톡에 이용자 연령 추정 기준 강화 요구"
+   },
+   "s": {
+    "vi": "Thỏa thuận giữa Alabama và TikTok đặt mức sai số tối đa khi ước tính tuổi, phải giảm từ 7% xuống 5% với nhóm 13–15 tuổi trong hai năm, điều mà thỏa thuận 300 triệu USD với Bộ Tư pháp Mỹ không có.",
+    "en": "Alabama's consent decree with TikTok caps age-estimation error rates, which must fall from 7% to 5% for ages 13 to 15 within two years, something the $300 million federal deal lacked.",
+    "zh": "阿拉巴马州与TikTok的和解令设定年龄估算误差上限，13至15岁群体须在两年内从7%降至5%，而与美国司法部的3亿美元和解并无此要求。",
+    "ko": "앨라배마주와 틱톡의 동의 명령은 연령 추정 오류율 상한을 두어 13~15세는 2년 내 7%에서 5%로 낮춰야 하며, 이는 미 법무부와의 3억 달러 합의에는 없던 내용입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "12/12/2026",
    "source": "The Next Web",
    "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
    "t": {
@@ -719,186 +899,6 @@
     "en": "Vietnam's culture ministry rated 29 press and broadcast bodies, including VnExpress, as excellent in digital transformation maturity. Another 25 were rated good and 9 fair.",
     "zh": "越南文化体育旅游部将包括VnExpress在内的29家报刊和广播电视机构评为数字化转型成熟度优秀，另有25家为良好，9家为中等。",
     "ko": "베트남 문화체육관광부는 VnExpress를 포함한 언론·방송 기관 29곳을 디지털 전환 성숙도 '우수'로 평가했습니다. 25곳은 '양호', 9곳은 '보통' 등급을 받았습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/12/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/nguoi-dan-co-tai-khoan-ngan-hang-chu-y-thong-bao-moi-nhat-cua-cong-an-188261209222558972.chn",
-   "t": {
-    "vi": "Công an cảnh báo chiêu giả danh 'tích hợp' tài khoản ngân hàng để nhận lương hưu",
-    "en": "Police warn of scams posing as staff 'linking' bank accounts for pension payments",
-    "zh": "警方提醒：谨防冒充工作人员以“绑定”银行账户领取养老金为名的诈骗",
-    "ko": "경찰, 연금 수령용 은행 계좌 '연동' 사칭 사기 경고"
-   },
-   "s": {
-    "vi": "Kẻ gian giả danh công an, bảo hiểm xã hội hoặc nhân viên ngân hàng để lấy thông tin căn cước, mật khẩu, mã OTP hoặc dụ cài ứng dụng lạ. Công an khuyên người dân chỉ làm thủ tục qua kênh chính thức.",
-    "en": "Fraudsters pose as police, social insurance or bank staff to obtain ID details, passwords and OTP codes, or to push victims into installing unknown apps. Police advise using only official channels.",
-    "zh": "骗子冒充警察、社保或银行工作人员，骗取身份证信息、密码和验证码，或诱导受害者安装不明应用。警方建议只通过官方渠道办理。",
-    "ko": "사기범들은 경찰, 사회보험, 은행 직원을 사칭해 신분증 정보, 비밀번호, OTP를 빼내거나 출처 불명 앱 설치를 유도합니다. 경찰은 공식 채널만 이용하라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "10/12/2026",
-   "source": "Profound (GlobeNewswire)",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419153/0/en/profound-launches-ai-coding-agent-experience-to-help-companies-win-more-product-recommendations.html",
-   "t": {
-    "vi": "Profound giúp doanh nghiệp biết cách AI lập trình chọn sản phẩm nào",
-    "en": "Profound shows brands how AI coding agents pick products",
-    "zh": "Profound帮助品牌了解AI编程助手如何挑选产品",
-    "ko": "Profound, AI 코딩 에이전트의 제품 선택 방식 분석 서비스 출시"
-   },
-   "s": {
-    "vi": "Công cụ mới cho thấy các trợ lý AI lập trình tìm và đánh giá sản phẩm ra sao. Theo Profound, lượt truy cập từ AI đã chiếm khoảng 78% lưu lượng trên các trang tài liệu mà hãng khảo sát.",
-    "en": "The new tool shows how AI coding assistants discover and evaluate products. Profound says AI agents now make up about 78% of traffic on the documentation sites it studied.",
-    "zh": "新工具展示AI编程助手如何发现和评估产品。Profound称，在其研究的文档网站上，AI代理的访问量已占约78%。",
-    "ko": "새 도구는 AI 코딩 도우미가 제품을 찾고 평가하는 방식을 보여줍니다. Profound에 따르면 조사한 문서 사이트 트래픽의 약 78%가 AI 에이전트에서 나왔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "10/12/2026",
-   "source": "SalesCloser (PR Newswire)",
-   "url": "https://www.stockhouse.com/news/press-releases/2026/12/10/salescloser-launches-self-learning-ai-sales-agents-designed-to-improve-on-their",
-   "t": {
-    "vi": "SalesCloser ra mắt trợ lý bán hàng AI tự học từ cuộc gọi",
-    "en": "SalesCloser launches AI sales agents that learn from their own calls",
-    "zh": "SalesCloser推出可从通话中自我学习的AI销售助手",
-    "ko": "SalesCloser, 통화에서 스스로 배우는 AI 영업 에이전트 출시"
-   },
-   "s": {
-    "vi": "Trợ lý AI tự rút kinh nghiệm sau mỗi cuộc gọi, khách hàng có thể xem và chỉnh từng bài học. Thử nghiệm nội bộ cho thấy tỷ lệ sửa câu trả lời sai tăng khoảng gấp đôi.",
-    "en": "The agents draw lessons from every call, and customers can review and edit each one. The company's internal test showed roughly double the rate of fixing wrong replies.",
-    "zh": "这些AI助手会从每次通话中总结经验，客户可查看并修改每条经验。公司内部测试显示，纠正错误回答的比例约提高一倍。",
-    "ko": "에이전트는 매 통화에서 교훈을 얻고, 고객은 각 내용을 확인하고 수정할 수 있습니다. 회사 내부 테스트에서 잘못된 답변을 바로잡는 비율이 약 두 배로 늘었습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "9to5Google",
-   "url": "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
-   "t": {
-    "vi": "YouTube cho nhà sáng tạo dùng tới 3 ảnh thu nhỏ cho một video",
-    "en": "YouTube lets creators use up to three thumbnails per video",
-    "zh": "YouTube允许创作者为一个视频上传最多三张缩略图",
-    "ko": "유튜브, 영상 하나에 썸네일 최대 3개 사용 허용"
-   },
-   "s": {
-    "vi": "Tính năng Dynamic Thumbnails cho phép tải tối đa 3 ảnh thu nhỏ kèm tiêu đề, YouTube tự chọn phiên bản phù hợp nhất với từng người xem. Hiện chỉ áp dụng cho video dài trên máy tính, chưa có cho Shorts và livestream.",
-    "en": "Dynamic Thumbnails lets creators upload up to three thumbnails with matching titles, and YouTube shows each viewer the best fit. It covers long videos on desktop only, not Shorts or live streams.",
-    "zh": "“动态缩略图”功能允许上传最多三张缩略图及对应标题，YouTube会为每位观众展示最合适的版本。目前仅适用于电脑端长视频，不含Shorts和直播。",
-    "ko": "다이내믹 썸네일 기능으로 썸네일과 제목을 최대 3개까지 올리면 유튜브가 시청자마다 가장 알맞은 것을 보여줍니다. 현재는 데스크톱의 긴 영상에만 적용되며 쇼츠와 라이브는 제외됩니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/vietnam-icontent-2026-san-sang-don-cong-dong-sang-tao-so-5154114.html",
-   "t": {
-    "vi": "Vietnam iContent 2026 sẵn sàng đón cộng đồng sáng tạo nội dung số",
-    "en": "Vietnam iContent 2026 ready to welcome digital content creators",
-    "zh": "Vietnam iContent 2026准备迎接数字内容创作者",
-    "ko": "베트남 iContent 2026, 디지털 크리에이터 맞이 준비 완료"
-   },
-   "s": {
-    "vi": "Sự kiện diễn ra ngày 11/12, dự kiến đón khoảng 5.000 người, với lễ trao giải tôn vinh nhà sáng tạo nội dung số vào buổi tối. Chương trình do FPT Online và VnExpress tổ chức.",
-    "en": "The event runs on December 11 and expects about 5,000 visitors, with an evening awards gala honoring digital creators. It is organized by FPT Online and VnExpress.",
-    "zh": "活动于12月11日举行，预计吸引约5000人，晚间将举行表彰数字内容创作者的颁奖典礼。活动由FPT Online和VnExpress主办。",
-    "ko": "행사는 12월 11일 열리며 약 5천 명이 찾을 것으로 예상되고, 저녁에는 디지털 크리에이터 시상식이 열립니다. FPT 온라인과 VnExpress가 주최합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "10/12/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/nguoi-dan-tung-giao-dich-chuyen-khoan-voi-noi-dung-sau-nhanh-den-cong-an-trinh-bao-18826120921405778.chn",
-   "t": {
-    "vi": "Cảnh báo lừa đảo tuyển cộng tác viên bán hàng qua Zalo",
-    "en": "Warning over fake sales-collaborator scams on Zalo",
-    "zh": "警惕通过Zalo招聘销售合作者的诈骗",
-    "ko": "잘로 통한 판매 협력자 모집 사기 주의보"
-   },
-   "s": {
-    "vi": "Kẻ gian dụ làm cộng tác viên hưởng hoa hồng cao, đòi đặt cọc rồi viện cớ chuyển khoản sai nội dung để bắt chuyển thêm tiền. Công an khuyên xác minh qua kênh chính thức và không chuyển tiền cho người lạ.",
-    "en": "Scammers lure victims with high-commission sales jobs, demand a deposit, then claim a transfer had the wrong note to extract more money. Police advise verifying through official channels and not paying strangers.",
-    "zh": "骗子以高佣金招聘为诱饵，先要求交押金，再谎称转账备注有误，诱骗继续汇款。警方建议通过官方渠道核实，不要给陌生人转账。",
-    "ko": "사기범들은 높은 수수료를 미끼로 보증금을 요구한 뒤 송금 메모가 틀렸다며 추가 송금을 유도합니다. 경찰은 공식 채널로 확인하고 낯선 사람에게 돈을 보내지 말라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "10/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "t": {
-    "vi": "Nvidia giảm lương CEO Jensen Huang xuống còn 1 USD",
-    "en": "Nvidia cuts CEO Jensen Huang's salary to $1",
-    "zh": "英伟达将CEO黄仁勋的薪水降至1美元",
-    "ko": "엔비디아, 젠슨 황 CEO 연봉 1달러로 삭감"
-   },
-   "s": {
-    "vi": "Theo hồ sơ nộp cơ quan chứng khoán Mỹ, lương cơ bản của ông Huang chỉ còn 1 USD đến hết năm tài chính 2028, không có thưởng tiền mặt hay cổ phiếu mới. Giám đốc tài chính Colette Kress được thưởng thêm vì từng làm CEO tạm quyền.",
-    "en": "A regulatory filing shows Huang's base salary drops to $1 through fiscal 2028, with no cash bonus or new stock awards. CFO Colette Kress received extra pay for serving as interim CEO.",
-    "zh": "据提交给美国证券监管机构的文件，黄仁勋的基本工资将降至1美元直至2028财年结束，且没有现金奖金或新的股票奖励。首席财务官科莱特·克雷斯因曾担任临时CEO而获得额外报酬。",
-    "ko": "미국 증권당국 제출 서류에 따르면 황 CEO의 기본급은 2028 회계연도 말까지 1달러로 줄고 현금 보너스나 신규 주식 보상도 없습니다. 콜레트 크레스 CFO는 임시 CEO를 맡은 데 대한 추가 보상을 받았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "10/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nvidia-lan-dau-tiet-lo-so-tien-ban-chip-tai-trung-quoc-5154455.html",
-   "t": {
-    "vi": "Nvidia lần đầu công bố doanh thu bán chip tại Trung Quốc: 2,4 tỷ USD",
-    "en": "Nvidia discloses China chip revenue for the first time: $2.4 billion",
-    "zh": "英伟达首次披露在华芯片收入：24亿美元",
-    "ko": "엔비디아, 중국 칩 매출 처음 공개…24억 달러"
-   },
-   "s": {
-    "vi": "Báo cáo quý mới của Nvidia cho thấy doanh thu tại Trung Quốc đạt 2,4 tỷ USD, chủ yếu từ chip H200, kèm khoản lỗ 400 triệu USD do tồn kho. Doanh số quốc tế chiếm 37% tổng doanh thu quý.",
-    "en": "Nvidia's latest quarterly report shows $2.4 billion in China revenue, mostly from the H200 chip, plus a $400 million inventory loss. International sales made up 37% of quarterly revenue.",
-    "zh": "英伟达最新季度报告显示，其在华收入为24亿美元，主要来自H200芯片，另有4亿美元的库存损失。国际销售额占季度总收入的37%。",
-    "ko": "엔비디아의 최신 분기 보고서에 따르면 중국 매출은 24억 달러로 대부분 H200 칩에서 나왔고, 재고 관련 손실 4억 달러도 발생했습니다. 해외 매출은 분기 매출의 37%를 차지했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/12/2026",
-   "source": "ABC News (Úc)",
-   "url": "https://abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-   "t": {
-    "vi": "Úc triệu tập khẩn ngân hàng, doanh nghiệp họp về rủi ro an ninh mạng",
-    "en": "Australia calls banks and firms to urgent cyber risk briefing",
-    "zh": "澳大利亚紧急召集银行和企业举行网络风险简报会",
-    "ko": "호주, 은행·기업 대상 긴급 사이버 위험 브리핑 소집"
-   },
-   "s": {
-    "vi": "Cơ quan tình báo tín hiệu Úc cùng các cơ quan quản lý tài chính mời hàng trăm tổ chức họp bàn về mã hóa hậu lượng tử và AI tiên tiến. Cuộc họp diễn ra sau loạt vụ tấn công mạng nhắm vào Woolworths, Australia Post và ngân hàng NAB.",
-    "en": "Australia's signals agency and financial regulators gathered hundreds of entities to discuss post-quantum cryptography and frontier AI. The briefing follows a string of cyberattacks hitting Woolworths, Australia Post and NAB.",
-    "zh": "澳大利亚信号局与金融监管机构召集数百家机构，讨论后量子密码和前沿AI。此前Woolworths、澳大利亚邮政和澳大利亚国民银行接连遭受网络攻击。",
-    "ko": "호주 신호정보국과 금융당국이 수백 개 기관을 모아 양자내성암호와 첨단 AI를 논의했습니다. 울워스, 호주우정공사, NAB 은행이 잇따라 사이버 공격을 받은 뒤 열린 자리입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "10/12/2026",
-   "source": "Vietstock",
-   "url": "https://vietstock.vn/2026/12/nganh-ngan-hang-dat-muc-tieu-100-nha-bang-tiem-can-chuan-basel-iii-vao-2030-757-1522633.htm",
-   "t": {
-    "vi": "Ngành ngân hàng đặt mục tiêu 100% nhà băng tiệm cận chuẩn Basel III vào 2030",
-    "en": "Vietnam's banks aim to approach Basel III standards fully by 2030",
-    "zh": "越南银行业目标2030年全部银行接近巴塞尔协议III标准",
-    "ko": "베트남 은행권, 2030년까지 전 은행 바젤III 근접 목표"
-   },
-   "s": {
-    "vi": "Ngân hàng Nhà nước vừa duyệt kế hoạch hành động, đặt mục tiêu đến 2030 mọi ngân hàng thương mại áp dụng tỷ lệ an toàn gần chuẩn Basel III. Đến năm 2028 sẽ có hạ tầng thanh toán hiện đại, tự chủ và kết nối quốc tế.",
-    "en": "The State Bank of Vietnam approved an action plan so that by 2030 all commercial banks apply safety ratios close to Basel III. A modern, self-reliant payment infrastructure linked internationally is targeted by 2028.",
-    "zh": "越南国家银行批准行动计划，目标到2030年所有商业银行采用接近巴塞尔协议III的安全比率，并在2028年前建成现代、自主且与国际互联的支付基础设施。",
-    "ko": "베트남 중앙은행은 2030년까지 모든 상업은행이 바젤III에 가까운 건전성 비율을 적용하도록 하는 실행계획을 승인했습니다. 2028년까지 현대적이고 자립적인 국제 연계 결제 인프라도 구축할 계획입니다."
    }
   }
  ]
