@@ -2,6 +2,186 @@
  "updated": "14/12/2026",
  "items": [
   {
+   "cat": "news",
+   "d": "14/12/2026",
+   "source": "France 24 (Reuters)",
+   "url": "https://uk.news.yahoo.com/thousands-users-report-disruptions-instagram-091254887.html",
+   "t": {
+    "vi": "Instagram, WhatsApp và Facebook gặp sự cố, hàng chục nghìn người báo lỗi",
+    "en": "Instagram, WhatsApp and Facebook hit by outage, tens of thousands report problems",
+    "zh": "Instagram、WhatsApp和Facebook故障，数万用户报告问题",
+    "ko": "인스타그램·왓츠앱·페이스북 장애, 수만 명 신고"
+   },
+   "s": {
+    "vi": "Theo Downdetector, hơn 32.900 người dùng, chủ yếu ở Mỹ, báo lỗi Instagram vào đêm Chủ nhật; trợ lý AI Muse và Ads Manager cũng bị ảnh hưởng. Meta cho biết đang khắc phục để mọi thứ sớm trở lại bình thường.",
+    "en": "Downdetector showed over 32,900 users, mostly in the US, reporting Instagram problems on Sunday night, with the Muse AI agent and Ads Manager also affected. Meta said it was working to restore service as quickly as possible.",
+    "zh": "据Downdetector数据，周日晚间超过32,900名用户（主要在美国）报告Instagram故障，Muse AI助手和广告管理工具也受影响。Meta表示正在尽快恢复服务。",
+    "ko": "다운디텍터에 따르면 일요일 밤 주로 미국에서 3만 2,900명 이상이 인스타그램 오류를 신고했고, AI 에이전트 뮤즈와 광고 관리자도 영향을 받았습니다. 메타는 최대한 빨리 정상화하겠다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "14/12/2026",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/14/us-pushes-to-verify-ai-chip-locations-in-a-thousandth-of-a",
+   "t": {
+    "vi": "Mỹ muốn xác minh vị trí chip AI chỉ trong một phần nghìn giây",
+    "en": "US pushes to verify AI chip locations within a millisecond",
+    "zh": "美国推动在千分之一秒内验证AI芯片位置",
+    "ko": "미국, AI 칩 위치를 1천분의 1초 만에 확인하는 방안 추진"
+   },
+   "s": {
+    "vi": "Dự luật An ninh Chip của Quốc hội Mỹ yêu cầu xác minh vị trí chip AI cao cấp dựa trên thời gian phản hồi tín hiệu, nhằm chống chuyển lậu chip. Dự luật vẫn còn nhiều trở ngại sau khi một cuộc bỏ phiếu thủ tục ở Hạ viện thất bại ngày 10/12.",
+    "en": "The US Chip Security Act would require location checks for advanced AI chips based on signal round-trip time, to fight chip smuggling. The bill still faces hurdles after a House procedural vote failed on December 10.",
+    "zh": "美国《芯片安全法案》拟要求根据信号往返时间验证高端AI芯片的位置，以打击芯片走私。12月10日众议院程序性投票失败后，该法案仍面临障碍。",
+    "ko": "미국 칩 보안법은 신호 왕복 시간을 이용해 첨단 AI 칩의 위치를 확인하도록 해 밀반출을 막으려 합니다. 12월 10일 하원 절차 표결이 무산돼 통과까지 난관이 남아 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html",
+   "t": {
+    "vi": "Huawei mở kho hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
+    "en": "Huawei opens its AI cloud ecosystem with over 6,000 resources",
+    "zh": "华为开放AI云生态，提供6000多项资源",
+    "ko": "화웨이, 6,000개 이상 자원의 AI 클라우드 생태계 공개"
+   },
+   "s": {
+    "vi": "Tại sự kiện Huawei Cloud ở Singapore, hãng giới thiệu hơn 5.000 tài nguyên dùng chung và hơn 1.000 tài nguyên chuyên ngành qua nền tảng AgentArts. AgentArts sẽ bán thương mại ngoài Trung Quốc từ 30/12.",
+    "en": "At a Huawei Cloud event in Singapore, the company showcased over 5,000 shared and more than 1,000 industry-specific resources via its AgentArts platform. AgentArts goes on commercial sale outside China from December 30.",
+    "zh": "在新加坡举行的华为云活动上，华为通过AgentArts平台推出5000多项通用资源和1000多项行业资源。AgentArts将于12月30日在中国以外地区商用。",
+    "ko": "화웨이는 싱가포르 화웨이 클라우드 행사에서 AgentArts 플랫폼을 통해 5,000개 이상의 공용 자원과 1,000개 이상의 산업별 자원을 선보였습니다. AgentArts는 12월 30일부터 중국 외 지역에서 상용화됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions",
+   "t": {
+    "vi": "Samsung cân nhắc rót 200 triệu USD vào hãng chip AI Rebellions",
+    "en": "Samsung weighs a $200 million investment in AI chipmaker Rebellions",
+    "zh": "三星考虑向AI芯片公司Rebellions投资2亿美元",
+    "ko": "삼성, AI 칩 기업 리벨리온에 2억 달러 투자 검토"
+   },
+   "s": {
+    "vi": "Samsung Electronics được cho là đang cân nhắc đầu tư khoảng 200 triệu USD vào Rebellions qua quỹ Samsung Catalyst. Thương vụ có thể nâng định giá startup chip NPU Hàn Quốc này lên khoảng 5.000 tỷ won.",
+    "en": "Samsung Electronics is reportedly considering about $200 million in Rebellions through its Samsung Catalyst Fund. The deal could lift the Korean NPU startup's valuation to around 5 trillion won.",
+    "zh": "据报道，三星电子正考虑通过三星Catalyst基金向Rebellions投资约2亿美元。这笔交易可能使这家韩国NPU初创公司的估值升至约5万亿韩元。",
+    "ko": "삼성전자가 삼성 카탈리스트 펀드를 통해 리벨리온에 약 2억 달러 투자를 검토 중인 것으로 알려졌습니다. 성사되면 이 국내 NPU 스타트업의 기업가치는 약 5조 원으로 오를 수 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/microsoft-solitaire-bi-chi-trich-vi-thu-phi-nhung-van-xuat-hien-quang-cao-185261214063747776.htm",
+   "t": {
+    "vi": "Microsoft Solitaire bị chê vì thu phí mà vẫn hiện quảng cáo",
+    "en": "Microsoft Solitaire criticized for showing ads to paying users",
+    "zh": "微软纸牌游戏被批付费后仍显示广告",
+    "ko": "마이크로소프트 솔리테어, 유료인데도 광고 노출로 비판"
+   },
+   "s": {
+    "vi": "Gói Premium của Microsoft Solitaire Collection giá 3 USD mỗi tháng được quảng cáo là không có quảng cáo. Tuy vậy, một số người đăng ký vẫn thấy quảng cáo và phản ánh lên diễn đàn hỗ trợ của Microsoft.",
+    "en": "Microsoft Solitaire Collection's Premium tier, at $3 a month, is promoted as ad-free. Yet some subscribers still see ads and have complained on Microsoft's support forum.",
+    "zh": "微软纸牌合集的高级版每月3美元，宣称无广告。但部分订阅用户仍看到广告，并在微软支持论坛上投诉。",
+    "ko": "마이크로소프트 솔리테어 컬렉션의 월 3달러 프리미엄 요금제는 광고가 없다고 홍보됩니다. 그러나 일부 구독자는 여전히 광고를 보며 마이크로소프트 지원 포럼에 불만을 제기했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "t": {
+    "vi": "Khảo sát gần 500.000 người: điều người dùng Claude mong nhất là AI an toàn",
+    "en": "Survey of nearly 500,000: Claude users most want safer AI",
+    "zh": "近50万人调查：Claude用户最希望AI更安全",
+    "ko": "약 50만 명 조사: 클로드 사용자가 가장 원하는 것은 안전한 AI"
+   },
+   "s": {
+    "vi": "Anthropic phỏng vấn hơn 490.000 người dùng Claude ở 180 quốc gia; 32% mong AI được phát triển an toàn hơn, 27% muốn AI dễ tiếp cận hơn. Tỷ lệ có cảm nhận tích cực về AI tăng lên 70%.",
+    "en": "Anthropic interviewed over 490,000 Claude users in 180 countries; 32% want AI developed more safely and 27% want better access. Positive sentiment toward AI rose to 70%.",
+    "zh": "Anthropic访谈了180个国家的49万多名Claude用户，32%希望AI发展更安全，27%希望更容易获得AI。对AI持积极看法的比例升至70%。",
+    "ko": "앤트로픽은 180개국 49만 명 이상의 클로드 사용자를 인터뷰했으며, 32%는 더 안전한 AI 개발을, 27%는 더 쉬운 접근성을 원했습니다. AI에 대한 긍정적 인식은 70%로 높아졌습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "14/12/2026",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
+   "t": {
+    "vi": "TikTok công bố báo cáo dự báo xu hướng 2027 cho nhà tiếp thị",
+    "en": "TikTok releases its 2027 trend forecast for marketers",
+    "zh": "TikTok发布面向营销人员的2027年趋势预测",
+    "ko": "틱톡, 마케터 위한 2027 트렌드 전망 발표"
+   },
+   "s": {
+    "vi": "Báo cáo dài 23 trang phân tích 9 thay đổi văn hóa kèm ví dụ thực tế, giúp thương hiệu lên kế hoạch nội dung. TikTok ước tính khoảng 54 triệu người đã mua hàng sau khi xem video trên nền tảng trong năm 2026.",
+    "en": "The 23-page report examines nine cultural shifts with case studies to help brands plan content. TikTok estimates about 54 million people bought a product after watching a TikTok video in 2026.",
+    "zh": "这份23页的报告通过案例分析了九大文化转变，帮助品牌规划内容。TikTok估计2026年约有5400万人在观看视频后购买了产品。",
+    "ko": "23쪽 분량의 보고서는 9가지 문화적 변화를 사례와 함께 분석해 브랜드의 콘텐츠 기획을 돕습니다. 틱톡은 2026년 약 5,400만 명이 영상을 본 뒤 제품을 구매했다고 추산했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "14/12/2026",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+   "t": {
+    "vi": "YouTube cho dùng ảnh GIF trong bình luận trên điện thoại",
+    "en": "YouTube adds GIFs to comments on mobile",
+    "zh": "YouTube移动端评论支持GIF动图",
+    "ko": "유튜브, 모바일 댓글에 GIF 기능 추가"
+   },
+   "s": {
+    "vi": "Người xem giờ có thể chèn ảnh động GIF vào bình luận trên ứng dụng YouTube. Ứng dụng YouTube Create cũng có thêm camera tích hợp và máy nhắc chữ cho nhà sáng tạo.",
+    "en": "Viewers can now add animated GIFs to comments in the YouTube app. The YouTube Create app also gained a built-in camera and teleprompter for creators.",
+    "zh": "观众现在可以在YouTube应用的评论中插入GIF动图。YouTube Create应用还为创作者新增了内置相机和提词器。",
+    "ko": "이제 유튜브 앱 댓글에 움직이는 GIF를 넣을 수 있습니다. 유튜브 크리에이트 앱에는 크리에이터를 위한 내장 카메라와 프롬프터도 추가됐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "14/12/2026",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/cach-giup-tiet-kiem-du-lieu-di-dong-khi-xem-youtube-185261213182654664.htm",
+   "t": {
+    "vi": "Mẹo tiết kiệm dữ liệu di động khi xem YouTube",
+    "en": "Tips to save mobile data while watching YouTube",
+    "zh": "观看YouTube时节省移动流量的技巧",
+    "ko": "유튜브 볼 때 모바일 데이터 절약하는 방법"
+   },
+   "s": {
+    "vi": "Thử nghiệm cho thấy video 5 phút ở chất lượng 4K tốn khoảng 287 MB, gấp nhiều lần so với 1080p. Chọn 720p, hoặc 144p khi chỉ nghe podcast, giúp tiết kiệm đáng kể dung lượng.",
+    "en": "Tests show a 5-minute video in 4K uses about 287 MB, many times more than 1080p. Choosing 720p, or 144p when just listening to podcasts, saves a lot of data.",
+    "zh": "测试显示，5分钟的4K视频约消耗287MB，是1080p的数倍。选择720p，或只听播客时选144p，可大幅节省流量。",
+    "ko": "테스트 결과 5분짜리 4K 영상은 약 287MB를 사용해 1080p의 여러 배였습니다. 720p를 선택하거나 팟캐스트만 들을 때 144p로 설정하면 데이터를 크게 아낄 수 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "t": {
+    "vi": "Ứng dụng kết bạn mới lên ngôi khi nhiều người tìm bạn ngoài đời",
+    "en": "Friend-making apps rise as people seek new friends",
+    "zh": "交友应用走红，越来越多人寻找新朋友",
+    "ko": "새 친구 찾는 사람 늘며 친구 만들기 앱 인기"
+   },
+   "s": {
+    "vi": "TechCrunch điểm qua khoảng một chục ứng dụng giúp kết bạn như Bumble BFF, Timeleft và 222. Theo Appfigures, người dùng Mỹ đã chi khoảng 16 triệu USD cho các ứng dụng kết bạn địa phương trong năm nay.",
+    "en": "TechCrunch reviews about a dozen friendship apps such as Bumble BFF, Timeleft and 222. Appfigures estimates US users have spent about $16 million on local friendship apps this year.",
+    "zh": "TechCrunch盘点了Bumble BFF、Timeleft和222等十余款交友应用。据Appfigures估计，今年美国用户在本地交友应用上花费约1600万美元。",
+    "ko": "테크크런치는 범블 BFF, 타임레프트, 222 등 십여 개 친구 만들기 앱을 소개했습니다. 앱피겨스에 따르면 올해 미국 사용자는 지역 친구 앱에 약 1,600만 달러를 썼습니다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "14/12/2026",
    "source": "TechCrunch",
@@ -686,60 +866,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "11/12/2026",
-   "source": "Tech Times",
-   "url": "https://www.techtimes.com/articles/332487/20261211/google-gemini-glasses-go-sale-five-features-require-pixel-galaxy-phones.htm",
-   "t": {
-    "vi": "Kính thông minh Gemini của Google lên kệ, giá từ 395 USD",
-    "en": "Google's Gemini smart glasses go on sale from $395",
-    "zh": "谷歌Gemini智能眼镜开售，起价395美元",
-    "ko": "구글 제미나이 스마트 안경 출시, 395달러부터"
-   },
-   "s": {
-    "vi": "Kính AI do Google và Samsung phát triển đã bán tại Mỹ và Hàn Quốc qua Warby Parker và Gentle Monster. Một số tính năng như tóm tắt tin nhắn chỉ chạy với điện thoại Pixel hoặc Galaxy.",
-    "en": "The AI glasses built by Google and Samsung are now sold in the US and South Korea through Warby Parker and Gentle Monster. Some features, like message summaries, only work with Pixel or Galaxy phones.",
-    "zh": "谷歌与三星合作的AI眼镜已通过Warby Parker和Gentle Monster在美国和韩国销售。消息摘要等部分功能仅支持Pixel或Galaxy手机。",
-    "ko": "구글과 삼성이 만든 AI 안경이 워비 파커와 젠틀몬스터를 통해 미국과 한국에서 판매됩니다. 메시지 요약 등 일부 기능은 픽셀이나 갤럭시 폰에서만 작동합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "11/12/2026",
-   "source": "CafeF",
-   "url": "https://cafef.vn/nhung-ai-co-tai-khoan-tien-gui-tiet-kiem-so-du-lon-chu-y-thong-bao-quan-trong-tu-cong-an-188261211111502515.chn",
-   "t": {
-    "vi": "Công an cảnh báo chiêu chiếm SIM, dùng deepfake rút tiền tiết kiệm",
-    "en": "Police warn of SIM-swap scams using deepfakes to drain savings",
-    "zh": "警方提醒：骗子劫持SIM卡并用深度伪造盗取存款",
-    "ko": "경찰, 유심 탈취와 딥페이크로 예금 빼가는 사기 경고"
-   },
-   "s": {
-    "vi": "Kẻ gian giả nhân viên nhà mạng dụ đổi SIM, chiếm số điện thoại để lấy mã OTP và dùng ảnh mặt giả bằng AI vượt xác thực sinh trắc học. Người dân không nên làm theo yêu cầu đổi SIM lạ và cần báo ngay nhà mạng, ngân hàng nếu điện thoại bỗng mất sóng.",
-    "en": "Scammers pose as telecom staff to swap SIM cards, take over phone numbers to get OTP codes, and use AI-faked faces to pass biometric checks. People should refuse unknown SIM requests and call their carrier and bank if their phone suddenly loses signal.",
-    "zh": "骗子冒充电信员工诱导换SIM卡，夺取手机号获取验证码，并用AI伪造人脸通过生物识别。民众应拒绝陌生的换卡要求，手机突然无信号时立即联系运营商和银行。",
-    "ko": "사기범은 통신사 직원을 사칭해 유심을 바꾸게 한 뒤 OTP를 가로채고 AI 가짜 얼굴로 생체 인증을 통과합니다. 낯선 유심 교체 요청을 거절하고 휴대폰 신호가 갑자기 끊기면 통신사와 은행에 바로 알려야 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "11/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/mo-rong-chinh-sach-ho-tro-thuc-day-doanh-nghiep-khoa-hoc-va-cong-nghe-post1154099.vnp",
-   "t": {
-    "vi": "Việt Nam có 993 doanh nghiệp khoa học công nghệ, mở rộng chính sách hỗ trợ",
-    "en": "Vietnam has 993 science and tech firms as support policies expand",
-    "zh": "越南拥有993家科技企业，扶持政策扩大",
-    "ko": "베트남 과학기술 기업 993곳, 지원 정책 확대"
-   },
-   "s": {
-    "vi": "Tại Techfest 2026, cơ quan quản lý cho biết cả nước có 993 doanh nghiệp khoa học công nghệ, nhiều nhất ở Hà Nội. Quỹ Đổi mới công nghệ quốc gia giới thiệu các gói hỗ trợ vốn, hỗ trợ lãi vay cùng các ngân hàng đối tác.",
-    "en": "At Techfest 2026, officials said Vietnam has 993 certified science and technology firms, led by Hanoi. The National Technology Innovation Fund outlined funding and loan-interest support with partner banks.",
-    "zh": "在2026年科技节上，主管部门表示越南共有993家科技企业，河内最多。国家技术创新基金介绍了与合作银行的资金和贷款贴息支持。",
-    "ko": "테크페스트 2026에서 당국은 베트남 과학기술 기업이 993곳이며 하노이가 가장 많다고 밝혔습니다. 국가기술혁신기금은 협력 은행과 함께 자금 및 대출 이자 지원을 소개했습니다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "12/12/2026",
    "source": "TechCrunch",
@@ -758,24 +884,6 @@
    }
   },
   {
-   "cat": "trend",
-   "d": "11/12/2026",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
-   "t": {
-    "vi": "Nhà đầu tư dè dặt với cổ phiếu AI, quỹ mạo hiểm vẫn rót vốn mạnh",
-    "en": "Investors grow wary of AI stocks while VCs keep funding startups",
-    "zh": "投资者对AI股趋于谨慎，风投仍大举投资",
-    "ko": "투자자는 AI 주식 경계, 벤처캐피털은 투자 지속"
-   },
-   "s": {
-    "vi": "Chỉ số Dow và Nasdaq cùng giảm khoảng 3% khi lo ngại lãi suất cao làm khó việc xây trung tâm dữ liệu AI. Dù vậy, các vòng gọi vốn trên 100 triệu USD cho startup AI vẫn tăng trong tuần.",
-    "en": "The Dow and Nasdaq each fell about 3% as rate worries weighed on AI data center funding. Even so, $100 million-plus rounds for AI startups surged this week.",
-    "zh": "道指和纳指均下跌约3%，利率担忧影响AI数据中心融资。尽管如此，本周AI初创公司过亿美元融资仍明显增加。",
-    "ko": "금리 우려로 AI 데이터센터 자금 조달이 부담되며 다우와 나스닥이 약 3% 하락했습니다. 그럼에도 이번 주 AI 스타트업의 1억 달러 이상 투자는 크게 늘었습니다."
-   }
-  },
-  {
    "cat": "social",
    "d": "12/12/2026",
    "source": "TechCrunch",
@@ -791,114 +899,6 @@
     "en": "Threads users can now post only to a Friends list of up to 50 people, marked with a green star. The feature targets more personal sharing rather than messaging.",
     "zh": "Threads用户现在可以只向最多50人的好友名单发帖，帖子带绿色星标。该功能面向更私密的分享，而非私信。",
     "ko": "스레드 사용자는 이제 최대 50명의 친구 목록에만 게시물을 올릴 수 있으며 초록색 별로 표시됩니다. 메시지가 아닌 더 개인적인 공유를 위한 기능입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "11/12/2026",
-   "source": "Inside Retail Asia",
-   "url": "https://insideretail.asia/2026/12/11/tiktok-shop-to-launch-in-south-korea-next-year",
-   "t": {
-    "vi": "TikTok Shop sẽ có mặt tại Hàn Quốc từ tháng 3 năm sau",
-    "en": "TikTok Shop to launch in South Korea next March",
-    "zh": "TikTok Shop明年3月登陆韩国",
-    "ko": "틱톡샵, 내년 3월 한국 진출"
-   },
-   "s": {
-    "vi": "TikTok Shop cho biết sẽ chính thức hoạt động ở Hàn Quốc, bán hàng qua video ngắn, livestream và gian hàng. Nhà sáng tạo nội dung Hàn Quốc sẽ có thêm cách kiếm tiền, giống mô hình đang chạy ở Việt Nam.",
-    "en": "TikTok Shop says it will officially launch in South Korea, selling through short videos, livestreams and a marketplace. Korean creators will gain new ways to earn, similar to the model already running in Vietnam.",
-    "zh": "TikTok Shop表示将正式进入韩国，通过短视频、直播和商城销售。韩国创作者将获得新的变现方式，与越南现有模式类似。",
-    "ko": "틱톡샵은 숏폼 영상, 라이브 방송, 마켓플레이스로 판매하는 서비스를 한국에서 정식 출시한다고 밝혔습니다. 한국 크리에이터는 베트남에서 운영 중인 모델처럼 새로운 수익 기회를 얻게 됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "11/12/2026",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "t": {
-    "vi": "Microsoft tung bản vá khẩn cho lỗ hổng IIS đang bị khai thác",
-    "en": "Microsoft ships emergency fix for an exploited IIS flaw",
-    "zh": "微软紧急修复正被利用的IIS漏洞",
-    "ko": "마이크로소프트, 악용 중인 IIS 취약점 긴급 패치"
-   },
-   "s": {
-    "vi": "Microsoft phát hành bản vá ngoài lịch cho lỗ hổng CVE-2026-105519 trên máy chủ web IIS, cho phép vượt qua giới hạn truy cập. Đây là lỗi IIS thứ ba trong ba ngày, quản trị viên nên cập nhật ngay.",
-    "en": "Microsoft released an out-of-band patch for CVE-2026-105519 in its IIS web server, a flaw that lets attackers bypass access restrictions. It is the third IIS bug in three days, so admins should update right away.",
-    "zh": "微软为IIS网络服务器漏洞CVE-2026-105519发布了计划外补丁，该漏洞可让攻击者绕过访问限制。这是三天内第三个IIS漏洞，管理员应尽快更新。",
-    "ko": "마이크로소프트가 접근 제한을 우회할 수 있는 IIS 웹 서버 취약점 CVE-2026-105519에 대해 정기 일정 외 패치를 내놓았습니다. 사흘 새 세 번째 IIS 결함이라 관리자는 즉시 업데이트해야 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "11/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-   "t": {
-    "vi": "Nghị sĩ Mỹ: Vụ tấn công FBI làm lộ dữ liệu của 100.000 người",
-    "en": "US lawmaker: FBI breach exposed data of 100,000 people",
-    "zh": "美国议员：FBI数据泄露涉及10万人个人信息",
-    "ko": "미 하원의원 \"FBI 해킹으로 10만 명 개인정보 유출\""
-   },
-   "s": {
-    "vi": "Theo một nghị sĩ Mỹ, vụ tấn công mạng vào cổng tuyển dụng của FBI hồi tháng 9 đã làm lộ tên, địa chỉ và số an sinh xã hội của ít nhất 100.000 người. FBI cho biết đã thông báo cho Quốc hội đúng hạn.",
-    "en": "A US lawmaker says a September cyberattack on the FBI's careers portal exposed names, addresses and Social Security numbers of at least 100,000 people. The FBI says it notified Congress on time.",
-    "zh": "一名美国议员表示，9月针对FBI招聘门户的网络攻击泄露了至少10万人的姓名、地址和社会安全号码。FBI称已按时通知国会。",
-    "ko": "한 미국 하원의원은 지난 9월 FBI 채용 포털 해킹으로 최소 10만 명의 이름, 주소, 사회보장번호가 유출됐다고 밝혔습니다. FBI는 기한 내에 의회에 통보했다고 설명했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "11/12/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/khoa-hoc/thu-tuong-doi-moi-sang-tao-la-khoan-dau-tu-chien-luoc-cho-tuong-lai-20261211161719611.htm",
-   "t": {
-    "vi": "Techfest Việt Nam 2026 khai mạc, ngân sách khoa học công nghệ tăng mạnh",
-    "en": "Techfest Vietnam 2026 opens as science and tech budget rises",
-    "zh": "2026越南创新创业节开幕，科技预算大幅增加",
-    "ko": "테크페스트 베트남 2026 개막, 과학기술 예산 대폭 증가"
-   },
-   "s": {
-    "vi": "Tại lễ khai mạc Techfest ở Hà Nội, Thủ tướng nhấn mạnh đổi mới sáng tạo là động lực tăng trưởng chính. Ngân sách khoa học công nghệ dự kiến tăng từ 95.000 tỷ đồng năm 2026 lên khoảng 120.000 tỷ đồng năm 2027.",
-    "en": "Opening Techfest in Hanoi, Vietnam's Prime Minister called innovation a key growth driver. The science and technology budget is set to rise from 95 trillion dong in 2026 to about 120 trillion in 2027.",
-    "zh": "越南总理在河内创新创业节开幕式上强调，创新是主要增长动力。科技预算预计将从2026年的95万亿越南盾增至2027年的约120万亿越南盾。",
-    "ko": "베트남 총리는 하노이 테크페스트 개막식에서 혁신이 핵심 성장 동력이라고 강조했습니다. 과학기술 예산은 2026년 95조 동에서 2027년 약 120조 동으로 늘어날 예정입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "11/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://vietnamplus.vn/vietinbank-nhan-giai-thuong-best-bank-digital-transformation-vietnam-2026-post1153961.vnp",
-   "t": {
-    "vi": "VietinBank nhận giải ngân hàng chuyển đổi số tốt nhất Việt Nam 2026",
-    "en": "VietinBank named Vietnam's best bank for digital transformation 2026",
-    "zh": "越南工商银行获评2026年越南最佳数字化转型银行",
-    "ko": "비에틴은행, 2026 베트남 최우수 디지털 전환 은행 선정"
-   },
-   "s": {
-    "vi": "VietinBank lần đầu nhận giải Best Bank Digital Transformation từ tạp chí Global Banking & Finance Review. Hơn 99% giao dịch thanh toán của ngân hàng đã diễn ra trên kênh số.",
-    "en": "VietinBank won the Best Bank Digital Transformation award from Global Banking & Finance Review for the first time. Over 99% of the bank's payment transactions now go through digital channels.",
-    "zh": "越南工商银行首次荣获《全球银行与金融评论》颁发的最佳数字化转型银行奖。该行超过99%的支付交易已通过数字渠道完成。",
-    "ko": "비에틴은행이 글로벌 뱅킹 앤 파이낸스 리뷰의 최우수 디지털 전환 은행상을 처음 수상했습니다. 이 은행의 결제 거래 99% 이상이 디지털 채널로 이뤄지고 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "11/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-   "t": {
-    "vi": "Startup AI tài chính Rogo được định giá 3,75 tỷ USD",
-    "en": "AI fintech Rogo reaches a $3.75 billion valuation",
-    "zh": "AI金融科技公司Rogo估值达37.5亿美元",
-    "ko": "AI 핀테크 로고, 기업가치 37억5천만 달러 도달"
-   },
-   "s": {
-    "vi": "Rogo, công ty làm AI cho ngân hàng đầu tư, vừa gọi vốn 400 triệu USD chỉ 8 tháng sau vòng trước. Doanh thu định kỳ đã vượt 100 triệu USD với hơn 500 khách hàng như Lazard, Jefferies và Nomura.",
-    "en": "Rogo, which builds AI for investment banks, raised $400 million just eight months after its previous round. Its recurring revenue has passed $100 million with over 500 clients including Lazard, Jefferies and Nomura.",
-    "zh": "为投资银行开发AI的Rogo在上一轮融资仅8个月后又筹集了4亿美元。其经常性收入已超过1亿美元，客户逾500家，包括Lazard、Jefferies和野村。",
-    "ko": "투자은행용 AI를 만드는 로고가 직전 투자 8개월 만에 4억 달러를 유치했습니다. 반복 매출은 1억 달러를 넘었고 라자드, 제프리스, 노무라 등 500곳 이상이 고객입니다."
    }
   }
  ]
