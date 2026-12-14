@@ -1,6 +1,168 @@
 {
- "updated": "14/12/2026",
+ "updated": "15/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "t": {
+    "vi": "OpenAI ra mắt Skydive: điều khiển máy tính bằng giọng nói tốc độ cao",
+    "en": "OpenAI launches Skydive for fast voice-controlled computer use",
+    "zh": "OpenAI推出Skydive：高速语音操控电脑",
+    "ko": "오픈AI, 음성으로 컴퓨터를 빠르게 조작하는 '스카이다이브' 출시"
+   },
+   "s": {
+    "vi": "Skydive là tính năng mới trong ứng dụng ChatGPT trên máy tính, cho phép ra lệnh bằng giọng nói để máy tự thao tác, nhanh hơn 17 lần so với chế độ giọng nói cũ. Gói 100 USD mỗi tháng được dùng 5 giờ mỗi tuần, gói 500 USD được 25 giờ.",
+    "en": "Skydive is a new ChatGPT desktop feature that lets users operate their computer by voice, which OpenAI says is 17 times faster than its existing voice mode. The $100 monthly plan gets 5 hours a week, the $500 plan 25 hours.",
+    "zh": "Skydive是ChatGPT桌面版的新功能，用户可用语音操控电脑，OpenAI称速度比原有语音模式快17倍。每月100美元的套餐每周可用5小时，500美元套餐每周25小时。",
+    "ko": "스카이다이브는 챗GPT 데스크톱 앱의 새 기능으로 음성으로 컴퓨터를 조작할 수 있으며, 기존 음성 모드보다 17배 빠르다고 오픈AI는 밝혔다. 월 100달러 요금제는 주 5시간, 500달러 요금제는 주 25시간 쓸 수 있다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "MacRumors (Bloomberg)",
+   "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/",
+   "t": {
+    "vi": "Apple được cho là sẽ tung 4 thiết bị AI mới trong vài tháng năm 2027",
+    "en": "Apple reportedly plans four AI device launches within months in 2027",
+    "zh": "传苹果计划2027年在数月内推出四款AI设备",
+    "ko": "애플, 2027년 몇 달 사이 AI 기기 4종 출시 계획 보도"
+   },
+   "s": {
+    "vi": "Theo nhà báo Mark Gurman của Bloomberg, Apple nhắm ra mắt kính thông minh, tai nghe AirPods có camera, robot để bàn và thiết bị trung tâm an ninh gia đình gần nhau trong năm 2027. Một số sản phẩm gặp khó khăn khi phát triển nhưng chưa bị hoãn chính thức.",
+    "en": "According to Bloomberg's Mark Gurman, Apple aims to release smart glasses, camera-equipped AirPods, a tabletop robot and a home security hub close together in 2027. Some have hit development snags but none has been formally delayed.",
+    "zh": "据彭博社记者马克·古尔曼报道，苹果计划在2027年相继推出智能眼镜、带摄像头的AirPods、桌面机器人和家庭安防中枢。部分产品开发遇阻，但尚无正式推迟。",
+    "ko": "블룸버그 마크 거먼에 따르면 애플은 2027년 스마트 안경, 카메라 탑재 에어팟, 탁상형 로봇, 홈 보안 허브를 잇달아 내놓을 계획이다. 일부 제품은 개발에 어려움을 겪고 있지만 공식 연기된 것은 없다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "14/12/2026",
+   "source": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10968850",
+   "t": {
+    "vi": "Samsung đặt mục tiêu vực dậy mảng thiết bị trong chiến lược 2027",
+    "en": "Samsung puts device business turnaround at center of 2027 strategy",
+    "zh": "三星将设备业务扭亏列为2027年战略核心",
+    "ko": "삼성, 2027년 전략 핵심은 기기 사업 회복"
+   },
+   "s": {
+    "vi": "Mảng thiết bị của Samsung lỗ 800 tỷ won trong quý III, quý lỗ thứ hai liên tiếp, trong khi mảng chip lãi kỷ lục. Hãng được cho là đã hạ mục tiêu sản xuất điện thoại năm 2027 từ 256 triệu xuống 230 triệu máy, phần cắt giảm nằm ở dòng Galaxy A.",
+    "en": "Samsung's device division lost 800 billion won in the third quarter, its second straight loss, while the chip unit posted record profit. It has reportedly cut its 2027 smartphone production target from 256 million to 230 million units, all from the Galaxy A line.",
+    "zh": "三星设备部门第三季度亏损8000亿韩元，连续第二个季度亏损，而芯片部门利润创纪录。据报道其已将2027年手机产量目标从2.56亿部下调至2.3亿部，削减全部来自Galaxy A系列。",
+    "ko": "삼성 DX 부문은 3분기 8천억 원 영업손실로 2분기 연속 적자를 냈고 반도체 부문은 사상 최대 이익을 냈다. 2027년 스마트폰 생산 목표를 2억 5,600만 대에서 2억 3천만 대로 낮췄으며 감산분은 모두 갤럭시 A 시리즈인 것으로 알려졌다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "t": {
+    "vi": "Làn sóng tấn công bằng AI mới nhắm vào hàng chục trang web chính phủ Mỹ",
+    "en": "New wave of AI-driven hacks hits dozens of US government websites",
+    "zh": "新一波AI驱动的黑客攻击波及数十个美国政府网站",
+    "ko": "AI 기반 해킹 새 물결, 미국 정부 웹사이트 수십 곳 강타"
+   },
+   "s": {
+    "vi": "Tin tặc khai thác lỗ hổng NemesIIS trong phần mềm máy chủ web của Microsoft, dù bản vá đã có từ ngày 8/12, để tấn công ít nhất 80 hệ thống chính phủ bằng công cụ hack dùng AI. Một nhà nghiên cứu đếm được ít nhất 1.800 máy chủ .gov chưa vá.",
+    "en": "Attackers used an AI-powered hacking tool to exploit the NemesIIS flaw in Microsoft web server software, patched on December 8, hitting at least 80 government systems. A researcher counted at least 1,800 unpatched .gov servers.",
+    "zh": "攻击者利用AI黑客工具，攻击微软网络服务器软件中的NemesIIS漏洞（12月8日已发布补丁），至少80个政府系统受到攻击。一名研究人员统计出至少1800台未打补丁的.gov服务器。",
+    "ko": "공격자들이 AI 해킹 도구로 12월 8일 패치된 마이크로소프트 웹서버 소프트웨어의 NemesIIS 취약점을 악용해 최소 80개 정부 시스템을 공격했다. 한 연구자는 패치되지 않은 .gov 서버를 최소 1,800대로 집계했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "t": {
+    "vi": "Microsoft 365 lại gặp sự cố, Teams và OneDrive bị ảnh hưởng tại châu Âu",
+    "en": "Microsoft 365 hit by new outage affecting Teams and OneDrive in Europe",
+    "zh": "微软365再次故障，欧洲Teams和OneDrive受影响",
+    "ko": "마이크로소프트 365 또 장애, 유럽서 팀즈·원드라이브 영향"
+   },
+   "s": {
+    "vi": "Microsoft xác nhận sự cố ở lớp định tuyến mạng tại khu vực Tây Âu, khiến Teams, SharePoint, OneDrive và Office bản web khó truy cập. Đây là sự cố thứ hai chỉ sau một sự cố Azure vào cuối tuần.",
+    "en": "Microsoft confirmed a network routing issue in West Europe that made Teams, SharePoint, OneDrive and Office for the web hard to reach. It came right after a separate Azure outage over the weekend.",
+    "zh": "微软确认西欧地区网络路由层出现问题，导致Teams、SharePoint、OneDrive和网页版Office难以访问。此前周末刚发生过一次Azure故障。",
+    "ko": "마이크로소프트는 서유럽 지역 네트워크 라우팅 계층 문제로 팀즈, 셰어포인트, 원드라이브, 웹용 오피스 접속이 어려웠다고 확인했다. 주말 애저 장애 직후 발생한 일이다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "14/12/2026",
+   "source": "Kenh14 (An ninh tiền tệ)",
+   "url": "https://kenh14.vn/tin-vui-cho-hang-trieu-nguoi-dung-ngan-hang-tu-hom-nay-chinh-thuc-tu-dong-doi-chieu-tai-khoan-thu-huong-tren-tat-ca-giao-dich-chuyen-tien-215261214104532186.chn",
+   "t": {
+    "vi": "PVcomBank tự động cảnh báo tài khoản nhận tiền đáng ngờ từ 14/12",
+    "en": "PVcomBank auto-flags suspicious recipient accounts from December 14",
+    "zh": "越南PVcomBank自12月14日起自动预警可疑收款账户",
+    "ko": "베트남 PVcomBank, 12월 14일부터 의심 수취 계좌 자동 경고"
+   },
+   "s": {
+    "vi": "Từ ngày 14/12, mỗi lệnh chuyển nhanh liên ngân hàng trên ứng dụng PVConnect và PVConnect Biz sẽ được đối chiếu với dữ liệu cảnh báo SIMO của Ngân hàng Nhà nước. Nếu tài khoản nhận có dấu hiệu rủi ro, người dùng sẽ được cảnh báo trước khi chuyển.",
+    "en": "From December 14, every fast interbank transfer on the PVConnect and PVConnect Biz apps is checked against the State Bank of Vietnam's SIMO warning data. Users are alerted if the recipient account looks risky.",
+    "zh": "自12月14日起，PVConnect和PVConnect Biz应用上的每笔跨行快速转账都会与越南国家银行SIMO预警数据比对，若收款账户存在风险，用户将收到提醒。",
+    "ko": "12월 14일부터 PVConnect·PVConnect Biz 앱의 모든 은행 간 즉시이체는 베트남 중앙은행 SIMO 경보 데이터와 대조되며, 수취 계좌가 위험해 보이면 사용자에게 경고한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "14/12/2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "t": {
+    "vi": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có Nvidia tham gia",
+    "en": "Perplexity raises funding at $35 billion valuation with Nvidia's backing",
+    "zh": "Perplexity以350亿美元估值完成融资，英伟达参投",
+    "ko": "퍼플렉시티, 엔비디아 참여 속 350억 달러 가치로 투자 유치"
+   },
+   "s": {
+    "vi": "CEO Aravind Srinivas cho biết vòng gọi vốn mới có sự hậu thuẫn lớn từ Nvidia, quy mô chưa được công bố. Khách hàng doanh nghiệp hiện chiếm 48% doanh thu của Perplexity.",
+    "en": "CEO Aravind Srinivas said the new round had substantial backing from Nvidia, without disclosing its size. Enterprise customers now make up 48% of Perplexity's revenue.",
+    "zh": "CEO阿拉文德·斯里尼瓦斯表示，新一轮融资获得英伟达大力支持，金额未披露。企业客户目前占Perplexity收入的48%。",
+    "ko": "아라빈드 스리니바스 CEO는 이번 투자에 엔비디아가 크게 참여했다고 밝혔으며 규모는 공개하지 않았다. 기업 고객이 퍼플렉시티 매출의 48%를 차지한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "14/12/2026",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html",
+   "t": {
+    "vi": "Máy tính và điện thoại AI năm 2026: nhiều hứa hẹn, người mua chưa mặn mà",
+    "en": "AI PCs and phones in 2026: big push, lukewarm buyers",
+    "zh": "2026年AI电脑与手机：厂商猛推，买家冷淡",
+    "ko": "2026년 AI PC·스마트폰: 업계는 밀어붙였지만 소비자는 미지근"
+   },
+   "s": {
+    "vi": "Gartner dự báo máy tính AI chiếm hơn một nửa lượng PC xuất xưởng năm 2026, nhưng khảo sát của Omdia cho thấy chỉ 9% người dùng mua máy vì AI. Kính thông minh AI lại tăng mạnh, đạt 4,2 triệu chiếc trong nửa đầu năm, gấp hơn hai lần cùng kỳ.",
+    "en": "Gartner expects AI PCs to be over half of 2026 PC shipments, yet an Omdia survey found only 9% of buyers chose a PC mainly for AI. AI glasses grew fast, reaching 4.2 million units in the first half, more than double a year earlier.",
+    "zh": "Gartner预计AI电脑将占2026年PC出货量一半以上，但Omdia调查显示仅9%的用户主要因AI购机。AI眼镜增长迅猛，上半年出货420万副，同比增长一倍多。",
+    "ko": "가트너는 2026년 PC 출하량의 절반 이상을 AI PC로 예상했지만, 옴디아 조사에서 AI 때문에 구매했다는 응답은 9%에 그쳤다. 반면 AI 안경은 상반기 420만 대로 전년 대비 두 배 넘게 늘었다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "14/12/2026",
+   "source": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/",
+   "t": {
+    "vi": "Video TikTok của người hâm mộ sắp xuất hiện trên Disney+",
+    "en": "Fan-made TikTok videos are coming to Disney+",
+    "zh": "粉丝创作的TikTok视频即将登陆Disney+",
+    "ko": "팬이 만든 틱톡 영상, 디즈니+에 등장"
+   },
+   "s": {
+    "vi": "Từ cuối tuần này, Disney+ sẽ có mục TikTok on Disney+ với các video do người hâm mộ và nhà sáng tạo làm, mở đầu bằng chủ đề phim Avengers: Doomsday ra rạp ngày 18/12. Một số nhà sáng tạo TikTok cũng sẽ được mời vào chương trình đại sứ của Disney.",
+    "en": "Later this week Disney+ will launch TikTok on Disney+, featuring curated videos from fans and creators, starting with Avengers: Doomsday content ahead of its December 18 release. Select TikTok creators will also be invited to Disney's creator ambassador program.",
+    "zh": "本周晚些时候，Disney+将推出“TikTok on Disney+”专区，展示精选粉丝和创作者视频，首批内容围绕12月18日上映的《复仇者联盟：毁灭日》。部分TikTok创作者还将受邀加入迪士尼创作者大使计划。",
+    "ko": "이번 주 후반 디즈니+는 팬과 크리에이터의 영상을 모은 'TikTok on Disney+'를 선보이며, 첫 콘텐츠는 12월 18일 개봉하는 '어벤져스: 둠스데이'다. 일부 틱톡 크리에이터는 디즈니 크리에이터 앰배서더 프로그램에 초대된다."
+   }
+  },
   {
    "cat": "news",
    "d": "14/12/2026",
@@ -737,168 +899,6 @@
     "en": "TrendForce expects fourth-quarter DRAM prices to rise 10 to 15 percent, so some mid-range PCs may drop from 16GB to 8GB of RAM. Rumors also say the older RTX 3070 Ti may return to production, though Nvidia has not confirmed it.",
     "zh": "TrendForce预计第四季度DRAM价格上涨10%至15%，部分中端电脑可能从16GB内存降到8GB。另有传闻称旧款RTX 3070 Ti将恢复生产，但英伟达尚未证实。",
     "ko": "트렌드포스는 4분기 D램 가격이 10~15% 오를 것으로 전망해, 일부 중급 PC의 램이 16GB에서 8GB로 줄 수 있습니다. 구형 RTX 3070 Ti 재생산 소문도 있지만 엔비디아는 확인하지 않았습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "12/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nhieu-cong-nghe-dung-lai-truoc-khi-den-doanh-nghiep-vi-thieu-kinh-phi-kiem-chung-5155427.html",
-   "t": {
-    "vi": "Nhiều công nghệ Việt không đến được doanh nghiệp vì thiếu tiền làm mẫu thử",
-    "en": "Many Vietnamese technologies never reach businesses for lack of prototype funding",
-    "zh": "越南许多技术因缺乏样机验证资金而难以进入企业",
-    "ko": "베트남 기술 상당수, 시제품 자금 부족으로 기업에 못 닿아"
-   },
-   "s": {
-    "vi": "Tại Techfest 2026 ở Hà Nội, các nhà khoa học cho biết nhóm nghiên cứu thường thiếu kinh phí làm mẫu thử nên khó bán công nghệ cho doanh nghiệp. Tỷ lệ thương mại hóa bằng sáng chế ở Việt Nam chỉ khoảng 0,1%, thế giới khoảng 5%.",
-    "en": "At Techfest 2026 in Hanoi, scientists said research teams often lack money to build prototypes, making it hard to sell technology to companies. Vietnam's patent commercialization rate is about 0.1 percent, versus about 5 percent worldwide.",
-    "zh": "在河内举行的2026年Techfest上，科学家表示研究团队常缺乏制作样机的经费，难以向企业转让技术。越南专利商业化率仅约0.1%，而全球约为5%。",
-    "ko": "하노이 테크페스트 2026에서 과학자들은 연구팀이 시제품 제작 자금이 부족해 기업에 기술을 팔기 어렵다고 밝혔습니다. 베트남의 특허 상용화율은 약 0.1%로 세계 평균 약 5%에 크게 못 미칩니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "12/12/2026",
-   "source": "Modern Diplomacy (Reuters)",
-   "url": "https://moderndiplomacy.eu/2026/12/12/ryanair-and-wizz-air-among-european-airlines-hit-by-data-breaches",
-   "t": {
-    "vi": "Hơn 575.000 hành khách Ryanair, Wizz Air, Jet2 bị lộ dữ liệu",
-    "en": "Data of over 575,000 Ryanair, Wizz Air and Jet2 passengers exposed",
-    "zh": "瑞安航空、威兹航空和Jet2逾57.5万名乘客数据泄露",
-    "ko": "라이언에어·위즈에어·제트2 승객 57만5천여 명 정보 유출"
-   },
-   "s": {
-    "vi": "Các vụ tấn công qua đơn vị xử lý thanh toán APEXX làm lộ tên, liên lạc và mã đặt chỗ của khoảng 500.000 khách Ryanair, cùng 75.000 khách Jet2. Wizz Air cho biết một số tài khoản bị truy cập trái phép nhưng không lộ mật khẩu hay thẻ.",
-    "en": "Attacks through payment processor APEXX exposed names, contact details and booking codes of about 500,000 Ryanair passengers and 75,000 Jet2 customers. Wizz Air said some accounts were accessed without permission, but no passwords or cards were exposed.",
-    "zh": "通过支付服务商APEXX发起的攻击泄露了约50万名瑞安航空乘客和7.5万名Jet2客户的姓名、联系方式和订票码。威兹航空称部分账户遭未授权访问，但密码和银行卡信息未泄露。",
-    "ko": "결제 대행사 APEXX를 통한 공격으로 라이언에어 승객 약 50만 명과 제트2 고객 7만5천 명의 이름, 연락처, 예약 번호가 유출됐습니다. 위즈에어는 일부 계정이 무단 접속됐지만 비밀번호나 카드 정보는 유출되지 않았다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/12/2026",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang",
-   "t": {
-    "vi": "Anthropic nhận 10 tỷ USD từ Nvidia nhưng vẫn ủng hộ hạn chế bán chip cho Trung Quốc",
-    "en": "Anthropic took $10 billion from Nvidia but still backs China chip limits",
-    "zh": "Anthropic获英伟达100亿美元投资，仍支持限制对华芯片出口",
-    "ko": "앤트로픽, 엔비디아 100억 달러 투자 받고도 대중 칩 수출 제한 지지"
-   },
-   "s": {
-    "vi": "Chủ tịch Anthropic Daniela Amodei cho biết công ty vẫn coi kiểm soát xuất khẩu chip là chính sách đúng, dù Nvidia vừa đầu tư 10 tỷ USD. Khoản này nằm trong đợt phát hành riêng lẻ 26 tỷ USD đi kèm đợt IPO của Anthropic.",
-    "en": "Anthropic president Daniela Amodei said the company still sees chip export controls as good policy, even after Nvidia invested 10 billion dollars. The stake was part of a 26 billion dollar private placement alongside Anthropic's IPO.",
-    "zh": "Anthropic总裁丹妮拉·阿莫迪表示，尽管英伟达刚投资100亿美元，公司仍认为芯片出口管制是正确的政策。这笔投资是Anthropic上市时260亿美元私募配售的一部分。",
-    "ko": "앤트로픽 다니엘라 아모데이 사장은 엔비디아가 100억 달러를 투자했지만 칩 수출 통제는 여전히 옳은 정책이라고 밝혔습니다. 이 투자는 앤트로픽 상장과 함께 진행된 260억 달러 규모 사모 배정의 일부입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/12/2026",
-   "source": "VietnamPlus",
-   "url": "https://vietnamplus.vn/thanh-nien-chau-phi-lo-ngai-tac-dong-cua-ai-doi-voi-co-hoi-viec-lam-post1154136.vnp",
-   "t": {
-    "vi": "Gần một nửa thanh niên châu Phi cho rằng AI khiến tìm việc khó hơn",
-    "en": "Nearly half of young Africans say AI makes job hunting harder",
-    "zh": "近半非洲青年认为AI让求职更难",
-    "ko": "아프리카 청년 절반 가까이 \"AI로 구직 더 어려워져\""
-   },
-   "s": {
-    "vi": "Khảo sát gần 5.000 người trẻ tại 16 nước châu Phi cho thấy 35% dùng AI mỗi ngày và 46% nói AI làm việc tìm kiếm việc làm khó hơn. 81% cho rằng kiếm việc ở nước mình rất khó.",
-    "en": "A survey of nearly 5,000 young people in 16 African countries found 35 percent use AI daily and 46 percent say it makes finding work harder. 81 percent said jobs are hard to find in their country.",
-    "zh": "一项覆盖16个非洲国家近5000名青年的调查显示，35%的人每天使用AI，46%认为AI让找工作更难。81%表示在本国很难找到工作。",
-    "ko": "아프리카 16개국 청년 약 5천 명 조사에서 35%가 매일 AI를 쓰고, 46%는 AI 때문에 구직이 더 어려워졌다고 답했습니다. 81%는 자국에서 일자리 찾기가 어렵다고 했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "12/12/2026",
-   "source": "ABC7 (Yahoo News)",
-   "url": "https://yahoo.com/news/us/articles/24-orange-county-schools-sue-193100257.html",
-   "t": {
-    "vi": "24 khu học chánh ở California kiện Meta, TikTok, YouTube, Snapchat",
-    "en": "24 California school districts sue Meta, TikTok, YouTube and Snapchat",
-    "zh": "加州24个学区起诉Meta、TikTok、YouTube和Snapchat",
-    "ko": "캘리포니아 24개 교육구, 메타·틱톡·유튜브·스냅챗 제소"
-   },
-   "s": {
-    "vi": "24 trên 28 khu học chánh ở quận Orange, Mỹ đã tham gia vụ kiện liên bang, cáo buộc các mạng xã hội góp phần gây khủng hoảng sức khỏe tinh thần học sinh. Hơn 1.000 khu học chánh trên cả nước đang là nguyên đơn.",
-    "en": "Twenty-four of Orange County's 28 school districts joined a federal lawsuit accusing social media companies of fueling a student mental health crisis. More than 1,000 districts nationwide are plaintiffs.",
-    "zh": "美国橙县28个学区中有24个加入联邦诉讼，指控社交媒体公司加剧学生心理健康危机。全美已有1000多个学区成为原告。",
-    "ko": "미국 오렌지카운티 28개 교육구 중 24곳이 소셜미디어 기업이 학생 정신건강 위기를 키웠다는 연방 소송에 합류했습니다. 전국적으로 1천 개가 넘는 교육구가 원고로 참여하고 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "12/12/2026",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/sap-bay-ai-livestream-hon-400-ty-dong-boc-hoi-post1902243.tpo",
-   "t": {
-    "vi": "Ứng dụng 'AI livestream bán hàng' lừa hơn 400 tỷ đồng",
-    "en": "'AI livestream sales' app scam takes over 400 billion dong",
-    "zh": "“AI直播带货”应用诈骗逾4000亿越南盾",
-    "ko": "'AI 라이브 판매' 앱 사기로 4천억 동 넘게 피해"
-   },
-   "s": {
-    "vi": "Công an Nghệ An cho biết nhóm vận hành ứng dụng TATAO LIVE hứa trả hoa hồng khi dùng AI livestream bán hàng, rồi khóa rút tiền từ tháng 4. Thiệt hại ban đầu hơn 400 tỷ đồng, 7 bị can đã bị khởi tố.",
-    "en": "Nghe An police said the group behind the TATAO LIVE app promised commissions for AI livestream selling, then froze withdrawals in April. Initial losses exceed 400 billion dong, and seven suspects have been charged.",
-    "zh": "乂安省警方称，TATAO LIVE应用的运营团伙以AI直播带货佣金为诱饵，4月起冻结提现。初步损失超过4000亿越南盾，7名嫌疑人已被起诉。",
-    "ko": "응에안성 경찰은 TATAO LIVE 앱 운영 조직이 AI 라이브 판매 수수료를 미끼로 투자를 받은 뒤 4월부터 출금을 막았다고 밝혔습니다. 피해액은 4천억 동이 넘고 7명이 기소됐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "12/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-   "t": {
-    "vi": "SpaceX xây tường cao 20 mét quanh trung tâm dữ liệu để giảm tiếng ồn",
-    "en": "SpaceX builds a 64-foot wall around its data center to cut noise",
-    "zh": "SpaceX在数据中心周围修建20米高墙以降低噪音",
-    "ko": "SpaceX, 소음 줄이려 데이터센터 주변에 20m 높이 벽 건설"
-   },
-   "s": {
-    "vi": "SpaceX đang xây bức tường cao sáu tầng quanh nhà máy điện cấp cho trung tâm dữ liệu Colossus ở bang Mississippi, dự kiến xong cuối tháng 1. Người dân quanh đó vẫn lo về khí thải, vì tường chỉ giảm được tiếng ồn.",
-    "en": "SpaceX is building a six-story wall around the power plant feeding its Colossus data centers in Mississippi, due by late January. Neighbors remain worried about emissions, since a wall only reduces noise.",
-    "zh": "SpaceX正在密西西比州为Colossus数据中心供电的电厂周围修建六层楼高的围墙，预计1月底完工。附近居民仍担心废气排放，因为围墙只能减少噪音。",
-    "ko": "SpaceX가 미시시피주 콜로서스 데이터센터에 전력을 공급하는 발전소 주변에 6층 높이 벽을 짓고 있으며 1월 말 완공 예정입니다. 벽은 소음만 줄일 수 있어 주민들은 여전히 배출가스를 우려합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-   "t": {
-    "vi": "Đồng sáng lập Anthropic tặng cổ phần trị giá 2,4 tỷ USD cho trẻ em Mỹ",
-    "en": "Anthropic co-founder gives $2.4 billion in stock to American kids",
-    "zh": "Anthropic联合创始人向美国儿童捐赠价值24亿美元股份",
-    "ko": "앤트로픽 공동창업자, 미국 아이들에게 24억 달러 주식 기부"
-   },
-   "s": {
-    "vi": "Tom Brown và vợ sẽ chia một phần cổ phiếu Anthropic cho gần 20 triệu trẻ em Mỹ sinh từ 2022 đến 2026 qua tài khoản tiết kiệm dành cho trẻ. Món quà chiếm khoảng 8% số cổ phần ông nắm giữ sau khi công ty lên sàn.",
-    "en": "Tom Brown and his wife will share part of their Anthropic stock with nearly 20 million American children born from 2022 to 2026 via children's savings accounts. The gift is about 8% of his shares after the IPO.",
-    "zh": "汤姆·布朗夫妇将通过儿童储蓄账户，把部分Anthropic股票分给2022至2026年出生的近2000万美国儿童。这约占他上市后持股的8%。",
-    "ko": "톰 브라운 부부는 아동 저축 계좌를 통해 2022~2026년생 미국 어린이 약 2천만 명에게 앤트로픽 주식 일부를 나눠 줍니다. 이는 상장 후 그의 보유 지분의 약 8%입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "12/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-   "t": {
-    "vi": "Threads ra mắt tính năng Bạn thân giống Instagram",
-    "en": "Threads launches its own Close Friends feature",
-    "zh": "Threads推出类似Instagram的“密友”功能",
-    "ko": "스레드, 인스타그램 같은 '친한 친구' 기능 출시"
-   },
-   "s": {
-    "vi": "Người dùng Threads có thể đăng bài chỉ cho danh sách tối đa 50 bạn bè, bài đăng được đánh dấu ngôi sao xanh. Tính năng hướng tới các chia sẻ riêng tư hơn thay vì nhắn tin.",
-    "en": "Threads users can now post only to a Friends list of up to 50 people, marked with a green star. The feature targets more personal sharing rather than messaging.",
-    "zh": "Threads用户现在可以只向最多50人的好友名单发帖，帖子带绿色星标。该功能面向更私密的分享，而非私信。",
-    "ko": "스레드 사용자는 이제 최대 50명의 친구 목록에만 게시물을 올릴 수 있으며 초록색 별로 표시됩니다. 메시지가 아닌 더 개인적인 공유를 위한 기능입니다."
    }
   }
  ]
