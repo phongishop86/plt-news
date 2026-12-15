@@ -1,6 +1,215 @@
 {
- "updated": "15/12/2026",
+ "updated": "16/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "03:49",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "t": {
+    "vi": "Mã độc tự lây lan 'AI-Hulud' nhắm vào trợ lý lập trình AI",
+    "en": "Self-spreading 'AI-Hulud' malware targets AI coding agents",
+    "zh": "自我传播的“AI-Hulud”恶意软件瞄准AI编程助手",
+    "ko": "자가 확산 악성코드 'AI-Hulud', AI 코딩 에이전트 노려"
+   },
+   "s": {
+    "vi": "Công ty bảo mật Air phát hiện mã độc AI-Hulud cài lệnh độc vào các tệp cấu hình mà trợ lý lập trình AI đọc mỗi khi khởi động, như Agents.md hay Claude.md. Đến nay nó đã lan sang 385 kho mã thuộc 50 tài khoản.",
+    "en": "Security firm Air found AI-Hulud, malware that plants instructions in config files such as Agents.md or Claude.md that AI coding agents read at startup. It has so far spread to 385 repositories across 50 accounts.",
+    "zh": "安全公司Air发现名为AI-Hulud的恶意软件，它会在AI编程助手启动时读取的配置文件（如Agents.md、Claude.md）中植入指令。目前已扩散至50个账户下的385个代码库。",
+    "ko": "보안업체 Air는 AI 코딩 에이전트가 시작할 때 읽는 Agents.md, Claude.md 같은 설정 파일에 명령을 심는 악성코드 AI-Hulud를 발견했습니다. 지금까지 50개 계정의 저장소 385곳으로 퍼졌습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "16/12/2026",
+   "h": "03:28",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "t": {
+    "vi": "Tuesday Labs bán robot hình người mini Voxel giá 20.000 USD cho gia đình",
+    "en": "Tuesday Labs pitches $20,000 mini humanoid Voxel for homes",
+    "zh": "Tuesday Labs推出售价2万美元的家用迷你人形机器人Voxel",
+    "ko": "Tuesday Labs, 2만 달러 가정용 소형 휴머노이드 '복셀' 선보여"
+   },
+   "s": {
+    "vi": "Startup Tuesday Labs chọn hướng làm robot dễ thương, biết nhảy và đập tay, để đưa AI vật lý vào nhà dù robot chưa dọn dẹp tốt. Voxel giá 20.000 USD, dự kiến giao năm 2028.",
+    "en": "Startup Tuesday Labs is betting that a cute robot that dances and fist-bumps can bring physical AI into homes, even before it can tidy up well. Voxel costs $20,000 with delivery planned for 2028.",
+    "zh": "初创公司Tuesday Labs押注可爱、会跳舞和碰拳的机器人能让实体AI更快进入家庭，尽管它还不擅长整理家务。Voxel售价2万美元，预计2028年交付。",
+    "ko": "스타트업 Tuesday Labs는 춤추고 주먹 인사를 하는 귀여운 로봇으로 피지컬 AI를 가정에 들이려 합니다. 아직 정리 정돈은 서툴며, 복셀 가격은 2만 달러이고 2028년 배송 예정입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "16/12/2026",
+   "h": "02:48",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "t": {
+    "vi": "Tác tử AI gặp vấn đề 'việc vặt': càng đông càng kém hiệu quả",
+    "en": "AI agents run into a busywork problem as teams grow",
+    "zh": "AI智能体陷入“忙碌无效”难题：数量越多效率越低",
+    "ko": "AI 에이전트의 '잡무' 문제: 많을수록 효율 떨어져"
+   },
+   "s": {
+    "vi": "Theo báo cáo của Anthropic, có lúc khoảng 43.000 tác tử AI chạy cùng lúc trong nội bộ, và một nhóm tác tử đã xin phép tác tử khác hơn 61.000 lần trong một ngày. Nghiên cứu nhỏ khác cho thấy một tác tử làm riêng có thể hiệu quả hơn cả nhóm năm tác tử.",
+    "en": "An Anthropic report says about 43,000 agents ran at once internally, and one agent team asked another for permission over 61,000 times in a day. A separate small study found single agents beat five-agent swarms.",
+    "zh": "Anthropic报告称，其内部曾同时运行约4.3万个智能体，某个智能体团队一天内向另一智能体请求许可超过6.1万次。另一项小型研究发现，单个智能体的表现优于五个智能体组成的群组。",
+    "ko": "Anthropic 보고서에 따르면 내부에서 한때 약 4만 3천 개 에이전트가 동시에 돌았고, 한 에이전트 팀은 하루에 6만 1천 번 넘게 다른 에이전트에 허락을 구했습니다. 다른 소규모 연구에서는 단일 에이전트가 5개 에이전트 무리보다 나았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "01:05",
+   "source": "AlexTech.ai (Samsung)",
+   "url": "https://www.alextech.ai/en/news/samsung-is-building-ufs-50-to-speed-up-on-device-ai",
+   "t": {
+    "vi": "Samsung công bố bộ nhớ UFS 5.0 tăng tốc AI trên điện thoại",
+    "en": "Samsung details UFS 5.0 storage to speed up on-device AI",
+    "zh": "三星公布UFS 5.0存储，为端侧AI提速",
+    "ko": "삼성, 온디바이스 AI 가속할 UFS 5.0 공개"
+   },
+   "s": {
+    "vi": "UFS 5.0 đọc tới 10,8 GB/giây, ghi 9,5 GB/giây, tiết kiệm điện hơn khoảng 40% so với UFS 4.1 và hỗ trợ tới 1 TB. Samsung dự kiến thiết bị đầu tiên dùng chip này ra mắt đầu năm 2027.",
+    "en": "UFS 5.0 reads up to 10.8 GB/s, writes up to 9.5 GB/s, is about 40% more power-efficient than UFS 4.1 and supports up to 1 TB. Samsung expects the first devices in early 2027.",
+    "zh": "UFS 5.0读取速度最高10.8 GB/秒，写入9.5 GB/秒，能效比UFS 4.1提升约40%，容量最高1TB。三星预计首批设备将于2027年初上市。",
+    "ko": "UFS 5.0은 읽기 최대 10.8GB/s, 쓰기 9.5GB/s로 UFS 4.1보다 전력 효율이 약 40% 높고 최대 1TB를 지원합니다. 삼성은 첫 탑재 기기를 2027년 초로 예상합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "15/12/2026",
+   "h": "23:30",
+   "source": "Kenh14",
+   "url": "https://kenh14.vn/nguoi-dan-thuong-xuyen-nhan-tin-qua-zalo-facebook-chu-y-thong-bao-moi-tu-cong-an-215261215221548914.chn",
+   "t": {
+    "vi": "Công an cảnh báo link 'tài liệu miễn phí' lừa chiếm tài khoản Zalo, Facebook",
+    "en": "Police warn of 'free study materials' links used to hijack Zalo and Facebook accounts",
+    "zh": "越南警方提醒：“免费资料”链接被用于盗取Zalo和Facebook账号",
+    "ko": "베트남 경찰, '무료 자료' 링크로 잘로·페이스북 계정 탈취 경고"
+   },
+   "s": {
+    "vi": "Kẻ gian phát tán đường link đề thi, tài liệu miễn phí trong các nhóm Zalo, Facebook, dẫn tới trang đăng nhập giả để lấy mật khẩu và mã OTP rồi chiếm tài khoản vay tiền người quen. Công an khuyên không bấm link lạ, không đưa OTP và bật xác thực hai lớp.",
+    "en": "Scammers share links to free exam papers in Zalo and Facebook groups that lead to fake login pages stealing passwords and OTPs, then use the accounts to borrow money from contacts. Police advise avoiding unknown links, never sharing OTPs and turning on two-factor authentication.",
+    "zh": "骗子在Zalo和Facebook群组中散布免费试题链接，引导至虚假登录页窃取密码和验证码，再用账号向亲友借钱。警方建议勿点陌生链接、不泄露验证码并开启双重验证。",
+    "ko": "사기범들이 잘로·페이스북 그룹에 무료 시험지 링크를 퍼뜨려 가짜 로그인 페이지로 비밀번호와 OTP를 빼낸 뒤 지인에게 돈을 빌립니다. 경찰은 낯선 링크 금지, OTP 공유 금지, 2단계 인증 사용을 권고했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "15/12/2026",
+   "h": "22:02",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+   "t": {
+    "vi": "Amazon mở rộng giao hàng 30 phút tới hơn 300 thành phố Mỹ",
+    "en": "Amazon expands 30-minute delivery to 300+ US cities and towns",
+    "zh": "亚马逊将30分钟送达服务扩展至美国300多个城镇",
+    "ko": "아마존, 30분 배송 미국 300여 개 도시로 확대"
+   },
+   "s": {
+    "vi": "Dịch vụ Amazon Now có mặt ở hơn 300 thành phố tại 18 bang, phí 3,99 USD cho hội viên Prime và miễn phí đơn trên 25 USD ở hầu hết khu vực đến cuối năm. Amazon cũng tuyển hơn 300.000 lao động thời vụ mùa lễ.",
+    "en": "Amazon Now reaches more than 300 cities in 18 states, costing Prime members $3.99 per order, with orders over $25 free in most areas through year-end. Amazon also hired over 300,000 seasonal workers.",
+    "zh": "Amazon Now已覆盖18个州的300多个城镇，Prime会员每单3.99美元，年底前多数地区满25美元免运费。亚马逊还招聘了30多万名季节性员工。",
+    "ko": "아마존 나우는 18개 주 300여 개 도시로 확대되며 프라임 회원은 주문당 3.99달러, 연말까지 대부분 지역에서 25달러 이상 주문은 무료입니다. 아마존은 시즌 인력도 30만 명 넘게 채용했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "15/12/2026",
+   "h": "21:28",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+   "t": {
+    "vi": "MetLife xác nhận dữ liệu khách hàng Mỹ bị đánh cắp sau vụ tấn công mạng",
+    "en": "MetLife confirms US customer data stolen in November cyberattack",
+    "zh": "大都会人寿确认11月网络攻击致美国客户数据被盗",
+    "ko": "메트라이프, 11월 사이버 공격으로 미국 고객 정보 유출 확인"
+   },
+   "s": {
+    "vi": "Hãng bảo hiểm MetLife báo cáo lên cơ quan chứng khoán Mỹ rằng tin tặc đã lấy thông tin trên cổng phúc lợi nhóm sau vụ tấn công ngày 18/11. Số người bị ảnh hưởng chưa rõ, trong khi ngành bảo hiểm Mỹ đang hứng nhiều vụ tấn công.",
+    "en": "Insurer MetLife told US regulators that hackers took information from its group benefits portal in a November 18 attack. How many people are affected is unclear, amid a wave of attacks on US insurers.",
+    "zh": "保险公司大都会人寿向美国监管机构报告，黑客在11月18日的攻击中窃取了其团体福利门户的信息。受影响人数尚不清楚，美国保险业正遭遇一波攻击。",
+    "ko": "보험사 메트라이프는 11월 18일 공격으로 단체 복리후생 포털 정보가 유출됐다고 미국 당국에 보고했습니다. 피해 규모는 불분명하며 미국 보험업계에 공격이 잇따르고 있습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "15/12/2026",
+   "h": "21:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "t": {
+    "vi": "Freebuff gọi vốn 15 triệu USD, dùng quảng cáo để AI miễn phí cho người dùng",
+    "en": "Freebuff raises $15M betting ads can pay for free AI tools",
+    "zh": "Freebuff融资1500万美元，押注广告支撑免费AI工具",
+    "ko": "프리버프, 광고로 무료 AI 도구 운영… 1,500만 달러 유치"
+   },
+   "s": {
+    "vi": "Startup Freebuff cung cấp trợ lý AI và công cụ lập trình miễn phí, kiếm tiền bằng quảng cáo, hiện có hơn 1 triệu người dùng. Doanh thu năm ước tính 7,5 triệu USD và tăng khoảng 10% mỗi tuần.",
+    "en": "Freebuff offers a free AI assistant and coding agent paid for by ads, and says it has over 1 million users. Its annual revenue run rate is $7.5 million, growing about 10% a week.",
+    "zh": "Freebuff提供由广告支撑的免费AI助手和编程工具，称用户已超100万。其年化收入约750万美元，每周增长约10%。",
+    "ko": "프리버프는 광고 수익으로 무료 AI 비서와 코딩 에이전트를 제공하며 사용자가 100만 명을 넘었다고 밝혔습니다. 연간 매출 규모는 750만 달러로 매주 약 10% 성장 중입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "15/12/2026",
+   "h": "20:12",
+   "source": "GlobeNewswire (Vereigen Media)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421543/0/en/ai-in-b2b-marketing-report-finds-95-adoption-but-only-8-of-marketers-have-reached-advanced-implementation.html",
+   "t": {
+    "vi": "95% marketer B2B đã dùng AI nhưng chỉ 8% dùng ở mức chuyên sâu",
+    "en": "95% of B2B marketers use AI, but only 8% at an advanced level",
+    "zh": "95%的B2B营销人员使用AI，但仅8%达到高级应用",
+    "ko": "B2B 마케터 95% AI 사용, 고급 활용은 8%뿐"
+   },
+   "s": {
+    "vi": "Báo cáo của Vereigen Media cho thấy gần như mọi doanh nghiệp B2B đã đưa AI vào marketing, nhưng chỉ 41% chứng minh được hiệu quả đầu tư. Bài học: cần chiến lược rõ ràng thay vì chỉ dùng thử công cụ.",
+    "en": "A Vereigen Media report finds nearly all B2B firms use AI in marketing, but only 41% can show a return on investment. The takeaway is that clear strategy matters more than trying tools.",
+    "zh": "Vereigen Media报告显示，几乎所有B2B企业都在营销中使用AI，但只有41%能证明投资回报。关键在于明确战略，而非仅试用工具。",
+    "ko": "Vereigen Media 보고서에 따르면 거의 모든 B2B 기업이 마케팅에 AI를 쓰지만 투자 성과를 입증한 곳은 41%에 그쳤습니다. 도구 시험보다 명확한 전략이 중요하다는 의미입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "15/12/2026",
+   "h": "19:24",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "t": {
+    "vi": "Claude cho phép tự tạo widget màn hình chính trên iPhone và Android",
+    "en": "Claude now lets users create home screen widgets on iOS and Android",
+    "zh": "Claude支持在iOS和安卓上自建桌面小组件",
+    "ko": "클로드, iOS·안드로이드 홈 화면 위젯 직접 제작 지원"
+   },
+   "s": {
+    "vi": "Người dùng chỉ cần mô tả, Claude sẽ dựng widget chạy ngay trên điện thoại mà không cần qua kho ứng dụng. Tính năng dành cho gói Pro, Max và Ultra, cần Android 12 hoặc iOS 26.4 trở lên.",
+    "en": "Users describe a widget and Claude builds it to run on the phone without an app store. It is for Pro, Max and Ultra subscribers on Android 12 or iOS 26.4 and later.",
+    "zh": "用户只需描述需求，Claude即可生成直接在手机上运行的小组件，无需经过应用商店。该功能面向Pro、Max和Ultra订阅用户，需安卓12或iOS 26.4及以上。",
+    "ko": "사용자가 설명하면 클로드가 앱스토어 없이 휴대폰에서 바로 작동하는 위젯을 만들어 줍니다. 프로·맥스·울트라 구독자 대상이며 안드로이드 12 또는 iOS 26.4 이상이 필요합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "15/12/2026",
+   "h": "16:30",
+   "source": "U.S. Chamber of Commerce",
+   "url": "https://www.uschamber.com/economy/small-businesses-using-ai-are-more-optimistic-about-the-economy-hiring-and-investment-heading-into-2027",
+   "t": {
+    "vi": "74% doanh nghiệp nhỏ Mỹ dùng AI, nhóm này lạc quan và tuyển người nhiều hơn",
+    "en": "74% of US small businesses use AI, and users are more upbeat on hiring",
+    "zh": "74%的美国小企业使用AI，用户对招聘更乐观",
+    "ko": "미국 소기업 74% AI 사용… 사용 기업이 채용에 더 적극적"
+   },
+   "s": {
+    "vi": "Khảo sát quý IV của Phòng Thương mại Mỹ cho thấy doanh nghiệp nhỏ dùng AI có tỷ lệ tăng tuyển dụng 23%, so với 9% ở nhóm không dùng. Họ cũng có kế hoạch đầu tư cao hơn, 44% so với 25%.",
+    "en": "The US Chamber's Q4 survey shows 23% of small firms using AI increased hiring, versus 9% of non-users. They are also more likely to plan investment, 44% versus 25%.",
+    "zh": "美国商会第四季度调查显示，使用AI的小企业中有23%增加了招聘，而未使用者仅9%。前者计划投资的比例也更高，为44%对25%。",
+    "ko": "미국 상공회의소 4분기 조사에서 AI를 쓰는 소기업의 23%가 채용을 늘린 반면 미사용 기업은 9%였습니다. 투자 계획 비율도 44% 대 25%로 더 높았습니다."
+   }
+  },
   {
    "cat": "social",
    "d": "15/12/2026",
@@ -697,24 +906,6 @@
   },
   {
    "cat": "tech",
-   "d": "12/12/2026",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
-   "t": {
-    "vi": "Googlebook nhận bản cập nhật tháng 12 với 4 tính năng mới",
-    "en": "Googlebook gets four new features in December update",
-    "zh": "Googlebook 12月更新带来四项新功能",
-    "ko": "구글북 12월 업데이트로 4가지 새 기능 추가"
-   },
-   "s": {
-    "vi": "Google đang dần phát hành bản cập nhật cho Googlebook, gồm ứng dụng Text làm mới, ghim thư mục và hỗ trợ ổ mạng SMB, hỗ trợ tay cầm chơi game và giao diện chuyển màn hình ảo mới.",
-    "en": "Google is gradually rolling out a Googlebook update with a revamped Text app, folder pinning and SMB network shares, gamepad support and a redesigned virtual desktop switcher.",
-    "zh": "谷歌正逐步推送Googlebook更新，包括改版的文本应用、文件夹固定与SMB网络共享、游戏手柄支持以及全新的虚拟桌面切换界面。",
-    "ko": "구글이 구글북 업데이트를 순차 배포 중이며, 새로워진 텍스트 앱, 폴더 고정과 SMB 네트워크 공유, 게임패드 지원, 새 가상 데스크톱 전환 화면이 포함됩니다."
-   }
-  },
-  {
-   "cat": "tech",
    "d": "13/12/2026",
    "source": "Sammy Fans",
    "url": "https://sammyfans.com/2026/12/13/samsung-december-2026-security-update-tracker",
@@ -729,186 +920,6 @@
     "en": "The December patch has reached the Galaxy S26 series in Korea, Europe and India and the S25 series in Korea, Europe and the US, with the Tab S9 line starting in Korea.",
     "zh": "12月补丁已推送至韩国、欧洲和印度的Galaxy S26系列，以及韩国、欧洲和美国的S25系列，Tab S9平板率先在韩国获得更新。",
     "ko": "12월 패치가 한국·유럽·인도의 갤럭시 S26 시리즈와 한국·유럽·미국의 S25 시리즈에 배포됐고, 탭 S9은 한국에서 먼저 시작됐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "13/12/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/cong-nghe/diem-tuan-iphone-21-galaxy-s27-lo-thong-tin-moi-20261213004443726.htm",
-   "t": {
-    "vi": "Lượng điện thoại xuất xưởng quý III giảm kỷ lục 21%",
-    "en": "Q3 smartphone shipments fall a record 21%",
-    "zh": "第三季度智能手机出货量创纪录下滑21%",
-    "ko": "3분기 스마트폰 출하량 사상 최대 21% 감소"
-   },
-   "s": {
-    "vi": "Theo IDC, điện thoại xuất xưởng quý III còn khoảng 258 triệu máy, giảm 21,2% so với cùng kỳ do giá chip nhớ tăng mạnh; tại Việt Nam, Starlink giảm 50% giá bộ thiết bị.",
-    "en": "IDC says Q3 smartphone shipments fell 21.2% to about 258 million units as memory prices soared, while Starlink halved its kit price in Vietnam.",
-    "zh": "IDC数据显示，受内存价格飙升影响，第三季度智能手机出货量降至约2.58亿部，同比下降21.2%；Starlink在越南将设备套件价格减半。",
-    "ko": "IDC에 따르면 메모리 가격 급등으로 3분기 스마트폰 출하량이 약 2억 5,800만 대로 21.2% 줄었고, 스타링크는 베트남에서 장비 가격을 절반으로 내렸습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "13/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nghin-nguoi-dan-trai-nghiem-cong-nghe-tai-trien-lam-techfest-5155601.html",
-   "t": {
-    "vi": "Hàng nghìn người trải nghiệm công nghệ tại triển lãm Techfest quanh hồ Gươm",
-    "en": "Thousands try out technology at Techfest exhibition by Hoan Kiem Lake",
-    "zh": "数千人在还剑湖畔Techfest展会体验科技",
-    "ko": "호안끼엠 호수 테크페스트 전시회에서 수천 명이 기술 체험"
-   },
-   "s": {
-    "vi": "Triển lãm ngoài trời Techfest Việt Nam 2026 với hơn 400 gian hàng trên phố đi bộ hồ Gươm thu hút đông đảo người dân trong ngày cuối, 13/12.",
-    "en": "The open-air Techfest Vietnam 2026 exhibition, with over 400 booths on Hanoi's lakeside walking street, drew big crowds on its final day, December 13.",
-    "zh": "越南2026科技节户外展览在河内还剑湖步行街设有400多个展位，于12月13日最后一天吸引大批民众。",
-    "ko": "하노이 호안끼엠 보행자 거리에 400여 개 부스를 둔 테크페스트 베트남 2026 야외 전시회가 마지막 날인 12월 13일 많은 시민을 끌어모았습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "13/12/2026",
-   "source": "GenK",
-   "url": "https://genk.vn/tu-hom-nay-13-12-loat-dien-thoai-se-khong-the-dang-nhap-ung-dung-ngan-hang-nay-de-chuyen-khoan-nap-rut-tien-165261213171746536.chn",
-   "t": {
-    "vi": "Từ 13/12, BIDV SmartBanking yêu cầu cập nhật, máy đời cũ có thể bị gián đoạn",
-    "en": "From Dec 13, BIDV SmartBanking requires update; older phones may be cut off",
-    "zh": "自12月13日起BIDV手机银行要求更新，旧手机或无法交易",
-    "ko": "12월 13일부터 BIDV 스마트뱅킹 업데이트 필수, 구형 폰은 거래 중단 가능"
-   },
-   "s": {
-    "vi": "BIDV yêu cầu khách dùng bản 5.3.17 trên iOS hoặc 5.3.16 trên Android, máy tối thiểu iOS 15 hoặc Android 9; bản cũ sẽ bị nhắc cập nhật hoặc gián đoạn giao dịch.",
-    "en": "BIDV requires app version 5.3.17 on iOS or 5.3.16 on Android, running at least iOS 15 or Android 9; older versions will be prompted to update or face disrupted transactions.",
-    "zh": "BIDV要求iOS使用5.3.17版、安卓使用5.3.16版，系统至少为iOS 15或安卓9；旧版本将被提示更新或交易中断。",
-    "ko": "BIDV는 iOS 5.3.17, 안드로이드 5.3.16 버전과 최소 iOS 15 또는 안드로이드 9를 요구하며, 구버전은 업데이트 안내를 받거나 거래가 중단될 수 있습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "13/12/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/khoa-hoc/ha-noi-ra-mat-quy-phat-trien-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-20261213074503208.htm",
-   "t": {
-    "vi": "Hà Nội ra mắt quỹ phát triển khoa học công nghệ và siêu ứng dụng iHanoi",
-    "en": "Hanoi launches science and innovation fund and iHanoi super app",
-    "zh": "河内推出科技创新发展基金和iHanoi超级应用",
-    "ko": "하노이, 과학기술혁신 기금과 iHanoi 슈퍼앱 출범"
-   },
-   "s": {
-    "vi": "Tối 12/12, Hà Nội ra mắt Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo HANSTIF, cùng siêu ứng dụng iHanoi và cổng chính sách HanoiNext.",
-    "en": "On the evening of December 12, Hanoi launched its HANSTIF science, technology and innovation fund, along with the iHanoi super app and the HanoiNext policy portal.",
-    "zh": "12月12日晚，河内推出HANSTIF科技与创新发展基金，同时发布iHanoi超级应用和HanoiNext政策门户。",
-    "ko": "12월 12일 저녁 하노이는 HANSTIF 과학기술혁신 발전기금과 함께 iHanoi 슈퍼앱, HanoiNext 정책 포털을 선보였습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "t": {
-    "vi": "Google được cho là tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor",
-    "en": "Google reportedly pauses work with data-labeling startup Mercor",
-    "zh": "据报道谷歌暂停与数据标注初创公司Mercor合作",
-    "ko": "구글, 데이터 라벨링 스타트업 머코어와 협업 일시 중단 보도"
-   },
-   "s": {
-    "vi": "Theo Forbes, Google, một trong những khách hàng lớn nhất của Mercor, đã tạm ngừng hợp tác; Mercor đang vướng cáo buộc giúp công ty AI Trung Quốc nhưng CEO phủ nhận.",
-    "en": "Forbes reports that Google, one of Mercor's biggest customers, has paused work with it; Mercor faces claims it helped Chinese AI firms, which its CEO denies.",
-    "zh": "据《福布斯》报道，Mercor最大客户之一谷歌已暂停合作；Mercor被指帮助中国AI企业，其CEO予以否认。",
-    "ko": "포브스에 따르면 머코어의 최대 고객 중 하나인 구글이 협업을 중단했으며, 머코어는 중국 AI 기업을 도왔다는 의혹을 받고 있으나 CEO는 이를 부인했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "13/12/2026",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/kinh-doanh/ai-co-the-de-doa-tuong-lai-cua-bitcoin-ra-sao-20261213062831387.htm",
-   "t": {
-    "vi": "Nỗi lo AI phá mã hóa đè nặng lên bitcoin",
-    "en": "Fears of AI cracking encryption weigh on bitcoin",
-    "zh": "AI破解加密的担忧拖累比特币",
-    "ko": "AI 암호 해독 우려에 비트코인 압박"
-   },
-   "s": {
-    "vi": "Bitcoin rơi từ hơn 126.000 USD xuống khoảng 41.000 USD đầu tháng 12, giữa lo ngại AI và máy tính lượng tử đe dọa mật mã; một số chuyên gia cho rằng rủi ro trước mắt vẫn chỉ là lý thuyết.",
-    "en": "Bitcoin fell from over $126,000 to about $41,000 in early December amid fears AI and quantum computing threaten its cryptography, though some experts call the near-term risk theoretical.",
-    "zh": "比特币从12.6万美元以上跌至12月初约4.1万美元，市场担忧AI和量子计算威胁其密码学安全，但部分专家认为近期风险仍属理论层面。",
-    "ko": "비트코인이 AI와 양자컴퓨터의 암호 위협 우려 속에 12만 6천 달러 이상에서 12월 초 약 4만 1천 달러로 떨어졌지만, 일부 전문가는 단기 위험은 이론적이라고 봅니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "12/12/2026",
-   "source": "Not a Tesla App",
-   "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
-   "t": {
-    "vi": "Trợ lý Grok trên xe Tesla có thể đọc và trả lời tin nhắn bằng giọng nói",
-    "en": "Grok in Tesla cars can now read and reply to texts by voice",
-    "zh": "特斯拉车载Grok可语音读取并回复短信",
-    "ko": "테슬라 차량 속 그록, 음성으로 문자 읽고 답장"
-   },
-   "s": {
-    "vi": "Bản cập nhật mùa lễ 2026 của Tesla cho Grok đọc to tin nhắn đến và soạn trả lời bằng giọng nói, có bước xác nhận trước khi gửi; Grok cũng lần đầu có trên xe dùng chip Intel.",
-    "en": "Tesla's 2026 holiday update lets Grok read incoming texts aloud and draft voice replies with a confirmation step, and brings Grok to Intel-based cars for the first time.",
-    "zh": "特斯拉2026假日更新让Grok朗读来信并语音起草回复，发送前需确认；Grok也首次登陆搭载英特尔芯片的车型。",
-    "ko": "테슬라 2026 홀리데이 업데이트로 그록이 수신 문자를 읽어주고 음성으로 답장 초안을 만들며, 전송 전 확인 단계를 거칩니다. 인텔 기반 차량에도 처음 탑재됩니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "12/12/2026",
-   "source": "Biometric Update",
-   "url": "https://www.biometricupdate.com/202612/what-alabama-got-from-tiktok-that-doj-left-out-of-its-300m-deal",
-   "t": {
-    "vi": "Bang Alabama buộc TikTok siết chuẩn ước tính tuổi người dùng",
-    "en": "Alabama makes TikTok tighten user age-estimation standards",
-    "zh": "美国阿拉巴马州要求TikTok收紧用户年龄估算标准",
-    "ko": "앨라배마주, 틱톡에 이용자 연령 추정 기준 강화 요구"
-   },
-   "s": {
-    "vi": "Thỏa thuận giữa Alabama và TikTok đặt mức sai số tối đa khi ước tính tuổi, phải giảm từ 7% xuống 5% với nhóm 13–15 tuổi trong hai năm, điều mà thỏa thuận 300 triệu USD với Bộ Tư pháp Mỹ không có.",
-    "en": "Alabama's consent decree with TikTok caps age-estimation error rates, which must fall from 7% to 5% for ages 13 to 15 within two years, something the $300 million federal deal lacked.",
-    "zh": "阿拉巴马州与TikTok的和解令设定年龄估算误差上限，13至15岁群体须在两年内从7%降至5%，而与美国司法部的3亿美元和解并无此要求。",
-    "ko": "앨라배마주와 틱톡의 동의 명령은 연령 추정 오류율 상한을 두어 13~15세는 2년 내 7%에서 5%로 낮춰야 하며, 이는 미 법무부와의 3억 달러 합의에는 없던 내용입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "12/12/2026",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
-   "t": {
-    "vi": "Huawei bán hơn 1 triệu sản phẩm AI Ascend trong năm 2026",
-    "en": "Huawei shipped over 1 million Ascend AI products in 2026",
-    "zh": "华为2026年昇腾AI产品出货量超100万",
-    "ko": "화웨이, 2026년 어센드 AI 제품 100만 개 넘게 출하"
-   },
-   "s": {
-    "vi": "Chủ tịch luân phiên Eric Xu cho biết lượng xuất xưởng vượt kỳ vọng và dự báo doanh số Ascend tăng gấp mười trong 5 năm tới, dù nguồn cung vẫn là điểm nghẽn. Huawei ước doanh thu năm nay khoảng 1.000 tỷ nhân dân tệ.",
-    "en": "Rotating chairman Eric Xu said shipments beat expectations and forecast Ascend sales growing tenfold over five years, with supply still the main bottleneck. Huawei expects about 1 trillion yuan in revenue this year.",
-    "zh": "轮值董事长徐直军表示出货量超出预期，预计未来五年昇腾销量增长十倍，但供应仍是主要瓶颈。华为预计今年营收约1万亿元人民币。",
-    "ko": "에릭 쉬 순환회장은 출하량이 기대를 넘었으며 향후 5년간 어센드 판매가 10배 늘 것으로 내다봤습니다. 다만 공급이 가장 큰 병목이며, 화웨이는 올해 매출을 약 1조 위안으로 예상합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "12/12/2026",
-   "source": "PPC Land",
-   "url": "https://ppc.land/apple-health-data-is-headed-for-googles-gemini-and-search",
-   "t": {
-    "vi": "Gemini thêm 7 ứng dụng kết nối, sắp hỗ trợ dữ liệu Apple Health",
-    "en": "Gemini adds seven connected apps, with Apple Health coming next",
-    "zh": "Gemini新增7款互联应用，Apple健康数据即将接入",
-    "ko": "제미나이, 연결 앱 7종 추가…애플 건강 데이터도 곧 지원"
-   },
-   "s": {
-    "vi": "Google đưa thêm các ứng dụng như Calm, Realtor.com, GoDaddy vào Gemini, nâng tổng số lên hơn 70. Hãng cho biết dữ liệu Apple Health cũng sẽ đến với Gemini và Google Search, chưa rõ thời điểm.",
-    "en": "Google added apps such as Calm, Realtor.com and GoDaddy to Gemini, bringing the total to more than 70. It says Apple Health data will also come to Gemini and Search, with no date yet.",
-    "zh": "谷歌为Gemini新增Calm、Realtor.com、GoDaddy等应用，总数超过70款。谷歌表示Apple健康数据也将接入Gemini和搜索，但尚未公布时间。",
-    "ko": "구글은 Calm, Realtor.com, GoDaddy 등을 제미나이에 추가해 연결 앱이 70개를 넘었습니다. 애플 건강 데이터도 제미나이와 검색에 연결될 예정이지만 시기는 미정입니다."
    }
   }
  ]
