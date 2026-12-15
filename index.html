@@ -420,7 +420,13 @@ article:hover .thumb img{transform:scale(1.04)}
 
   // Newest first; undated items go last
   function dkey(d){ if(!d) return 0; var p=d.split("/").map(Number); return p.length===3?p[2]*10000+p[1]*100+p[0]:p[1]*10000+p[0]*100; }
-  function sortNews(list){ return list.map(function(n,i){return {n:n,i:i};}).sort(function(a,b){ return dkey(b.n.d)-dkey(a.n.d)||a.i-b.i; }).map(function(x){return x.n;}); }
+  // Curated items: d = "dd/mm/yyyy", optional h = "HH:MM" (Vietnam time, UTC+7) -> ts for "x giờ trước"
+  function vnTs(n){ if(!n.d||!n.h) return 0; var p=n.d.split("/").map(Number), t=n.h.split(":").map(Number);
+    if(p.length!==3||t.length<2) return 0; return Math.floor(Date.UTC(p[2],p[1]-1,p[0],t[0]-7,t[1])/1000); }
+  function sortNews(list){
+    list.forEach(function(n){ var ts=vnTs(n); if(ts&&ts<=Date.now()/1000+3600) n.ts=ts; });
+    return list.map(function(n,i){return {n:n,i:i};}).sort(function(a,b){
+      return dkey(b.n.d)-dkey(a.n.d)||(b.n.ts||0)-(a.n.ts||0)||a.i-b.i; }).map(function(x){return x.n;}); }
 
   var prefs={}; try{ prefs=JSON.parse(localStorage.getItem("pltVoice")||"{}")||{}; }catch(e){ prefs={}; }
   var AUDIO={}, player=new Audio(); player.preload="auto";

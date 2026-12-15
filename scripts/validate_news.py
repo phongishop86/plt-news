@@ -12,6 +12,7 @@ for i, n in enumerate(items):
     urls.add(n["url"] + n["t"]["vi"])
     assert n.get("source"), f"tin {i}: thiếu source"
     if n.get("d"): assert re.fullmatch(r"(\d{2}/)?\d{2}/\d{4}", n["d"]), f"tin {i}: d sai"
+    if n.get("h"): assert re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", n["h"]), f"tin {i}: h phải dạng HH:MM"
     for k in ("t", "s"):
         for lang in ("vi", "en", "zh", "ko"):
             assert n[k].get(lang, "").strip(), f"tin {i}: thiếu {k}.{lang}"
