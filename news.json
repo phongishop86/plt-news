@@ -1,6 +1,139 @@
 {
- "updated": "16/12/2026",
+ "updated": "17/12/2026",
  "items": [
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "03:48",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "t": {
+    "vi": "Nhiều bang Mỹ kiện OpenAI, Google, Anthropic, Meta đòi tạm dừng AI rủi ro cao",
+    "en": "US states sue OpenAI, Google, Anthropic and Meta to pause high-risk AI",
+    "zh": "美国多州起诉OpenAI、谷歌、Anthropic和Meta，要求暂停高风险AI",
+    "ko": "미국 여러 주, 오픈AI·구글·앤트로픽·메타 상대로 고위험 AI 중단 소송"
+   },
+   "s": {
+    "vi": "Liên minh tổng chưởng lý các bang Mỹ đề nghị tòa liên bang dừng phát triển AI tiên tiến rủi ro cao cho đến khi an toàn được kiểm chứng độc lập. Họ dựa vào luật hiện hành và muốn các công ty dành ít nhất 10% năng lực tính toán cho nghiên cứu an toàn.",
+    "en": "A bipartisan group of state attorneys general asked a federal judge to halt high-risk frontier AI until its safety is independently verified. They rely on existing law and want companies to devote at least 10 percent of compute to safety research.",
+    "zh": "美国多州总检察长联合要求联邦法官暂停高风险前沿AI的开发，直到其安全性获得独立验证。他们援引现有法律，并要求企业至少拿出10%的算力用于安全研究。",
+    "ko": "미국 여러 주 법무장관들이 고위험 첨단 AI의 안전성이 독립적으로 검증될 때까지 개발을 멈추라고 연방 법원에 요청했다. 이들은 기존 법을 근거로, 기업들이 컴퓨팅 자원의 최소 10%를 안전 연구에 쓰도록 요구했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "17/12/2026",
+   "h": "03:38",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "t": {
+    "vi": "Trợ lý AI Muse của Meta lên kính thông minh tại Mỹ",
+    "en": "Meta brings its Muse AI agent to its smart glasses in the US",
+    "zh": "Meta的Muse AI助手登陆美国智能眼镜",
+    "ko": "메타 AI 비서 '뮤즈', 미국 스마트 안경에 탑재"
+   },
+   "s": {
+    "vi": "Người dùng kính Meta AI ở Mỹ bắt đầu dùng thử Muse: trò chuyện bằng giọng nói, tự chọn từ đánh thức và xem lại lịch sử trò chuyện từ thiết bị khác. Thông tin nhạy cảm vẫn cần mở khóa điện thoại, và camera sẽ tắt nếu đèn báo quay bị che.",
+    "en": "US owners of Meta AI glasses can now try Muse in beta, with voice chat, a custom wake word and conversation history shared across devices. Sensitive information still requires unlocking the phone, and the camera shuts off if the recording light is tampered with.",
+    "zh": "美国的Meta AI眼镜用户开始试用Muse，可语音对话、自定义唤醒词并同步其他设备上的对话记录。涉及敏感信息仍需解锁手机，若录像指示灯被遮挡，摄像头会自动关闭。",
+    "ko": "미국의 메타 AI 안경 사용자는 뮤즈 베타를 쓸 수 있으며, 음성 대화와 원하는 호출어 설정, 다른 기기의 대화 기록 확인이 가능하다. 민감한 정보는 여전히 휴대폰 잠금 해제가 필요하고, 녹화 표시등을 가리면 카메라가 꺼진다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "17/12/2026",
+   "h": "03:00",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "t": {
+    "vi": "Google ra mắt Gemini Live Duplex 1: AI vừa nghe vừa nói cùng lúc",
+    "en": "Google launches Gemini Live Duplex 1, an AI that listens and talks at once",
+    "zh": "谷歌发布Gemini Live Duplex 1：可同时听和说的AI",
+    "ko": "구글, 듣고 말하기를 동시에 하는 'Gemini Live Duplex 1' 공개"
+   },
+   "s": {
+    "vi": "Đây là mô hình song công đầu tiên của Google, có thể nhìn, nghe và nói cùng lúc như hội thoại tự nhiên. Kèm theo là Gemini Live 1 cho tổng đài giọng nói, hỗ trợ hơn 70 ngôn ngữ và hơn 2.000 giọng.",
+    "en": "It is Google's first full-duplex model, able to see, listen and speak at the same time like a natural conversation. Google also released Gemini Live 1 for voice agents, supporting over 70 languages and more than 2,000 voices.",
+    "zh": "这是谷歌首个全双工模型，能像自然对话一样同时看、听和说。谷歌还推出面向语音客服的Gemini Live 1，支持70多种语言和2000多种声音。",
+    "ko": "구글의 첫 전이중 모델로, 자연스러운 대화처럼 보고 듣고 말하기를 동시에 할 수 있다. 음성 상담용 Gemini Live 1도 함께 나왔으며 70개 이상 언어와 2,000개 이상 목소리를 지원한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "17/12/2026",
+   "h": "02:13",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "t": {
+    "vi": "Cyera gọi vốn 1 tỷ USD để giám sát an toàn tác tử AI",
+    "en": "Cyera raises 1 billion dollars to keep AI agents in check",
+    "zh": "Cyera融资10亿美元，专注AI智能体安全",
+    "ko": "사이에라, AI 에이전트 보안으로 10억 달러 투자 유치"
+   },
+   "s": {
+    "vi": "Startup bảo mật Cyera được định giá 20 tỷ USD, tăng từ 12 tỷ hồi tháng 6, với sự tham gia của Goldman Sachs, Sequoia và Blackstone. Nền tảng của hãng theo dõi và phê duyệt hành động của tác tử AI theo thời gian thực.",
+    "en": "Security startup Cyera is now valued at 20 billion dollars, up from 12 billion in June, with Goldman Sachs, Sequoia and Blackstone joining the round. Its platform monitors and approves what AI agents do in real time.",
+    "zh": "安全初创公司Cyera估值升至200亿美元，高于6月的120亿美元，高盛、红杉和黑石参与投资。其平台可实时监控并审批AI智能体的操作。",
+    "ko": "보안 스타트업 사이에라의 기업가치는 6월 120억 달러에서 200억 달러로 뛰었고, 골드만삭스·세쿼이아·블랙스톤이 참여했다. 이 회사 플랫폼은 AI 에이전트의 행동을 실시간으로 감시하고 승인한다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "16/12/2026",
+   "h": "23:03",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "t": {
+    "vi": "Tin tặc Triều Tiên đánh cắp kỷ lục 7,4 tỷ USD tiền số trong năm 2026",
+    "en": "North Korean hackers stole a record 7.4 billion dollars in crypto in 2026",
+    "zh": "朝鲜黑客2026年窃取加密货币创纪录达74亿美元",
+    "ko": "북한 해커, 2026년 암호화폐 74억 달러 탈취로 사상 최대"
+   },
+   "s": {
+    "vi": "Theo TRM Labs, nhóm tin tặc Triều Tiên chiếm hơn 83% số tiền số bị đánh cắp năm nay, tăng từ 63% năm 2025. Phần lớn đến từ vụ trộm 6,36 tỷ USD nhắm vào sàn Binance.",
+    "en": "According to TRM Labs, North Korean hackers accounted for more than 83 percent of crypto stolen this year, up from 63 percent in 2025. Most of it came from a 6.36 billion dollar theft from Binance.",
+    "zh": "据TRM Labs统计，今年被盗加密货币中朝鲜黑客占比超过83%，高于2025年的63%。其中大部分来自针对币安的63.6亿美元盗窃案。",
+    "ko": "TRM 랩스에 따르면 올해 도난당한 암호화폐 중 북한 해커 몫이 83%를 넘어 2025년 63%에서 크게 늘었다. 대부분은 바이낸스를 노린 63억 6천만 달러 규모 탈취에서 나왔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "23:00",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "t": {
+    "vi": "Google giới thiệu Gemini Titanium, AI chuyên phòng thủ an ninh mạng",
+    "en": "Google unveils Gemini Titanium, an AI model for cyber defense",
+    "zh": "谷歌推出网络防御AI模型Gemini Titanium",
+    "ko": "구글, 사이버 방어 전용 AI 'Gemini Titanium' 공개"
+   },
+   "s": {
+    "vi": "Mô hình chỉ dành cho đối tác được duyệt, giá 6 USD mỗi triệu token đầu vào và 30 USD mỗi triệu token đầu ra. Google cho biết khi thử nghiệm, 5 nhà nghiên cứu đã tìm ra hơn 100 lỗ hổng chưa từng biết trong 48 giờ.",
+    "en": "The model is limited to approved partners and costs 6 dollars per million input tokens and 30 dollars per million output tokens. Google says five researchers found more than 100 unknown vulnerabilities in 48 hours of testing.",
+    "zh": "该模型仅向获批准的合作伙伴开放，价格为每百万输入token 6美元、每百万输出token 30美元。谷歌称，测试中5名研究人员在48小时内发现了100多个未知漏洞。",
+    "ko": "이 모델은 승인된 파트너에게만 제공되며, 입력 토큰 100만 개당 6달러, 출력 100만 개당 30달러다. 구글은 시험 기간 연구원 5명이 48시간 만에 미지의 취약점 100여 개를 찾았다고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "21:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "t": {
+    "vi": "Adobe cho phép tắt toàn bộ AI tạo sinh trong Photoshop và Lightroom",
+    "en": "Adobe lets users switch off generative AI in Photoshop and Lightroom",
+    "zh": "Adobe允许在Photoshop和Lightroom中关闭生成式AI",
+    "ko": "어도비, 포토샵·라이트룸 생성형 AI 끄기 기능 추가"
+   },
+   "s": {
+    "vi": "Tùy chọn mới tắt các công cụ như Generative Fill, Generative Remove nhưng vẫn giữ công cụ thường như chọn chủ thể. Tính năng sẽ mở rộng sang Illustrator, InDesign vào tháng 1 và Premiere, After Effects vào mùa xuân.",
+    "en": "A new setting disables tools such as Generative Fill and Generative Remove while keeping regular tools like Select Subject. It will reach Illustrator and InDesign in January and Premiere and After Effects in the spring.",
+    "zh": "新设置可关闭生成式填充、生成式移除等工具，同时保留选择主体等常规功能。该功能将于1月扩展到Illustrator和InDesign，春季扩展到Premiere和After Effects。",
+    "ko": "새 설정은 생성형 채우기·생성형 제거 같은 기능을 끄고 피사체 선택 같은 일반 도구는 남겨둔다. 1월에는 일러스트레이터·인디자인, 봄에는 프리미어·애프터 이펙트로 확대된다."
+   }
+  },
   {
    "cat": "social",
    "d": "16/12/2026",
@@ -154,6 +287,25 @@
    }
   },
   {
+   "cat": "news",
+   "d": "16/12/2026",
+   "h": "14:09",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
+   "t": {
+    "vi": "Viettel ra mô hình AI VAI-1.3 hiểu sâu tiếng Việt",
+    "en": "Viettel releases VAI-1.3, an AI model built for Vietnamese",
+    "zh": "Viettel发布深度理解越南语的AI模型VAI-1.3",
+    "ko": "비엣텔, 베트남어 특화 AI 모델 VAI-1.3 공개"
+   },
+   "s": {
+    "vi": "Mô hình được huấn luyện trên hơn 80 tỷ token tiếng Việt, dựa trên nền Nemotron của Nvidia. Trợ lý ảo tòa án xây từ mô hình này đã được dùng hơn 3,4 triệu lượt, giúp giảm khoảng 30% khối lượng việc của thẩm phán.",
+    "en": "The model was trained on more than 80 billion Vietnamese tokens on top of Nvidia's Nemotron. A court assistant built on it has been used over 3.4 million times, cutting judges' workload by about 30 percent.",
+    "zh": "该模型基于英伟达Nemotron，用超过800亿个越南语token训练。基于它打造的法院虚拟助手已被使用超过340万次，使法官工作量减少约30%。",
+    "ko": "이 모델은 엔비디아 네모트론을 기반으로 베트남어 토큰 800억 개 이상으로 학습됐다. 이를 활용한 법원 가상 비서는 340만 회 넘게 쓰였고, 판사 업무량을 약 30% 줄였다."
+   }
+  },
+  {
    "cat": "social",
    "d": "16/12/2026",
    "h": "10:42",
@@ -170,6 +322,25 @@
     "en": "Muse launched first on iOS in India, where WhatsApp has more than 500 million users, after Meta cut rival agents off the platform. The Power plan costs 1,799 rupees a month, far below the 20 dollars charged in the US.",
     "zh": "Muse率先在印度iOS上线，WhatsApp在当地拥有超过5亿用户，此前Meta已将竞争对手的AI助手移出该平台。Power套餐每月1799卢比，远低于美国的20美元。",
     "ko": "뮤즈는 왓츠앱 사용자가 5억 명이 넘는 인도에서 iOS로 먼저 출시됐으며, 메타는 앞서 경쟁 에이전트를 플랫폼에서 차단했습니다. 파워 요금제는 월 1,799루피로 미국의 20달러보다 훨씬 저렴합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "16/12/2026",
+   "h": "07:10",
+   "source": "Znews",
+   "url": "https://znews.vn/gia-ssd-tang-phi-ma-tro-ve-gan-muc-10-nam-truoc-post1703547.html",
+   "t": {
+    "vi": "Cơn sốt AI đẩy giá SSD tăng gấp 3–5 lần",
+    "en": "AI boom pushes SSD prices up three to five times",
+    "zh": "AI热潮推动SSD价格上涨3至5倍",
+    "ko": "AI 열풍에 SSD 가격 3~5배 급등"
+   },
+   "s": {
+    "vi": "Nhu cầu trung tâm dữ liệu AI khiến ổ SSD phổ thông đắt gấp 3–5 lần mức thấp năm 2025, ổ 500 GB từ khoảng 30 USD lên 110 USD. TrendForce dự báo giá chip nhớ NAND bắt đầu giảm từ quý 2 năm 2027.",
+    "en": "Demand from AI data centers has made consumer SSDs three to five times pricier than their 2025 lows, with a 500 GB drive rising from about 30 to 110 dollars. TrendForce expects NAND prices to start falling from the second quarter of 2027.",
+    "zh": "AI数据中心需求使消费级SSD价格比2025年低点高出3至5倍，500GB硬盘从约30美元涨到110美元。TrendForce预计NAND价格将从2027年第二季度开始回落。",
+    "ko": "AI 데이터센터 수요로 일반 SSD 가격이 2025년 저점보다 3~5배 올라, 500GB 제품이 약 30달러에서 110달러가 됐다. 트렌드포스는 낸드 가격이 2027년 2분기부터 내려갈 것으로 본다."
    }
   },
   {
@@ -771,168 +942,6 @@
     "en": "CEO Aravind Srinivas said the new round had substantial backing from Nvidia, without disclosing its size. Enterprise customers now make up 48% of Perplexity's revenue.",
     "zh": "CEO阿拉文德·斯里尼瓦斯表示，新一轮融资获得英伟达大力支持，金额未披露。企业客户目前占Perplexity收入的48%。",
     "ko": "아라빈드 스리니바스 CEO는 이번 투자에 엔비디아가 크게 참여했다고 밝혔으며 규모는 공개하지 않았다. 기업 고객이 퍼플렉시티 매출의 48%를 차지한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "14/12/2026",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html",
-   "t": {
-    "vi": "Máy tính và điện thoại AI năm 2026: nhiều hứa hẹn, người mua chưa mặn mà",
-    "en": "AI PCs and phones in 2026: big push, lukewarm buyers",
-    "zh": "2026年AI电脑与手机：厂商猛推，买家冷淡",
-    "ko": "2026년 AI PC·스마트폰: 업계는 밀어붙였지만 소비자는 미지근"
-   },
-   "s": {
-    "vi": "Gartner dự báo máy tính AI chiếm hơn một nửa lượng PC xuất xưởng năm 2026, nhưng khảo sát của Omdia cho thấy chỉ 9% người dùng mua máy vì AI. Kính thông minh AI lại tăng mạnh, đạt 4,2 triệu chiếc trong nửa đầu năm, gấp hơn hai lần cùng kỳ.",
-    "en": "Gartner expects AI PCs to be over half of 2026 PC shipments, yet an Omdia survey found only 9% of buyers chose a PC mainly for AI. AI glasses grew fast, reaching 4.2 million units in the first half, more than double a year earlier.",
-    "zh": "Gartner预计AI电脑将占2026年PC出货量一半以上，但Omdia调查显示仅9%的用户主要因AI购机。AI眼镜增长迅猛，上半年出货420万副，同比增长一倍多。",
-    "ko": "가트너는 2026년 PC 출하량의 절반 이상을 AI PC로 예상했지만, 옴디아 조사에서 AI 때문에 구매했다는 응답은 9%에 그쳤다. 반면 AI 안경은 상반기 420만 대로 전년 대비 두 배 넘게 늘었다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "14/12/2026",
-   "source": "The Walt Disney Company",
-   "url": "https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/",
-   "t": {
-    "vi": "Video TikTok của người hâm mộ sắp xuất hiện trên Disney+",
-    "en": "Fan-made TikTok videos are coming to Disney+",
-    "zh": "粉丝创作的TikTok视频即将登陆Disney+",
-    "ko": "팬이 만든 틱톡 영상, 디즈니+에 등장"
-   },
-   "s": {
-    "vi": "Từ cuối tuần này, Disney+ sẽ có mục TikTok on Disney+ với các video do người hâm mộ và nhà sáng tạo làm, mở đầu bằng chủ đề phim Avengers: Doomsday ra rạp ngày 18/12. Một số nhà sáng tạo TikTok cũng sẽ được mời vào chương trình đại sứ của Disney.",
-    "en": "Later this week Disney+ will launch TikTok on Disney+, featuring curated videos from fans and creators, starting with Avengers: Doomsday content ahead of its December 18 release. Select TikTok creators will also be invited to Disney's creator ambassador program.",
-    "zh": "本周晚些时候，Disney+将推出“TikTok on Disney+”专区，展示精选粉丝和创作者视频，首批内容围绕12月18日上映的《复仇者联盟：毁灭日》。部分TikTok创作者还将受邀加入迪士尼创作者大使计划。",
-    "ko": "이번 주 후반 디즈니+는 팬과 크리에이터의 영상을 모은 'TikTok on Disney+'를 선보이며, 첫 콘텐츠는 12월 18일 개봉하는 '어벤져스: 둠스데이'다. 일부 틱톡 크리에이터는 디즈니 크리에이터 앰배서더 프로그램에 초대된다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "14/12/2026",
-   "source": "France 24 (Reuters)",
-   "url": "https://uk.news.yahoo.com/thousands-users-report-disruptions-instagram-091254887.html",
-   "t": {
-    "vi": "Instagram, WhatsApp và Facebook gặp sự cố, hàng chục nghìn người báo lỗi",
-    "en": "Instagram, WhatsApp and Facebook hit by outage, tens of thousands report problems",
-    "zh": "Instagram、WhatsApp和Facebook故障，数万用户报告问题",
-    "ko": "인스타그램·왓츠앱·페이스북 장애, 수만 명 신고"
-   },
-   "s": {
-    "vi": "Theo Downdetector, hơn 32.900 người dùng, chủ yếu ở Mỹ, báo lỗi Instagram vào đêm Chủ nhật; trợ lý AI Muse và Ads Manager cũng bị ảnh hưởng. Meta cho biết đang khắc phục để mọi thứ sớm trở lại bình thường.",
-    "en": "Downdetector showed over 32,900 users, mostly in the US, reporting Instagram problems on Sunday night, with the Muse AI agent and Ads Manager also affected. Meta said it was working to restore service as quickly as possible.",
-    "zh": "据Downdetector数据，周日晚间超过32,900名用户（主要在美国）报告Instagram故障，Muse AI助手和广告管理工具也受影响。Meta表示正在尽快恢复服务。",
-    "ko": "다운디텍터에 따르면 일요일 밤 주로 미국에서 3만 2,900명 이상이 인스타그램 오류를 신고했고, AI 에이전트 뮤즈와 광고 관리자도 영향을 받았습니다. 메타는 최대한 빨리 정상화하겠다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "14/12/2026",
-   "source": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/world/2026/12/14/us-pushes-to-verify-ai-chip-locations-in-a-thousandth-of-a",
-   "t": {
-    "vi": "Mỹ muốn xác minh vị trí chip AI chỉ trong một phần nghìn giây",
-    "en": "US pushes to verify AI chip locations within a millisecond",
-    "zh": "美国推动在千分之一秒内验证AI芯片位置",
-    "ko": "미국, AI 칩 위치를 1천분의 1초 만에 확인하는 방안 추진"
-   },
-   "s": {
-    "vi": "Dự luật An ninh Chip của Quốc hội Mỹ yêu cầu xác minh vị trí chip AI cao cấp dựa trên thời gian phản hồi tín hiệu, nhằm chống chuyển lậu chip. Dự luật vẫn còn nhiều trở ngại sau khi một cuộc bỏ phiếu thủ tục ở Hạ viện thất bại ngày 10/12.",
-    "en": "The US Chip Security Act would require location checks for advanced AI chips based on signal round-trip time, to fight chip smuggling. The bill still faces hurdles after a House procedural vote failed on December 10.",
-    "zh": "美国《芯片安全法案》拟要求根据信号往返时间验证高端AI芯片的位置，以打击芯片走私。12月10日众议院程序性投票失败后，该法案仍面临障碍。",
-    "ko": "미국 칩 보안법은 신호 왕복 시간을 이용해 첨단 AI 칩의 위치를 확인하도록 해 밀반출을 막으려 합니다. 12월 10일 하원 절차 표결이 무산돼 통과까지 난관이 남아 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html",
-   "t": {
-    "vi": "Huawei mở kho hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
-    "en": "Huawei opens its AI cloud ecosystem with over 6,000 resources",
-    "zh": "华为开放AI云生态，提供6000多项资源",
-    "ko": "화웨이, 6,000개 이상 자원의 AI 클라우드 생태계 공개"
-   },
-   "s": {
-    "vi": "Tại sự kiện Huawei Cloud ở Singapore, hãng giới thiệu hơn 5.000 tài nguyên dùng chung và hơn 1.000 tài nguyên chuyên ngành qua nền tảng AgentArts. AgentArts sẽ bán thương mại ngoài Trung Quốc từ 30/12.",
-    "en": "At a Huawei Cloud event in Singapore, the company showcased over 5,000 shared and more than 1,000 industry-specific resources via its AgentArts platform. AgentArts goes on commercial sale outside China from December 30.",
-    "zh": "在新加坡举行的华为云活动上，华为通过AgentArts平台推出5000多项通用资源和1000多项行业资源。AgentArts将于12月30日在中国以外地区商用。",
-    "ko": "화웨이는 싱가포르 화웨이 클라우드 행사에서 AgentArts 플랫폼을 통해 5,000개 이상의 공용 자원과 1,000개 이상의 산업별 자원을 선보였습니다. AgentArts는 12월 30일부터 중국 외 지역에서 상용화됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions",
-   "t": {
-    "vi": "Samsung cân nhắc rót 200 triệu USD vào hãng chip AI Rebellions",
-    "en": "Samsung weighs a $200 million investment in AI chipmaker Rebellions",
-    "zh": "三星考虑向AI芯片公司Rebellions投资2亿美元",
-    "ko": "삼성, AI 칩 기업 리벨리온에 2억 달러 투자 검토"
-   },
-   "s": {
-    "vi": "Samsung Electronics được cho là đang cân nhắc đầu tư khoảng 200 triệu USD vào Rebellions qua quỹ Samsung Catalyst. Thương vụ có thể nâng định giá startup chip NPU Hàn Quốc này lên khoảng 5.000 tỷ won.",
-    "en": "Samsung Electronics is reportedly considering about $200 million in Rebellions through its Samsung Catalyst Fund. The deal could lift the Korean NPU startup's valuation to around 5 trillion won.",
-    "zh": "据报道，三星电子正考虑通过三星Catalyst基金向Rebellions投资约2亿美元。这笔交易可能使这家韩国NPU初创公司的估值升至约5万亿韩元。",
-    "ko": "삼성전자가 삼성 카탈리스트 펀드를 통해 리벨리온에 약 2억 달러 투자를 검토 중인 것으로 알려졌습니다. 성사되면 이 국내 NPU 스타트업의 기업가치는 약 5조 원으로 오를 수 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/microsoft-solitaire-bi-chi-trich-vi-thu-phi-nhung-van-xuat-hien-quang-cao-185261214063747776.htm",
-   "t": {
-    "vi": "Microsoft Solitaire bị chê vì thu phí mà vẫn hiện quảng cáo",
-    "en": "Microsoft Solitaire criticized for showing ads to paying users",
-    "zh": "微软纸牌游戏被批付费后仍显示广告",
-    "ko": "마이크로소프트 솔리테어, 유료인데도 광고 노출로 비판"
-   },
-   "s": {
-    "vi": "Gói Premium của Microsoft Solitaire Collection giá 3 USD mỗi tháng được quảng cáo là không có quảng cáo. Tuy vậy, một số người đăng ký vẫn thấy quảng cáo và phản ánh lên diễn đàn hỗ trợ của Microsoft.",
-    "en": "Microsoft Solitaire Collection's Premium tier, at $3 a month, is promoted as ad-free. Yet some subscribers still see ads and have complained on Microsoft's support forum.",
-    "zh": "微软纸牌合集的高级版每月3美元，宣称无广告。但部分订阅用户仍看到广告，并在微软支持论坛上投诉。",
-    "ko": "마이크로소프트 솔리테어 컬렉션의 월 3달러 프리미엄 요금제는 광고가 없다고 홍보됩니다. 그러나 일부 구독자는 여전히 광고를 보며 마이크로소프트 지원 포럼에 불만을 제기했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "14/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "t": {
-    "vi": "Khảo sát gần 500.000 người: điều người dùng Claude mong nhất là AI an toàn",
-    "en": "Survey of nearly 500,000: Claude users most want safer AI",
-    "zh": "近50万人调查：Claude用户最希望AI更安全",
-    "ko": "약 50만 명 조사: 클로드 사용자가 가장 원하는 것은 안전한 AI"
-   },
-   "s": {
-    "vi": "Anthropic phỏng vấn hơn 490.000 người dùng Claude ở 180 quốc gia; 32% mong AI được phát triển an toàn hơn, 27% muốn AI dễ tiếp cận hơn. Tỷ lệ có cảm nhận tích cực về AI tăng lên 70%.",
-    "en": "Anthropic interviewed over 490,000 Claude users in 180 countries; 32% want AI developed more safely and 27% want better access. Positive sentiment toward AI rose to 70%.",
-    "zh": "Anthropic访谈了180个国家的49万多名Claude用户，32%希望AI发展更安全，27%希望更容易获得AI。对AI持积极看法的比例升至70%。",
-    "ko": "앤트로픽은 180개국 49만 명 이상의 클로드 사용자를 인터뷰했으며, 32%는 더 안전한 AI 개발을, 27%는 더 쉬운 접근성을 원했습니다. AI에 대한 긍정적 인식은 70%로 높아졌습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "14/12/2026",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
-   "t": {
-    "vi": "TikTok công bố báo cáo dự báo xu hướng 2027 cho nhà tiếp thị",
-    "en": "TikTok releases its 2027 trend forecast for marketers",
-    "zh": "TikTok发布面向营销人员的2027年趋势预测",
-    "ko": "틱톡, 마케터 위한 2027 트렌드 전망 발표"
-   },
-   "s": {
-    "vi": "Báo cáo dài 23 trang phân tích 9 thay đổi văn hóa kèm ví dụ thực tế, giúp thương hiệu lên kế hoạch nội dung. TikTok ước tính khoảng 54 triệu người đã mua hàng sau khi xem video trên nền tảng trong năm 2026.",
-    "en": "The 23-page report examines nine cultural shifts with case studies to help brands plan content. TikTok estimates about 54 million people bought a product after watching a TikTok video in 2026.",
-    "zh": "这份23页的报告通过案例分析了九大文化转变，帮助品牌规划内容。TikTok估计2026年约有5400万人在观看视频后购买了产品。",
-    "ko": "23쪽 분량의 보고서는 9가지 문화적 변화를 사례와 함께 분석해 브랜드의 콘텐츠 기획을 돕습니다. 틱톡은 2026년 약 5,400만 명이 영상을 본 뒤 제품을 구매했다고 추산했습니다."
    }
   }
  ]
