@@ -2,6 +2,82 @@
  "updated": "17/12/2026",
  "items": [
   {
+   "cat": "trend",
+   "d": "17/12/2026",
+   "h": "15:30",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/48-gio-dua-sang-kien-ai-vao-thuc-te-tai-sinh-vien-the-he-moi-2026-5157241.html",
+   "t": {
+    "vi": "Sinh viên Việt có 48 giờ đưa AI hỗ trợ người khiếm thính và người già vào thực tế",
+    "en": "Vietnamese students get 48 hours to field-test AI for deaf and elderly people",
+    "zh": "越南大学生48小时实地测试助听障者和老人的AI",
+    "ko": "베트남 대학생들, 48시간 동안 청각장애인·노인용 AI 현장 시험"
+   },
+   "s": {
+    "vi": "Tại vòng thực tế chương trình Sinh viên Thế hệ mới 2026, AI nhận diện ngôn ngữ ký hiệu SignSound đạt khoảng 85% ngoài thực tế, còn VieGrand AI Plus phát hiện té ngã ở người già trên 90%. Chung kết phát sóng tối 19/12 trên VTV3.",
+    "en": "In the field round of a student TV contest, SignSound sign-language AI scored about 85% accuracy outside the lab, while VieGrand AI Plus detected falls among the elderly above 90%. The final airs on December 19 on VTV3.",
+    "zh": "在一档大学生电视竞赛的实地环节中，手语识别AI SignSound在实验室外准确率约85%，VieGrand AI Plus对老人跌倒的识别率超过90%。决赛将于12月19日在VTV3播出。",
+    "ko": "대학생 TV 경연 현장 라운드에서 수어 인식 AI 'SignSound'는 실험실 밖에서 약 85% 정확도를, 'VieGrand AI Plus'는 노인 낙상 감지에서 90% 이상을 기록했다. 결승은 12월 19일 VTV3에서 방송된다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "10:50",
+   "source": "Kenh14 (An ninh tiền tệ)",
+   "url": "https://kenh14.vn/mot-ngan-hang-tam-ngung-chi-tra-tien-hoan-the-tin-dung-cho-khach-hang-den-het-31-12-2026-215261217105035769.chn",
+   "t": {
+    "vi": "CAKE by VPBank tạm ngừng trả tiền hoàn thẻ tín dụng đến hết 31/12",
+    "en": "CAKE by VPBank pauses credit card cashback payouts until December 31",
+    "zh": "CAKE by VPBank暂停信用卡返现发放至12月31日",
+    "ko": "CAKE by VPBank, 12월 31일까지 신용카드 캐시백 지급 일시 중단"
+   },
+   "s": {
+    "vi": "Ngân hàng số CAKE chuyển sang ghi nhận tiền hoàn trực tiếp vào tài khoản thẻ tín dụng nên tạm dừng chi trả từ 10 đến 31/12. Tiền hoàn vẫn được ghi nhận đầy đủ và sẽ trả sau khi chuyển đổi xong.",
+    "en": "Digital bank CAKE is switching to crediting cashback straight to the card account, so payouts pause from December 10 to 31. Eligible cashback is still recorded and will be paid once the conversion is done.",
+    "zh": "数字银行CAKE改为将返现直接计入信用卡账户，因此12月10日至31日暂停发放。符合条件的返现仍会记录，并在系统转换完成后发放。",
+    "ko": "디지털은행 CAKE가 캐시백을 신용카드 계좌로 바로 적립하는 방식으로 바꾸면서 12월 10일부터 31일까지 지급을 멈춘다. 대상 캐시백은 그대로 적립되며 전환이 끝나면 지급된다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "09:37",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/kinh-doanh/vietinbank-dat-giai-trung-tam-dich-vu-khach-hang-chuyen-doi-so-tot-nhat-viet-nam-2026-20261217084736798.htm",
+   "t": {
+    "vi": "VietinBank nhận giải trung tâm dịch vụ khách hàng chuyển đổi số tốt nhất 2026",
+    "en": "VietinBank wins best digital customer service center award for 2026",
+    "zh": "越南工商银行获评2026年最佳数字化客服中心",
+    "ko": "비에틴은행, 2026 최우수 디지털 고객센터상 수상"
+   },
+   "s": {
+    "vi": "Tạp chí Global Banking and Finance Review (Anh) vinh danh VietinBank nhờ tổng đài dùng năm công cụ AI như callbot, chatbot 24/7 ba thứ tiếng và xác thực khách bằng giọng nói.",
+    "en": "UK-based Global Banking and Finance Review honored VietinBank for a contact center running five AI tools, including 24/7 trilingual callbots and chatbots and voice-based caller authentication.",
+    "zh": "英国《全球银行与金融评论》表彰越南工商银行，其客服中心使用五款AI工具，包括全天候三语语音及聊天机器人和声纹身份验证。",
+    "ko": "영국 글로벌뱅킹앤파이낸스리뷰는 24시간 3개 국어 콜봇·챗봇과 음성 생체인증 등 AI 도구 5종을 쓰는 비에틴은행 고객센터를 선정했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "17/12/2026",
+   "h": "06:41",
+   "source": "Net Influencer",
+   "url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/",
+   "t": {
+    "vi": "Launchpoint gọi vốn 45 triệu USD, bán video nhà sáng tạo theo lượt xem như quảng cáo TV",
+    "en": "Launchpoint raises $45M to sell creator videos by the view like TV ads",
+    "zh": "Launchpoint融资4500万美元，像电视广告一样按播放量出售创作者视频",
+    "ko": "런치포인트, 4,500만 달러 유치…크리에이터 영상을 TV광고처럼 조회수로 판매"
+   },
+   "s": {
+    "vi": "Công ty dùng AI chạy chiến dịch với nhà sáng tạo, nhãn hàng trả trước theo giá cố định mỗi nghìn lượt xem. Họ kiểm tra gian lận chín bước mỗi video và đã chặn hơn 500.000 USD chi trả gian lận trong một tháng.",
+    "en": "The company uses AI to run creator campaigns where brands prepay a fixed price per thousand views. It runs nine fraud checks per video and blocked over $500,000 in fraudulent payouts in one month.",
+    "zh": "该公司用AI运营创作者营销活动，品牌按每千次播放的固定价格预付。每条视频经过九项反欺诈检查，单月拦截了超过50万美元的欺诈付款。",
+    "ko": "이 회사는 AI로 크리에이터 캠페인을 운영하며 브랜드는 1천 회 조회당 고정 가격을 선불로 낸다. 영상마다 9단계 사기 검사를 거쳐 한 달에 50만 달러 넘는 부정 지급을 막았다."
+   }
+  },
+  {
    "cat": "news",
    "d": "17/12/2026",
    "h": "03:48",
@@ -78,6 +154,99 @@
    }
   },
   {
+   "cat": "trend",
+   "d": "17/12/2026",
+   "h": "02:04",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+   "t": {
+    "vi": "Physical Intelligence gọi vốn 1,5 tỷ USD, định giá 20,6 tỷ USD",
+    "en": "Physical Intelligence raises $1.5 billion at a $20.6 billion valuation",
+    "zh": "Physical Intelligence融资15亿美元，估值206亿美元",
+    "ko": "피지컬 인텔리전스, 기업가치 206억 달러에 15억 달러 투자 유치"
+   },
+   "s": {
+    "vi": "Startup làm 'bộ não' AI cho robot này gần gấp đôi định giá so với đầu năm và cùng ngày ra mắt mô hình π1 tám tỷ tham số, có thể làm việc liên tục tới 30 phút.",
+    "en": "The startup building AI brains for robots nearly doubled its valuation from earlier this year and unveiled π1, an 8-billion-parameter model it says can handle tasks lasting up to 30 minutes.",
+    "zh": "这家为机器人打造AI大脑的初创公司估值较年初几乎翻倍，并发布80亿参数模型π1，称可完成长达30分钟的任务。",
+    "ko": "로봇용 AI 두뇌를 만드는 이 스타트업은 연초보다 기업가치를 거의 두 배로 키웠고, 최대 30분짜리 작업을 할 수 있다는 80억 파라미터 모델 π1을 공개했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "01:00",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+   "t": {
+    "vi": "Google trả 1 tỷ USD dàn xếp với FTC vì mở Gemini cho trẻ dưới 13 tuổi",
+    "en": "Google pays $1 billion to settle FTC claims over Gemini access for kids",
+    "zh": "谷歌支付10亿美元与FTC和解，涉Gemini向13岁以下儿童开放",
+    "ko": "구글, 13세 미만 제미나이 개방 관련 FTC와 10억 달러 합의"
+   },
+   "s": {
+    "vi": "Đây là khoản dàn xếp lớn nhất từ trước tới nay theo luật bảo vệ quyền riêng tư trẻ em của Mỹ. Google sẽ cho trường học và phụ huynh chọn bản tìm kiếm không có AI và tắt được Gemini.",
+    "en": "It is the largest settlement ever under the US children's online privacy law. Google will let schools and parents use Search without AI features and switch Gemini off.",
+    "zh": "这是美国儿童在线隐私保护法下金额最大的和解。谷歌将允许学校和家长使用不含AI功能的搜索，并可关闭Gemini。",
+    "ko": "미국 아동 온라인 개인정보보호법 사상 최대 규모의 합의다. 구글은 학교와 부모가 AI 기능 없는 검색을 쓰고 제미나이를 끌 수 있게 한다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "17/12/2026",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat",
+   "t": {
+    "vi": "Samsung nâng vốn đầu tư chip ở Texas lên 133 tỷ USD, xây thêm 3 nhà máy",
+    "en": "Samsung lifts Texas chip investment to $133 billion with three new fabs",
+    "zh": "三星将德州芯片投资提高至1330亿美元，新增三座晶圆厂",
+    "ko": "삼성, 텍사스 반도체 투자 1,330억 달러로 확대…팹 3곳 추가"
+   },
+   "s": {
+    "vi": "Samsung tăng kế hoạch đầu tư tại Texas từ hơn 37 tỷ lên tới 133 tỷ USD, thêm ba nhà máy ở Taylor nhắm tới tiến trình 2nm trở xuống. Tesla là khách hàng chủ lực với hợp đồng cung cấp chip 16,5 tỷ USD.",
+    "en": "Samsung is raising its Texas plan from over $37 billion to as much as $133 billion, adding three Taylor fabs aimed at 2nm and beyond. Tesla is the anchor customer under a $16.5 billion chip supply deal.",
+    "zh": "三星将其德州投资计划从逾370亿美元提高至最多1330亿美元，在泰勒市新增三座面向2纳米及更先进制程的工厂。特斯拉以165亿美元的芯片供应协议成为主要客户。",
+    "ko": "삼성은 텍사스 투자 계획을 370억 달러 이상에서 최대 1,330억 달러로 늘리고, 테일러에 2나노 이하 공정용 팹 3곳을 추가한다. 165억 달러 칩 공급 계약을 맺은 테슬라가 핵심 고객이다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "17/12/2026",
+   "source": "Affiverse Media",
+   "url": "https://www.affiversemedia.com/admitad-bfcm-affiliate-order-growth-2026/",
+   "t": {
+    "vi": "Admitad: đơn affiliate của thương hiệu Trung Quốc tăng 71% dịp Black Friday",
+    "en": "Admitad: Chinese brands' affiliate orders jump 71% over Black Friday",
+    "zh": "Admitad：黑五期间中国品牌联盟营销订单增长71%",
+    "ko": "애드미태드: 블랙프라이데이 기간 중국 브랜드 제휴 주문 71% 증가"
+   },
+   "s": {
+    "vi": "Dựa trên hơn 25 triệu đơn hàng, Admitad cho biết đơn từ thương hiệu Trung Quốc tăng 71% so với ngày thường, cao nhất ở Trung Đông và châu Á. 55% đơn đến từ điện thoại và số thương hiệu làm affiliate tăng hơn 17%.",
+    "en": "Based on over 25 million orders, Admitad says orders from Chinese brands rose 71% versus normal days, led by the Middle East and Asia. 55% came from mobile, and brands using affiliate marketing grew over 17%.",
+    "zh": "Admitad基于逾2500万笔订单称，中国品牌订单较平日增长71%，中东和亚洲增幅居前。55%的订单来自手机，开展联盟营销的品牌数量增长超过17%。",
+    "ko": "애드미태드는 2,500만 건 이상의 주문을 분석해 중국 브랜드 주문이 평소보다 71% 늘었고 중동과 아시아가 증가를 이끌었다고 밝혔다. 주문의 55%가 모바일이었고 제휴 마케팅 브랜드 수는 17% 넘게 늘었다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "23:03",
+   "source": "Tech Startups (The Information)",
+   "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/",
+   "t": {
+    "vi": "Replit mua công cụ lập trình AI mã nguồn mở Cline khoảng 110 triệu USD",
+    "en": "Replit buys open-source AI coding tool Cline for about $110 million",
+    "zh": "Replit以约1.1亿美元收购开源AI编程工具Cline",
+    "ko": "리플릿, 오픈소스 AI 코딩 도구 클라인 약 1억1천만 달러에 인수"
+   },
+   "s": {
+    "vi": "Thương vụ trả bằng cổ phiếu, Replit nhận về 17 kỹ sư, tương đương khoảng 6,5 triệu USD mỗi người. Cline có hơn 72.000 sao trên GitHub.",
+    "en": "The all-stock deal brings 17 engineers and researchers to Replit, roughly $6.5 million per employee. Cline has over 72,000 stars on GitHub.",
+    "zh": "这笔全股票交易为Replit带来17名工程师和研究人员，约合每人650万美元。Cline在GitHub上拥有超过7.2万颗星。",
+    "ko": "주식 교환 방식의 이번 거래로 리플릿은 엔지니어·연구원 17명을 얻으며, 1인당 약 650만 달러 꼴이다. 클라인은 깃허브 별 7만2천 개 이상을 받았다."
+   }
+  },
+  {
    "cat": "news",
    "d": "16/12/2026",
    "h": "23:03",
@@ -94,6 +263,25 @@
     "en": "According to TRM Labs, North Korean hackers accounted for more than 83 percent of crypto stolen this year, up from 63 percent in 2025. Most of it came from a 6.36 billion dollar theft from Binance.",
     "zh": "据TRM Labs统计，今年被盗加密货币中朝鲜黑客占比超过83%，高于2025年的63%。其中大部分来自针对币安的63.6亿美元盗窃案。",
     "ko": "TRM 랩스에 따르면 올해 도난당한 암호화폐 중 북한 해커 몫이 83%를 넘어 2025년 63%에서 크게 늘었다. 대부분은 바이낸스를 노린 63억 6천만 달러 규모 탈취에서 나왔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "16/12/2026",
+   "h": "23:00",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+   "t": {
+    "vi": "Anthropic bắt tay Arm phát triển chuẩn cho AI điều khiển thiết bị vật lý",
+    "en": "Anthropic teams with Arm on a standard for AI to run physical devices",
+    "zh": "Anthropic携手Arm推进AI操控物理设备的标准",
+    "ko": "앤트로픽, Arm과 AI의 물리 기기 제어 표준 공동 개발"
+   },
+   "s": {
+    "vi": "Arm tham gia đồng phát triển chuẩn mở Model Hardware Standard, giúp tác tử AI vận hành robot, cảm biến và máy móc an toàn. Infineon, NXP, AWS và Oracle cũng hỗ trợ, chuẩn dự kiến mở mã nguồn trong vài tháng tới.",
+    "en": "Arm joins as co-developer of the open Model Hardware Standard, which lets AI agents safely operate robots, sensors and machines. Infineon, NXP, AWS and Oracle also back it, with an open-source release expected in coming months.",
+    "zh": "Arm作为联合开发方加入开放的模型硬件标准，帮助AI智能体安全操控机器人、传感器和机器。英飞凌、恩智浦、AWS和甲骨文也提供支持，预计未来几个月开源。",
+    "ko": "Arm이 AI 에이전트가 로봇·센서·기계를 안전하게 다루도록 하는 개방형 '모델 하드웨어 표준'의 공동 개발사로 합류했다. 인피니언, NXP, AWS, 오라클도 지원하며 수개월 내 오픈소스로 공개될 예정이다."
    }
   },
   {
@@ -759,189 +947,6 @@
     "en": "Vietnam's 2026 Law on Digital Identity and Electronic Authentication lets people know who receives their data, for what purpose and for how long, and requires notice when their digital identity is compromised. It takes effect on July 1, 2027.",
     "zh": "越南2026年《数字身份与电子认证法》规定，民众有权知道谁获取了自己的数据、用途和使用期限，并在数字身份遭泄露时获得通知。该法将于2027年7月1日生效。",
     "ko": "베트남의 2026년 디지털 신원·전자인증법은 국민이 자신의 데이터를 누가, 어떤 목적으로, 얼마 동안 쓰는지 알 수 있게 하고, 신원이 침해되면 통보받도록 합니다. 2027년 7월 1일부터 시행됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "15/12/2026",
-   "h": "06:18",
-   "source": "Znews",
-   "url": "https://znews.vn/nguoi-viet-da-co-the-tam-su-voi-siri-ai-post1703448.html",
-   "t": {
-    "vi": "Siri AI đã hiểu và trả lời tiếng Việt với bản iOS 27.3",
-    "en": "Siri AI now supports Vietnamese with iOS 27.3",
-    "zh": "iOS 27.3上线，Siri AI开始支持越南语",
-    "ko": "iOS 27.3 출시로 시리 AI 베트남어 지원"
-   },
-   "s": {
-    "vi": "Bản cập nhật iOS 27.3 phát hành sáng 15/12 bổ sung tiếng Việt cho Siri AI, giúp hỏi được các câu phức tạp nhiều bước. Tính năng chỉ chạy trên iPhone 15 Pro trở lên và cần đặt ngôn ngữ máy lẫn Siri là tiếng Việt.",
-    "en": "The iOS 27.3 update released on the morning of December 15 adds Vietnamese to Siri AI, allowing more complex multi-step questions. It works only on iPhone 15 Pro and newer, with both device and Siri language set to Vietnamese.",
-    "zh": "12月15日早间发布的iOS 27.3为Siri AI新增越南语，可处理更复杂的多步骤提问。该功能仅支持iPhone 15 Pro及更新机型，且设备和Siri语言都需设为越南语。",
-    "ko": "12월 15일 오전 배포된 iOS 27.3은 시리 AI에 베트남어를 추가해 여러 단계의 복잡한 질문도 할 수 있게 했습니다. 아이폰 15 프로 이상에서만 작동하며, 기기와 시리 언어를 모두 베트남어로 설정해야 합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "06:13",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-   "t": {
-    "vi": "Kodiak AI chạy xe tải không người lái chở hàng thương mại trên cao tốc Mỹ",
-    "en": "Kodiak AI starts commercial driverless trucking on US highways",
-    "zh": "Kodiak AI在美国高速公路开展无人驾驶卡车商业货运",
-    "ko": "코디악 AI, 미국 고속도로서 무인 트럭 상업 운송 시작"
-   },
-   "s": {
-    "vi": "Một xe đầu kéo của Kodiak AI hiện chở hàng cho Ikea mỗi ngày trên cao tốc giữa Dallas và Houston mà không cần người an toàn ngồi trên xe. Hãng dự kiến có 5 xe tải không người lái chạy cao tốc trước cuối năm 2026.",
-    "en": "A Kodiak AI big rig now hauls Ikea freight daily on the highway between Dallas and Houston with no safety operator aboard. The company plans five driverless highway trucks by the end of 2026.",
-    "zh": "Kodiak AI的一辆重型卡车现每天在达拉斯至休斯敦的高速公路上为宜家运货，车上无需安全员。公司计划在2026年底前投入5辆无人驾驶高速卡车。",
-    "ko": "코디악 AI의 대형 트럭이 안전요원 없이 댈러스와 휴스턴 사이 고속도로에서 매일 이케아 화물을 운송하고 있습니다. 회사는 2026년 말까지 무인 고속도로 트럭 5대를 운행할 계획입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "h": "19:25",
-   "source": "Znews",
-   "url": "https://znews.vn/12-loi-giai-toan-chan-dong-cua-cong-ty-me-chatgpt-post1703354.html",
-   "t": {
-    "vi": "OpenAI công bố 12 lời giải toán do AI nội bộ tạo ra",
-    "en": "OpenAI publishes 12 math results produced by an internal AI model",
-    "zh": "OpenAI公布内部AI模型得出的12项数学成果",
-    "ko": "오픈AI, 내부 AI 모델이 만든 수학 성과 12건 공개"
-   },
-   "s": {
-    "vi": "OpenAI công bố 12 bài nghiên cứu toán do một mô hình AI chưa phát hành tạo ra, liên quan các giả thuyết lớn như abc và Riemann mở rộng. Các chứng minh đã qua kiểm tra bằng phần mềm Lean nhưng chưa được giới chuyên môn bình duyệt độc lập.",
-    "en": "OpenAI released 12 math research papers generated by an unreleased AI model, touching major problems such as the abc conjecture and the extended Riemann hypothesis. The proofs passed checks in the Lean proof software but have not been independently peer reviewed.",
-    "zh": "OpenAI发布了由一款未公开AI模型生成的12篇数学研究论文，涉及abc猜想和广义黎曼猜想等重大问题。这些证明已通过Lean证明软件检验，但尚未经过独立同行评审。",
-    "ko": "오픈AI는 공개되지 않은 AI 모델이 만든 수학 연구 논문 12편을 발표했으며, abc 추측과 확장 리만 가설 같은 난제를 다룹니다. 증명은 린(Lean) 검증 소프트웨어를 통과했지만 아직 독립적인 동료 검토는 거치지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "t": {
-    "vi": "OpenAI ra mắt Skydive: điều khiển máy tính bằng giọng nói tốc độ cao",
-    "en": "OpenAI launches Skydive for fast voice-controlled computer use",
-    "zh": "OpenAI推出Skydive：高速语音操控电脑",
-    "ko": "오픈AI, 음성으로 컴퓨터를 빠르게 조작하는 '스카이다이브' 출시"
-   },
-   "s": {
-    "vi": "Skydive là tính năng mới trong ứng dụng ChatGPT trên máy tính, cho phép ra lệnh bằng giọng nói để máy tự thao tác, nhanh hơn 17 lần so với chế độ giọng nói cũ. Gói 100 USD mỗi tháng được dùng 5 giờ mỗi tuần, gói 500 USD được 25 giờ.",
-    "en": "Skydive is a new ChatGPT desktop feature that lets users operate their computer by voice, which OpenAI says is 17 times faster than its existing voice mode. The $100 monthly plan gets 5 hours a week, the $500 plan 25 hours.",
-    "zh": "Skydive是ChatGPT桌面版的新功能，用户可用语音操控电脑，OpenAI称速度比原有语音模式快17倍。每月100美元的套餐每周可用5小时，500美元套餐每周25小时。",
-    "ko": "스카이다이브는 챗GPT 데스크톱 앱의 새 기능으로 음성으로 컴퓨터를 조작할 수 있으며, 기존 음성 모드보다 17배 빠르다고 오픈AI는 밝혔다. 월 100달러 요금제는 주 5시간, 500달러 요금제는 주 25시간 쓸 수 있다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "MacRumors (Bloomberg)",
-   "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/",
-   "t": {
-    "vi": "Apple được cho là sẽ tung 4 thiết bị AI mới trong vài tháng năm 2027",
-    "en": "Apple reportedly plans four AI device launches within months in 2027",
-    "zh": "传苹果计划2027年在数月内推出四款AI设备",
-    "ko": "애플, 2027년 몇 달 사이 AI 기기 4종 출시 계획 보도"
-   },
-   "s": {
-    "vi": "Theo nhà báo Mark Gurman của Bloomberg, Apple nhắm ra mắt kính thông minh, tai nghe AirPods có camera, robot để bàn và thiết bị trung tâm an ninh gia đình gần nhau trong năm 2027. Một số sản phẩm gặp khó khăn khi phát triển nhưng chưa bị hoãn chính thức.",
-    "en": "According to Bloomberg's Mark Gurman, Apple aims to release smart glasses, camera-equipped AirPods, a tabletop robot and a home security hub close together in 2027. Some have hit development snags but none has been formally delayed.",
-    "zh": "据彭博社记者马克·古尔曼报道，苹果计划在2027年相继推出智能眼镜、带摄像头的AirPods、桌面机器人和家庭安防中枢。部分产品开发遇阻，但尚无正式推迟。",
-    "ko": "블룸버그 마크 거먼에 따르면 애플은 2027년 스마트 안경, 카메라 탑재 에어팟, 탁상형 로봇, 홈 보안 허브를 잇달아 내놓을 계획이다. 일부 제품은 개발에 어려움을 겪고 있지만 공식 연기된 것은 없다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "14/12/2026",
-   "source": "The Korea Herald",
-   "url": "https://www.koreaherald.com/article/10968850",
-   "t": {
-    "vi": "Samsung đặt mục tiêu vực dậy mảng thiết bị trong chiến lược 2027",
-    "en": "Samsung puts device business turnaround at center of 2027 strategy",
-    "zh": "三星将设备业务扭亏列为2027年战略核心",
-    "ko": "삼성, 2027년 전략 핵심은 기기 사업 회복"
-   },
-   "s": {
-    "vi": "Mảng thiết bị của Samsung lỗ 800 tỷ won trong quý III, quý lỗ thứ hai liên tiếp, trong khi mảng chip lãi kỷ lục. Hãng được cho là đã hạ mục tiêu sản xuất điện thoại năm 2027 từ 256 triệu xuống 230 triệu máy, phần cắt giảm nằm ở dòng Galaxy A.",
-    "en": "Samsung's device division lost 800 billion won in the third quarter, its second straight loss, while the chip unit posted record profit. It has reportedly cut its 2027 smartphone production target from 256 million to 230 million units, all from the Galaxy A line.",
-    "zh": "三星设备部门第三季度亏损8000亿韩元，连续第二个季度亏损，而芯片部门利润创纪录。据报道其已将2027年手机产量目标从2.56亿部下调至2.3亿部，削减全部来自Galaxy A系列。",
-    "ko": "삼성 DX 부문은 3분기 8천억 원 영업손실로 2분기 연속 적자를 냈고 반도체 부문은 사상 최대 이익을 냈다. 2027년 스마트폰 생산 목표를 2억 5,600만 대에서 2억 3천만 대로 낮췄으며 감산분은 모두 갤럭시 A 시리즈인 것으로 알려졌다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "14/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-   "t": {
-    "vi": "Làn sóng tấn công bằng AI mới nhắm vào hàng chục trang web chính phủ Mỹ",
-    "en": "New wave of AI-driven hacks hits dozens of US government websites",
-    "zh": "新一波AI驱动的黑客攻击波及数十个美国政府网站",
-    "ko": "AI 기반 해킹 새 물결, 미국 정부 웹사이트 수십 곳 강타"
-   },
-   "s": {
-    "vi": "Tin tặc khai thác lỗ hổng NemesIIS trong phần mềm máy chủ web của Microsoft, dù bản vá đã có từ ngày 8/12, để tấn công ít nhất 80 hệ thống chính phủ bằng công cụ hack dùng AI. Một nhà nghiên cứu đếm được ít nhất 1.800 máy chủ .gov chưa vá.",
-    "en": "Attackers used an AI-powered hacking tool to exploit the NemesIIS flaw in Microsoft web server software, patched on December 8, hitting at least 80 government systems. A researcher counted at least 1,800 unpatched .gov servers.",
-    "zh": "攻击者利用AI黑客工具，攻击微软网络服务器软件中的NemesIIS漏洞（12月8日已发布补丁），至少80个政府系统受到攻击。一名研究人员统计出至少1800台未打补丁的.gov服务器。",
-    "ko": "공격자들이 AI 해킹 도구로 12월 8일 패치된 마이크로소프트 웹서버 소프트웨어의 NemesIIS 취약점을 악용해 최소 80개 정부 시스템을 공격했다. 한 연구자는 패치되지 않은 .gov 서버를 최소 1,800대로 집계했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "14/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-   "t": {
-    "vi": "Microsoft 365 lại gặp sự cố, Teams và OneDrive bị ảnh hưởng tại châu Âu",
-    "en": "Microsoft 365 hit by new outage affecting Teams and OneDrive in Europe",
-    "zh": "微软365再次故障，欧洲Teams和OneDrive受影响",
-    "ko": "마이크로소프트 365 또 장애, 유럽서 팀즈·원드라이브 영향"
-   },
-   "s": {
-    "vi": "Microsoft xác nhận sự cố ở lớp định tuyến mạng tại khu vực Tây Âu, khiến Teams, SharePoint, OneDrive và Office bản web khó truy cập. Đây là sự cố thứ hai chỉ sau một sự cố Azure vào cuối tuần.",
-    "en": "Microsoft confirmed a network routing issue in West Europe that made Teams, SharePoint, OneDrive and Office for the web hard to reach. It came right after a separate Azure outage over the weekend.",
-    "zh": "微软确认西欧地区网络路由层出现问题，导致Teams、SharePoint、OneDrive和网页版Office难以访问。此前周末刚发生过一次Azure故障。",
-    "ko": "마이크로소프트는 서유럽 지역 네트워크 라우팅 계층 문제로 팀즈, 셰어포인트, 원드라이브, 웹용 오피스 접속이 어려웠다고 확인했다. 주말 애저 장애 직후 발생한 일이다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "14/12/2026",
-   "source": "Kenh14 (An ninh tiền tệ)",
-   "url": "https://kenh14.vn/tin-vui-cho-hang-trieu-nguoi-dung-ngan-hang-tu-hom-nay-chinh-thuc-tu-dong-doi-chieu-tai-khoan-thu-huong-tren-tat-ca-giao-dich-chuyen-tien-215261214104532186.chn",
-   "t": {
-    "vi": "PVcomBank tự động cảnh báo tài khoản nhận tiền đáng ngờ từ 14/12",
-    "en": "PVcomBank auto-flags suspicious recipient accounts from December 14",
-    "zh": "越南PVcomBank自12月14日起自动预警可疑收款账户",
-    "ko": "베트남 PVcomBank, 12월 14일부터 의심 수취 계좌 자동 경고"
-   },
-   "s": {
-    "vi": "Từ ngày 14/12, mỗi lệnh chuyển nhanh liên ngân hàng trên ứng dụng PVConnect và PVConnect Biz sẽ được đối chiếu với dữ liệu cảnh báo SIMO của Ngân hàng Nhà nước. Nếu tài khoản nhận có dấu hiệu rủi ro, người dùng sẽ được cảnh báo trước khi chuyển.",
-    "en": "From December 14, every fast interbank transfer on the PVConnect and PVConnect Biz apps is checked against the State Bank of Vietnam's SIMO warning data. Users are alerted if the recipient account looks risky.",
-    "zh": "自12月14日起，PVConnect和PVConnect Biz应用上的每笔跨行快速转账都会与越南国家银行SIMO预警数据比对，若收款账户存在风险，用户将收到提醒。",
-    "ko": "12월 14일부터 PVConnect·PVConnect Biz 앱의 모든 은행 간 즉시이체는 베트남 중앙은행 SIMO 경보 데이터와 대조되며, 수취 계좌가 위험해 보이면 사용자에게 경고한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "14/12/2026",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "t": {
-    "vi": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có Nvidia tham gia",
-    "en": "Perplexity raises funding at $35 billion valuation with Nvidia's backing",
-    "zh": "Perplexity以350亿美元估值完成融资，英伟达参投",
-    "ko": "퍼플렉시티, 엔비디아 참여 속 350억 달러 가치로 투자 유치"
-   },
-   "s": {
-    "vi": "CEO Aravind Srinivas cho biết vòng gọi vốn mới có sự hậu thuẫn lớn từ Nvidia, quy mô chưa được công bố. Khách hàng doanh nghiệp hiện chiếm 48% doanh thu của Perplexity.",
-    "en": "CEO Aravind Srinivas said the new round had substantial backing from Nvidia, without disclosing its size. Enterprise customers now make up 48% of Perplexity's revenue.",
-    "zh": "CEO阿拉文德·斯里尼瓦斯表示，新一轮融资获得英伟达大力支持，金额未披露。企业客户目前占Perplexity收入的48%。",
-    "ko": "아라빈드 스리니바스 CEO는 이번 투자에 엔비디아가 크게 참여했다고 밝혔으며 규모는 공개하지 않았다. 기업 고객이 퍼플렉시티 매출의 48%를 차지한다."
    }
   }
  ]
