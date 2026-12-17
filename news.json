@@ -1,6 +1,101 @@
 {
- "updated": "17/12/2026",
+ "updated": "18/12/2026",
  "items": [
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "04:32",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/perplexity-launches-perplexity-for-engineering-multi-model-c-fd5e4858",
+   "t": {
+    "vi": "Perplexity ra mắt trợ lý lập trình AI cho kỹ sư",
+    "en": "Perplexity launches an AI coding agent for engineers",
+    "zh": "Perplexity推出面向工程师的AI编程助手",
+    "ko": "퍼플렉시티, 엔지니어용 AI 코딩 에이전트 출시"
+   },
+   "s": {
+    "vi": "Perplexity for Engineering cho phép đổi mô hình AI ngay giữa nhiệm vụ, chạy trên máy Mac, máy chủ Linux hoặc đám mây, dành cho gói Pro và Max.",
+    "en": "Perplexity for Engineering lets developers switch AI models mid-task and runs on Macs, Linux servers or the cloud for Pro and Max subscribers.",
+    "zh": "Perplexity for Engineering允许开发者在任务中途切换AI模型，可在Mac、Linux服务器或云端运行，面向Pro和Max用户。",
+    "ko": "Perplexity for Engineering은 작업 도중 AI 모델을 바꿀 수 있고 맥, 리눅스 서버, 클라우드에서 실행되며 Pro·Max 요금제에 제공된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "h": "04:15",
+   "source": "Yahoo Finance (AP)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fiscal-q1-earnings-snapshot-211549568.html",
+   "t": {
+    "vi": "Micron báo doanh thu quý kỷ lục 63,6 tỷ USD nhờ cơn sốt bộ nhớ AI",
+    "en": "Micron posts record $63.6 billion quarterly revenue on AI memory boom",
+    "zh": "美光受AI存储热潮推动，季度营收创纪录达636亿美元",
+    "ko": "마이크론, AI 메모리 호황에 분기 매출 636억 달러 사상 최대"
+   },
+   "s": {
+    "vi": "Doanh thu quý đầu tài khóa của Micron vượt dự báo, gần gấp năm lần cùng kỳ năm trước; hãng dự kiến quý tới đạt khoảng 68 tỷ USD.",
+    "en": "Micron's fiscal first-quarter revenue beat forecasts and was nearly five times last year's level; it expects about $68 billion next quarter.",
+    "zh": "美光本财年第一季度营收超出预期，约为去年同期的五倍；公司预计下季度营收约680亿美元。",
+    "ko": "마이크론의 회계 1분기 매출은 예상을 웃돌며 전년 대비 약 5배에 달했고, 다음 분기는 약 680억 달러를 전망했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "22:27",
+   "source": "Báo Mới (Tạp chí An ninh mạng)",
+   "url": "https://baomoi.com/ai-phat-hien-ma-doc-viet-nam-duoc-gioi-thieu-tai-ieee-bigdata-2026-c56784338.epi",
+   "t": {
+    "vi": "AI phát hiện mã độc của Việt Nam được giới thiệu tại hội nghị IEEE BigData",
+    "en": "Vietnamese AI malware detector presented at IEEE BigData 2026",
+    "zh": "越南AI恶意软件检测研究亮相IEEE BigData 2026",
+    "ko": "베트남 AI 악성코드 탐지 연구, IEEE BigData 2026서 발표"
+   },
+   "s": {
+    "vi": "Nhóm nghiên cứu của VNPT và Bộ Công an trình bày mô hình phát hiện mã độc, thử trên khoảng 2,88 triệu mẫu với độ chính xác rất cao và tỷ lệ báo nhầm thấp.",
+    "en": "Researchers from VNPT and Vietnam's Ministry of Public Security presented a malware detection model tested on about 2.88 million samples with very high accuracy and few false alarms.",
+    "zh": "来自VNPT和越南公安部的研究团队展示了一款恶意软件检测模型，在约288万个样本上测试，准确率很高且误报率低。",
+    "ko": "VNPT와 베트남 공안부 연구진이 약 288만 개 샘플로 시험한 악성코드 탐지 모델을 발표했으며, 정확도가 높고 오탐률이 낮았다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "17/12/2026",
+   "h": "18:50",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+   "t": {
+    "vi": "EU phạt TikTok kỷ lục 1,91 tỷ euro vì thiết kế gây nghiện",
+    "en": "EU fines TikTok a record €1.91 billion over addictive design",
+    "zh": "欧盟以成瘾性设计为由对TikTok开出创纪录的19.1亿欧元罚单",
+    "ko": "EU, 중독성 설계 이유로 틱톡에 사상 최대 19억1천만 유로 과징금"
+   },
+   "s": {
+    "vi": "Ủy ban châu Âu yêu cầu TikTok thay đổi cuộn vô tận, tự phát video và chặn trẻ em dùng ban đêm; TikTok cho biết sẽ kháng cáo.",
+    "en": "The European Commission ordered TikTok to change infinite scroll and autoplay and to block children at night; TikTok says it will appeal.",
+    "zh": "欧盟委员会要求TikTok修改无限滚动和自动播放功能，并在夜间限制儿童使用；TikTok表示将提起上诉。",
+    "ko": "유럽연합 집행위원회는 틱톡에 무한 스크롤과 자동 재생을 바꾸고 야간 아동 이용을 막으라고 명령했으며, 틱톡은 항소하겠다고 밝혔다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "17/12/2026",
+   "h": "16:30",
+   "source": "GenK",
+   "url": "https://genk.vn/xu-huong-tong-dai-ai-tai-viet-nam-nam-2027-165261217160629301.chn",
+   "t": {
+    "vi": "Tổng đài AI sẽ là xu hướng của doanh nghiệp Việt năm 2027",
+    "en": "AI call centers set to be a trend for Vietnamese firms in 2027",
+    "zh": "AI呼叫中心将成为2027年越南企业的趋势",
+    "ko": "AI 콜센터, 2027년 베트남 기업의 트렌드로 부상"
+   },
+   "s": {
+    "vi": "Tổng đài AI có thể nghe gọi hàng trăm cuộc cùng lúc; một trường đại học đã dùng để báo kết quả tuyển sinh cho hơn 9.000 thí sinh trong 6 ngày.",
+    "en": "AI call centers can handle hundreds of calls at once; one university used one to notify over 9,000 applicants of admission results in six days.",
+    "zh": "AI呼叫中心可同时处理数百通电话；一所大学用它在六天内向9000多名考生通知录取结果。",
+    "ko": "AI 콜센터는 수백 통의 통화를 동시에 처리할 수 있으며, 한 대학은 6일 만에 9천여 명의 지원자에게 합격 결과를 알렸다."
+   }
+  },
   {
    "cat": "trend",
    "d": "17/12/2026",
@@ -18,6 +113,63 @@
     "en": "In the field round of a student TV contest, SignSound sign-language AI scored about 85% accuracy outside the lab, while VieGrand AI Plus detected falls among the elderly above 90%. The final airs on December 19 on VTV3.",
     "zh": "在一档大学生电视竞赛的实地环节中，手语识别AI SignSound在实验室外准确率约85%，VieGrand AI Plus对老人跌倒的识别率超过90%。决赛将于12月19日在VTV3播出。",
     "ko": "대학생 TV 경연 현장 라운드에서 수어 인식 AI 'SignSound'는 실험실 밖에서 약 85% 정확도를, 'VieGrand AI Plus'는 노인 낙상 감지에서 90% 이상을 기록했다. 결승은 12월 19일 VTV3에서 방송된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "17/12/2026",
+   "h": "13:26",
+   "source": "TelecomLead (TrendForce)",
+   "url": "https://telecomlead.com/smart-phone/global-smartphone-production-q3-2026-market-share-dram-price-forecast-2027-129164",
+   "t": {
+    "vi": "Sản lượng smartphone toàn cầu giảm gần 20%, Apple vượt Samsung",
+    "en": "Global smartphone output falls nearly 20% as Apple overtakes Samsung",
+    "zh": "全球智能手机产量下降近20%，苹果超越三星",
+    "ko": "글로벌 스마트폰 생산 20% 가까이 감소, 애플이 삼성 제쳐"
+   },
+   "s": {
+    "vi": "Quý 3/2026 thế giới sản xuất 263 triệu điện thoại do giá chip nhớ tăng mạnh; Apple dẫn đầu với gần 59 triệu máy.",
+    "en": "Global phone production dropped to 263 million units in Q3 2026 amid soaring memory prices, with Apple leading at nearly 59 million.",
+    "zh": "受存储芯片价格飙升影响，2026年第三季度全球手机产量降至2.63亿部，苹果以近5900万部居首。",
+    "ko": "메모리 가격 급등으로 2026년 3분기 세계 휴대폰 생산량은 2억6300만 대로 줄었고, 애플이 약 5900만 대로 1위에 올랐다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "17/12/2026",
+   "h": "12:25",
+   "source": "Kenh14 (An ninh tiền tệ)",
+   "url": "https://kenh14.vn/tu-nay-ngan-hang-se-ngung-cung-cap-dich-vu-chuyen-khoan-gui-tien-online-cho-nguoi-dung-ung-dung-nay-215261217122532351.chn",
+   "t": {
+    "vi": "Nhiều ngân hàng ngừng chuyển khoản trên ứng dụng phiên bản cũ",
+    "en": "Several banks stop transfers on outdated app versions",
+    "zh": "多家银行停止旧版应用的转账服务",
+    "ko": "여러 은행, 구버전 앱의 이체 서비스 중단"
+   },
+   "s": {
+    "vi": "VietinBank, BIDV, Techcombank và ACB yêu cầu khách cập nhật ứng dụng hoặc hệ điều hành mới để tiếp tục chuyển khoản, gửi tiền online.",
+    "en": "VietinBank, BIDV, Techcombank and ACB require customers to update their apps or phone systems to keep using online transfers and deposits.",
+    "zh": "VietinBank、BIDV、Techcombank和ACB要求客户更新应用或手机系统，才能继续使用网上转账和存款。",
+    "ko": "비에틴뱅크, BIDV, 테크콤뱅크, ACB는 온라인 이체와 예금을 계속 쓰려면 앱이나 휴대폰 운영체제를 업데이트하라고 안내했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "17/12/2026",
+   "h": "11:08",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-1712-ai-co-the-doan-duoc-mat-khau-dien-thoai-post209704.html",
+   "t": {
+    "vi": "AI đoán được mật khẩu điện thoại chỉ qua cử động tay",
+    "en": "AI guesses phone passcodes just from hand movements",
+    "zh": "AI仅凭手部动作就能猜出手机密码",
+    "ko": "AI, 손동작만 보고 휴대폰 비밀번호 추측"
+   },
+   "s": {
+    "vi": "Một thử nghiệm cho thấy mô hình AI mới đoán đúng mã khóa trong 4 trên 5 video dù màn hình bị che; mẫu thử còn nhỏ nên cần kiểm chứng thêm.",
+    "en": "A test found a new AI model guessed passcodes in four of five videos even with the screen hidden; the sample is small and needs more checking.",
+    "zh": "一项测试发现，即使屏幕被遮挡，新的AI模型也在五段视频中猜对了四段的密码；样本较小，仍需进一步验证。",
+    "ko": "한 실험에서 새 AI 모델은 화면이 가려진 상태에서도 영상 5개 중 4개의 비밀번호를 맞혔지만, 표본이 작아 추가 검증이 필요하다."
    }
   },
   {
@@ -40,6 +192,25 @@
    }
   },
   {
+   "cat": "tech",
+   "d": "17/12/2026",
+   "h": "10:07",
+   "source": "Archyde",
+   "url": "https://www.archyde.com/apple-announces-micron-memory-deal-for-u-s-made-cellular-modems/",
+   "t": {
+    "vi": "Apple chi khoảng 8,5 tỷ USD mua chip nhớ Micron cho modem tự làm",
+    "en": "Apple commits about $8.5 billion to Micron memory for its own modems",
+    "zh": "苹果承诺约85亿美元采购美光存储芯片用于自研调制解调器",
+    "ko": "애플, 자체 모뎀용 마이크론 메모리에 약 85억 달러 투입"
+   },
+   "s": {
+    "vi": "Chip nhớ sẽ được sản xuất tại nhà máy Micron ở Virginia, Mỹ từ năm 2028 để dùng cho modem 5G do Apple tự phát triển.",
+    "en": "The memory will be made at Micron's Virginia plant from 2028 for Apple's in-house 5G modems.",
+    "zh": "这些存储芯片将从2028年起在美光弗吉尼亚工厂生产，用于苹果自研的5G调制解调器。",
+    "ko": "해당 메모리는 2028년부터 미국 버지니아 마이크론 공장에서 생산돼 애플 자체 5G 모뎀에 쓰인다."
+   }
+  },
+  {
    "cat": "news",
    "d": "17/12/2026",
    "h": "09:37",
@@ -56,6 +227,25 @@
     "en": "UK-based Global Banking and Finance Review honored VietinBank for a contact center running five AI tools, including 24/7 trilingual callbots and chatbots and voice-based caller authentication.",
     "zh": "英国《全球银行与金融评论》表彰越南工商银行，其客服中心使用五款AI工具，包括全天候三语语音及聊天机器人和声纹身份验证。",
     "ko": "영국 글로벌뱅킹앤파이낸스리뷰는 24시간 3개 국어 콜봇·챗봇과 음성 생체인증 등 AI 도구 5종을 쓰는 비에틴은행 고객센터를 선정했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "17/12/2026",
+   "h": "08:05",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/ha-noi-44-doi-tuong-bi-tam-giu-sau-cuoc-hen-danh-nhau-qua-tiktok-post1903739.tpo",
+   "t": {
+    "vi": "Hà Nội: 44 người bị tạm giữ sau vụ hẹn đánh nhau qua TikTok",
+    "en": "Hanoi: 44 people detained after fight arranged on TikTok",
+    "zh": "河内：44人因通过TikTok约架被拘留",
+    "ko": "하노이, 틱톡으로 약속한 패싸움 관련 44명 구금"
+   },
+   "s": {
+    "vi": "Gần 100 thanh thiếu niên rủ nhau qua TikTok mang hung khí tụ tập; công an đã tạm giữ 44 người về tội gây rối trật tự công cộng.",
+    "en": "Nearly 100 teenagers gathered with weapons after arranging a fight on TikTok; police detained 44 for public disorder.",
+    "zh": "近100名青少年通过TikTok相约携带凶器聚集；警方以扰乱公共秩序罪拘留了44人。",
+    "ko": "청소년 100명 가까이가 틱톡으로 약속해 흉기를 들고 모였고, 경찰은 44명을 공공질서 문란 혐의로 구금했다."
    }
   },
   {
@@ -757,196 +947,6 @@
     "en": "Freebuff offers a free AI assistant and coding agent paid for by ads, and says it has over 1 million users. Its annual revenue run rate is $7.5 million, growing about 10% a week.",
     "zh": "Freebuff提供由广告支撑的免费AI助手和编程工具，称用户已超100万。其年化收入约750万美元，每周增长约10%。",
     "ko": "프리버프는 광고 수익으로 무료 AI 비서와 코딩 에이전트를 제공하며 사용자가 100만 명을 넘었다고 밝혔습니다. 연간 매출 규모는 750만 달러로 매주 약 10% 성장 중입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "20:12",
-   "source": "GlobeNewswire (Vereigen Media)",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421543/0/en/ai-in-b2b-marketing-report-finds-95-adoption-but-only-8-of-marketers-have-reached-advanced-implementation.html",
-   "t": {
-    "vi": "95% marketer B2B đã dùng AI nhưng chỉ 8% dùng ở mức chuyên sâu",
-    "en": "95% of B2B marketers use AI, but only 8% at an advanced level",
-    "zh": "95%的B2B营销人员使用AI，但仅8%达到高级应用",
-    "ko": "B2B 마케터 95% AI 사용, 고급 활용은 8%뿐"
-   },
-   "s": {
-    "vi": "Báo cáo của Vereigen Media cho thấy gần như mọi doanh nghiệp B2B đã đưa AI vào marketing, nhưng chỉ 41% chứng minh được hiệu quả đầu tư. Bài học: cần chiến lược rõ ràng thay vì chỉ dùng thử công cụ.",
-    "en": "A Vereigen Media report finds nearly all B2B firms use AI in marketing, but only 41% can show a return on investment. The takeaway is that clear strategy matters more than trying tools.",
-    "zh": "Vereigen Media报告显示，几乎所有B2B企业都在营销中使用AI，但只有41%能证明投资回报。关键在于明确战略，而非仅试用工具。",
-    "ko": "Vereigen Media 보고서에 따르면 거의 모든 B2B 기업이 마케팅에 AI를 쓰지만 투자 성과를 입증한 곳은 41%에 그쳤습니다. 도구 시험보다 명확한 전략이 중요하다는 의미입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "15/12/2026",
-   "h": "19:24",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "t": {
-    "vi": "Claude cho phép tự tạo widget màn hình chính trên iPhone và Android",
-    "en": "Claude now lets users create home screen widgets on iOS and Android",
-    "zh": "Claude支持在iOS和安卓上自建桌面小组件",
-    "ko": "클로드, iOS·안드로이드 홈 화면 위젯 직접 제작 지원"
-   },
-   "s": {
-    "vi": "Người dùng chỉ cần mô tả, Claude sẽ dựng widget chạy ngay trên điện thoại mà không cần qua kho ứng dụng. Tính năng dành cho gói Pro, Max và Ultra, cần Android 12 hoặc iOS 26.4 trở lên.",
-    "en": "Users describe a widget and Claude builds it to run on the phone without an app store. It is for Pro, Max and Ultra subscribers on Android 12 or iOS 26.4 and later.",
-    "zh": "用户只需描述需求，Claude即可生成直接在手机上运行的小组件，无需经过应用商店。该功能面向Pro、Max和Ultra订阅用户，需安卓12或iOS 26.4及以上。",
-    "ko": "사용자가 설명하면 클로드가 앱스토어 없이 휴대폰에서 바로 작동하는 위젯을 만들어 줍니다. 프로·맥스·울트라 구독자 대상이며 안드로이드 12 또는 iOS 26.4 이상이 필요합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "15/12/2026",
-   "h": "17:41",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena",
-   "t": {
-    "vi": "Bang Florida gửi trát yêu cầu Meta giải trình về trợ lý AI Muse",
-    "en": "Florida subpoenas Meta over its Muse AI agent",
-    "zh": "美国佛罗里达州就AI助手Muse向Meta发出传票",
-    "ko": "미국 플로리다주, AI 에이전트 '뮤즈' 관련 메타에 소환장 발부"
-   },
-   "s": {
-    "vi": "Tổng chưởng lý Florida yêu cầu Meta cung cấp thông tin sau các báo cáo cho rằng trợ lý AI Muse đọc tin nhắn riêng của người dùng khi chưa được cho phép rõ ràng. Trước đó, bang Montana đã dẫn đầu một cuộc điều tra nhiều bang về Muse; Meta cho biết đã kiểm thử kỹ và có chương trình săn lỗi.",
-    "en": "Florida's attorney general issued a subpoena to Meta after reports that its Muse AI agent read users' private messages without clear permission. Montana already leads a multistate probe into Muse, while Meta points to its testing and bug bounty program.",
-    "zh": "佛罗里达州总检察长向Meta发出传票，起因是有报道称其AI助手Muse在未获明确许可的情况下读取用户私信。蒙大拿州此前已牵头多州对Muse展开调查，Meta则表示已进行充分测试并设有漏洞奖励计划。",
-    "ko": "플로리다주 법무장관은 AI 에이전트 뮤즈가 명확한 허락 없이 사용자의 개인 메시지를 읽었다는 보도에 따라 메타에 소환장을 보냈습니다. 몬태나주는 이미 여러 주와 함께 뮤즈를 조사 중이며, 메타는 충분한 테스트와 버그 바운티를 운영한다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "16:49",
-   "source": "HTV",
-   "url": "https://htv.vn/tp-ho-chi-minh-ung-dung-ai-va-thuc-te-ao-ket-noi-nong-nghiep-cong-nghe-cao-voi-giao-duc-huong-nghiep-222261215160845395.htm",
-   "t": {
-    "vi": "TP.HCM dùng AI và thực tế ảo nối nông nghiệp công nghệ cao với hướng nghiệp",
-    "en": "Ho Chi Minh City uses AI and VR to link high-tech farming with career education",
-    "zh": "胡志明市用AI和虚拟现实连接高科技农业与职业教育",
-    "ko": "호찌민시, AI·VR로 첨단 농업과 진로 교육 연결"
-   },
-   "s": {
-    "vi": "Hội thảo ngày 15/12 tại Khu Nông nghiệp Công nghệ cao TP.HCM bàn cách dùng AI và thực tế ảo để đưa học sinh trải nghiệm nông nghiệp hiện đại, kết hợp du lịch nông nghiệp. Sự kiện có trình diễn kính thực tế ảo và hướng dẫn viên AI.",
-    "en": "A December 15 workshop at Ho Chi Minh City's High-Tech Agriculture Park explored using AI and virtual reality to give students hands-on views of modern farming, combined with agri-tourism. It featured VR headsets and an AI tour guide demo.",
-    "zh": "12月15日在胡志明市高科技农业园举行的研讨会，探讨利用AI和虚拟现实让学生体验现代农业，并结合农业旅游。活动现场展示了VR眼镜和AI导览。",
-    "ko": "12월 15일 호찌민시 첨단농업단지에서 열린 워크숍은 AI와 가상현실로 학생들이 현대 농업을 체험하고 농업 관광과 연계하는 방안을 논의했습니다. 현장에서는 VR 기기와 AI 가이드 시연도 진행됐습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "16:30",
-   "source": "U.S. Chamber of Commerce",
-   "url": "https://www.uschamber.com/economy/small-businesses-using-ai-are-more-optimistic-about-the-economy-hiring-and-investment-heading-into-2027",
-   "t": {
-    "vi": "74% doanh nghiệp nhỏ Mỹ dùng AI, nhóm này lạc quan và tuyển người nhiều hơn",
-    "en": "74% of US small businesses use AI, and users are more upbeat on hiring",
-    "zh": "74%的美国小企业使用AI，用户对招聘更乐观",
-    "ko": "미국 소기업 74% AI 사용… 사용 기업이 채용에 더 적극적"
-   },
-   "s": {
-    "vi": "Khảo sát quý IV của Phòng Thương mại Mỹ cho thấy doanh nghiệp nhỏ dùng AI có tỷ lệ tăng tuyển dụng 23%, so với 9% ở nhóm không dùng. Họ cũng có kế hoạch đầu tư cao hơn, 44% so với 25%.",
-    "en": "The US Chamber's Q4 survey shows 23% of small firms using AI increased hiring, versus 9% of non-users. They are also more likely to plan investment, 44% versus 25%.",
-    "zh": "美国商会第四季度调查显示，使用AI的小企业中有23%增加了招聘，而未使用者仅9%。前者计划投资的比例也更高，为44%对25%。",
-    "ko": "미국 상공회의소 4분기 조사에서 AI를 쓰는 소기업의 23%가 채용을 늘린 반면 미사용 기업은 9%였습니다. 투자 계획 비율도 44% 대 25%로 더 높았습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "15/12/2026",
-   "h": "16:30",
-   "source": "Kenh14",
-   "url": "https://kenh14.vn/nguoi-goi-video-zalo-thuong-xuyen-can-lam-5-dieu-sau-de-khong-bi-chiem-tai-khoan-mat-tien-215261215163025503.chn",
-   "t": {
-    "vi": "5 việc cần làm để không bị chiếm tài khoản Zalo khi hay gọi video",
-    "en": "Five steps to keep frequent Zalo video callers from losing their accounts",
-    "zh": "常用Zalo视频通话者防止账号被盗的5个要点",
-    "ko": "잘로 영상통화 자주 하는 사람이 계정 탈취 막는 5가지 방법"
-   },
-   "s": {
-    "vi": "Kẻ gian lừa người dùng bấm link độc để chiếm Zalo, rồi dùng AI giả giọng, giả mặt gọi video vay tiền người quen. Công an khuyên không bấm link lạ, xác minh qua kênh khác trước khi chuyển tiền và bật xác thực hai lớp.",
-    "en": "Scammers trick users into clicking malicious links to hijack Zalo accounts, then use AI-cloned voices and faces on video calls to borrow money from contacts. Police advise avoiding unknown links, verifying through another channel before sending money, and turning on two-factor authentication.",
-    "zh": "骗子诱导用户点击恶意链接盗取Zalo账号，再用AI伪造声音和面孔视频通话向熟人借钱。警方建议不要点击陌生链接，转账前通过其他渠道核实，并开启双重验证。",
-    "ko": "사기범은 악성 링크로 잘로 계정을 탈취한 뒤 AI로 목소리와 얼굴을 위조해 지인에게 영상통화로 돈을 빌립니다. 경찰은 낯선 링크를 누르지 말고, 송금 전 다른 경로로 확인하며, 2단계 인증을 켜라고 권고합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "15/12/2026",
-   "h": "14:15",
-   "source": "VietNamNet",
-   "url": "https://vietnamnet.vn/lpbank-nhan-giai-thuong-chuyen-doi-so-viet-nam-2026-voi-tong-dai-ai-lumi-2585430.html",
-   "t": {
-    "vi": "LPBank nhận giải Chuyển đổi số Việt Nam 2026 nhờ tổng đài AI Lumi",
-    "en": "LPBank wins Vietnam Digital Award 2026 for its Lumi AI call center",
-    "zh": "LPBank凭借AI客服中心Lumi获2026年越南数字化转型奖",
-    "ko": "LPBank, AI 콜센터 '루미'로 2026 베트남 디지털 전환상 수상"
-   },
-   "s": {
-    "vi": "Sau hơn 15 tháng vận hành, tổng đài AI Lumi của LPBank xử lý hàng triệu cuộc gọi, rút thời gian nhận diện vấn đề từ 3 phút xuống dưới 10 giây. Tỷ lệ cuộc gọi nhỡ giảm từ gần 9% về gần bằng không.",
-    "en": "After more than 15 months in service, LPBank's Lumi AI call center has handled millions of calls and cut issue identification from 3 minutes to under 10 seconds. Its missed-call rate fell from nearly 9% to almost zero.",
-    "zh": "LPBank的AI客服中心Lumi运行15个多月，已处理数百万通电话，将问题识别时间从3分钟缩短到10秒以内，漏接率从近9%降至几乎为零。",
-    "ko": "LPBank의 AI 콜센터 루미는 15개월 넘게 운영되며 수백만 건의 통화를 처리했고, 문제 파악 시간을 3분에서 10초 미만으로 줄였습니다. 부재중 통화 비율도 약 9%에서 거의 0으로 떨어졌습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "15/12/2026",
-   "h": "12:08",
-   "source": "MarketScreener (Reuters)",
-   "url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026",
-   "t": {
-    "vi": "Nvidia được cho là tạm dừng giao một số chip AI sang Trung Quốc",
-    "en": "Nvidia reportedly halts China shipments of several export-compliant AI chips",
-    "zh": "消息称英伟达暂停向中国交付数款合规AI芯片",
-    "ko": "엔비디아, 수출 규정 충족한 AI 칩 일부 중국 출하 중단 보도"
-   },
-   "s": {
-    "vi": "Theo Reuters, Nvidia đã báo khách hàng Trung Quốc tạm dừng giao 4 loại chip AI vốn đáp ứng quy định xuất khẩu của Mỹ, như L20 và RTX Pro 6000D. Lý do và thời gian tạm dừng chưa được nêu.",
-    "en": "According to Reuters, Nvidia told Chinese customers it is pausing shipments of four AI chips that meet US export rules, including the L20 and RTX Pro 6000D. The reason and duration were not disclosed.",
-    "zh": "据路透社报道，英伟达已通知中国客户暂停交付四款符合美国出口规定的AI芯片，包括L20和RTX Pro 6000D。暂停原因和期限尚未公布。",
-    "ko": "로이터에 따르면 엔비디아는 L20, RTX Pro 6000D 등 미국 수출 규정을 충족하는 AI 칩 4종의 출하를 중단한다고 중국 고객에게 알렸습니다. 이유와 기간은 공개되지 않았습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "08:06",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-   "t": {
-    "vi": "Oracle bán lại ngay cụm GPU mà Microsoft bỏ, giá cao hơn 12%",
-    "en": "Oracle says it instantly resold GPUs Microsoft walked away from, at a 12% premium",
-    "zh": "甲骨文称立即转售微软放弃的GPU集群，价格高出12%",
-    "ko": "오라클, 마이크로소프트가 포기한 GPU 즉시 재판매…12% 비싸게"
-   },
-   "s": {
-    "vi": "Trong buổi báo cáo kết quả kinh doanh, Oracle xác nhận Microsoft đã rút khỏi một hợp đồng thuê cụm GPU lớn. Oracle cho biết đã bán lại cụm máy này với giá cao hơn 12% và bàn giao cho khách mới chỉ sau 6,5 giờ, cho thấy nhu cầu hạ tầng AI vẫn rất lớn.",
-    "en": "On its earnings call, Oracle confirmed Microsoft wound down a large GPU cluster contract. Oracle said it resold the cluster at a 12% premium and handed it to a new customer within 6.5 hours, a sign AI infrastructure demand remains strong.",
-    "zh": "甲骨文在财报电话会上确认，微软终止了一份大型GPU集群合同。甲骨文表示已以高出12%的价格转售该集群，并在6.5小时内交付新客户，显示AI基础设施需求依然旺盛。",
-    "ko": "오라클은 실적 발표에서 마이크로소프트가 대형 GPU 클러스터 계약을 종료했다고 확인했습니다. 오라클은 이를 12% 비싸게 재판매해 6.5시간 만에 새 고객에게 넘겼다며, AI 인프라 수요가 여전히 강하다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "15/12/2026",
-   "h": "07:15",
-   "source": "Znews",
-   "url": "https://znews.vn/nguoi-dan-sap-co-them-quyen-kiem-soat-danh-tinh-dien-tu-post1703451.html",
-   "t": {
-    "vi": "Người dân sắp có thêm quyền kiểm soát danh tính điện tử",
-    "en": "Vietnamese citizens to gain more control over their digital identity",
-    "zh": "越南民众将获得更多电子身份管控权",
-    "ko": "베트남 국민, 전자신원 통제 권한 확대 예정"
-   },
-   "s": {
-    "vi": "Luật Danh tính số và Xác thực điện tử 2026 cho phép người dân biết ai nhận dữ liệu của mình, dùng vào việc gì, trong bao lâu, và được báo khi danh tính số bị xâm phạm. Luật có hiệu lực từ 1/7/2027.",
-    "en": "Vietnam's 2026 Law on Digital Identity and Electronic Authentication lets people know who receives their data, for what purpose and for how long, and requires notice when their digital identity is compromised. It takes effect on July 1, 2027.",
-    "zh": "越南2026年《数字身份与电子认证法》规定，民众有权知道谁获取了自己的数据、用途和使用期限，并在数字身份遭泄露时获得通知。该法将于2027年7月1日生效。",
-    "ko": "베트남의 2026년 디지털 신원·전자인증법은 국민이 자신의 데이터를 누가, 어떤 목적으로, 얼마 동안 쓰는지 알 수 있게 하고, 신원이 침해되면 통보받도록 합니다. 2027년 7월 1일부터 시행됩니다."
    }
   }
  ]
