@@ -1,6 +1,177 @@
 {
- "updated": "18/12/2026",
+ "updated": "19/12/2026",
  "items": [
+  {
+   "cat": "trend",
+   "d": "19/12/2026",
+   "h": "03:48",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "t": {
+    "vi": "JPMorgan, Wells Fargo dự báo Anthropic có thể đạt doanh thu 1.000 tỷ USD/năm",
+    "en": "JPMorgan and Wells Fargo see Anthropic topping $1 trillion in yearly revenue",
+    "zh": "摩根大通与富国银行预测Anthropic年收入或超1万亿美元",
+    "ko": "JP모건·웰스파고, 앤트로픽 연매출 1조 달러 돌파 전망"
+   },
+   "s": {
+    "vi": "Hai ngân hàng Mỹ bắt đầu theo dõi Anthropic với khuyến nghị tích cực, cho rằng doanh thu hằng năm có thể vượt 1.000 tỷ USD vào năm 2031. Trong khi đó Anthropic lại muốn đi chậm, hoãn huấn luyện mô hình mới ít nhất sáu tuần.",
+    "en": "Two US banks began covering Anthropic with overweight ratings, projecting annual revenue above $1 trillion by 2031. Meanwhile Anthropic itself is slowing down, delaying pre-training of its next model by at least six weeks.",
+    "zh": "两家美国银行首次覆盖Anthropic并给予增持评级，预计其年收入到2031年可能超过1万亿美元。与此同时，Anthropic自身却在放慢节奏，将下一代模型的预训练推迟至少六周。",
+    "ko": "미국 두 은행이 앤트로픽 분석을 시작하며 2031년 연매출이 1조 달러를 넘을 수 있다고 내다봤습니다. 반면 앤트로픽은 차기 모델 사전 학습을 최소 6주 늦추며 속도 조절에 나섰습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "19/12/2026",
+   "h": "02:12",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+   "t": {
+    "vi": "Microsoft đẩy hạn chuyển sang mã hóa hậu lượng tử lên năm 2027",
+    "en": "Microsoft moves its post-quantum encryption deadline up to 2027",
+    "zh": "微软将后量子加密迁移期限提前至2027年",
+    "ko": "마이크로소프트, 양자내성 암호 전환 시한 2027년으로 앞당겨"
+   },
+   "s": {
+    "vi": "Microsoft đặt mục tiêu dùng mã hóa chống máy tính lượng tử cho các sản phẩm quan trọng vào cuối năm 2027, sớm hơn hai năm so với kế hoạch cũ. Lý do là lo ngại AI có thể tìm ra điểm yếu của mã hóa hiện nay.",
+    "en": "Microsoft now aims to protect its critical products with quantum-resistant encryption by the end of 2027, two years earlier than planned. The company cites concern that AI could uncover weaknesses in today's encryption.",
+    "zh": "微软计划在2027年底前为关键产品部署抗量子加密，比原计划提前两年。原因是担心人工智能可能找出现有加密的弱点。",
+    "ko": "마이크로소프트는 핵심 제품에 양자내성 암호를 2027년 말까지 적용하기로 해 기존 계획보다 2년 앞당겼습니다. AI가 현재 암호의 약점을 찾아낼 수 있다는 우려 때문입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "19/12/2026",
+   "h": "02:16",
+   "source": "Baller Alert",
+   "url": "https://balleralert.com/anonymous-accounts-doj-subpoena-bluesky-instagram-x/",
+   "t": {
+    "vi": "Tòa án Mỹ cho phép yêu cầu Bluesky, X, Meta cung cấp thông tin tài khoản ẩn danh",
+    "en": "US judge lets prosecutors subpoena Bluesky, X and Meta over anonymous accounts",
+    "zh": "美国法官允许检方向Bluesky、X和Meta调取匿名账户信息",
+    "ko": "미 법원, 블루스카이·X·메타에 익명 계정 정보 요구 허용"
+   },
+   "s": {
+    "vi": "Một thẩm phán liên bang ở Washington bác yêu cầu khẩn cấp của tổ chức ACLU, cho phép Bộ Tư pháp Mỹ gửi trát tới Bluesky, X và Meta về một số tài khoản ẩn danh. Người dùng liên quan vẫn có thể tự khiếu nại trát của mình.",
+    "en": "A federal judge in Washington denied an ACLU emergency request, allowing the US Justice Department to subpoena Bluesky, X and Meta over several anonymous accounts. The affected users can still challenge their own subpoenas.",
+    "zh": "华盛顿一名联邦法官驳回美国公民自由联盟的紧急请求，允许美国司法部就数个匿名账户向Bluesky、X和Meta发出传票。相关用户仍可各自对传票提出异议。",
+    "ko": "워싱턴 연방 판사가 미국시민자유연맹의 긴급 요청을 기각해, 법무부가 여러 익명 계정과 관련해 블루스카이·X·메타에 소환장을 보낼 수 있게 됐습니다. 해당 이용자들은 각자 소환장에 이의를 제기할 수 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "h": "23:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "t": {
+    "vi": "ChatGPT có trò chuyện video trực tiếp với GPT-Live-1.2",
+    "en": "ChatGPT gets live video chat with GPT-Live-1.2",
+    "zh": "ChatGPT借助GPT-Live-1.2支持实时视频对话",
+    "ko": "챗GPT, GPT-Live-1.2로 실시간 영상 대화 지원"
+   },
+   "s": {
+    "vi": "OpenAI ra mắt GPT-Live-1.2, cho phép người dùng mở camera hoặc chia sẻ màn hình điện thoại để ChatGPT vừa nhìn vừa trò chuyện. Bản cập nhật có thêm 15 giọng nói mới và đã mở cho nhà phát triển qua API.",
+    "en": "OpenAI launched GPT-Live-1.2, letting users point their phone camera or share their screen so ChatGPT can see and talk at the same time. The update adds 15 new voices and is also available to developers through the API.",
+    "zh": "OpenAI推出GPT-Live-1.2，用户可打开手机摄像头或共享屏幕，让ChatGPT边看边聊。此次更新新增15种声音，并已通过API向开发者开放。",
+    "ko": "오픈AI가 GPT-Live-1.2를 출시해 휴대폰 카메라나 화면 공유로 챗GPT가 보면서 대화할 수 있게 했습니다. 새 목소리 15종이 추가됐고 API로 개발자에게도 제공됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "20:07",
+   "source": "Search Engine Journal",
+   "url": "https://searchenginejournal.com/google-december-2026-core-update-complete/602140",
+   "t": {
+    "vi": "Google hoàn tất đợt cập nhật thuật toán lõi tháng 12/2026",
+    "en": "Google finishes rolling out its December 2026 core update",
+    "zh": "谷歌完成2026年12月核心算法更新",
+    "ko": "구글, 2026년 12월 핵심 알고리즘 업데이트 완료"
+   },
+   "s": {
+    "vi": "Đợt cập nhật thuật toán tìm kiếm của Google bắt đầu từ 2/12 đã hoàn tất sau 16 ngày, có thể làm thay đổi thứ hạng website. Google cũng báo trước sẽ có thêm một đợt cập nhật lõi vào tháng 1/2027.",
+    "en": "Google's search core update that began on December 2 finished after 16 days and may have shifted website rankings. Google has also pre-announced another core update for January 2027.",
+    "zh": "谷歌自12月2日开始的搜索核心更新历时16天后完成，网站排名可能因此变化。谷歌还预告2027年1月将再推出一次核心更新。",
+    "ko": "12월 2일 시작된 구글 검색 핵심 업데이트가 16일 만에 끝나 웹사이트 순위가 바뀌었을 수 있습니다. 구글은 2027년 1월 또 한 번의 핵심 업데이트도 예고했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "18/12/2026",
+   "h": "17:37",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nhin-lai-con-bao-tan-cong-mang-trong-nam-2026-post1155463.vnp",
+   "t": {
+    "vi": "Nhìn lại năm 2026: gần 4.000 vụ rò rỉ dữ liệu, tấn công dùng AI tăng mạnh",
+    "en": "2026 in review: nearly 4,000 data leaks and a surge in AI-powered attacks",
+    "zh": "回顾2026年：近4000起数据泄露，AI攻击激增",
+    "ko": "2026년 돌아보기: 데이터 유출 약 4천 건, AI 활용 공격 급증"
+   },
+   "s": {
+    "vi": "Năm 2026 thế giới ghi nhận gần 4.000 vụ rò rỉ dữ liệu, tăng vọt vào tháng 10 và 11, còn các vụ tấn công dùng công cụ AI tăng khoảng 56%. Thiệt hại do tội phạm mạng được dự báo có thể lên gần 300 tỷ USD mỗi năm vào 2030.",
+    "en": "The world saw nearly 4,000 data-leak incidents in 2026, spiking in October and November, while attacks using AI tools rose about 56%. Annual cybercrime losses are forecast to approach $300 billion by 2030.",
+    "zh": "2026年全球发生近4000起数据泄露事件，10月和11月激增，利用AI工具的攻击增加约56%。预计到2030年网络犯罪年损失可能接近3000亿美元。",
+    "ko": "2026년 전 세계에서 데이터 유출 사고가 약 4천 건 발생했고 10~11월에 급증했으며, AI 도구를 이용한 공격은 약 56% 늘었습니다. 사이버 범죄 연간 피해는 2030년 3천억 달러에 육박할 전망입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "h": "17:29",
+   "source": "Điện tử Ứng dụng",
+   "url": "https://dientuungdung.vn/mediatek-tech-day-2026-ghi-nhan-nhieu-buoc-tien-moi-ve-ai-va-cong-nghe-ket-noi-moi-20400.html",
+   "t": {
+    "vi": "MediaTek giới thiệu chip Dimensity 9600 Pro 2nm tại Việt Nam",
+    "en": "MediaTek shows its 2nm Dimensity 9600 Pro chip in Vietnam",
+    "zh": "联发科在越南展示2纳米天玑9600 Pro芯片",
+    "ko": "미디어텍, 베트남서 2나노 디멘시티 9600 프로 칩 소개"
+   },
+   "s": {
+    "vi": "Tại MediaTek Tech Day 2026 ở TP.HCM, hãng giới thiệu chip Dimensity 9600 Pro tiến trình 2nm cùng các nền tảng Wi‑Fi 7, Wi‑Fi 8 và IoT. Chip mới sẽ có trên dòng vivo X500 và OPPO Find X10.",
+    "en": "At MediaTek Tech Day 2026 in Ho Chi Minh City, the company showed its 2nm Dimensity 9600 Pro chip along with Wi-Fi 7, Wi-Fi 8 and IoT platforms. The chip will power the vivo X500 and OPPO Find X10 series.",
+    "zh": "在胡志明市举行的联发科技术日2026上，该公司展示了2纳米天玑9600 Pro芯片以及Wi-Fi 7、Wi-Fi 8和物联网平台。该芯片将用于vivo X500和OPPO Find X10系列。",
+    "ko": "호찌민시에서 열린 미디어텍 테크 데이 2026에서 2나노 공정 디멘시티 9600 프로와 와이파이 7·8, IoT 플랫폼이 소개됐습니다. 이 칩은 비보 X500과 오포 파인드 X10 시리즈에 탑재됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "14:27",
+   "source": "CafeBiz (VTC News)",
+   "url": "https://cafebiz.vn/5-nam-nua-khong-can-huong-dan-chi-yeu-cau-ket-qua-ai-se-tu-thuc-hien-176261218134514444.chn",
+   "t": {
+    "vi": "Lãnh đạo Microsoft: 5 năm nữa chỉ cần nói kết quả, AI tự làm phần còn lại",
+    "en": "Microsoft exec: in five years you'll just state the outcome and AI will do the rest",
+    "zh": "微软高管：五年后只需说出结果，AI会完成其余工作",
+    "ko": "마이크로소프트 임원 \"5년 뒤엔 결과만 말하면 AI가 알아서 처리\""
+   },
+   "s": {
+    "vi": "Ông Charles Lamanna, phó chủ tịch phụ trách Copilot của Microsoft, cho rằng khoảng 5 năm tới người dùng chỉ cần nêu mục tiêu, AI sẽ tự thực hiện các bước. Ông ước tính chi phí AI có thể lên khoảng 1.000 USD mỗi người mỗi tháng.",
+    "en": "Charles Lamanna, Microsoft's executive in charge of Copilot, says that within about five years users will simply state goals and AI will handle the steps. He estimates AI spending could reach about $1,000 per person per month.",
+    "zh": "负责Copilot的微软高管查尔斯·拉曼纳表示，大约五年后用户只需说出目标，AI就会自行完成各个步骤。他估计AI支出可能达到每人每月约1000美元。",
+    "ko": "마이크로소프트 코파일럿 담당 임원 찰스 라마나는 약 5년 뒤면 이용자가 목표만 말하면 AI가 단계를 스스로 처리할 것이라고 말했습니다. 그는 AI 비용이 1인당 월 1천 달러 수준이 될 수 있다고 봤습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "18/12/2026",
+   "h": "10:40",
+   "source": "Điện tử Ứng dụng",
+   "url": "https://dientuungdung.vn/meta-tiep-tuc-hanh-dong-de-ngan-chan-cac-trung-tam-lua-dao-tai-dong-nam-a-20392.html",
+   "t": {
+    "vi": "Meta gỡ hơn 245.000 tài khoản Facebook, Instagram liên quan lừa đảo ở Đông Nam Á",
+    "en": "Meta removes over 245,000 Facebook and Instagram accounts tied to Southeast Asian scams",
+    "zh": "Meta删除逾24.5万个与东南亚诈骗有关的Facebook和Instagram账户",
+    "ko": "메타, 동남아 사기 조직 연계 페이스북·인스타 계정 24만5천여 개 삭제"
+   },
+   "s": {
+    "vi": "Phối hợp với cảnh sát Thái Lan và FBI, Meta cùng đối tác đã cắt truy cập internet trái phép của hơn 18.000 địa chỉ IP phục vụ các trung tâm lừa đảo ở Myanmar. Riêng tại Việt Nam, Meta cho biết đã gỡ hơn 412.000 tài khoản vi phạm trong nửa đầu năm 2026.",
+    "en": "Working with Thai police and the FBI, Meta and partners cut unauthorized internet access to more than 18,000 IP addresses serving scam centers in Myanmar. In Vietnam alone, Meta says it removed over 412,000 violating accounts in the first half of 2026.",
+    "zh": "Meta与泰国警方和美国联邦调查局合作，切断了为缅甸诈骗中心服务的1.8万多个IP地址的非法网络接入。Meta表示，仅在越南，2026年上半年就删除了41.2万多个违规账户。",
+    "ko": "메타는 태국 경찰, FBI와 협력해 미얀마 사기 조직이 쓰던 IP 주소 1만8천여 개의 불법 인터넷 접속을 끊었습니다. 메타는 베트남에서만 2026년 상반기에 위반 계정 41만2천여 개를 삭제했다고 밝혔습니다."
+   }
+  },
   {
    "cat": "social",
    "d": "18/12/2026",
@@ -774,177 +945,6 @@
     "en": "The 11.1-inch tablet runs a Dimensity 9500s chip, charges at 45W, gets seven OS updates and ships with a stylus in the box. It costs about 760 dollars, or nearly 20 million dong.",
     "zh": "这款11.1英寸平板搭载天玑9500s芯片，支持45W快充，承诺7次系统更新，并附赠手写笔。售价约760美元，约合近2000万越南盾。",
     "ko": "11.1인치 태블릿으로 디멘시티 9500s 칩, 45W 고속 충전, 7회 OS 업데이트를 지원하며 스타일러스 펜을 기본 제공합니다. 가격은 약 760달러(약 2천만 동)입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "16/12/2026",
-   "h": "15:15",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/ung-dung-zalo-va-ai-trong-ket-noi-chinh-quyen-voi-nguoi-dan-dau-an-mini-ai-tai-techfest-2026-post1903595.tpo",
-   "t": {
-    "vi": "Startup Việt dùng Zalo và AI giúp chính quyền trả lời dân 24/7",
-    "en": "Vietnamese startup uses Zalo and AI to help local governments answer citizens 24/7",
-    "zh": "越南初创企业用Zalo和AI帮助政府全天候回应民众",
-    "ko": "베트남 스타트업, 잘로·AI로 지방정부 민원 24시간 응대"
-   },
-   "s": {
-    "vi": "Tại TECHFEST Việt Nam 2026, Mini AI giới thiệu giải pháp gắn trợ lý AI vào Zalo để cung cấp thông tin và tiếp nhận phản ánh của người dân suốt ngày đêm. Công ty lọt Top 30 chương trình Data For Life mùa 4 trong hơn 6.500 đội.",
-    "en": "At TECHFEST Vietnam 2026, Mini AI showed a Zalo-based AI assistant that gives citizens information and takes their feedback around the clock. The firm made the top 30 of the Data For Life season 4 program out of more than 6,500 teams.",
-    "zh": "在2026越南科技节上，Mini AI展示了基于Zalo的AI助手，可全天候为民众提供信息并受理反映。该公司从6500多支队伍中入围Data For Life第四季前30名。",
-    "ko": "TECHFEST 베트남 2026에서 Mini AI는 잘로 기반 AI 비서로 주민에게 24시간 정보를 제공하고 민원을 접수하는 솔루션을 선보였습니다. 이 회사는 6,500여 팀 중 Data For Life 시즌4 상위 30위에 올랐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "15:00",
-   "source": "GenK",
-   "url": "https://genk.vn/redmi-note-18-series-ra-mat-ngay-22-12-lan-dau-co-phien-ban-pro-max-165261216112722782.chn",
-   "t": {
-    "vi": "Redmi Note 18 ra mắt ngày 22/12, lần đầu có bản Pro Max",
-    "en": "Redmi Note 18 series launches December 22 with first Pro Max model",
-    "zh": "红米Note 18系列12月22日发布，首次推出Pro Max版",
-    "ko": "레드미 노트 18 시리즈 12월 22일 출시, 첫 프로 맥스 모델"
-   },
-   "s": {
-    "vi": "Xiaomi xác nhận dòng Redmi Note 18 gồm ba bản thường, Pro và Pro Max sẽ ra mắt tại Trung Quốc ngày 22/12. Tin rò rỉ cho biết pin có thể lên tới 8.888mAh và sạc nhanh 45W.",
-    "en": "Xiaomi confirmed the Redmi Note 18 lineup, with standard, Pro and Pro Max models, will launch in China on December 22. Leaks point to batteries of up to 8,888mAh and 45W fast charging.",
-    "zh": "小米确认红米Note 18系列将于12月22日在中国发布，包括标准版、Pro和Pro Max三款。爆料称电池最高可达8888mAh，支持45W快充。",
-    "ko": "샤오미는 기본·프로·프로 맥스 3종의 레드미 노트 18 시리즈를 12월 22일 중국에서 출시한다고 확인했습니다. 유출 정보에 따르면 배터리는 최대 8,888mAh, 45W 고속 충전을 지원합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "16/12/2026",
-   "h": "14:52",
-   "source": "France 24 (AFP)",
-   "url": "https://sg.news.yahoo.com/australian-woolworths-says-cyberattack-hit-075241783.html",
-   "t": {
-    "vi": "Woolworths Úc: mua sắm online bị tin tặc đánh sập chưa thể khôi phục trước năm mới",
-    "en": "Australia's Woolworths says hacked online shopping won't return before the new year",
-    "zh": "澳大利亚Woolworths：遭网络攻击的线上购物年前无法恢复",
-    "ko": "호주 울워스, 해킹 피해 온라인 쇼핑 연내 재개 불가"
-   },
-   "s": {
-    "vi": "Chuỗi siêu thị lớn nhất Úc cho biết dịch vụ mua sắm trực tuyến sẽ tạm dừng đến sang năm, sau vụ tấn công làm lộ 14 triệu hồ sơ khách hàng. Doanh số bị ảnh hưởng khoảng 180 triệu đô la Úc.",
-    "en": "Australia's largest supermarket chain says online shopping will stay suspended until the new year after an attack exposed 14 million customer records. Sales took a hit of about 180 million Australian dollars.",
-    "zh": "澳大利亚最大超市连锁表示，在一次泄露1400万条客户记录的攻击之后，线上购物将暂停至明年。销售额受到约1.8亿澳元的影响。",
-    "ko": "호주 최대 슈퍼마켓 체인은 고객 기록 1,400만 건이 유출된 공격 이후 온라인 쇼핑을 내년까지 중단한다고 밝혔습니다. 매출 피해는 약 1억 8천만 호주달러입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "16/12/2026",
-   "h": "14:45",
-   "source": "GenK",
-   "url": "https://genk.vn/nen-tang-ai-cua-fpt-gianh-giai-cong-nghe-tai-han-quoc-165261216144656631.chn",
-   "t": {
-    "vi": "Nền tảng AI FleziPT của FPT giành giải công nghệ tại Hàn Quốc",
-    "en": "FPT's FleziPT AI platform wins tech award in South Korea",
-    "zh": "FPT的AI平台FleziPT在韩国获技术奖",
-    "ko": "FPT AI 플랫폼 FleziPT, 한국서 기술상 수상"
-   },
-   "s": {
-    "vi": "FleziPT được trao giải Công nghệ đổi mới của năm tại Korea Management Grand Awards 2026. FPT cho biết nền tảng này giúp rút ngắn chu kỳ phát triển phần mềm tới 60% và hơn 90% dự án của hãng cho khách Hàn Quốc có ứng dụng AI.",
-    "en": "FleziPT won Innovation Tech of the Year at the Korea Management Grand Awards 2026. FPT says the platform cuts software development cycles by up to 60 percent, and over 90 percent of its Korean client projects use AI.",
-    "zh": "FleziPT在2026韩国管理大奖中获得年度创新技术奖。FPT表示该平台可将软件开发周期缩短最多60%，其韩国客户项目中超过90%应用了AI。",
-    "ko": "FleziPT는 2026 한국경영대상에서 올해의 혁신기술상을 받았습니다. FPT는 이 플랫폼이 소프트웨어 개발 주기를 최대 60% 줄이며, 한국 고객 프로젝트의 90% 이상이 AI 기반이라고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "16/12/2026",
-   "h": "14:35",
-   "source": "GenK",
-   "url": "https://genk.vn/viber-noi-khong-doc-tin-nhan-nguoi-dung-nhung-tab-chatgpt-lai-di-theo-luat-khac-165261216143402995.chn",
-   "t": {
-    "vi": "Viber mã hóa tin nhắn, nhưng tab ChatGPT bên trong theo luật của OpenAI",
-    "en": "Viber encrypts chats, but its built-in ChatGPT tab follows OpenAI's rules",
-    "zh": "Viber加密聊天，但内置ChatGPT标签页遵循OpenAI规则",
-    "ko": "바이버는 메시지 암호화, 내장 ChatGPT 탭은 오픈AI 규정 따라"
-   },
-   "s": {
-    "vi": "Viber khẳng định nhờ mã hóa đầu cuối nên cả nhân viên cũng không đọc được tin nhắn. Tuy nhiên dữ liệu gõ vào tab ChatGPT tích hợp sẽ chuyển cho OpenAI và theo điều khoản riêng của hãng này, nên người dùng cần lưu ý khi chia sẻ thông tin.",
-    "en": "Viber says end-to-end encryption means even its staff cannot read messages. But anything typed into its built-in ChatGPT tab goes to OpenAI under OpenAI's own terms, so users should be careful what they share there.",
-    "zh": "Viber表示端到端加密使员工也无法读取消息。但在内置ChatGPT标签页中输入的内容会发送给OpenAI并适用其条款，用户分享信息时需谨慎。",
-    "ko": "바이버는 종단간 암호화로 직원도 메시지를 볼 수 없다고 밝혔습니다. 하지만 내장 ChatGPT 탭에 입력한 내용은 오픈AI로 전송돼 오픈AI 약관을 따르므로 정보 공유에 주의가 필요합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "16/12/2026",
-   "h": "14:09",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
-   "t": {
-    "vi": "Viettel ra mô hình AI VAI-1.3 hiểu sâu tiếng Việt",
-    "en": "Viettel releases VAI-1.3, an AI model built for Vietnamese",
-    "zh": "Viettel发布深度理解越南语的AI模型VAI-1.3",
-    "ko": "비엣텔, 베트남어 특화 AI 모델 VAI-1.3 공개"
-   },
-   "s": {
-    "vi": "Mô hình được huấn luyện trên hơn 80 tỷ token tiếng Việt, dựa trên nền Nemotron của Nvidia. Trợ lý ảo tòa án xây từ mô hình này đã được dùng hơn 3,4 triệu lượt, giúp giảm khoảng 30% khối lượng việc của thẩm phán.",
-    "en": "The model was trained on more than 80 billion Vietnamese tokens on top of Nvidia's Nemotron. A court assistant built on it has been used over 3.4 million times, cutting judges' workload by about 30 percent.",
-    "zh": "该模型基于英伟达Nemotron，用超过800亿个越南语token训练。基于它打造的法院虚拟助手已被使用超过340万次，使法官工作量减少约30%。",
-    "ko": "이 모델은 엔비디아 네모트론을 기반으로 베트남어 토큰 800억 개 이상으로 학습됐다. 이를 활용한 법원 가상 비서는 340만 회 넘게 쓰였고, 판사 업무량을 약 30% 줄였다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "16/12/2026",
-   "h": "10:42",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "t": {
-    "vi": "Meta đưa trợ lý AI Muse sang Ấn Độ, thị trường lớn nhất của WhatsApp",
-    "en": "Meta brings its Muse AI agent to India, WhatsApp's biggest market",
-    "zh": "Meta将AI助手Muse引入WhatsApp最大市场印度",
-    "ko": "메타, AI 에이전트 '뮤즈' 왓츠앱 최대 시장 인도에 출시"
-   },
-   "s": {
-    "vi": "Muse ra mắt trước trên iOS tại Ấn Độ, nơi WhatsApp có hơn 500 triệu người dùng, sau khi Meta chặn các trợ lý đối thủ trên nền tảng này. Giá gói Power là 1.799 rupee mỗi tháng, thấp hơn nhiều so với 20 USD ở Mỹ.",
-    "en": "Muse launched first on iOS in India, where WhatsApp has more than 500 million users, after Meta cut rival agents off the platform. The Power plan costs 1,799 rupees a month, far below the 20 dollars charged in the US.",
-    "zh": "Muse率先在印度iOS上线，WhatsApp在当地拥有超过5亿用户，此前Meta已将竞争对手的AI助手移出该平台。Power套餐每月1799卢比，远低于美国的20美元。",
-    "ko": "뮤즈는 왓츠앱 사용자가 5억 명이 넘는 인도에서 iOS로 먼저 출시됐으며, 메타는 앞서 경쟁 에이전트를 플랫폼에서 차단했습니다. 파워 요금제는 월 1,799루피로 미국의 20달러보다 훨씬 저렴합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "16/12/2026",
-   "h": "07:10",
-   "source": "Znews",
-   "url": "https://znews.vn/gia-ssd-tang-phi-ma-tro-ve-gan-muc-10-nam-truoc-post1703547.html",
-   "t": {
-    "vi": "Cơn sốt AI đẩy giá SSD tăng gấp 3–5 lần",
-    "en": "AI boom pushes SSD prices up three to five times",
-    "zh": "AI热潮推动SSD价格上涨3至5倍",
-    "ko": "AI 열풍에 SSD 가격 3~5배 급등"
-   },
-   "s": {
-    "vi": "Nhu cầu trung tâm dữ liệu AI khiến ổ SSD phổ thông đắt gấp 3–5 lần mức thấp năm 2025, ổ 500 GB từ khoảng 30 USD lên 110 USD. TrendForce dự báo giá chip nhớ NAND bắt đầu giảm từ quý 2 năm 2027.",
-    "en": "Demand from AI data centers has made consumer SSDs three to five times pricier than their 2025 lows, with a 500 GB drive rising from about 30 to 110 dollars. TrendForce expects NAND prices to start falling from the second quarter of 2027.",
-    "zh": "AI数据中心需求使消费级SSD价格比2025年低点高出3至5倍，500GB硬盘从约30美元涨到110美元。TrendForce预计NAND价格将从2027年第二季度开始回落。",
-    "ko": "AI 데이터센터 수요로 일반 SSD 가격이 2025년 저점보다 3~5배 올라, 500GB 제품이 약 30달러에서 110달러가 됐다. 트렌드포스는 낸드 가격이 2027년 2분기부터 내려갈 것으로 본다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "16/12/2026",
-   "h": "06:54",
-   "source": "KBTX",
-   "url": "https://www.kbtx.com/2026/12/15/gov-abbott-announces-tsmc-has-selected-brazos-county-commissioners-approve-agreement-negotiate/",
-   "t": {
-    "vi": "TSMC chọn Texas xây khu sản xuất chip 22,6 tỷ USD",
-    "en": "TSMC picks Texas for a 22.6 billion dollar chipmaking campus",
-    "zh": "台积电选定得州建设226亿美元芯片园区",
-    "ko": "TSMC, 텍사스에 226억 달러 반도체 단지 건설"
-   },
-   "s": {
-    "vi": "Thống đốc Texas cho biết TSMC đã chọn hạt Brazos cho khu sản xuất chip mới, dự kiến tạo 2.099 việc làm ở giai đoạn đầu. Bang hỗ trợ hơn 261 triệu USD tiền tài trợ.",
-    "en": "The Texas governor said TSMC chose Brazos County for a new chip campus expected to create 2,099 jobs in its first phase. The state is offering more than 261 million dollars in grants.",
-    "zh": "得州州长表示，台积电已选定布拉索斯县建设新芯片园区，第一阶段预计创造2099个就业岗位。该州提供超过2.61亿美元补助。",
-    "ko": "텍사스 주지사는 TSMC가 브라조스 카운티를 새 반도체 단지 부지로 선정했으며 1단계에서 2,099개 일자리가 생길 것이라고 밝혔습니다. 주정부는 2억 6,100만 달러 이상의 보조금을 제공합니다."
    }
   }
  ]
