@@ -2,6 +2,213 @@
  "updated": "18/12/2026",
  "items": [
   {
+   "cat": "social",
+   "d": "18/12/2026",
+   "h": "16:52",
+   "source": "CafeBiz",
+   "url": "https://cafebiz.vn/tat-ca-nguoi-dan-co-tai-khoan-zalo-facebook-chu-y-thong-bao-moi-tu-cong-an-176261218160903758.chn",
+   "t": {
+    "vi": "Công an khuyến cáo không khoe ảnh CCCD, vé máy bay lên Facebook, Zalo",
+    "en": "Police warn against posting ID cards and flight tickets on Facebook and Zalo",
+    "zh": "越南警方提醒勿在Facebook和Zalo晒身份证与机票",
+    "ko": "베트남 경찰, 페이스북·잘로에 신분증·항공권 사진 올리지 말라 경고"
+   },
+   "s": {
+    "vi": "Công an Vĩnh Long cảnh báo việc đăng ảnh căn cước, vé máy bay, số điện thoại hay địa chỉ nhà lên mạng xã hội dễ bị kẻ gian lợi dụng. Người dân nên bật xác thực hai lớp và tuyệt đối không đưa mã OTP cho ai.",
+    "en": "Vinh Long police say sharing ID photos, flight tickets, phone numbers or home addresses on social media can expose personal data to scammers. They advise two-factor authentication and never giving out OTP codes.",
+    "zh": "永隆省警方表示，在社交网络上晒身份证、机票、电话或住址容易被不法分子利用。民众应开启双重验证，绝不向任何人提供OTP验证码。",
+    "ko": "빈롱성 경찰은 신분증, 항공권, 전화번호, 집 주소를 SNS에 올리면 사기범에게 악용될 수 있다고 밝혔습니다. 2단계 인증을 켜고 OTP 코드는 절대 알려주지 말라고 당부했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "h": "13:17",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/anthropic-danh-100-trieu-usd-de-kiem-chung-cac-gia-thuyet-sinh-hoc-do-ai-de-xuat-post1155402.vnp",
+   "t": {
+    "vi": "Anthropic chi tới 100 triệu USD kiểm chứng giả thuyết sinh học do AI đề xuất",
+    "en": "Anthropic offers up to $100M to test AI-generated biology hypotheses",
+    "zh": "Anthropic拨款最高1亿美元验证AI提出的生物学假设",
+    "ko": "앤트로픽, AI가 제안한 생물학 가설 검증에 최대 1억 달러 지원"
+   },
+   "s": {
+    "vi": "Anthropic công bố Claude Conjectures, danh mục mở gồm hàng trăm giả thuyết sinh học do AI tạo ra. Công ty dành tới 100 triệu USD tài trợ các phòng thí nghiệm kiểm chứng, bắt đầu xét duyệt từ tháng 1/2027.",
+    "en": "Anthropic unveiled Claude Conjectures, an open catalog of hundreds of AI-generated biology hypotheses. It will fund lab validation with up to $100 million, with reviews starting in January 2027.",
+    "zh": "Anthropic发布Claude Conjectures，这是一个收录数百条AI生成生物学假设的开放目录。公司将拨出最高1亿美元资助实验室验证，2027年1月开始评审。",
+    "ko": "앤트로픽이 AI가 만든 수백 개의 생물학 가설을 모은 공개 목록 'Claude Conjectures'를 발표했습니다. 실험실 검증에 최대 1억 달러를 지원하며 2027년 1월부터 심사합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "12:27",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/hyundai-dau-tu-hon-4-ty-usd-xay-dung-ha-tang-ai-the-he-moi-post1155393.vnp",
+   "t": {
+    "vi": "Hyundai đầu tư hơn 4 tỷ USD xây trung tâm dữ liệu AI 50.000 GPU",
+    "en": "Hyundai to invest over $4 billion in a 50,000-GPU AI data center",
+    "zh": "现代汽车投资逾40亿美元建设5万块GPU的AI数据中心",
+    "ko": "현대차, 4조 원대 투자해 GPU 5만 개 규모 AI 데이터센터 구축"
+   },
+   "s": {
+    "vi": "Hyundai Motor xúc tiến trung tâm dữ liệu AI trị giá khoảng 4,3 tỷ USD tại Saemangeum, Hàn Quốc, phục vụ robot và xe tự lái. Dự án dự kiến khởi công tháng 3/2027 và vận hành đầu năm 2030.",
+    "en": "Hyundai Motor is moving ahead with a roughly $4.3 billion AI data center in Saemangeum, South Korea, for robotics and self-driving cars. Construction is set to begin in March 2027, with operations in early 2030.",
+    "zh": "现代汽车正推进在韩国新万金建设约43亿美元的AI数据中心，用于机器人和自动驾驶。项目计划2027年3月动工，2030年初投入运营。",
+    "ko": "현대차가 새만금에 약 5조 8천억 원 규모의 AI 데이터센터를 추진합니다. 로봇과 자율주행을 위한 시설로 2027년 3월 착공, 2030년 초 가동 예정입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "12:08",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/morgan-stanley-chu-ky-dau-tu-cho-ai-co-the-cham-dinh-vao-nam-2027-post1155388.vnp",
+   "t": {
+    "vi": "Morgan Stanley: Chu kỳ đầu tư AI có thể chạm đỉnh năm 2027",
+    "en": "Morgan Stanley: AI investment cycle may peak in 2027",
+    "zh": "摩根士丹利：AI投资周期或在2027年见顶",
+    "ko": "모건스탠리 \"AI 투자 사이클, 2027년 정점 가능성\""
+   },
+   "s": {
+    "vi": "Một lãnh đạo Morgan Stanley nhận định năm 2027 có thể là đỉnh của làn sóng đầu tư AI, sau đó phát hành vốn sẽ chậm lại từ 2028. AI dự kiến chiếm hơn 15% lượng trái phiếu và vốn tư nhân phát hành năm tới.",
+    "en": "A Morgan Stanley executive says 2027 may mark the peak of the AI investment wave, with fundraising slowing from 2028. AI is expected to account for over 15% of bond and private issuance next year.",
+    "zh": "摩根士丹利一位高管认为，2027年可能是AI投资浪潮的顶点，2028年起融资将放缓。预计明年AI将占债券和私募发行的15%以上。",
+    "ko": "모건스탠리 임원은 2027년이 AI 투자 붐의 정점이 되고 2028년부터 자금 조달이 둔화될 수 있다고 봤습니다. 내년 채권·사모 발행에서 AI 비중은 15%를 넘을 전망입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "08:32",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "t": {
+    "vi": "Thinking Machines mở thử AI thời gian thực vừa nghe, vừa nhìn, vừa nói",
+    "en": "Thinking Machines opens preview of its real-time AI that listens, sees and talks",
+    "zh": "Thinking Machines开放实时AI模型预览，可同时听、看、说",
+    "ko": "싱킹머신즈, 듣고 보고 말하는 실시간 AI 미리보기 공개"
+   },
+   "s": {
+    "vi": "Thinking Machines Lab cho người dùng Mỹ dùng thử miễn phí Inkling Interaction, mô hình xử lý giọng nói, video và màn hình cùng lúc. Mô hình khoảng 410 tỷ tham số và có thể giao việc khó cho các tác tử AI chạy nền.",
+    "en": "Thinking Machines Lab opened a free US preview of Inkling Interaction, a model that handles voice, video and screen sharing at once. The roughly 410-billion-parameter model can hand harder tasks to background AI agents.",
+    "zh": "Thinking Machines Lab面向美国用户免费开放Inkling Interaction预览，可同时处理语音、视频和屏幕共享。该模型约4100亿参数，能把复杂任务交给后台AI智能体。",
+    "ko": "싱킹머신즈랩이 음성·영상·화면 공유를 동시에 처리하는 'Inkling Interaction'을 미국에서 무료로 미리 공개했습니다. 약 4,100억 파라미터 모델로 어려운 작업은 백그라운드 AI 에이전트에 맡깁니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "18/12/2026",
+   "h": "08:23",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nghi-van-xay-ra-su-co-an-ninh-mang-tai-bo-ngoai-giao-my-post1155316.vnp",
+   "t": {
+    "vi": "Nghi vấn sự cố an ninh mạng tại Bộ Ngoại giao Mỹ",
+    "en": "Possible cybersecurity incident at the US State Department",
+    "zh": "美国国务院疑似发生网络安全事件",
+    "ko": "미 국무부, 사이버 보안 사고 의혹"
+   },
+   "s": {
+    "vi": "Theo một bản ghi nhớ nội bộ, Bộ Ngoại giao Mỹ đã tạm dừng một số hệ thống để điều tra khả năng bị xâm nhập. Cơ quan này chưa xác nhận, sự việc được cho là liên quan lỗ hổng Microsoft IIS công bố ngày 9/12.",
+    "en": "An internal memo says the US State Department paused some systems to investigate a possible breach. The department has not confirmed it; the issue is linked to a Microsoft IIS flaw disclosed on December 9.",
+    "zh": "据内部备忘录，美国国务院暂停部分系统以调查可能的入侵。该部门尚未证实，事件据称与12月9日披露的微软IIS漏洞有关。",
+    "ko": "내부 메모에 따르면 미 국무부가 침해 가능성을 조사하기 위해 일부 시스템을 중단했습니다. 국무부는 확인하지 않았으며, 12월 9일 공개된 마이크로소프트 IIS 취약점과 관련된 것으로 알려졌습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "18/12/2026",
+   "h": "06:10",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/pho-cap-va-cap-mien-phi-chu-ky-so-ca-nhan-cho-toan-dan-post1155274.vnp",
+   "t": {
+    "vi": "Cấp miễn phí chữ ký số cá nhân cho toàn dân qua VNeID",
+    "en": "Vietnam to issue free personal digital signatures to all citizens via VNeID",
+    "zh": "越南将通过VNeID为全民免费发放个人数字签名",
+    "ko": "베트남, VNeID로 전 국민에 개인 전자서명 무료 발급"
+   },
+   "s": {
+    "vi": "Thủ tướng phê duyệt đề án giai đoạn 2026–2030 cấp miễn phí chữ ký số cá nhân cho người dân qua ứng dụng VNeID. Mục tiêu đến năm 2030, 100% công dân đủ điều kiện đều có chữ ký số.",
+    "en": "Vietnam's Prime Minister approved a 2026–2030 plan to give citizens free personal digital signatures through the VNeID app. The goal is for every eligible citizen to have one by 2030.",
+    "zh": "越南总理批准2026至2030年方案，通过VNeID应用为民众免费提供个人数字签名。目标是到2030年所有符合条件的公民都拥有数字签名。",
+    "ko": "베트남 총리가 VNeID 앱을 통해 국민에게 개인 전자서명을 무료로 제공하는 2026~2030년 계획을 승인했습니다. 2030년까지 대상 국민 100% 보급이 목표입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "18/12/2026",
+   "h": "04:47",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+   "t": {
+    "vi": "Block, chủ Cash App, nộp 964 triệu USD vì lỗi chống rửa tiền",
+    "en": "Cash App maker Block to pay $964M over anti-money-laundering failures",
+    "zh": "Cash App母公司Block因反洗钱缺陷支付9.64亿美元",
+    "ko": "캐시앱 운영사 블록, 자금세탁 방지 부실로 9억 6400만 달러 납부"
+   },
+   "s": {
+    "vi": "Công ty fintech Block đồng ý trả 964 triệu USD để dàn xếp cáo buộc của Bộ Tư pháp Mỹ về việc không duy trì chương trình chống rửa tiền hiệu quả. Block phải cải thiện tuân thủ trong thỏa thuận hoãn truy tố ba năm.",
+    "en": "Fintech firm Block agreed to pay $964 million to settle US Justice Department charges that it failed to run an effective anti-money-laundering program. It must improve compliance under a three-year deferred prosecution deal.",
+    "zh": "金融科技公司Block同意支付9.64亿美元，与美国司法部就未有效执行反洗钱计划的指控和解。根据三年暂缓起诉协议，公司须加强合规。",
+    "ko": "핀테크 기업 블록이 효과적인 자금세탁 방지 체계를 갖추지 못했다는 미 법무부 혐의에 대해 9억 6400만 달러를 내기로 합의했습니다. 3년간 기소유예 조건으로 준법 체계를 개선해야 합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "h": "01:29",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "t": {
+    "vi": "Mistral ra hai mô hình AI mở Nano và Flash 5 cạnh tranh AI Trung Quốc",
+    "en": "Mistral releases open models Nano and Flash 5 to rival Chinese AI",
+    "zh": "Mistral发布开放模型Nano和Flash 5，挑战中国AI",
+    "ko": "미스트랄, 중국 AI 겨냥한 개방형 모델 Nano·Flash 5 공개"
+   },
+   "s": {
+    "vi": "Startup Pháp Mistral tung hai mô hình trọng số mở, trong đó Flash 5 có 422 tỷ tham số, ngang DeepSeek V4.1 Flash. Bản Nano nhỏ gọn chạy được trên một GPU Nvidia H100.",
+    "en": "French startup Mistral released two open-weight models; Flash 5 has 422 billion parameters and rivals DeepSeek V4.1 Flash. The compact Nano runs on a single Nvidia H100 GPU.",
+    "zh": "法国初创公司Mistral发布两款开放权重模型，其中Flash 5拥有4220亿参数，性能与DeepSeek V4.1 Flash相当。小型的Nano可在单块英伟达H100上运行。",
+    "ko": "프랑스 스타트업 미스트랄이 오픈 웨이트 모델 2종을 내놨습니다. Flash 5는 4,220억 파라미터로 딥시크 V4.1 Flash급이며, 소형 Nano는 엔비디아 H100 한 장으로 돌아갑니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "18/12/2026",
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "t": {
+    "vi": "Claude cho đọc thay gõ trong hầu hết ứng dụng với Quick Write",
+    "en": "Claude's Quick Write lets you speak instead of type in almost any app",
+    "zh": "Claude推出Quick Write，几乎在任何应用中都能用语音代替打字",
+    "ko": "Claude '퀵 라이트', 거의 모든 앱에서 타이핑 대신 말로 입력"
+   },
+   "s": {
+    "vi": "Ứng dụng Claude trên máy tính thêm Quick Write bản thử nghiệm, giữ phím tắt để đọc chữ hoặc nhờ AI soạn thư trong hầu hết ứng dụng. Tính năng đọc chính tả nay hỗ trợ 60 ngôn ngữ.",
+    "en": "The Claude desktop app adds Quick Write in beta: hold a shortcut to dictate or have AI draft text in almost any app. Dictation now supports 60 languages.",
+    "zh": "Claude桌面应用推出Quick Write测试版，按住快捷键即可语音输入或让AI起草文字，几乎适用于所有应用。语音听写现支持60种语言。",
+    "ko": "Claude 데스크톱 앱에 퀵 라이트 베타가 추가돼 단축키를 누른 채 받아쓰거나 AI에게 글 초안을 맡길 수 있습니다. 받아쓰기는 이제 60개 언어를 지원합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "18/12/2026",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
+   "t": {
+    "vi": "TikTok thêm Close Friends cho Story, ảnh nền hồ sơ và video tổng kết 2026",
+    "en": "TikTok adds Close Friends Stories, profile backgrounds and a 2026 Recap",
+    "zh": "TikTok新增密友快拍、主页背景图和2026年度回顾",
+    "ko": "틱톡, 친한 친구 스토리·프로필 배경·2026 결산 기능 추가"
+   },
+   "s": {
+    "vi": "TikTok ra Autocut tự dựng video nổi bật từ thư viện ảnh và mục Recap 2026 có từ 22/12 đến 6/1. Ứng dụng cũng thêm ảnh nền hồ sơ, Story cho bạn thân và mục lưu Story nổi bật.",
+    "en": "TikTok launched Autocut to build highlight videos from your camera roll and a 2026 Recap available from December 22 to January 6. It also added profile backgrounds, Close Friends Stories and Story Highlights.",
+    "zh": "TikTok推出Autocut，可从相册自动生成精彩视频，并于12月22日至1月6日提供2026年度回顾。还新增主页背景图、密友快拍和快拍精选。",
+    "ko": "틱톡이 사진첩으로 하이라이트 영상을 만들어 주는 Autocut과 12월 22일~1월 6일 제공되는 2026 결산을 선보였습니다. 프로필 배경, 친한 친구 스토리, 스토리 하이라이트도 추가했습니다."
+   }
+  },
+  {
    "cat": "trend",
    "d": "18/12/2026",
    "h": "04:32",
@@ -738,215 +945,6 @@
     "en": "The Texas governor said TSMC chose Brazos County for a new chip campus expected to create 2,099 jobs in its first phase. The state is offering more than 261 million dollars in grants.",
     "zh": "得州州长表示，台积电已选定布拉索斯县建设新芯片园区，第一阶段预计创造2099个就业岗位。该州提供超过2.61亿美元补助。",
     "ko": "텍사스 주지사는 TSMC가 브라조스 카운티를 새 반도체 단지 부지로 선정했으며 1단계에서 2,099개 일자리가 생길 것이라고 밝혔습니다. 주정부는 2억 6,100만 달러 이상의 보조금을 제공합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "03:50",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
-   "t": {
-    "vi": "Copilot của Microsoft vượt 80 triệu người dùng mỗi tuần",
-    "en": "Microsoft's Copilot passes 80 million weekly active users",
-    "zh": "微软Copilot周活跃用户突破8000万",
-    "ko": "마이크로소프트 코파일럿, 주간 활성 사용자 8천만 돌파"
-   },
-   "s": {
-    "vi": "Theo nguồn tin của Bloomberg, số người dùng hằng tuần của trợ lý AI Copilot đã tăng hơn gấp đôi trong một năm, vượt 80 triệu, gồm cả bản miễn phí và trả phí. Microsoft chưa bình luận.",
-    "en": "According to Bloomberg's sources, weekly users of the Copilot AI assistant more than doubled in a year to over 80 million, counting free and paid users. Microsoft has not commented.",
-    "zh": "据彭博社消息人士称，AI助手Copilot的每周用户在一年内增长一倍多，超过8000万，包括免费和付费用户。微软尚未置评。",
-    "ko": "블룸버그 소식통에 따르면 AI 비서 코파일럿의 주간 사용자가 1년 새 두 배 넘게 늘어 무료·유료 합산 8천만 명을 넘었습니다. 마이크로소프트는 논평하지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "03:49",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "t": {
-    "vi": "Mã độc tự lây lan 'AI-Hulud' nhắm vào trợ lý lập trình AI",
-    "en": "Self-spreading 'AI-Hulud' malware targets AI coding agents",
-    "zh": "自我传播的“AI-Hulud”恶意软件瞄准AI编程助手",
-    "ko": "자가 확산 악성코드 'AI-Hulud', AI 코딩 에이전트 노려"
-   },
-   "s": {
-    "vi": "Công ty bảo mật Air phát hiện mã độc AI-Hulud cài lệnh độc vào các tệp cấu hình mà trợ lý lập trình AI đọc mỗi khi khởi động, như Agents.md hay Claude.md. Đến nay nó đã lan sang 385 kho mã thuộc 50 tài khoản.",
-    "en": "Security firm Air found AI-Hulud, malware that plants instructions in config files such as Agents.md or Claude.md that AI coding agents read at startup. It has so far spread to 385 repositories across 50 accounts.",
-    "zh": "安全公司Air发现名为AI-Hulud的恶意软件，它会在AI编程助手启动时读取的配置文件（如Agents.md、Claude.md）中植入指令。目前已扩散至50个账户下的385个代码库。",
-    "ko": "보안업체 Air는 AI 코딩 에이전트가 시작할 때 읽는 Agents.md, Claude.md 같은 설정 파일에 명령을 심는 악성코드 AI-Hulud를 발견했습니다. 지금까지 50개 계정의 저장소 385곳으로 퍼졌습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "16/12/2026",
-   "h": "03:28",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "t": {
-    "vi": "Tuesday Labs bán robot hình người mini Voxel giá 20.000 USD cho gia đình",
-    "en": "Tuesday Labs pitches $20,000 mini humanoid Voxel for homes",
-    "zh": "Tuesday Labs推出售价2万美元的家用迷你人形机器人Voxel",
-    "ko": "Tuesday Labs, 2만 달러 가정용 소형 휴머노이드 '복셀' 선보여"
-   },
-   "s": {
-    "vi": "Startup Tuesday Labs chọn hướng làm robot dễ thương, biết nhảy và đập tay, để đưa AI vật lý vào nhà dù robot chưa dọn dẹp tốt. Voxel giá 20.000 USD, dự kiến giao năm 2028.",
-    "en": "Startup Tuesday Labs is betting that a cute robot that dances and fist-bumps can bring physical AI into homes, even before it can tidy up well. Voxel costs $20,000 with delivery planned for 2028.",
-    "zh": "初创公司Tuesday Labs押注可爱、会跳舞和碰拳的机器人能让实体AI更快进入家庭，尽管它还不擅长整理家务。Voxel售价2万美元，预计2028年交付。",
-    "ko": "스타트업 Tuesday Labs는 춤추고 주먹 인사를 하는 귀여운 로봇으로 피지컬 AI를 가정에 들이려 합니다. 아직 정리 정돈은 서툴며, 복셀 가격은 2만 달러이고 2028년 배송 예정입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "16/12/2026",
-   "h": "02:48",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "t": {
-    "vi": "Tác tử AI gặp vấn đề 'việc vặt': càng đông càng kém hiệu quả",
-    "en": "AI agents run into a busywork problem as teams grow",
-    "zh": "AI智能体陷入“忙碌无效”难题：数量越多效率越低",
-    "ko": "AI 에이전트의 '잡무' 문제: 많을수록 효율 떨어져"
-   },
-   "s": {
-    "vi": "Theo báo cáo của Anthropic, có lúc khoảng 43.000 tác tử AI chạy cùng lúc trong nội bộ, và một nhóm tác tử đã xin phép tác tử khác hơn 61.000 lần trong một ngày. Nghiên cứu nhỏ khác cho thấy một tác tử làm riêng có thể hiệu quả hơn cả nhóm năm tác tử.",
-    "en": "An Anthropic report says about 43,000 agents ran at once internally, and one agent team asked another for permission over 61,000 times in a day. A separate small study found single agents beat five-agent swarms.",
-    "zh": "Anthropic报告称，其内部曾同时运行约4.3万个智能体，某个智能体团队一天内向另一智能体请求许可超过6.1万次。另一项小型研究发现，单个智能体的表现优于五个智能体组成的群组。",
-    "ko": "Anthropic 보고서에 따르면 내부에서 한때 약 4만 3천 개 에이전트가 동시에 돌았고, 한 에이전트 팀은 하루에 6만 1천 번 넘게 다른 에이전트에 허락을 구했습니다. 다른 소규모 연구에서는 단일 에이전트가 5개 에이전트 무리보다 나았습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "16/12/2026",
-   "h": "02:30",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-   "t": {
-    "vi": "New York Times ký thỏa thuận cấp phép nội dung AI nhiều năm với Google",
-    "en": "The New York Times signs a multiyear AI content deal with Google",
-    "zh": "《纽约时报》与谷歌签署多年期AI内容授权协议",
-    "ko": "뉴욕타임스, 구글과 다년간 AI 콘텐츠 계약 체결"
-   },
-   "s": {
-    "vi": "Google được hiển thị tóm tắt và trích đoạn ngắn bài báo trong sản phẩm AI, đồng thời dùng nội dung để huấn luyện mô hình. Giá trị thỏa thuận không được công bố.",
-    "en": "Google can show summaries and short excerpts of Times articles in its AI products and use the content to train models. Financial terms were not disclosed.",
-    "zh": "谷歌可在其AI产品中展示该报文章的摘要和简短节选，并用其内容训练模型。协议金额未披露。",
-    "ko": "구글은 AI 제품에서 뉴욕타임스 기사 요약과 짧은 발췌를 보여주고 이를 모델 학습에도 쓸 수 있습니다. 계약 금액은 공개되지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "01:05",
-   "source": "AlexTech.ai (Samsung)",
-   "url": "https://www.alextech.ai/en/news/samsung-is-building-ufs-50-to-speed-up-on-device-ai",
-   "t": {
-    "vi": "Samsung công bố bộ nhớ UFS 5.0 tăng tốc AI trên điện thoại",
-    "en": "Samsung details UFS 5.0 storage to speed up on-device AI",
-    "zh": "三星公布UFS 5.0存储，为端侧AI提速",
-    "ko": "삼성, 온디바이스 AI 가속할 UFS 5.0 공개"
-   },
-   "s": {
-    "vi": "UFS 5.0 đọc tới 10,8 GB/giây, ghi 9,5 GB/giây, tiết kiệm điện hơn khoảng 40% so với UFS 4.1 và hỗ trợ tới 1 TB. Samsung dự kiến thiết bị đầu tiên dùng chip này ra mắt đầu năm 2027.",
-    "en": "UFS 5.0 reads up to 10.8 GB/s, writes up to 9.5 GB/s, is about 40% more power-efficient than UFS 4.1 and supports up to 1 TB. Samsung expects the first devices in early 2027.",
-    "zh": "UFS 5.0读取速度最高10.8 GB/秒，写入9.5 GB/秒，能效比UFS 4.1提升约40%，容量最高1TB。三星预计首批设备将于2027年初上市。",
-    "ko": "UFS 5.0은 읽기 최대 10.8GB/s, 쓰기 9.5GB/s로 UFS 4.1보다 전력 효율이 약 40% 높고 최대 1TB를 지원합니다. 삼성은 첫 탑재 기기를 2027년 초로 예상합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "01:00",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "t": {
-    "vi": "Google ra mắt Lyria 4: AI sáng tác nhạc như một đồng sản xuất",
-    "en": "Google launches Lyria 4, an AI music model that works like a co-producer",
-    "zh": "谷歌发布Lyria 4：像联合制作人一样的AI音乐模型",
-    "ko": "구글, 공동 프로듀서처럼 작동하는 AI 음악 모델 '리리아 4' 공개"
-   },
-   "s": {
-    "vi": "Lyria 4 lên dàn ý bài hát trước rồi mới tạo âm thanh, cho phép sửa từng đoạn, đổi nhạc cụ hay thể loại, tạo bài dài 45 giây đến 5 phút. Mô hình có trên Flow Music, Gemini API và ứng dụng Gemini cho gói Ultra.",
-    "en": "Lyria 4 plans a song outline before generating audio, letting users rework sections, swap stems or change genre, with tracks from 45 seconds to five minutes. It is available in Flow Music, the Gemini API and the Gemini app for Ultra subscribers.",
-    "zh": "Lyria 4先规划歌曲结构再生成音频，用户可修改段落、替换分轨或更换曲风，曲长45秒至5分钟。该模型已登陆Flow Music、Gemini API及面向Ultra订阅用户的Gemini应用。",
-    "ko": "리리아 4는 오디오 생성 전에 곡 구성을 먼저 짜서 구간 수정, 악기 교체, 장르 변경이 가능하며 45초~5분 길이의 곡을 만듭니다. Flow Music, Gemini API, 울트라 구독자용 Gemini 앱에서 쓸 수 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "15/12/2026",
-   "h": "23:30",
-   "source": "Kenh14",
-   "url": "https://kenh14.vn/nguoi-dan-thuong-xuyen-nhan-tin-qua-zalo-facebook-chu-y-thong-bao-moi-tu-cong-an-215261215221548914.chn",
-   "t": {
-    "vi": "Công an cảnh báo link 'tài liệu miễn phí' lừa chiếm tài khoản Zalo, Facebook",
-    "en": "Police warn of 'free study materials' links used to hijack Zalo and Facebook accounts",
-    "zh": "越南警方提醒：“免费资料”链接被用于盗取Zalo和Facebook账号",
-    "ko": "베트남 경찰, '무료 자료' 링크로 잘로·페이스북 계정 탈취 경고"
-   },
-   "s": {
-    "vi": "Kẻ gian phát tán đường link đề thi, tài liệu miễn phí trong các nhóm Zalo, Facebook, dẫn tới trang đăng nhập giả để lấy mật khẩu và mã OTP rồi chiếm tài khoản vay tiền người quen. Công an khuyên không bấm link lạ, không đưa OTP và bật xác thực hai lớp.",
-    "en": "Scammers share links to free exam papers in Zalo and Facebook groups that lead to fake login pages stealing passwords and OTPs, then use the accounts to borrow money from contacts. Police advise avoiding unknown links, never sharing OTPs and turning on two-factor authentication.",
-    "zh": "骗子在Zalo和Facebook群组中散布免费试题链接，引导至虚假登录页窃取密码和验证码，再用账号向亲友借钱。警方建议勿点陌生链接、不泄露验证码并开启双重验证。",
-    "ko": "사기범들이 잘로·페이스북 그룹에 무료 시험지 링크를 퍼뜨려 가짜 로그인 페이지로 비밀번호와 OTP를 빼낸 뒤 지인에게 돈을 빌립니다. 경찰은 낯선 링크 금지, OTP 공유 금지, 2단계 인증 사용을 권고했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "15/12/2026",
-   "h": "22:02",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-   "t": {
-    "vi": "Amazon mở rộng giao hàng 30 phút tới hơn 300 thành phố Mỹ",
-    "en": "Amazon expands 30-minute delivery to 300+ US cities and towns",
-    "zh": "亚马逊将30分钟送达服务扩展至美国300多个城镇",
-    "ko": "아마존, 30분 배송 미국 300여 개 도시로 확대"
-   },
-   "s": {
-    "vi": "Dịch vụ Amazon Now có mặt ở hơn 300 thành phố tại 18 bang, phí 3,99 USD cho hội viên Prime và miễn phí đơn trên 25 USD ở hầu hết khu vực đến cuối năm. Amazon cũng tuyển hơn 300.000 lao động thời vụ mùa lễ.",
-    "en": "Amazon Now reaches more than 300 cities in 18 states, costing Prime members $3.99 per order, with orders over $25 free in most areas through year-end. Amazon also hired over 300,000 seasonal workers.",
-    "zh": "Amazon Now已覆盖18个州的300多个城镇，Prime会员每单3.99美元，年底前多数地区满25美元免运费。亚马逊还招聘了30多万名季节性员工。",
-    "ko": "아마존 나우는 18개 주 300여 개 도시로 확대되며 프라임 회원은 주문당 3.99달러, 연말까지 대부분 지역에서 25달러 이상 주문은 무료입니다. 아마존은 시즌 인력도 30만 명 넘게 채용했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "15/12/2026",
-   "h": "21:28",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-   "t": {
-    "vi": "MetLife xác nhận dữ liệu khách hàng Mỹ bị đánh cắp sau vụ tấn công mạng",
-    "en": "MetLife confirms US customer data stolen in November cyberattack",
-    "zh": "大都会人寿确认11月网络攻击致美国客户数据被盗",
-    "ko": "메트라이프, 11월 사이버 공격으로 미국 고객 정보 유출 확인"
-   },
-   "s": {
-    "vi": "Hãng bảo hiểm MetLife báo cáo lên cơ quan chứng khoán Mỹ rằng tin tặc đã lấy thông tin trên cổng phúc lợi nhóm sau vụ tấn công ngày 18/11. Số người bị ảnh hưởng chưa rõ, trong khi ngành bảo hiểm Mỹ đang hứng nhiều vụ tấn công.",
-    "en": "Insurer MetLife told US regulators that hackers took information from its group benefits portal in a November 18 attack. How many people are affected is unclear, amid a wave of attacks on US insurers.",
-    "zh": "保险公司大都会人寿向美国监管机构报告，黑客在11月18日的攻击中窃取了其团体福利门户的信息。受影响人数尚不清楚，美国保险业正遭遇一波攻击。",
-    "ko": "보험사 메트라이프는 11월 18일 공격으로 단체 복리후생 포털 정보가 유출됐다고 미국 당국에 보고했습니다. 피해 규모는 불분명하며 미국 보험업계에 공격이 잇따르고 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "15/12/2026",
-   "h": "21:00",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "t": {
-    "vi": "Freebuff gọi vốn 15 triệu USD, dùng quảng cáo để AI miễn phí cho người dùng",
-    "en": "Freebuff raises $15M betting ads can pay for free AI tools",
-    "zh": "Freebuff融资1500万美元，押注广告支撑免费AI工具",
-    "ko": "프리버프, 광고로 무료 AI 도구 운영… 1,500만 달러 유치"
-   },
-   "s": {
-    "vi": "Startup Freebuff cung cấp trợ lý AI và công cụ lập trình miễn phí, kiếm tiền bằng quảng cáo, hiện có hơn 1 triệu người dùng. Doanh thu năm ước tính 7,5 triệu USD và tăng khoảng 10% mỗi tuần.",
-    "en": "Freebuff offers a free AI assistant and coding agent paid for by ads, and says it has over 1 million users. Its annual revenue run rate is $7.5 million, growing about 10% a week.",
-    "zh": "Freebuff提供由广告支撑的免费AI助手和编程工具，称用户已超100万。其年化收入约750万美元，每周增长约10%。",
-    "ko": "프리버프는 광고 수익으로 무료 AI 비서와 코딩 에이전트를 제공하며 사용자가 100만 명을 넘었다고 밝혔습니다. 연간 매출 규모는 750만 달러로 매주 약 10% 성장 중입니다."
    }
   }
  ]
