@@ -2,6 +2,195 @@
  "updated": "19/12/2026",
  "items": [
   {
+   "cat": "social",
+   "d": "19/12/2026",
+   "h": "14:00",
+   "source": "Gadgets Magazine",
+   "url": "https://gadgetsmagazine.com.ph/technology/apps/canva-youtube-shorts",
+   "t": {
+    "vi": "Canva cho đăng thẳng video lên YouTube Shorts",
+    "en": "Canva now publishes straight to YouTube Shorts",
+    "zh": "Canva 支持直接发布到 YouTube Shorts",
+    "ko": "Canva, 유튜브 쇼츠에 바로 게시 기능 추가"
+   },
+   "s": {
+    "vi": "Canva tích hợp với YouTube Shorts, thêm hơn 20.000 mẫu video dọc và nút đăng chỉ một lần bấm. Shorts làm từ mẫu miễn phí còn có nút chỉnh sửa lại ngay trong Canva.",
+    "en": "Canva's new YouTube Shorts integration adds over 20,000 vertical templates and one-click publishing. Shorts made from free templates also get an 'Edit in Canva' button.",
+    "zh": "Canva 与 YouTube Shorts 打通，新增两万多个竖屏模板和一键发布功能。用免费模板制作的 Shorts 还会出现“在 Canva 中编辑”按钮。",
+    "ko": "Canva가 유튜브 쇼츠와 연동돼 2만 개 이상의 세로 템플릿과 원클릭 게시 기능을 제공합니다. 무료 템플릿으로 만든 쇼츠에는 'Canva에서 편집' 버튼도 붙습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "19/12/2026",
+   "h": "12:21",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-1912-lo-dien-3-mau-iphone-moi-post209796.html",
+   "t": {
+    "vi": "Trung Quốc chế tạo pin nuốt được, tự phân hủy sau khoảng 24 giờ",
+    "en": "China develops a swallowable battery that dissolves after about 24 hours",
+    "zh": "中国研制可吞服电池，约24小时后自行降解",
+    "ko": "중국, 삼킬 수 있고 약 24시간 뒤 분해되는 배터리 개발"
+   },
+   "s": {
+    "vi": "Nhóm nghiên cứu Đại học Phúc Đán làm ra viên pin dài 5 cm, chạy bằng dịch tiêu hóa trong khoảng 24 giờ rồi tự phân hủy. Pin đã được thử trên lợn, hướng tới các thiết bị y tế đưa vào cơ thể.",
+    "en": "Fudan University researchers built a 5 cm battery that runs on digestive fluid for about a day and then breaks down. It has been tested in pigs and targets ingestible medical devices.",
+    "zh": "复旦大学团队研制出长5厘米的电池，可依靠消化液工作约一天后自行降解。该电池已在猪身上测试，目标是可吞服的医疗设备。",
+    "ko": "푸단대 연구팀이 소화액으로 약 하루 동안 작동한 뒤 분해되는 길이 5cm 배터리를 만들었습니다. 돼지 실험을 거쳤으며 삼키는 의료기기에 쓰일 전망입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "19/12/2026",
+   "h": "10:48",
+   "source": "Báo Thế giới và Việt Nam",
+   "url": "https://baoquocte.vn/cong-nghe-the-gioi-ngay-19-12-ai-tang-toc-cuoc-dua-ban-dan-nong-len-va-nhung-chuyen-dong-dinh-hinh-nam-2027-483337.html",
+   "t": {
+    "vi": "Meta lên kế hoạch 4 thế hệ chip AI tự thiết kế trong năm 2027",
+    "en": "Meta plans four generations of in-house AI chips in 2027",
+    "zh": "Meta 计划2027年推出四代自研AI芯片",
+    "ko": "메타, 2027년 자체 AI 칩 4세대 출시 계획"
+   },
+   "s": {
+    "vi": "Meta dự kiến ra mắt các chip MTIA 300, 400, 450 và 500, mỗi thế hệ cách nhau khoảng sáu tháng. Cùng lúc, Huawei đặt mục tiêu giao hơn 2 triệu chip AI năm 2027, gần gấp đôi năm nay.",
+    "en": "Meta plans MTIA 300, 400, 450 and 500 chips, roughly six months apart. Meanwhile Huawei aims to ship over 2 million AI chips in 2027, nearly double this year.",
+    "zh": "Meta 计划推出 MTIA 300、400、450 和 500 芯片，每代间隔约六个月。与此同时，华为目标在2027年出货超过200万颗AI芯片，接近今年的两倍。",
+    "ko": "메타는 MTIA 300·400·450·500 칩을 약 6개월 간격으로 내놓을 계획입니다. 화웨이는 2027년 AI 칩 출하 200만 개 이상을 목표로 해 올해의 두 배 가까이 늘립니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "19/12/2026",
+   "h": "09:45",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "t": {
+    "vi": "Lãnh đạo an ninh mạng kiệt sức vì làn sóng tấn công dùng AI",
+    "en": "Cybersecurity leaders are not alright as AI-driven attacks surge",
+    "zh": "AI驱动的攻击激增，网络安全负责人不堪重负",
+    "ko": "AI 기반 공격 급증에 보안 책임자들 '한계'"
+   },
+   "s": {
+    "vi": "Gần chục giám đốc bảo mật cho biết tấn công dùng AI đã lên quy mô chưa từng có, một số hãng ứng cứu sự cố bận gấp 3 đến 4 lần. Họ dự báo năm 2027 còn căng hơn và phải vài năm nữa mới lắng xuống.",
+    "en": "Nearly a dozen security leaders say AI-powered attacks have reached unprecedented scale, with some incident-response firms seeing three to four times more work. They expect 2027 to be worse, with years before things calm down.",
+    "zh": "近十位安全负责人表示，AI驱动的攻击规模空前，一些应急响应公司的工作量增加了三到四倍。他们预计2027年形势更严峻，可能要数年才会缓和。",
+    "ko": "보안 책임자 10여 명은 AI 기반 공격이 전례 없는 규모에 이르렀고 일부 사고 대응 업체의 업무가 3~4배 늘었다고 말합니다. 이들은 2027년이 더 힘들고 진정까지 수년이 걸릴 것으로 봅니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "19/12/2026",
+   "h": "08:45",
+   "source": "VTC News",
+   "url": "https://vtcnews.vn/cong-nghe-19-12-iphone-18e-lo-thiet-ke-moi-apple-ngung-ho-tro-hai-mau-iphone-ar1058450.html",
+   "t": {
+    "vi": "iPhone 18e lộ thiết kế màn 6,3 inch có Dynamic Island",
+    "en": "iPhone 18e design leak shows a 6.3-inch screen with Dynamic Island",
+    "zh": "iPhone 18e 设计曝光：6.3英寸屏并配灵动岛",
+    "ko": "아이폰 18e, 6.3인치 화면·다이내믹 아일랜드 디자인 유출"
+   },
+   "s": {
+    "vi": "Mô hình rò rỉ cho thấy iPhone 18e có màn 6,3 inch, Dynamic Island và nút Camera Control, dự kiến ra mắt mùa xuân 2027. Apple cũng đưa iPhone 6s Plus và iPhone XS Max vào danh sách lỗi thời, không còn sửa chữa chính hãng.",
+    "en": "A leaked dummy shows the iPhone 18e with a 6.3-inch screen, Dynamic Island and a Camera Control button, expected in spring 2027. Apple also moved the iPhone 6s Plus and XS Max to its obsolete list, ending official repairs.",
+    "zh": "曝光的模型显示 iPhone 18e 配备6.3英寸屏、灵动岛和相机控制按钮，预计2027年春季发布。苹果还将 iPhone 6s Plus 和 XS Max 列为过时产品，不再提供官方维修。",
+    "ko": "유출된 목업에 따르면 아이폰 18e는 6.3인치 화면, 다이내믹 아일랜드, 카메라 컨트롤 버튼을 갖추고 2027년 봄 출시될 전망입니다. 애플은 아이폰 6s 플러스와 XS 맥스를 구형 제품으로 지정해 공식 수리를 종료했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "19/12/2026",
+   "h": "08:14",
+   "source": "Nhân Dân",
+   "url": "https://nhandan.vn/nang-cao-hieu-qua-phan-bo-giai-ngan-von-khoa-hoc-cong-nghe-doi-moi-sang-tao-chuyen-doi-so-post1011634.html",
+   "t": {
+    "vi": "Chính phủ yêu cầu đẩy nhanh giải ngân vốn khoa học công nghệ, chuyển đổi số",
+    "en": "Vietnam pushes faster disbursement of science, innovation and digital transformation funds",
+    "zh": "越南政府要求加快科技、创新和数字化转型资金拨付",
+    "ko": "베트남 정부, 과학기술·디지털 전환 예산 집행 가속 지시"
+   },
+   "s": {
+    "vi": "Phó Thủ tướng Hồ Quốc Dũng chủ trì họp về phân bổ, giải ngân vốn khoa học công nghệ năm 2026 và kế hoạch 2027. Các bộ ngành phải báo cáo cụ thể nguyên nhân giải ngân chậm và trách nhiệm từng đơn vị.",
+    "en": "Deputy Prime Minister Ho Quoc Dung chaired a meeting on 2026 science and technology fund disbursement and the 2027 plan. Ministries must report why spending is slow and which agency is responsible.",
+    "zh": "副总理胡国勇主持会议，讨论2026年科技资金的分配与拨付以及2027年计划。各部委须具体报告拨付缓慢的原因及各单位责任。",
+    "ko": "호꾸옥중 부총리가 2026년 과학기술 예산 배분·집행과 2027년 계획에 관한 회의를 주재했습니다. 각 부처는 집행 지연 원인과 기관별 책임을 구체적으로 보고해야 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "19/12/2026",
+   "h": "02:08",
+   "source": "Cut.pro",
+   "url": "https://cut.pro/en/blog/weekly-recap-creators-december-18-2026",
+   "t": {
+    "vi": "YouTube Shorts: hạn 15/1 quyết định doanh thu tháng 2 trước khi luật kiếm tiền mới áp dụng",
+    "en": "YouTube Shorts: Jan 15 view window sets February payouts before new monetization rules",
+    "zh": "YouTube Shorts：1月15日截止的播放窗口决定2月收益，新变现规则将实施",
+    "ko": "유튜브 쇼츠, 1월 15일 조회수 집계 마감… 새 수익 규정 앞둬"
+   },
+   "s": {
+    "vi": "Ngày 15/1 YouTube chốt lượt xem Shorts để tính tiền tháng 2, trước khi điều kiện đối tác mới có hiệu lực từ 1/2/2027. Theo đó, chỉ kênh có 10 triệu lượt xem Shorts hợp lệ trong 90 ngày mới được chia doanh thu quảng cáo Shorts.",
+    "en": "YouTube closes the Shorts view window that sets February payouts on Jan 15, ahead of new Partner Program rules from Feb 1, 2027. Only channels with 10 million qualified Shorts views in 90 days will share Shorts ad revenue.",
+    "zh": "YouTube 将于1月15日截止计算2月收益的 Shorts 播放量，新合作伙伴计划规则将于2027年2月1日生效。届时只有90天内有效 Shorts 播放达1000万的频道才能分享广告收入。",
+    "ko": "유튜브는 1월 15일 2월 지급액을 정하는 쇼츠 조회수 집계를 마감하며, 2027년 2월 1일부터 새 파트너 규정이 시행됩니다. 90일간 유효 쇼츠 조회수 1천만 회 이상 채널만 쇼츠 광고 수익을 나눠 받습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "18/12/2026",
+   "h": "23:42",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/google-gemini-helium-model-coding-costs/",
+   "t": {
+    "vi": "Google ra Gemini Helium, giảm 20–30% chi phí lập trình bằng AI",
+    "en": "Google launches Gemini Helium, cutting some AI coding costs by 20-30%",
+    "zh": "谷歌发布 Gemini Helium，AI编程成本降低20%至30%",
+    "ko": "구글 '제미나이 헬륨' 출시… AI 코딩 비용 20~30% 절감"
+   },
+   "s": {
+    "vi": "Gemini Helium thay bản Hydrogen ra mắt mới một tháng, giữ nguyên giá nhưng tốn ít chữ đầu ra hơn nên rẻ hơn 20–30% khi viết code. Ở mức suy nghĩ sâu nhất, Helium nhanh gấp đôi.",
+    "en": "Gemini Helium replaces the month-old Hydrogen at the same price but uses fewer output tokens, cutting coding costs by 20-30%. At its deepest setting it runs up to twice as fast.",
+    "zh": "Gemini Helium 取代刚发布一个月的 Hydrogen，价格不变但输出更少，编程成本降低20%至30%。在最深推理模式下速度最高提升一倍。",
+    "ko": "제미나이 헬륨은 한 달 된 하이드로젠을 같은 가격에 대체하지만 출력 토큰이 줄어 코딩 비용이 20~30% 낮습니다. 가장 깊은 추론 설정에서는 최대 두 배 빠릅니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "18/12/2026",
+   "h": "20:23",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html",
+   "t": {
+    "vi": "Ra mắt Mạng lưới chuyên gia AI Việt Nam toàn cầu với 33 thành viên",
+    "en": "Global Vietnamese AI Expert Network launches with 33 members",
+    "zh": "全球越南AI专家网络成立，首批33名成员",
+    "ko": "글로벌 베트남 AI 전문가 네트워크 출범… 핵심 멤버 33명"
+   },
+   "s": {
+    "vi": "Mạng lưới ra mắt tối 18/12 tại Hà Nội, quy tụ 33 thành viên nòng cốt gồm chuyên gia người Việt từ Google, Nvidia, Qualcomm. Mạng lưới hoạt động tự nguyện, cùng giải các bài toán lớn về AI cho Việt Nam.",
+    "en": "The network launched in Hanoi on Dec 18 with 33 core members, including Vietnamese experts from Google, Nvidia and Qualcomm. It works on a voluntary basis to tackle major AI problems for Vietnam.",
+    "zh": "该网络于12月18日晚在河内成立，首批33名核心成员包括来自谷歌、英伟达和高通的越南专家。网络以自愿方式运作，共同解决越南的重大AI课题。",
+    "ko": "이 네트워크는 12월 18일 하노이에서 출범했으며 구글·엔비디아·퀄컴 출신 베트남 전문가 등 핵심 멤버 33명이 참여합니다. 자발적으로 운영되며 베트남의 주요 AI 과제 해결에 나섭니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "19/12/2026",
+   "source": "The Daily Star (Reuters)",
+   "url": "https://thedailystar.net/news/technology/news/anthropic-expands-claude-safeguards-ai-research-4364631",
+   "t": {
+    "vi": "Anthropic siết Claude, từ chối hỗ trợ nghiên cứu tiền huấn luyện AI",
+    "en": "Anthropic expands Claude safeguards on AI research",
+    "zh": "Anthropic 扩大 Claude 在AI研究上的防护限制",
+    "ko": "앤트로픽, AI 연구 관련 클로드 안전장치 확대"
+   },
+   "s": {
+    "vi": "Anthropic cho biết Claude sẽ từ chối các yêu cầu về tiền huấn luyện mô hình ngôn ngữ lớn, như dữ liệu, kiến trúc hay mở rộng quy mô. Hãng cũng lùi đợt huấn luyện lớn tiếp theo ít nhất sáu tuần.",
+    "en": "Anthropic said Claude will refuse requests about large language model pretraining, such as training data, architectures and scaling. The company also delayed its next major pretraining run by at least six weeks.",
+    "zh": "Anthropic 表示，Claude 将拒绝有关大语言模型预训练的请求，例如训练数据、架构和规模扩展。公司还将下一次大型预训练推迟至少六周。",
+    "ko": "앤트로픽은 클로드가 학습 데이터, 아키텍처, 확장 등 대규모 언어 모델 사전학습 관련 요청을 거절한다고 밝혔습니다. 회사는 다음 대형 사전학습도 최소 6주 늦췄습니다."
+   }
+  },
+  {
    "cat": "trend",
    "d": "19/12/2026",
    "h": "03:48",
@@ -757,194 +946,6 @@
     "en": "It is the largest settlement ever under the US children's online privacy law. Google will let schools and parents use Search without AI features and switch Gemini off.",
     "zh": "这是美国儿童在线隐私保护法下金额最大的和解。谷歌将允许学校和家长使用不含AI功能的搜索，并可关闭Gemini。",
     "ko": "미국 아동 온라인 개인정보보호법 사상 최대 규모의 합의다. 구글은 학교와 부모가 AI 기능 없는 검색을 쓰고 제미나이를 끌 수 있게 한다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "17/12/2026",
-   "source": "TrendForce",
-   "url": "https://www.trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat",
-   "t": {
-    "vi": "Samsung nâng vốn đầu tư chip ở Texas lên 133 tỷ USD, xây thêm 3 nhà máy",
-    "en": "Samsung lifts Texas chip investment to $133 billion with three new fabs",
-    "zh": "三星将德州芯片投资提高至1330亿美元，新增三座晶圆厂",
-    "ko": "삼성, 텍사스 반도체 투자 1,330억 달러로 확대…팹 3곳 추가"
-   },
-   "s": {
-    "vi": "Samsung tăng kế hoạch đầu tư tại Texas từ hơn 37 tỷ lên tới 133 tỷ USD, thêm ba nhà máy ở Taylor nhắm tới tiến trình 2nm trở xuống. Tesla là khách hàng chủ lực với hợp đồng cung cấp chip 16,5 tỷ USD.",
-    "en": "Samsung is raising its Texas plan from over $37 billion to as much as $133 billion, adding three Taylor fabs aimed at 2nm and beyond. Tesla is the anchor customer under a $16.5 billion chip supply deal.",
-    "zh": "三星将其德州投资计划从逾370亿美元提高至最多1330亿美元，在泰勒市新增三座面向2纳米及更先进制程的工厂。特斯拉以165亿美元的芯片供应协议成为主要客户。",
-    "ko": "삼성은 텍사스 투자 계획을 370억 달러 이상에서 최대 1,330억 달러로 늘리고, 테일러에 2나노 이하 공정용 팹 3곳을 추가한다. 165억 달러 칩 공급 계약을 맺은 테슬라가 핵심 고객이다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "17/12/2026",
-   "source": "Affiverse Media",
-   "url": "https://www.affiversemedia.com/admitad-bfcm-affiliate-order-growth-2026/",
-   "t": {
-    "vi": "Admitad: đơn affiliate của thương hiệu Trung Quốc tăng 71% dịp Black Friday",
-    "en": "Admitad: Chinese brands' affiliate orders jump 71% over Black Friday",
-    "zh": "Admitad：黑五期间中国品牌联盟营销订单增长71%",
-    "ko": "애드미태드: 블랙프라이데이 기간 중국 브랜드 제휴 주문 71% 증가"
-   },
-   "s": {
-    "vi": "Dựa trên hơn 25 triệu đơn hàng, Admitad cho biết đơn từ thương hiệu Trung Quốc tăng 71% so với ngày thường, cao nhất ở Trung Đông và châu Á. 55% đơn đến từ điện thoại và số thương hiệu làm affiliate tăng hơn 17%.",
-    "en": "Based on over 25 million orders, Admitad says orders from Chinese brands rose 71% versus normal days, led by the Middle East and Asia. 55% came from mobile, and brands using affiliate marketing grew over 17%.",
-    "zh": "Admitad基于逾2500万笔订单称，中国品牌订单较平日增长71%，中东和亚洲增幅居前。55%的订单来自手机，开展联盟营销的品牌数量增长超过17%。",
-    "ko": "애드미태드는 2,500만 건 이상의 주문을 분석해 중국 브랜드 주문이 평소보다 71% 늘었고 중동과 아시아가 증가를 이끌었다고 밝혔다. 주문의 55%가 모바일이었고 제휴 마케팅 브랜드 수는 17% 넘게 늘었다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "23:03",
-   "source": "Tech Startups (The Information)",
-   "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/",
-   "t": {
-    "vi": "Replit mua công cụ lập trình AI mã nguồn mở Cline khoảng 110 triệu USD",
-    "en": "Replit buys open-source AI coding tool Cline for about $110 million",
-    "zh": "Replit以约1.1亿美元收购开源AI编程工具Cline",
-    "ko": "리플릿, 오픈소스 AI 코딩 도구 클라인 약 1억1천만 달러에 인수"
-   },
-   "s": {
-    "vi": "Thương vụ trả bằng cổ phiếu, Replit nhận về 17 kỹ sư, tương đương khoảng 6,5 triệu USD mỗi người. Cline có hơn 72.000 sao trên GitHub.",
-    "en": "The all-stock deal brings 17 engineers and researchers to Replit, roughly $6.5 million per employee. Cline has over 72,000 stars on GitHub.",
-    "zh": "这笔全股票交易为Replit带来17名工程师和研究人员，约合每人650万美元。Cline在GitHub上拥有超过7.2万颗星。",
-    "ko": "주식 교환 방식의 이번 거래로 리플릿은 엔지니어·연구원 17명을 얻으며, 1인당 약 650만 달러 꼴이다. 클라인은 깃허브 별 7만2천 개 이상을 받았다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "16/12/2026",
-   "h": "23:03",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-   "t": {
-    "vi": "Tin tặc Triều Tiên đánh cắp kỷ lục 7,4 tỷ USD tiền số trong năm 2026",
-    "en": "North Korean hackers stole a record 7.4 billion dollars in crypto in 2026",
-    "zh": "朝鲜黑客2026年窃取加密货币创纪录达74亿美元",
-    "ko": "북한 해커, 2026년 암호화폐 74억 달러 탈취로 사상 최대"
-   },
-   "s": {
-    "vi": "Theo TRM Labs, nhóm tin tặc Triều Tiên chiếm hơn 83% số tiền số bị đánh cắp năm nay, tăng từ 63% năm 2025. Phần lớn đến từ vụ trộm 6,36 tỷ USD nhắm vào sàn Binance.",
-    "en": "According to TRM Labs, North Korean hackers accounted for more than 83 percent of crypto stolen this year, up from 63 percent in 2025. Most of it came from a 6.36 billion dollar theft from Binance.",
-    "zh": "据TRM Labs统计，今年被盗加密货币中朝鲜黑客占比超过83%，高于2025年的63%。其中大部分来自针对币安的63.6亿美元盗窃案。",
-    "ko": "TRM 랩스에 따르면 올해 도난당한 암호화폐 중 북한 해커 몫이 83%를 넘어 2025년 63%에서 크게 늘었다. 대부분은 바이낸스를 노린 63억 6천만 달러 규모 탈취에서 나왔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "23:00",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
-   "t": {
-    "vi": "Anthropic bắt tay Arm phát triển chuẩn cho AI điều khiển thiết bị vật lý",
-    "en": "Anthropic teams with Arm on a standard for AI to run physical devices",
-    "zh": "Anthropic携手Arm推进AI操控物理设备的标准",
-    "ko": "앤트로픽, Arm과 AI의 물리 기기 제어 표준 공동 개발"
-   },
-   "s": {
-    "vi": "Arm tham gia đồng phát triển chuẩn mở Model Hardware Standard, giúp tác tử AI vận hành robot, cảm biến và máy móc an toàn. Infineon, NXP, AWS và Oracle cũng hỗ trợ, chuẩn dự kiến mở mã nguồn trong vài tháng tới.",
-    "en": "Arm joins as co-developer of the open Model Hardware Standard, which lets AI agents safely operate robots, sensors and machines. Infineon, NXP, AWS and Oracle also back it, with an open-source release expected in coming months.",
-    "zh": "Arm作为联合开发方加入开放的模型硬件标准，帮助AI智能体安全操控机器人、传感器和机器。英飞凌、恩智浦、AWS和甲骨文也提供支持，预计未来几个月开源。",
-    "ko": "Arm이 AI 에이전트가 로봇·센서·기계를 안전하게 다루도록 하는 개방형 '모델 하드웨어 표준'의 공동 개발사로 합류했다. 인피니언, NXP, AWS, 오라클도 지원하며 수개월 내 오픈소스로 공개될 예정이다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "23:00",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "t": {
-    "vi": "Google giới thiệu Gemini Titanium, AI chuyên phòng thủ an ninh mạng",
-    "en": "Google unveils Gemini Titanium, an AI model for cyber defense",
-    "zh": "谷歌推出网络防御AI模型Gemini Titanium",
-    "ko": "구글, 사이버 방어 전용 AI 'Gemini Titanium' 공개"
-   },
-   "s": {
-    "vi": "Mô hình chỉ dành cho đối tác được duyệt, giá 6 USD mỗi triệu token đầu vào và 30 USD mỗi triệu token đầu ra. Google cho biết khi thử nghiệm, 5 nhà nghiên cứu đã tìm ra hơn 100 lỗ hổng chưa từng biết trong 48 giờ.",
-    "en": "The model is limited to approved partners and costs 6 dollars per million input tokens and 30 dollars per million output tokens. Google says five researchers found more than 100 unknown vulnerabilities in 48 hours of testing.",
-    "zh": "该模型仅向获批准的合作伙伴开放，价格为每百万输入token 6美元、每百万输出token 30美元。谷歌称，测试中5名研究人员在48小时内发现了100多个未知漏洞。",
-    "ko": "이 모델은 승인된 파트너에게만 제공되며, 입력 토큰 100만 개당 6달러, 출력 100만 개당 30달러다. 구글은 시험 기간 연구원 5명이 48시간 만에 미지의 취약점 100여 개를 찾았다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "21:00",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "t": {
-    "vi": "Adobe cho phép tắt toàn bộ AI tạo sinh trong Photoshop và Lightroom",
-    "en": "Adobe lets users switch off generative AI in Photoshop and Lightroom",
-    "zh": "Adobe允许在Photoshop和Lightroom中关闭生成式AI",
-    "ko": "어도비, 포토샵·라이트룸 생성형 AI 끄기 기능 추가"
-   },
-   "s": {
-    "vi": "Tùy chọn mới tắt các công cụ như Generative Fill, Generative Remove nhưng vẫn giữ công cụ thường như chọn chủ thể. Tính năng sẽ mở rộng sang Illustrator, InDesign vào tháng 1 và Premiere, After Effects vào mùa xuân.",
-    "en": "A new setting disables tools such as Generative Fill and Generative Remove while keeping regular tools like Select Subject. It will reach Illustrator and InDesign in January and Premiere and After Effects in the spring.",
-    "zh": "新设置可关闭生成式填充、生成式移除等工具，同时保留选择主体等常规功能。该功能将于1月扩展到Illustrator和InDesign，春季扩展到Premiere和After Effects。",
-    "ko": "새 설정은 생성형 채우기·생성형 제거 같은 기능을 끄고 피사체 선택 같은 일반 도구는 남겨둔다. 1월에는 일러스트레이터·인디자인, 봄에는 프리미어·애프터 이펙트로 확대된다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "16/12/2026",
-   "h": "17:00",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals",
-   "t": {
-    "vi": "Meta tung công cụ bảo vệ thiếu niên, gây sức ép lên TikTok và YouTube",
-    "en": "Meta rolls out teen safety tools, pressuring TikTok and YouTube to follow",
-    "zh": "Meta推出青少年安全工具，向TikTok和YouTube施压",
-    "ko": "메타, 청소년 보호 기능 도입하며 틱톡·유튜브 압박"
-   },
-   "s": {
-    "vi": "Instagram và Facebook bắt đầu nhắc thiếu niên nghỉ sau mỗi 15 phút lướt liên tục, phụ huynh có thể buộc bảng tin xếp theo thời gian. Đây là phần đầu của thỏa thuận 18 tỷ USD với 52 tổng chưởng lý Mỹ, trong đó 5,3 tỷ USD phụ thuộc việc TikTok và YouTube áp dụng quy định tương tự.",
-    "en": "Instagram and Facebook now remind teens to take a break after every 15 minutes of continuous scrolling, and parents can require chronological feeds. It is phase one of an 18 billion dollar settlement with 52 US attorneys general, 5.3 billion of which depends on TikTok and YouTube adopting similar rules.",
-    "zh": "Instagram和Facebook开始在青少年连续刷屏15分钟后提醒休息，家长可要求按时间顺序显示动态。这是与美国52位州总检察长达成的180亿美元和解的第一阶段，其中53亿美元取决于TikTok和YouTube是否采取类似措施。",
-    "ko": "인스타그램과 페이스북은 청소년이 15분 연속 스크롤하면 휴식 알림을 띄우고, 부모는 시간순 피드를 강제할 수 있습니다. 미국 52개 주 법무장관과의 180억 달러 합의의 1단계로, 이 중 53억 달러는 틱톡과 유튜브의 유사 조치 도입 여부에 달려 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "16/12/2026",
-   "h": "15:46",
-   "source": "CafeF",
-   "url": "https://cafef.vn/zalo-gui-thong-bao-moi-den-tat-ca-nguoi-dung-18826121614435575.chn",
-   "t": {
-    "vi": "Zalo thêm ký số cá nhân và dịch AI trên bản máy tính",
-    "en": "Zalo adds personal digital signing and AI translation on desktop",
-    "zh": "Zalo新增个人数字签名和电脑版AI翻译",
-    "ko": "잘로, 개인 전자서명·PC용 AI 번역 기능 추가"
-   },
-   "s": {
-    "vi": "Người dùng Zalo giờ có thể ký số và kiểm tra chữ ký qua Mini App NEAC Chữ ký số. Tính năng dịch bằng AI đã có trên bản máy tính, với hơn 3 triệu người dùng thường xuyên mỗi tháng.",
-    "en": "Zalo users can now sign documents digitally and verify signatures through the NEAC digital signature mini app. AI translation has also arrived in the desktop chat window, with over 3 million regular monthly users.",
-    "zh": "Zalo用户现在可通过NEAC数字签名小程序进行数字签名和验证签名。AI翻译功能也已登陆电脑版聊天窗口，每月常用用户超过300万。",
-    "ko": "잘로 사용자는 이제 NEAC 전자서명 미니앱으로 문서에 서명하고 서명을 확인할 수 있습니다. AI 번역 기능도 PC 채팅창에 들어왔으며 월 정기 사용자가 300만 명을 넘습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "16/12/2026",
-   "h": "15:43",
-   "source": "GenK",
-   "url": "https://genk.vn/lenovo-ra-mat-yoga-tab-gen-2-man-hinh-4k-144hz-pin-11000mah-tang-kem-but-cam-ung-165261216112858494.chn",
-   "t": {
-    "vi": "Lenovo ra mắt Yoga Tab Gen 2: màn 4K 144Hz, pin 11.000mAh",
-    "en": "Lenovo launches Yoga Tab Gen 2 with 4K 144Hz screen and 11,000mAh battery",
-    "zh": "联想发布Yoga Tab Gen 2：4K 144Hz屏幕、11000mAh电池",
-    "ko": "레노버, 4K 144Hz·11,000mAh 배터리 '요가 탭 2세대' 출시"
-   },
-   "s": {
-    "vi": "Máy tính bảng 11,1 inch dùng chip Dimensity 9500s, sạc nhanh 45W, được cập nhật hệ điều hành 7 lần và bán kèm bút cảm ứng. Giá khoảng 760 USD, tương đương gần 20 triệu đồng.",
-    "en": "The 11.1-inch tablet runs a Dimensity 9500s chip, charges at 45W, gets seven OS updates and ships with a stylus in the box. It costs about 760 dollars, or nearly 20 million dong.",
-    "zh": "这款11.1英寸平板搭载天玑9500s芯片，支持45W快充，承诺7次系统更新，并附赠手写笔。售价约760美元，约合近2000万越南盾。",
-    "ko": "11.1인치 태블릿으로 디멘시티 9500s 칩, 45W 고속 충전, 7회 OS 업데이트를 지원하며 스타일러스 펜을 기본 제공합니다. 가격은 약 760달러(약 2천만 동)입니다."
    }
   }
  ]
