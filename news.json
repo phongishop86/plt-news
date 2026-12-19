@@ -1,6 +1,157 @@
 {
- "updated": "19/12/2026",
+ "updated": "20/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "20/12/2026",
+   "h": "00:56",
+   "source": "GameGPU",
+   "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
+   "t": {
+    "vi": "Tin đồn: Nvidia có thể bán RTX 6090, RTX 6080 từ tháng 2/2027",
+    "en": "Rumor: Nvidia may ship RTX 6090 and RTX 6080 in February 2027",
+    "zh": "传闻：英伟达或于2027年2月推出RTX 6090和RTX 6080",
+    "ko": "루머: 엔비디아, 2027년 2월 RTX 6090·6080 출시 가능성"
+   },
+   "s": {
+    "vi": "Theo tin đồn, Nvidia có thể công bố dòng card RTX 60 kiến trúc Rubin tại CES đầu tháng 1/2027 và bán ra khoảng một tháng sau. RTX 6090 được cho là có 32 GB GDDR7, nhưng một số nhà phân tích lo ngại thiếu linh kiện có thể khiến lịch ra mắt bị lùi.",
+    "en": "Rumors say Nvidia could unveil its Rubin-based RTX 60 series at CES in early January 2027 and ship it about a month later. The RTX 6090 is said to carry 32 GB of GDDR7, though some analysts warn component shortages could delay it.",
+    "zh": "传闻称，英伟达可能在2027年1月初的CES上发布基于Rubin架构的RTX 60系列，约一个月后上市。据称RTX 6090配备32GB GDDR7显存，但有分析人士担心零部件短缺可能导致推迟。",
+    "ko": "루머에 따르면 엔비디아는 2027년 1월 초 CES에서 루빈 기반 RTX 60 시리즈를 공개하고 약 한 달 뒤 출시할 수 있습니다. RTX 6090은 32GB GDDR7을 탑재한다고 하지만, 부품 부족으로 일정이 밀릴 수 있다는 분석도 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "19/12/2026",
+   "h": "22:43",
+   "source": "MLQ.ai (theo CNBC)",
+   "url": "https://mlq.ai/news/fans-used-ai-coding-tools-to-get-a-leaked-gta-vi-build-running-on-pc/",
+   "t": {
+    "vi": "Bản GTA VI rò rỉ chạy được trên PC nhờ công cụ AI viết code",
+    "en": "Leaked GTA VI build runs on PC with help from AI coding tools",
+    "zh": "借助AI编程工具，泄露版GTA VI可在PC上运行",
+    "ko": "AI 코딩 도구로 유출된 GTA VI 빌드가 PC에서 실행"
+   },
+   "s": {
+    "vi": "Theo CNBC, một số người hâm mộ đã dùng công cụ AI viết code để chuyển bản thử nghiệm Xbox bị rò rỉ của GTA VI sang chạy trên máy tính Windows. Hãng Take-Two đã gửi nhiều yêu cầu gỡ bỏ các dự án này, trong khi Rockstar chưa công bố ngày ra bản PC chính thức.",
+    "en": "According to CNBC, fans used AI coding tools to get a leaked Xbox development build of GTA VI running on Windows PCs. Take-Two has issued takedown notices against these projects, and Rockstar has yet to announce an official PC date.",
+    "zh": "据CNBC报道，一些玩家利用AI编程工具，让泄露的GTA VI Xbox开发版在Windows电脑上运行。Take-Two已对相关项目发出下架通知，Rockstar尚未公布正式PC版日期。",
+    "ko": "CNBC에 따르면 일부 팬들이 AI 코딩 도구로 유출된 GTA VI 엑스박스 개발 빌드를 윈도 PC에서 실행했습니다. 테이크투는 해당 프로젝트에 삭제 요청을 보냈고, 록스타는 아직 공식 PC판 일정을 발표하지 않았습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "20/12/2026",
+   "h": "03:21",
+   "source": "RocketNews (theo The Guardian)",
+   "url": "https://rocketnews.com/2026/12/modelling-agencies-urge-fashion-brands-to-disclose-use-of-ai-generated-models/",
+   "t": {
+    "vi": "Công ty người mẫu đòi hãng thời trang công khai việc dùng người mẫu AI",
+    "en": "Modelling agencies urge fashion brands to disclose AI-generated models",
+    "zh": "模特经纪公司呼吁时尚品牌披露AI生成模特",
+    "ko": "모델 에이전시, 패션 브랜드에 AI 모델 사용 공개 촉구"
+   },
+   "s": {
+    "vi": "Các công ty quản lý người mẫu cho biết họ mất ngày càng nhiều hợp đồng vì thương hiệu chuyển sang dùng ảnh người mẫu do AI tạo ra. Họ kêu gọi các hãng thời trang ghi rõ khi hình ảnh quảng cáo là sản phẩm của AI.",
+    "en": "Modelling agencies say they are losing more bookings as brands switch to AI-generated model images. They are calling on fashion companies to clearly label when campaign imagery is made by AI.",
+    "zh": "模特经纪公司表示，随着品牌转向使用AI生成的模特图片，它们失去的工作越来越多。他们呼吁时尚企业在广告图片由AI制作时明确标注。",
+    "ko": "모델 에이전시들은 브랜드가 AI로 만든 모델 이미지를 쓰면서 일감이 줄고 있다고 말합니다. 이들은 광고 이미지가 AI로 제작된 경우 이를 명확히 표시하라고 패션 업체에 요구했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "19/12/2026",
+   "h": "18:10",
+   "source": "Energy Connects (Bloomberg)",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/",
+   "t": {
+    "vi": "Amazon tính đầu tư 12 lò phản ứng hạt nhân nhỏ để cấp điện cho AI",
+    "en": "Amazon plans to back 12 small nuclear reactors to power AI",
+    "zh": "亚马逊计划投资12座小型核反应堆为AI供电",
+    "ko": "아마존, AI 전력용 소형 원자로 12기 투자 추진"
+   },
+   "s": {
+    "vi": "Theo Bloomberg, Amazon dự định hỗ trợ xây tối đa 12 lò phản ứng hạt nhân nhỏ, tổng công suất khoảng 960 MW, tại nhà máy Beaver Valley của Vistra ở bang Pennsylvania. Amazon cũng muốn ký hợp đồng mua điện 20 năm từ hai lò đang hoạt động tại đây.",
+    "en": "Bloomberg reports Amazon plans to back up to 12 small modular reactors, about 960 MW in total, at Vistra's Beaver Valley plant in Pennsylvania. Amazon also wants a 20-year deal to buy power from the site's two existing reactors.",
+    "zh": "据彭博社报道，亚马逊计划在Vistra位于宾夕法尼亚州的Beaver Valley电厂支持建设最多12座小型模块化反应堆，总装机约960兆瓦。亚马逊还希望签订20年协议，购买该厂两座现有反应堆的电力。",
+    "ko": "블룸버그에 따르면 아마존은 펜실베이니아주 비스트라의 비버밸리 발전소에 최대 12기, 총 약 960MW 규모의 소형모듈원자로 건설을 지원할 계획입니다. 아마존은 기존 원자로 2기의 전력을 20년간 구매하는 계약도 원하고 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "19/12/2026",
+   "h": "15:55",
+   "source": "PPC Land",
+   "url": "https://ppc.land/youtube-channel-banners-can-now-loop-video-but-tvs-still-get-the-still/",
+   "t": {
+    "vi": "YouTube cho dùng video lặp làm ảnh bìa kênh",
+    "en": "YouTube channel banners can now be looping video",
+    "zh": "YouTube频道横幅现可使用循环视频",
+    "ko": "유튜브 채널 배너에 반복 재생 영상 사용 가능"
+   },
+   "s": {
+    "vi": "Chủ kênh YouTube giờ có thể chọn một đoạn video không tiếng, dài từ 6 giây trở lên, phát lặp lại làm ảnh bìa kênh; trên TV vẫn hiển thị ảnh tĩnh. Từ tháng 1/2027, video hợp tác cũng sẽ mặc định hiện trên kênh của các nhà sáng tạo cùng tham gia.",
+    "en": "YouTube creators can now use a silent looping clip of six seconds or more as their channel banner, while TVs still show a static image. From January 2027, collaboration videos will also appear on collaborators' channels by default.",
+    "zh": "YouTube创作者现在可以用6秒以上的无声循环片段作为频道横幅，电视端仍显示静态图片。从2027年1月起，合作视频还将默认显示在所有合作者的频道上。",
+    "ko": "유튜브 크리에이터는 이제 6초 이상의 무음 반복 영상을 채널 배너로 쓸 수 있으며, TV에서는 여전히 정지 이미지가 표시됩니다. 2027년 1월부터는 협업 영상이 참여 크리에이터 채널에도 기본으로 표시됩니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "19/12/2026",
+   "source": "Open Magazine",
+   "url": "https://openthemagazine.com/technology/explained-no-endless-scrolling-autoplay-or-ai-companions-how-india-wants-to-change-social-media-for-children",
+   "t": {
+    "vi": "Ấn Độ đề xuất tắt tự phát video, chatbot AI với người dùng nhỏ tuổi",
+    "en": "India proposes switching off autoplay and AI chatbots for minors",
+    "zh": "印度拟为未成年人关闭自动播放和AI聊天机器人",
+    "ko": "인도, 미성년자 대상 자동재생·AI 챗봇 차단 제안"
+   },
+   "s": {
+    "vi": "Cơ quan bảo vệ quyền trẻ em Ấn Độ công bố dự thảo yêu cầu mạng xã hội tắt tự phát video, bảng tin theo thuật toán với người dưới 18 tuổi và tắt chatbot AI với nhóm 13–15 tuổi. Đây là đề xuất hạn chế chứ không cấm hẳn, lấy ý kiến đến ngày 20/1/2027.",
+    "en": "India's child-rights body released draft rules asking platforms to disable autoplay and algorithmic feeds for under-18s and AI chatbots for ages 13 to 15. The draft stops short of a ban, with public comments open until January 20, 2027.",
+    "zh": "印度儿童权利机构发布草案，要求平台为18岁以下用户关闭自动播放和算法推荐，并为13至15岁用户关闭AI聊天机器人。草案并非全面禁止，征求意见至2027年1月20日。",
+    "ko": "인도 아동권리기구는 18세 미만에게 자동재생과 알고리즘 피드를, 13~15세에게 AI 챗봇을 끄도록 하는 초안을 발표했습니다. 전면 금지는 아니며 2027년 1월 20일까지 의견을 받습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "19/12/2026",
+   "h": "10:45",
+   "source": "Điện tử và Ứng dụng",
+   "url": "https://dientuungdung.vn/viettel-de-xuat-nha-nuoc-doanh-nghiep-va-nha-khoa-hoc-cung-phat-trien-6g-20410.html",
+   "t": {
+    "vi": "Viettel đề xuất Nhà nước, doanh nghiệp, nhà khoa học cùng làm 6G",
+    "en": "Viettel proposes state, business and scientists jointly develop 6G",
+    "zh": "Viettel提议政府、企业与科学家共同发展6G",
+    "ko": "비엣텔, 정부·기업·과학자 6G 공동 개발 제안"
+   },
+   "s": {
+    "vi": "Tại hội nghị REV-ECIT 2026, Viettel đề xuất lập Ban Chỉ đạo 6G, doanh nghiệp tham gia xây dựng tiêu chuẩn quốc tế và trường, viện lo thuật toán, nhân lực. Lộ trình dự kiến thử nghiệm 6G năm 2027–2028 và thương mại hóa năm 2030.",
+    "en": "At REV-ECIT 2026, Viettel proposed a national 6G steering board, with businesses joining global standards work and universities handling algorithms and talent. The roadmap targets 6G trials in 2027–2028 and commercial launch in 2030.",
+    "zh": "在REV-ECIT 2026会议上，Viettel提议成立国家6G指导委员会，由企业参与国际标准制定，高校和研究院负责算法与人才。路线图计划2027至2028年试验6G，2030年商用。",
+    "ko": "비엣텔은 REV-ECIT 2026에서 6G 운영위원회 설립과 함께 기업은 국제 표준, 대학·연구소는 알고리즘과 인재 양성을 맡자고 제안했습니다. 로드맵은 2027~2028년 시험, 2030년 상용화를 목표로 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "19/12/2026",
+   "h": "10:23",
+   "source": "Điện tử và Ứng dụng",
+   "url": "https://dientuungdung.vn/khai-mac-rev-ecit-2026-lam-chu-cong-nghe-chien-luoc-kien-tao-tuong-lai-so-viet-nam-20409.html",
+   "t": {
+    "vi": "Khai mạc hội nghị quốc gia REV-ECIT 2026 về điện tử, viễn thông, CNTT",
+    "en": "Vietnam's REV-ECIT 2026 electronics and IT conference opens",
+    "zh": "越南REV-ECIT 2026电子通信与信息技术会议开幕",
+    "ko": "베트남 전자·통신·IT 학술대회 REV-ECIT 2026 개막"
+   },
+   "s": {
+    "vi": "Sáng 19/12 tại Hà Nội, Hội nghị quốc gia lần thứ 29 về Điện tử, Truyền thông và CNTT khai mạc với hơn 300 nhà khoa học, chuyên gia tham dự. Ban tổ chức chọn 163 công trình từ hơn 210 bài gửi, tập trung vào các nhóm công nghệ chiến lược.",
+    "en": "Vietnam's 29th national conference on electronics, communications and IT opened in Hanoi on December 19 with over 300 scientists and experts. Organizers selected 163 papers from more than 210 submissions, focused on strategic technologies.",
+    "zh": "12月19日，越南第29届全国电子、通信与信息技术会议在河内开幕，300多名科学家和专家出席。主办方从210多篇投稿中选出163项成果，聚焦战略技术领域。",
+    "ko": "12월 19일 하노이에서 제29회 전자·통신·IT 국가학술대회가 300여 명의 과학자와 전문가가 참석한 가운데 개막했습니다. 주최 측은 210여 편의 투고 중 전략기술 분야를 중심으로 163편을 선정했습니다."
+   }
+  },
   {
    "cat": "social",
    "d": "19/12/2026",
@@ -794,158 +945,6 @@
     "en": "UK-based Global Banking and Finance Review honored VietinBank for a contact center running five AI tools, including 24/7 trilingual callbots and chatbots and voice-based caller authentication.",
     "zh": "英国《全球银行与金融评论》表彰越南工商银行，其客服中心使用五款AI工具，包括全天候三语语音及聊天机器人和声纹身份验证。",
     "ko": "영국 글로벌뱅킹앤파이낸스리뷰는 24시간 3개 국어 콜봇·챗봇과 음성 생체인증 등 AI 도구 5종을 쓰는 비에틴은행 고객센터를 선정했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "17/12/2026",
-   "h": "08:05",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/ha-noi-44-doi-tuong-bi-tam-giu-sau-cuoc-hen-danh-nhau-qua-tiktok-post1903739.tpo",
-   "t": {
-    "vi": "Hà Nội: 44 người bị tạm giữ sau vụ hẹn đánh nhau qua TikTok",
-    "en": "Hanoi: 44 people detained after fight arranged on TikTok",
-    "zh": "河内：44人因通过TikTok约架被拘留",
-    "ko": "하노이, 틱톡으로 약속한 패싸움 관련 44명 구금"
-   },
-   "s": {
-    "vi": "Gần 100 thanh thiếu niên rủ nhau qua TikTok mang hung khí tụ tập; công an đã tạm giữ 44 người về tội gây rối trật tự công cộng.",
-    "en": "Nearly 100 teenagers gathered with weapons after arranging a fight on TikTok; police detained 44 for public disorder.",
-    "zh": "近100名青少年通过TikTok相约携带凶器聚集；警方以扰乱公共秩序罪拘留了44人。",
-    "ko": "청소년 100명 가까이가 틱톡으로 약속해 흉기를 들고 모였고, 경찰은 44명을 공공질서 문란 혐의로 구금했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "17/12/2026",
-   "h": "06:41",
-   "source": "Net Influencer",
-   "url": "https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/",
-   "t": {
-    "vi": "Launchpoint gọi vốn 45 triệu USD, bán video nhà sáng tạo theo lượt xem như quảng cáo TV",
-    "en": "Launchpoint raises $45M to sell creator videos by the view like TV ads",
-    "zh": "Launchpoint融资4500万美元，像电视广告一样按播放量出售创作者视频",
-    "ko": "런치포인트, 4,500만 달러 유치…크리에이터 영상을 TV광고처럼 조회수로 판매"
-   },
-   "s": {
-    "vi": "Công ty dùng AI chạy chiến dịch với nhà sáng tạo, nhãn hàng trả trước theo giá cố định mỗi nghìn lượt xem. Họ kiểm tra gian lận chín bước mỗi video và đã chặn hơn 500.000 USD chi trả gian lận trong một tháng.",
-    "en": "The company uses AI to run creator campaigns where brands prepay a fixed price per thousand views. It runs nine fraud checks per video and blocked over $500,000 in fraudulent payouts in one month.",
-    "zh": "该公司用AI运营创作者营销活动，品牌按每千次播放的固定价格预付。每条视频经过九项反欺诈检查，单月拦截了超过50万美元的欺诈付款。",
-    "ko": "이 회사는 AI로 크리에이터 캠페인을 운영하며 브랜드는 1천 회 조회당 고정 가격을 선불로 낸다. 영상마다 9단계 사기 검사를 거쳐 한 달에 50만 달러 넘는 부정 지급을 막았다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "03:48",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "t": {
-    "vi": "Nhiều bang Mỹ kiện OpenAI, Google, Anthropic, Meta đòi tạm dừng AI rủi ro cao",
-    "en": "US states sue OpenAI, Google, Anthropic and Meta to pause high-risk AI",
-    "zh": "美国多州起诉OpenAI、谷歌、Anthropic和Meta，要求暂停高风险AI",
-    "ko": "미국 여러 주, 오픈AI·구글·앤트로픽·메타 상대로 고위험 AI 중단 소송"
-   },
-   "s": {
-    "vi": "Liên minh tổng chưởng lý các bang Mỹ đề nghị tòa liên bang dừng phát triển AI tiên tiến rủi ro cao cho đến khi an toàn được kiểm chứng độc lập. Họ dựa vào luật hiện hành và muốn các công ty dành ít nhất 10% năng lực tính toán cho nghiên cứu an toàn.",
-    "en": "A bipartisan group of state attorneys general asked a federal judge to halt high-risk frontier AI until its safety is independently verified. They rely on existing law and want companies to devote at least 10 percent of compute to safety research.",
-    "zh": "美国多州总检察长联合要求联邦法官暂停高风险前沿AI的开发，直到其安全性获得独立验证。他们援引现有法律，并要求企业至少拿出10%的算力用于安全研究。",
-    "ko": "미국 여러 주 법무장관들이 고위험 첨단 AI의 안전성이 독립적으로 검증될 때까지 개발을 멈추라고 연방 법원에 요청했다. 이들은 기존 법을 근거로, 기업들이 컴퓨팅 자원의 최소 10%를 안전 연구에 쓰도록 요구했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "17/12/2026",
-   "h": "03:38",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "t": {
-    "vi": "Trợ lý AI Muse của Meta lên kính thông minh tại Mỹ",
-    "en": "Meta brings its Muse AI agent to its smart glasses in the US",
-    "zh": "Meta的Muse AI助手登陆美国智能眼镜",
-    "ko": "메타 AI 비서 '뮤즈', 미국 스마트 안경에 탑재"
-   },
-   "s": {
-    "vi": "Người dùng kính Meta AI ở Mỹ bắt đầu dùng thử Muse: trò chuyện bằng giọng nói, tự chọn từ đánh thức và xem lại lịch sử trò chuyện từ thiết bị khác. Thông tin nhạy cảm vẫn cần mở khóa điện thoại, và camera sẽ tắt nếu đèn báo quay bị che.",
-    "en": "US owners of Meta AI glasses can now try Muse in beta, with voice chat, a custom wake word and conversation history shared across devices. Sensitive information still requires unlocking the phone, and the camera shuts off if the recording light is tampered with.",
-    "zh": "美国的Meta AI眼镜用户开始试用Muse，可语音对话、自定义唤醒词并同步其他设备上的对话记录。涉及敏感信息仍需解锁手机，若录像指示灯被遮挡，摄像头会自动关闭。",
-    "ko": "미국의 메타 AI 안경 사용자는 뮤즈 베타를 쓸 수 있으며, 음성 대화와 원하는 호출어 설정, 다른 기기의 대화 기록 확인이 가능하다. 민감한 정보는 여전히 휴대폰 잠금 해제가 필요하고, 녹화 표시등을 가리면 카메라가 꺼진다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "17/12/2026",
-   "h": "03:00",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "t": {
-    "vi": "Google ra mắt Gemini Live Duplex 1: AI vừa nghe vừa nói cùng lúc",
-    "en": "Google launches Gemini Live Duplex 1, an AI that listens and talks at once",
-    "zh": "谷歌发布Gemini Live Duplex 1：可同时听和说的AI",
-    "ko": "구글, 듣고 말하기를 동시에 하는 'Gemini Live Duplex 1' 공개"
-   },
-   "s": {
-    "vi": "Đây là mô hình song công đầu tiên của Google, có thể nhìn, nghe và nói cùng lúc như hội thoại tự nhiên. Kèm theo là Gemini Live 1 cho tổng đài giọng nói, hỗ trợ hơn 70 ngôn ngữ và hơn 2.000 giọng.",
-    "en": "It is Google's first full-duplex model, able to see, listen and speak at the same time like a natural conversation. Google also released Gemini Live 1 for voice agents, supporting over 70 languages and more than 2,000 voices.",
-    "zh": "这是谷歌首个全双工模型，能像自然对话一样同时看、听和说。谷歌还推出面向语音客服的Gemini Live 1，支持70多种语言和2000多种声音。",
-    "ko": "구글의 첫 전이중 모델로, 자연스러운 대화처럼 보고 듣고 말하기를 동시에 할 수 있다. 음성 상담용 Gemini Live 1도 함께 나왔으며 70개 이상 언어와 2,000개 이상 목소리를 지원한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "17/12/2026",
-   "h": "02:13",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "t": {
-    "vi": "Cyera gọi vốn 1 tỷ USD để giám sát an toàn tác tử AI",
-    "en": "Cyera raises 1 billion dollars to keep AI agents in check",
-    "zh": "Cyera融资10亿美元，专注AI智能体安全",
-    "ko": "사이에라, AI 에이전트 보안으로 10억 달러 투자 유치"
-   },
-   "s": {
-    "vi": "Startup bảo mật Cyera được định giá 20 tỷ USD, tăng từ 12 tỷ hồi tháng 6, với sự tham gia của Goldman Sachs, Sequoia và Blackstone. Nền tảng của hãng theo dõi và phê duyệt hành động của tác tử AI theo thời gian thực.",
-    "en": "Security startup Cyera is now valued at 20 billion dollars, up from 12 billion in June, with Goldman Sachs, Sequoia and Blackstone joining the round. Its platform monitors and approves what AI agents do in real time.",
-    "zh": "安全初创公司Cyera估值升至200亿美元，高于6月的120亿美元，高盛、红杉和黑石参与投资。其平台可实时监控并审批AI智能体的操作。",
-    "ko": "보안 스타트업 사이에라의 기업가치는 6월 120억 달러에서 200억 달러로 뛰었고, 골드만삭스·세쿼이아·블랙스톤이 참여했다. 이 회사 플랫폼은 AI 에이전트의 행동을 실시간으로 감시하고 승인한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "17/12/2026",
-   "h": "02:04",
-   "source": "Forbes",
-   "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
-   "t": {
-    "vi": "Physical Intelligence gọi vốn 1,5 tỷ USD, định giá 20,6 tỷ USD",
-    "en": "Physical Intelligence raises $1.5 billion at a $20.6 billion valuation",
-    "zh": "Physical Intelligence融资15亿美元，估值206亿美元",
-    "ko": "피지컬 인텔리전스, 기업가치 206억 달러에 15억 달러 투자 유치"
-   },
-   "s": {
-    "vi": "Startup làm 'bộ não' AI cho robot này gần gấp đôi định giá so với đầu năm và cùng ngày ra mắt mô hình π1 tám tỷ tham số, có thể làm việc liên tục tới 30 phút.",
-    "en": "The startup building AI brains for robots nearly doubled its valuation from earlier this year and unveiled π1, an 8-billion-parameter model it says can handle tasks lasting up to 30 minutes.",
-    "zh": "这家为机器人打造AI大脑的初创公司估值较年初几乎翻倍，并发布80亿参数模型π1，称可完成长达30分钟的任务。",
-    "ko": "로봇용 AI 두뇌를 만드는 이 스타트업은 연초보다 기업가치를 거의 두 배로 키웠고, 최대 30분짜리 작업을 할 수 있다는 80억 파라미터 모델 π1을 공개했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "01:00",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
-   "t": {
-    "vi": "Google trả 1 tỷ USD dàn xếp với FTC vì mở Gemini cho trẻ dưới 13 tuổi",
-    "en": "Google pays $1 billion to settle FTC claims over Gemini access for kids",
-    "zh": "谷歌支付10亿美元与FTC和解，涉Gemini向13岁以下儿童开放",
-    "ko": "구글, 13세 미만 제미나이 개방 관련 FTC와 10억 달러 합의"
-   },
-   "s": {
-    "vi": "Đây là khoản dàn xếp lớn nhất từ trước tới nay theo luật bảo vệ quyền riêng tư trẻ em của Mỹ. Google sẽ cho trường học và phụ huynh chọn bản tìm kiếm không có AI và tắt được Gemini.",
-    "en": "It is the largest settlement ever under the US children's online privacy law. Google will let schools and parents use Search without AI features and switch Gemini off.",
-    "zh": "这是美国儿童在线隐私保护法下金额最大的和解。谷歌将允许学校和家长使用不含AI功能的搜索，并可关闭Gemini。",
-    "ko": "미국 아동 온라인 개인정보보호법 사상 최대 규모의 합의다. 구글은 학교와 부모가 AI 기능 없는 검색을 쓰고 제미나이를 끌 수 있게 한다."
    }
   }
  ]
