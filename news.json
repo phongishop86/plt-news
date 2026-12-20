@@ -2,6 +2,215 @@
  "updated": "20/12/2026",
  "items": [
   {
+   "cat": "trend",
+   "d": "20/12/2026",
+   "h": "17:22",
+   "source": "RocketNews (theo BBC)",
+   "url": "https://rocketnews.com/2026/12/ai-bot-phone-calls-are-turning-the-tables-on-call-centres/",
+   "t": {
+    "vi": "Hàng triệu cuộc gọi do bot AI thực hiện đổ về tổng đài doanh nghiệp Mỹ",
+    "en": "Millions of AI bot calls are flooding US business call centres",
+    "zh": "数百万通AI机器人电话涌入美国企业客服中心",
+    "ko": "AI 봇 전화 수백만 건, 미국 기업 콜센터로 몰려"
+   },
+   "s": {
+    "vi": "Hãng bảo mật Pindrop ghi nhận hơn 2,6 triệu cuộc gọi do AI thực hiện tới các doanh nghiệp Mỹ từ tháng 7. Wells Fargo đã sửa điều khoản để khách hàng tự chịu trách nhiệm về giao dịch do trợ lý AI thay mặt thực hiện.",
+    "en": "Security firm Pindrop has counted more than 2.6 million AI-made calls to US businesses since July. Wells Fargo has updated its terms so customers are responsible for transactions an AI agent makes on their behalf.",
+    "zh": "安全公司Pindrop统计，自7月以来已有超过260万通由AI拨打的电话打给美国企业。富国银行已修改条款，客户需对AI代理代为发起的交易负责。",
+    "ko": "보안업체 핀드롭은 7월 이후 미국 기업에 걸려 온 AI 전화가 260만 건을 넘었다고 밝혔습니다. 웰스파고는 AI 에이전트가 대신 한 거래의 책임을 고객이 지도록 약관을 바꿨습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "16:47",
+   "source": "Arab News Pakistan",
+   "url": "https://arabnews.pk/pakistan/pakistan-rolls-out-first-iot-network-to-modernize-cities-cut-waste-and-improve-utilities-3010550",
+   "t": {
+    "vi": "Pakistan khai trương mạng Internet vạn vật (IoT) đầu tiên",
+    "en": "Pakistan launches its first Internet of Things network",
+    "zh": "巴基斯坦启用首个物联网网络",
+    "ko": "파키스탄, 첫 사물인터넷(IoT) 네트워크 개통"
+   },
+   "s": {
+    "vi": "Cơ quan viễn thông Pakistan khai trương mạng LPWAN đầu tiên, phục vụ đô thị thông minh, nông nghiệp và tiện ích công cộng. Bộ trưởng CNTT cho biết đèn đường có thể tự báo hỏng, rò rỉ nước được phát hiện sớm và đồng hồ đo được đọc từ xa.",
+    "en": "Pakistan's telecom authority launched the country's first LPWAN network for smart cities, farming and utilities. The IT minister said streetlights can report faults, water leaks can be caught early and meters read remotely.",
+    "zh": "巴基斯坦电信管理局启用该国首个低功耗广域网，用于智慧城市、农业和公共事业。IT部长表示，路灯可自动报修，漏水可及早发现，电表可远程读取。",
+    "ko": "파키스탄 통신청이 스마트시티·농업·공공설비용 첫 LPWAN 네트워크를 개통했습니다. IT 장관은 가로등 고장 자동 보고, 누수 조기 발견, 원격 검침이 가능해진다고 말했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "16:45",
+   "source": "Reuters (qua The Daily Guardian)",
+   "url": "https://thedailyguardian.com/news/science-tech/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-e220-million-les-echos-reports-785232",
+   "t": {
+    "vi": "Pháp: Vụ tấn công mạng ngân hàng Crédit Mutuel Arkéa thiệt hại 220 triệu euro",
+    "en": "France puts Crédit Mutuel Arkéa cyber heist at €220 million",
+    "zh": "法国检方：Crédit Mutuel Arkéa银行网络盗窃案损失达2.2亿欧元",
+    "ko": "프랑스 검찰, 크레디 뮈튀엘 아르케아 해킹 피해 2억2천만 유로로 추산"
+   },
+   "s": {
+    "vi": "Theo báo Les Echos, công tố viên Pháp ước tính số tiền bị đánh cắp trong vụ tấn công mạng nhằm vào ngân hàng Crédit Mutuel Arkéa lên tới 220 triệu euro, khoảng 235 triệu USD. Con số này cao hơn nhiều so với ước tính ban đầu.",
+    "en": "According to Les Echos, French prosecutors estimate the funds stolen in the cyberattack on Crédit Mutuel Arkéa at €220 million, about $235 million. That is well above earlier estimates.",
+    "zh": "据《回声报》报道，法国检方估计Crédit Mutuel Arkéa银行遭网络攻击被盗资金达2.2亿欧元，约合2.35亿美元，远高于此前估计。",
+    "ko": "레제코에 따르면 프랑스 검찰은 크레디 뮈튀엘 아르케아 은행 해킹으로 도난당한 자금을 2억2천만 유로(약 2억3500만 달러)로 추산했습니다. 이는 초기 추정치보다 훨씬 큰 규모입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "20/12/2026",
+   "h": "15:16",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/ton-vinh-15-nhom-giai-phap-doi-moi-sang-tao-chuyen-doi-so-nganh-cong-thuong-post1155753.vnp",
+   "t": {
+    "vi": "Bộ Công Thương trao giải giải pháp đổi mới sáng tạo, có trợ lý AI của Rạng Đông",
+    "en": "Vietnam's trade ministry honours innovation solutions, including Rang Dong's AI assistant",
+    "zh": "越南工贸部表彰创新与数字化方案，含Rạng Đông的AI助手",
+    "ko": "베트남 산업통상부, 랑동 AI 비서 등 혁신 솔루션 시상"
+   },
+   "s": {
+    "vi": "Cuộc thi đổi mới sáng tạo, chuyển đổi số ngành Công Thương nhận 76 giải pháp từ 26 đơn vị. Giải nhất thuộc về công cụ đánh giá an ninh lưới điện theo thời gian thực của NSMO, giải ba là trợ lý AI Ralli của Rạng Đông.",
+    "en": "The industry and trade sector's innovation and digital transformation contest drew 76 solutions from 26 units. First prize went to NSMO's real-time grid security tool, and third prize to Rang Dong's Ralli AI assistant.",
+    "zh": "越南工贸行业创新与数字化转型竞赛共收到26家单位的76个方案。一等奖为国家电力系统调度中心的实时电网安全评估工具，三等奖为Rạng Đông的AI助手Ralli。",
+    "ko": "베트남 산업통상 분야 혁신·디지털 전환 대회에 26개 기관이 76개 솔루션을 냈습니다. 1등은 국가전력계통운영사의 실시간 전력망 보안 평가 도구, 3등은 랑동의 AI 비서 랄리가 차지했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "20/12/2026",
+   "h": "12:16",
+   "source": "OfficeChai",
+   "url": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/",
+   "t": {
+    "vi": "OpenAI tuyên bố AI chứng minh được một phần bài toán thiên niên kỷ Birch–Swinnerton-Dyer",
+    "en": "OpenAI claims AI proof of the Birch–Swinnerton-Dyer rank conjecture",
+    "zh": "OpenAI称AI证明了贝赫和斯维纳通-戴尔猜想的秩部分",
+    "ko": "오픈AI, AI로 버치-스위너턴다이어 추측 계수 부분 증명 주장"
+   },
+   "s": {
+    "vi": "OpenAI công bố bản thảo dài 896 trang, khẳng định mô hình AI nội bộ đã chứng minh phần về hạng của giả thuyết Birch–Swinnerton-Dyer, một bài toán giải thưởng 1 triệu USD. Giới toán học chưa kiểm chứng độc lập và Viện Clay vẫn xếp bài toán là chưa có lời giải.",
+    "en": "OpenAI posted an 896-page preprint claiming its internal AI model proved the rank part of the Birch–Swinnerton-Dyer conjecture, a $1 million prize problem. No outside mathematicians have verified it yet, and the Clay Institute still lists it as unsolved.",
+    "zh": "OpenAI发布一篇896页的预印本，称其内部AI模型证明了价值100万美元难题贝赫和斯维纳通-戴尔猜想的秩部分。目前尚无外部数学家独立验证，克雷研究所仍将其列为未解决问题。",
+    "ko": "오픈AI는 내부 AI 모델이 상금 100만 달러 난제인 버치-스위너턴다이어 추측의 계수 부분을 증명했다는 896쪽 논문을 공개했습니다. 아직 외부 수학자의 검증은 없으며 클레이 연구소는 여전히 미해결 문제로 분류합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "20/12/2026",
+   "h": "12:09",
+   "source": "Trend & Ticker",
+   "url": "https://trendandticker.com/news/technology/2026-12-20/meta-muse-interests-summary-facebook-instagram-ads",
+   "t": {
+    "vi": "Meta sẽ dùng tóm tắt trò chuyện với AI Muse để cá nhân hóa quảng cáo Facebook, Instagram",
+    "en": "Meta to use Muse AI chat summaries to personalise Facebook and Instagram ads",
+    "zh": "Meta将用Muse AI聊天摘要为Facebook和Instagram广告做个性化",
+    "ko": "메타, 뮤즈 AI 대화 요약으로 페이스북·인스타그램 광고 맞춤화"
+   },
+   "s": {
+    "vi": "Tính năng Interests của trợ lý Muse sẽ chuyển bản tóm tắt sở thích từ các cuộc trò chuyện sang tài khoản Facebook, Instagram, bật sẵn với người dùng mới. Meta cho biết việc dùng dữ liệu này cho quảng cáo sớm nhất từ ngày 31/3/2027 và người dùng có thể tắt.",
+    "en": "Muse's new Interests connector passes a summary of users' chat interests to their Facebook and Instagram profiles, on by default for new users. Meta says ad use starts no earlier than March 31, 2027, and users can switch it off.",
+    "zh": "Muse新的“兴趣”连接器会把用户聊天中的兴趣摘要传给其Facebook和Instagram账户，新用户默认开启。Meta表示最早2027年3月31日才用于广告，用户可以关闭。",
+    "ko": "뮤즈의 새 '관심사' 기능은 대화에서 뽑은 관심사 요약을 페이스북·인스타그램 계정에 전달하며 신규 사용자에겐 기본으로 켜집니다. 메타는 광고 활용은 빨라야 2027년 3월 31일부터이며 끌 수 있다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "11:59",
+   "source": "ABC News (Úc)",
+   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+   "t": {
+    "vi": "Bộ Nội vụ Úc bị tấn công mạng, phải tạm đóng một số cổng dịch vụ trực tuyến",
+    "en": "Australia's Home Affairs hit by cyber attack, takes some portals offline",
+    "zh": "澳大利亚内政部遭网络攻击，部分在线服务下线",
+    "ko": "호주 내무부 사이버 공격 받아 일부 온라인 서비스 중단"
+   },
+   "s": {
+    "vi": "Bộ Nội vụ Úc đang điều tra một sự cố an ninh mạng và đã tạm gỡ một số biểu mẫu, cổng trực tuyến để phòng ngừa. Hơn 60 tổ chức tại Úc đã bị tấn công trong vài tuần gần đây.",
+    "en": "Australia's Department of Home Affairs is investigating a cyber incident and has taken some online forms and portals offline as a precaution. More than 60 Australian organisations have been hit in recent weeks.",
+    "zh": "澳大利亚内政部正在调查一起网络安全事件，并已预防性地关闭部分在线表格和门户。近几周已有60多家澳大利亚机构遭到攻击。",
+    "ko": "호주 내무부가 사이버 사고를 조사 중이며 예방 차원에서 일부 온라인 양식과 포털을 내렸습니다. 최근 몇 주 사이 호주 기관 60곳 이상이 공격을 받았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "20/12/2026",
+   "h": "11:43",
+   "source": "VietnamPlus",
+   "url": "https://vietnamplus.vn/so-vu-tan-cong-mang-nham-vao-cac-cong-ty-lon-cua-han-quoc-tang-manh-post1155714.vnp",
+   "t": {
+    "vi": "Tấn công mạng nhằm vào doanh nghiệp lớn Hàn Quốc tăng gần 10 lần",
+    "en": "Cyberattacks on major South Korean companies jump nearly tenfold",
+    "zh": "针对韩国大企业的网络攻击激增近10倍",
+    "ko": "한국 대기업 겨냥 사이버 공격 10배 가까이 급증"
+   },
+   "s": {
+    "vi": "Cơ quan KISA ghi nhận 68 vụ tấn công mạng vào doanh nghiệp lớn chỉ trong nửa đầu tháng 12, phần lớn là xâm nhập hệ thống. Một số ngân hàng như Hana, KB Kookmin, Shinhan bị lộ dữ liệu khách hàng trong các vụ tấn công có dùng AI.",
+    "en": "South Korea's KISA logged 68 cyberattacks on major companies in the first half of December alone, mostly system intrusions. Banks including Hana, KB Kookmin and Shinhan had customer data leaked in AI-assisted attacks.",
+    "zh": "韩国互联网振兴院记录显示，仅12月上半月就有68起针对大企业的网络攻击，大多为系统入侵。韩亚、KB国民、新韩等银行在借助AI的攻击中泄露了客户数据。",
+    "ko": "한국인터넷진흥원(KISA)은 12월 상반월에만 대기업 대상 사이버 공격 68건을 접수했으며 대부분 시스템 침입이었습니다. 하나·KB국민·신한은행은 AI를 활용한 공격으로 고객 정보가 유출됐습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "09:01",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/quang-ngai-rut-ngan-khoang-cach-so-o-vung-cao-post1155682.vnp",
+   "t": {
+    "vi": "Quảng Ngãi đưa Wi-Fi miễn phí, tổ công nghệ số lên vùng cao",
+    "en": "Quang Ngai brings free Wi-Fi and digital teams to highland villages",
+    "zh": "广义省为山区村落提供免费Wi-Fi和数字服务小组",
+    "ko": "베트남 꽝응아이, 산간 마을에 무료 와이파이·디지털 지원팀"
+   },
+   "s": {
+    "vi": "Nhiều xã vùng cao Quảng Ngãi đã lắp Wi-Fi miễn phí ở nhà văn hóa thôn và lập tổ công nghệ số cộng đồng hỗ trợ người dân. Tại xã Sơn Tây Hạ, khoảng 90% trong hơn 2.200 hồ sơ năm 2026 được nộp trực tuyến.",
+    "en": "Highland communes in Quang Ngai have installed free Wi-Fi in village halls and set up community digital teams to help residents. In Son Tay Ha, about 90% of over 2,200 applications in 2026 were filed online.",
+    "zh": "广义省多个山区乡在村文化屋安装免费Wi-Fi，并成立社区数字小组帮助居民。在山西下乡，2026年2200多份申请中约90%为在线提交。",
+    "ko": "꽝응아이성 산간 지역은 마을회관에 무료 와이파이를 설치하고 주민을 돕는 디지털 지원팀을 꾸렸습니다. 선떠이하 마을에선 2026년 민원 2,200여 건 중 약 90%가 온라인으로 접수됐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "20/12/2026",
+   "h": "06:32",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
+   "t": {
+    "vi": "Musk: Người dùng Grok phải trả đủ chi phí hoặc cho AI học từ dữ liệu",
+    "en": "Musk: Grok users must cover costs or let the AI train on their data",
+    "zh": "马斯克：Grok用户要么付费覆盖成本，要么允许用数据训练",
+    "ko": "머스크 \"그록 사용자는 비용을 내거나 데이터 학습을 허용해야\""
+   },
+   "s": {
+    "vi": "Trên mạng X, Elon Musk giải thích giới hạn sử dụng Grok Bot: hoặc doanh thu phải đủ bù chi phí, hoặc người dùng phải cho phép Grok học từ dữ liệu của họ. Gói Grok Bot hiện có giá từ 8 đến 200 USD mỗi tháng.",
+    "en": "On X, Elon Musk explained Grok Bot's usage limits: either revenue must break even or users must let Grok train on their data. Grok Bot plans currently range from $8 to $200 a month.",
+    "zh": "马斯克在X上解释Grok Bot的使用限制：要么收入至少达到盈亏平衡，要么用户允许Grok用其数据训练。Grok Bot套餐目前每月8至200美元。",
+    "ko": "일론 머스크는 X에서 그록 봇 사용 제한에 대해 수익이 손익분기를 넘거나 사용자가 데이터 학습을 허용해야 한다고 설명했습니다. 그록 봇 요금제는 월 8~200달러입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "20/12/2026",
+   "h": "04:26",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "t": {
+    "vi": "New York phủ quyết luật cấm định giá theo dữ liệu cá nhân, lệnh cấm của thành phố vẫn giữ",
+    "en": "New York governor to veto statewide surveillance pricing ban; NYC ban stands",
+    "zh": "纽约州长将否决“监控定价”禁令，纽约市禁令仍有效",
+    "ko": "뉴욕 주지사, 개인정보 기반 가격 책정 금지법 거부… 뉴욕시 금지는 유지"
+   },
+   "s": {
+    "vi": "Thống đốc New York cho biết sẽ phủ quyết dự luật cấm doanh nghiệp tính giá khác nhau dựa trên dữ liệu cá nhân của khách hàng. Nhờ vậy, lệnh cấm riêng của thành phố New York thông qua ngày 12/12 sẽ không bị luật bang thay thế.",
+    "en": "New York's governor says she will veto a bill banning businesses from setting different prices based on customers' personal data. As a result, New York City's own ban, passed December 12, will not be preempted by state law.",
+    "zh": "纽约州长表示将否决一项禁止企业根据顾客个人数据差别定价的法案。因此，纽约市12月12日通过的同类禁令不会被州法取代。",
+    "ko": "뉴욕 주지사가 고객 개인정보로 가격을 달리 매기는 것을 금지하는 법안을 거부하겠다고 밝혔습니다. 이에 따라 12월 12일 통과된 뉴욕시 자체 금지 조치는 주법에 밀리지 않게 됩니다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "20/12/2026",
    "h": "00:56",
@@ -702,24 +911,6 @@
    }
   },
   {
-   "cat": "social",
-   "d": "18/12/2026",
-   "source": "Social Media Today",
-   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-   "t": {
-    "vi": "TikTok thêm Close Friends cho Story, ảnh nền hồ sơ và video tổng kết 2026",
-    "en": "TikTok adds Close Friends Stories, profile backgrounds and a 2026 Recap",
-    "zh": "TikTok新增密友快拍、主页背景图和2026年度回顾",
-    "ko": "틱톡, 친한 친구 스토리·프로필 배경·2026 결산 기능 추가"
-   },
-   "s": {
-    "vi": "TikTok ra Autocut tự dựng video nổi bật từ thư viện ảnh và mục Recap 2026 có từ 22/12 đến 6/1. Ứng dụng cũng thêm ảnh nền hồ sơ, Story cho bạn thân và mục lưu Story nổi bật.",
-    "en": "TikTok launched Autocut to build highlight videos from your camera roll and a 2026 Recap available from December 22 to January 6. It also added profile backgrounds, Close Friends Stories and Story Highlights.",
-    "zh": "TikTok推出Autocut，可从相册自动生成精彩视频，并于12月22日至1月6日提供2026年度回顾。还新增主页背景图、密友快拍和快拍精选。",
-    "ko": "틱톡이 사진첩으로 하이라이트 영상을 만들어 주는 Autocut과 12월 22일~1월 6일 제공되는 2026 결산을 선보였습니다. 프로필 배경, 친한 친구 스토리, 스토리 하이라이트도 추가했습니다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "18/12/2026",
    "h": "04:32",
@@ -755,196 +946,6 @@
     "en": "Micron's fiscal first-quarter revenue beat forecasts and was nearly five times last year's level; it expects about $68 billion next quarter.",
     "zh": "美光本财年第一季度营收超出预期，约为去年同期的五倍；公司预计下季度营收约680亿美元。",
     "ko": "마이크론의 회계 1분기 매출은 예상을 웃돌며 전년 대비 약 5배에 달했고, 다음 분기는 약 680억 달러를 전망했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "22:27",
-   "source": "Báo Mới (Tạp chí An ninh mạng)",
-   "url": "https://baomoi.com/ai-phat-hien-ma-doc-viet-nam-duoc-gioi-thieu-tai-ieee-bigdata-2026-c56784338.epi",
-   "t": {
-    "vi": "AI phát hiện mã độc của Việt Nam được giới thiệu tại hội nghị IEEE BigData",
-    "en": "Vietnamese AI malware detector presented at IEEE BigData 2026",
-    "zh": "越南AI恶意软件检测研究亮相IEEE BigData 2026",
-    "ko": "베트남 AI 악성코드 탐지 연구, IEEE BigData 2026서 발표"
-   },
-   "s": {
-    "vi": "Nhóm nghiên cứu của VNPT và Bộ Công an trình bày mô hình phát hiện mã độc, thử trên khoảng 2,88 triệu mẫu với độ chính xác rất cao và tỷ lệ báo nhầm thấp.",
-    "en": "Researchers from VNPT and Vietnam's Ministry of Public Security presented a malware detection model tested on about 2.88 million samples with very high accuracy and few false alarms.",
-    "zh": "来自VNPT和越南公安部的研究团队展示了一款恶意软件检测模型，在约288万个样本上测试，准确率很高且误报率低。",
-    "ko": "VNPT와 베트남 공안부 연구진이 약 288만 개 샘플로 시험한 악성코드 탐지 모델을 발표했으며, 정확도가 높고 오탐률이 낮았다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "17/12/2026",
-   "h": "18:50",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
-   "t": {
-    "vi": "EU phạt TikTok kỷ lục 1,91 tỷ euro vì thiết kế gây nghiện",
-    "en": "EU fines TikTok a record €1.91 billion over addictive design",
-    "zh": "欧盟以成瘾性设计为由对TikTok开出创纪录的19.1亿欧元罚单",
-    "ko": "EU, 중독성 설계 이유로 틱톡에 사상 최대 19억1천만 유로 과징금"
-   },
-   "s": {
-    "vi": "Ủy ban châu Âu yêu cầu TikTok thay đổi cuộn vô tận, tự phát video và chặn trẻ em dùng ban đêm; TikTok cho biết sẽ kháng cáo.",
-    "en": "The European Commission ordered TikTok to change infinite scroll and autoplay and to block children at night; TikTok says it will appeal.",
-    "zh": "欧盟委员会要求TikTok修改无限滚动和自动播放功能，并在夜间限制儿童使用；TikTok表示将提起上诉。",
-    "ko": "유럽연합 집행위원회는 틱톡에 무한 스크롤과 자동 재생을 바꾸고 야간 아동 이용을 막으라고 명령했으며, 틱톡은 항소하겠다고 밝혔다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "17/12/2026",
-   "h": "16:30",
-   "source": "GenK",
-   "url": "https://genk.vn/xu-huong-tong-dai-ai-tai-viet-nam-nam-2027-165261217160629301.chn",
-   "t": {
-    "vi": "Tổng đài AI sẽ là xu hướng của doanh nghiệp Việt năm 2027",
-    "en": "AI call centers set to be a trend for Vietnamese firms in 2027",
-    "zh": "AI呼叫中心将成为2027年越南企业的趋势",
-    "ko": "AI 콜센터, 2027년 베트남 기업의 트렌드로 부상"
-   },
-   "s": {
-    "vi": "Tổng đài AI có thể nghe gọi hàng trăm cuộc cùng lúc; một trường đại học đã dùng để báo kết quả tuyển sinh cho hơn 9.000 thí sinh trong 6 ngày.",
-    "en": "AI call centers can handle hundreds of calls at once; one university used one to notify over 9,000 applicants of admission results in six days.",
-    "zh": "AI呼叫中心可同时处理数百通电话；一所大学用它在六天内向9000多名考生通知录取结果。",
-    "ko": "AI 콜센터는 수백 통의 통화를 동시에 처리할 수 있으며, 한 대학은 6일 만에 9천여 명의 지원자에게 합격 결과를 알렸다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "17/12/2026",
-   "h": "15:30",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/48-gio-dua-sang-kien-ai-vao-thuc-te-tai-sinh-vien-the-he-moi-2026-5157241.html",
-   "t": {
-    "vi": "Sinh viên Việt có 48 giờ đưa AI hỗ trợ người khiếm thính và người già vào thực tế",
-    "en": "Vietnamese students get 48 hours to field-test AI for deaf and elderly people",
-    "zh": "越南大学生48小时实地测试助听障者和老人的AI",
-    "ko": "베트남 대학생들, 48시간 동안 청각장애인·노인용 AI 현장 시험"
-   },
-   "s": {
-    "vi": "Tại vòng thực tế chương trình Sinh viên Thế hệ mới 2026, AI nhận diện ngôn ngữ ký hiệu SignSound đạt khoảng 85% ngoài thực tế, còn VieGrand AI Plus phát hiện té ngã ở người già trên 90%. Chung kết phát sóng tối 19/12 trên VTV3.",
-    "en": "In the field round of a student TV contest, SignSound sign-language AI scored about 85% accuracy outside the lab, while VieGrand AI Plus detected falls among the elderly above 90%. The final airs on December 19 on VTV3.",
-    "zh": "在一档大学生电视竞赛的实地环节中，手语识别AI SignSound在实验室外准确率约85%，VieGrand AI Plus对老人跌倒的识别率超过90%。决赛将于12月19日在VTV3播出。",
-    "ko": "대학생 TV 경연 현장 라운드에서 수어 인식 AI 'SignSound'는 실험실 밖에서 약 85% 정확도를, 'VieGrand AI Plus'는 노인 낙상 감지에서 90% 이상을 기록했다. 결승은 12월 19일 VTV3에서 방송된다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "17/12/2026",
-   "h": "13:26",
-   "source": "TelecomLead (TrendForce)",
-   "url": "https://telecomlead.com/smart-phone/global-smartphone-production-q3-2026-market-share-dram-price-forecast-2027-129164",
-   "t": {
-    "vi": "Sản lượng smartphone toàn cầu giảm gần 20%, Apple vượt Samsung",
-    "en": "Global smartphone output falls nearly 20% as Apple overtakes Samsung",
-    "zh": "全球智能手机产量下降近20%，苹果超越三星",
-    "ko": "글로벌 스마트폰 생산 20% 가까이 감소, 애플이 삼성 제쳐"
-   },
-   "s": {
-    "vi": "Quý 3/2026 thế giới sản xuất 263 triệu điện thoại do giá chip nhớ tăng mạnh; Apple dẫn đầu với gần 59 triệu máy.",
-    "en": "Global phone production dropped to 263 million units in Q3 2026 amid soaring memory prices, with Apple leading at nearly 59 million.",
-    "zh": "受存储芯片价格飙升影响，2026年第三季度全球手机产量降至2.63亿部，苹果以近5900万部居首。",
-    "ko": "메모리 가격 급등으로 2026년 3분기 세계 휴대폰 생산량은 2억6300만 대로 줄었고, 애플이 약 5900만 대로 1위에 올랐다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "12:25",
-   "source": "Kenh14 (An ninh tiền tệ)",
-   "url": "https://kenh14.vn/tu-nay-ngan-hang-se-ngung-cung-cap-dich-vu-chuyen-khoan-gui-tien-online-cho-nguoi-dung-ung-dung-nay-215261217122532351.chn",
-   "t": {
-    "vi": "Nhiều ngân hàng ngừng chuyển khoản trên ứng dụng phiên bản cũ",
-    "en": "Several banks stop transfers on outdated app versions",
-    "zh": "多家银行停止旧版应用的转账服务",
-    "ko": "여러 은행, 구버전 앱의 이체 서비스 중단"
-   },
-   "s": {
-    "vi": "VietinBank, BIDV, Techcombank và ACB yêu cầu khách cập nhật ứng dụng hoặc hệ điều hành mới để tiếp tục chuyển khoản, gửi tiền online.",
-    "en": "VietinBank, BIDV, Techcombank and ACB require customers to update their apps or phone systems to keep using online transfers and deposits.",
-    "zh": "VietinBank、BIDV、Techcombank和ACB要求客户更新应用或手机系统，才能继续使用网上转账和存款。",
-    "ko": "비에틴뱅크, BIDV, 테크콤뱅크, ACB는 온라인 이체와 예금을 계속 쓰려면 앱이나 휴대폰 운영체제를 업데이트하라고 안내했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "17/12/2026",
-   "h": "11:08",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-1712-ai-co-the-doan-duoc-mat-khau-dien-thoai-post209704.html",
-   "t": {
-    "vi": "AI đoán được mật khẩu điện thoại chỉ qua cử động tay",
-    "en": "AI guesses phone passcodes just from hand movements",
-    "zh": "AI仅凭手部动作就能猜出手机密码",
-    "ko": "AI, 손동작만 보고 휴대폰 비밀번호 추측"
-   },
-   "s": {
-    "vi": "Một thử nghiệm cho thấy mô hình AI mới đoán đúng mã khóa trong 4 trên 5 video dù màn hình bị che; mẫu thử còn nhỏ nên cần kiểm chứng thêm.",
-    "en": "A test found a new AI model guessed passcodes in four of five videos even with the screen hidden; the sample is small and needs more checking.",
-    "zh": "一项测试发现，即使屏幕被遮挡，新的AI模型也在五段视频中猜对了四段的密码；样本较小，仍需进一步验证。",
-    "ko": "한 실험에서 새 AI 모델은 화면이 가려진 상태에서도 영상 5개 중 4개의 비밀번호를 맞혔지만, 표본이 작아 추가 검증이 필요하다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "10:50",
-   "source": "Kenh14 (An ninh tiền tệ)",
-   "url": "https://kenh14.vn/mot-ngan-hang-tam-ngung-chi-tra-tien-hoan-the-tin-dung-cho-khach-hang-den-het-31-12-2026-215261217105035769.chn",
-   "t": {
-    "vi": "CAKE by VPBank tạm ngừng trả tiền hoàn thẻ tín dụng đến hết 31/12",
-    "en": "CAKE by VPBank pauses credit card cashback payouts until December 31",
-    "zh": "CAKE by VPBank暂停信用卡返现发放至12月31日",
-    "ko": "CAKE by VPBank, 12월 31일까지 신용카드 캐시백 지급 일시 중단"
-   },
-   "s": {
-    "vi": "Ngân hàng số CAKE chuyển sang ghi nhận tiền hoàn trực tiếp vào tài khoản thẻ tín dụng nên tạm dừng chi trả từ 10 đến 31/12. Tiền hoàn vẫn được ghi nhận đầy đủ và sẽ trả sau khi chuyển đổi xong.",
-    "en": "Digital bank CAKE is switching to crediting cashback straight to the card account, so payouts pause from December 10 to 31. Eligible cashback is still recorded and will be paid once the conversion is done.",
-    "zh": "数字银行CAKE改为将返现直接计入信用卡账户，因此12月10日至31日暂停发放。符合条件的返现仍会记录，并在系统转换完成后发放。",
-    "ko": "디지털은행 CAKE가 캐시백을 신용카드 계좌로 바로 적립하는 방식으로 바꾸면서 12월 10일부터 31일까지 지급을 멈춘다. 대상 캐시백은 그대로 적립되며 전환이 끝나면 지급된다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "17/12/2026",
-   "h": "10:07",
-   "source": "Archyde",
-   "url": "https://www.archyde.com/apple-announces-micron-memory-deal-for-u-s-made-cellular-modems/",
-   "t": {
-    "vi": "Apple chi khoảng 8,5 tỷ USD mua chip nhớ Micron cho modem tự làm",
-    "en": "Apple commits about $8.5 billion to Micron memory for its own modems",
-    "zh": "苹果承诺约85亿美元采购美光存储芯片用于自研调制解调器",
-    "ko": "애플, 자체 모뎀용 마이크론 메모리에 약 85억 달러 투입"
-   },
-   "s": {
-    "vi": "Chip nhớ sẽ được sản xuất tại nhà máy Micron ở Virginia, Mỹ từ năm 2028 để dùng cho modem 5G do Apple tự phát triển.",
-    "en": "The memory will be made at Micron's Virginia plant from 2028 for Apple's in-house 5G modems.",
-    "zh": "这些存储芯片将从2028年起在美光弗吉尼亚工厂生产，用于苹果自研的5G调制解调器。",
-    "ko": "해당 메모리는 2028년부터 미국 버지니아 마이크론 공장에서 생산돼 애플 자체 5G 모뎀에 쓰인다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "17/12/2026",
-   "h": "09:37",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/kinh-doanh/vietinbank-dat-giai-trung-tam-dich-vu-khach-hang-chuyen-doi-so-tot-nhat-viet-nam-2026-20261217084736798.htm",
-   "t": {
-    "vi": "VietinBank nhận giải trung tâm dịch vụ khách hàng chuyển đổi số tốt nhất 2026",
-    "en": "VietinBank wins best digital customer service center award for 2026",
-    "zh": "越南工商银行获评2026年最佳数字化客服中心",
-    "ko": "비에틴은행, 2026 최우수 디지털 고객센터상 수상"
-   },
-   "s": {
-    "vi": "Tạp chí Global Banking and Finance Review (Anh) vinh danh VietinBank nhờ tổng đài dùng năm công cụ AI như callbot, chatbot 24/7 ba thứ tiếng và xác thực khách bằng giọng nói.",
-    "en": "UK-based Global Banking and Finance Review honored VietinBank for a contact center running five AI tools, including 24/7 trilingual callbots and chatbots and voice-based caller authentication.",
-    "zh": "英国《全球银行与金融评论》表彰越南工商银行，其客服中心使用五款AI工具，包括全天候三语语音及聊天机器人和声纹身份验证。",
-    "ko": "영국 글로벌뱅킹앤파이낸스리뷰는 24시간 3개 국어 콜봇·챗봇과 음성 생체인증 등 AI 도구 5종을 쓰는 비에틴은행 고객센터를 선정했다."
    }
   }
  ]
