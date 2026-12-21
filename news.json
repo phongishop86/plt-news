@@ -1,6 +1,196 @@
 {
- "updated": "21/12/2026",
+ "updated": "22/12/2026",
  "items": [
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "04:55",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "t": {
+    "vi": "CEO Microsoft chỉ trích các phòng thí nghiệm AI về rủi ro an ninh mạng",
+    "en": "Microsoft CEO criticises AI labs over cybersecurity risks",
+    "zh": "微软CEO批评AI实验室加剧网络安全风险",
+    "ko": "마이크로소프트 CEO, AI 연구소의 사이버보안 위험 비판"
+   },
+   "s": {
+    "vi": "Trong bài viết trên blog cá nhân, Satya Nadella cho rằng các phòng thí nghiệm AI hàng đầu làm tăng rủi ro tấn công mạng rồi lại bán dịch vụ phòng thủ. Ông kêu gọi các nhà cung cấp đám mây chủ động phát hiện và chặn tấn công xuất phát từ hạ tầng của mình.",
+    "en": "In a personal blog essay, Satya Nadella argued that frontier AI labs raise cyberattack risks and then charge for defence. He urged cloud providers to actively detect and stop attacks launched from their own infrastructure.",
+    "zh": "萨蒂亚·纳德拉在个人博客中表示，前沿AI实验室在提高网络攻击风险的同时又出售防御服务。他呼吁云服务商主动发现并阻止来自自身基础设施的攻击。",
+    "ko": "사티아 나델라는 개인 블로그에서 최첨단 AI 연구소들이 사이버 공격 위험을 키운 뒤 방어 서비스를 판매한다고 지적했습니다. 그는 클라우드 업체들이 자사 인프라에서 시작된 공격을 적극적으로 탐지하고 차단해야 한다고 촉구했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "04:35",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+   "t": {
+    "vi": "OpenAI nới giới hạn mô hình AI cho chuyên gia an ninh mạng",
+    "en": "OpenAI loosens model limits for cybersecurity professionals",
+    "zh": "OpenAI为网络安全专业人士放宽模型限制",
+    "ko": "OpenAI, 보안 전문가 대상 AI 모델 제한 완화"
+   },
+   "s": {
+    "vi": "OpenAI ra mắt GPT-6.2 Cyber cho các đội kiểm thử bảo mật đã được xác minh, với rào chắn an toàn nới lỏng hơn. Công ty cho biết mô hình này đạt điểm cao hơn nhiều đối thủ trên bộ đánh giá khai thác lỗ hổng, nhưng chưa công bố giá.",
+    "en": "OpenAI released GPT-6.2 Cyber to vetted security red teams with relaxed guardrails. The company says it outscored several rival models on an exploit benchmark, but has not shared pricing.",
+    "zh": "OpenAI向经过审核的安全红队推出GPT-6.2 Cyber，并放宽了安全限制。公司称该模型在漏洞利用基准测试中超过多个竞争模型，但未公布价格。",
+    "ko": "OpenAI가 검증된 보안 레드팀에 안전장치를 완화한 GPT-6.2 Cyber를 공개했습니다. 회사는 이 모델이 취약점 공격 벤치마크에서 여러 경쟁 모델을 앞섰다고 밝혔지만 가격은 공개하지 않았습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "04:31",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+   "t": {
+    "vi": "Slate Auto bắt đầu sản xuất bán tải điện giá rẻ khoảng 25.000 USD",
+    "en": "Slate Auto starts building its budget EV pickup at about $25,000",
+    "zh": "Slate Auto开始量产约2.5万美元的平价电动皮卡",
+    "ko": "Slate Auto, 약 2만5천 달러 저가 전기 픽업트럭 생산 시작"
+   },
+   "s": {
+    "vi": "Slate Auto đã khởi động sản xuất mẫu bán tải điện tối giản tại bang Indiana, Mỹ, giá khởi điểm 24.950 USD. Nhà máy đặt mục tiêu 150.000 xe mỗi năm vào cuối năm 2027.",
+    "en": "Slate Auto has begun producing its stripped-down electric pickup in Indiana, starting at $24,950. The plant aims for 150,000 vehicles a year by the end of 2027.",
+    "zh": "Slate Auto已在美国印第安纳州开始生产简约电动皮卡，起售价24950美元。工厂目标是到2027年底年产15万辆。",
+    "ko": "Slate Auto가 미국 인디애나주에서 단순화한 전기 픽업트럭 생산을 시작했으며 시작가는 24,950달러입니다. 공장은 2027년 말까지 연 15만 대 생산을 목표로 합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "03:14",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+   "t": {
+    "vi": "Google xóa bài blog thừa nhận tìm kiếm AI làm giảm lượt truy cập web",
+    "en": "Google pulls blog post on AI search cutting traffic, cites 'editorial lapse'",
+    "zh": "谷歌删除涉及AI搜索导致流量下降的博文，称属编辑失误",
+    "ko": "구글, AI 검색의 트래픽 감소 언급한 블로그 글 삭제…'편집 실수'"
+   },
+   "s": {
+    "vi": "Google đã gỡ một bài trên blog Google Cloud nói rằng người dùng ít bấm vào trang nguồn hơn khi dùng tìm kiếm AI. Người phát ngôn xin lỗi và gọi đó là sơ suất biên tập.",
+    "en": "Google removed a Google Cloud blog post saying people click through to source sites far less with AI search. A spokesperson apologised, calling it an editorial lapse.",
+    "zh": "谷歌删除了一篇谷歌云博文，该文称用户在AI搜索中点击来源网站的次数大幅减少。发言人致歉并称这是编辑失误。",
+    "ko": "구글이 AI 검색 이용 시 원문 사이트 클릭이 크게 줄어든다는 구글 클라우드 블로그 글을 삭제했습니다. 대변인은 사과하며 편집상 실수라고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "01:44",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+   "t": {
+    "vi": "Google đưa ứng dụng lập trình AI Antigravity lên điện thoại",
+    "en": "Google brings its Antigravity AI coding app to phones",
+    "zh": "谷歌将AI编程应用Antigravity推向手机",
+    "ko": "구글, AI 코딩 앱 안티그래비티 모바일 출시"
+   },
+   "s": {
+    "vi": "Ứng dụng Antigravity đã có trên Android và iOS ở hầu hết thị trường, trừ khu vực châu Âu, Anh và Thụy Sĩ. Trợ lý lập trình Jules của Google sẽ ngừng hoạt động vào ngày 31/12.",
+    "en": "The Antigravity app is now on Android and iOS in most markets, except the European Economic Area, the UK and Switzerland. Google's Jules coding agent shuts down on December 31.",
+    "zh": "Antigravity应用已在大多数市场上线安卓和iOS版，但欧洲经济区、英国和瑞士除外。谷歌的Jules编程助手将于12月31日停止服务。",
+    "ko": "안티그래비티 앱이 유럽경제지역, 영국, 스위스를 제외한 대부분 시장에서 안드로이드와 iOS로 출시됐습니다. 구글의 코딩 에이전트 Jules는 12월 31일 서비스를 종료합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "01:05",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "t": {
+    "vi": "OpenAI tìm đối tác dùng thử mô hình mạnh chưa phát hành GPT-Ada",
+    "en": "OpenAI seeks partners for unreleased GPT-Ada model",
+    "zh": "OpenAI为未发布的GPT-Ada模型寻找合作伙伴",
+    "ko": "OpenAI, 미공개 모델 GPT-Ada 협력사 모집"
+   },
+   "s": {
+    "vi": "Qua chương trình Voyager, OpenAI cho đối tác làm việc với GPT-Ada, mô hình chưa ra mắt công khai. AMD, Shopify và Epic Games là những đối tác đầu tiên.",
+    "en": "Through its Voyager programme, OpenAI is letting partners work with GPT-Ada, a model not yet publicly released. AMD, Shopify and Epic Games are among the first partners.",
+    "zh": "OpenAI通过Voyager计划让合作伙伴使用尚未公开发布的GPT-Ada模型。AMD、Shopify和Epic Games是首批合作伙伴。",
+    "ko": "OpenAI는 Voyager 프로그램을 통해 아직 공개되지 않은 GPT-Ada 모델을 협력사에 제공합니다. AMD, 쇼피파이, 에픽게임즈가 첫 협력사입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "h": "00:43",
+   "source": "KSAT",
+   "url": "https://www.ksat.com/news/local/2026/12/21/instagram-facebook-rolling-out-new-safety-measures-for-teens-after-18-billion-settlement/",
+   "t": {
+    "vi": "Instagram, Facebook nhắc thiếu niên nghỉ lướt sau 15 phút",
+    "en": "Instagram and Facebook nudge teens to take breaks after 15 minutes",
+    "zh": "Instagram和Facebook提醒青少年刷15分钟后休息",
+    "ko": "인스타그램·페이스북, 10대에 15분마다 휴식 알림"
+   },
+   "s": {
+    "vi": "Meta bắt đầu áp dụng nhắc nghỉ sau 15 phút cho tài khoản thiếu niên tại Mỹ, theo thỏa thuận với liên minh 52 bang. Giới hạn mặc định hai giờ mỗi ngày dự kiến có từ tháng 2.",
+    "en": "Meta has started 15-minute break reminders for US teen accounts under a deal with a coalition of 52 states. A default two-hour daily limit is planned for February.",
+    "zh": "根据与52个州联盟达成的协议，Meta开始为美国青少年账户推出15分钟休息提醒。默认每日两小时上限计划于2月推出。",
+    "ko": "메타가 52개 주 연합과의 합의에 따라 미국 10대 계정에 15분 휴식 알림을 시작했습니다. 하루 2시간 기본 사용 제한은 2월 도입될 예정입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "00:42",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "t": {
+    "vi": "Proton ra mắt dịch vụ dịch thuật đề cao quyền riêng tư",
+    "en": "Proton launches a privacy-focused translation service",
+    "zh": "Proton推出注重隐私的翻译服务",
+    "ko": "프로톤, 개인정보 보호 중심 번역 서비스 출시"
+   },
+   "s": {
+    "vi": "Proton Translate hỗ trợ 75 ngôn ngữ cho văn bản, hình ảnh và tài liệu, chạy trên trợ lý AI Lumo. Proton cam kết không lưu nhật ký trên máy chủ và không dùng dữ liệu người dùng để huấn luyện AI.",
+    "en": "Proton Translate supports 75 languages for text, images and documents, powered by the Lumo AI assistant. Proton says it keeps no server logs and does not train AI on user data.",
+    "zh": "Proton Translate支持75种语言的文本、图片和文档翻译，由Lumo AI助手驱动。Proton表示不保存服务器日志，也不使用用户数据训练AI。",
+    "ko": "프로톤 번역은 루모 AI 비서를 기반으로 텍스트, 이미지, 문서를 75개 언어로 번역합니다. 프로톤은 서버 로그를 남기지 않고 사용자 데이터로 AI를 학습하지 않는다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "00:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+   "t": {
+    "vi": "Earendil ra mắt Pi Roam, nền tảng mã nguồn mở chạy tác tử AI",
+    "en": "Earendil launches Pi Roam, an open-source platform for AI agents",
+    "zh": "Earendil发布开源AI智能体平台Pi Roam",
+    "ko": "Earendil, 오픈소스 AI 에이전트 플랫폼 Pi Roam 공개"
+   },
+   "s": {
+    "vi": "Công ty Earendil ở Vienna giới thiệu Pi Roam, nơi nhiều người cùng xây dựng, chia sẻ và chạy tác tử AI. Công ty cũng gọi được 25 triệu USD vốn hạt giống.",
+    "en": "Vienna-based Earendil introduced Pi Roam, where multiple users can build, share and run AI agents. The company also raised a $25 million seed round.",
+    "zh": "总部位于维也纳的Earendil推出Pi Roam，供多人构建、共享和运行AI智能体。公司还完成了2500万美元种子轮融资。",
+    "ko": "빈에 본사를 둔 Earendil이 여러 사용자가 AI 에이전트를 만들고 공유·실행할 수 있는 Pi Roam을 공개했습니다. 회사는 2,500만 달러의 시드 투자도 유치했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "h": "00:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+   "t": {
+    "vi": "Internet năm 2026: nội dung AI tràn lan, thật giả lẫn lộn",
+    "en": "Internet in 2026: AI content floods in, blurring real and fake",
+    "zh": "2026年的互联网：AI内容泛滥，真假难辨",
+    "ko": "2026년 인터넷: AI 콘텐츠 범람에 진짜·가짜 혼재"
+   },
+   "s": {
+    "vi": "Nội dung do AI tạo ra lan rộng trên mạng năm 2026, khiến người dùng khó phân biệt thật giả. Một khảo sát cho thấy khoảng một nửa người dùng Gen Z đã bỏ theo dõi thương hiệu vì nội dung AI kém chất lượng.",
+    "en": "AI-generated content spread widely online in 2026, making it harder to tell real from fake. One survey found about half of Gen Z users have unfollowed brands over low-quality AI content.",
+    "zh": "2026年AI生成内容在网络上大量传播，让人难以分辨真假。一项调查显示，约一半Z世代用户因低质量AI内容取消关注品牌。",
+    "ko": "2026년 AI 생성 콘텐츠가 온라인에 널리 퍼지며 진위 구분이 어려워졌습니다. 한 조사에서는 Z세대 사용자의 약 절반이 저품질 AI 콘텐츠 때문에 브랜드 팔로우를 끊은 것으로 나타났습니다."
+   }
+  },
   {
    "cat": "news",
    "d": "21/12/2026",
@@ -629,24 +819,6 @@
    }
   },
   {
-   "cat": "social",
-   "d": "19/12/2026",
-   "source": "Open Magazine",
-   "url": "https://openthemagazine.com/technology/explained-no-endless-scrolling-autoplay-or-ai-companions-how-india-wants-to-change-social-media-for-children",
-   "t": {
-    "vi": "Ấn Độ đề xuất tắt tự phát video, chatbot AI với người dùng nhỏ tuổi",
-    "en": "India proposes switching off autoplay and AI chatbots for minors",
-    "zh": "印度拟为未成年人关闭自动播放和AI聊天机器人",
-    "ko": "인도, 미성년자 대상 자동재생·AI 챗봇 차단 제안"
-   },
-   "s": {
-    "vi": "Cơ quan bảo vệ quyền trẻ em Ấn Độ công bố dự thảo yêu cầu mạng xã hội tắt tự phát video, bảng tin theo thuật toán với người dưới 18 tuổi và tắt chatbot AI với nhóm 13–15 tuổi. Đây là đề xuất hạn chế chứ không cấm hẳn, lấy ý kiến đến ngày 20/1/2027.",
-    "en": "India's child-rights body released draft rules asking platforms to disable autoplay and algorithmic feeds for under-18s and AI chatbots for ages 13 to 15. The draft stops short of a ban, with public comments open until January 20, 2027.",
-    "zh": "印度儿童权利机构发布草案，要求平台为18岁以下用户关闭自动播放和算法推荐，并为13至15岁用户关闭AI聊天机器人。草案并非全面禁止，征求意见至2027年1月20日。",
-    "ko": "인도 아동권리기구는 18세 미만에게 자동재생과 알고리즘 피드를, 13~15세에게 AI 챗봇을 끄도록 하는 초안을 발표했습니다. 전면 금지는 아니며 2027년 1월 20일까지 의견을 받습니다."
-   }
-  },
-  {
    "cat": "news",
    "d": "19/12/2026",
    "h": "10:45",
@@ -777,176 +949,6 @@
     "en": "A leaked dummy shows the iPhone 18e with a 6.3-inch screen, Dynamic Island and a Camera Control button, expected in spring 2027. Apple also moved the iPhone 6s Plus and XS Max to its obsolete list, ending official repairs.",
     "zh": "曝光的模型显示 iPhone 18e 配备6.3英寸屏、灵动岛和相机控制按钮，预计2027年春季发布。苹果还将 iPhone 6s Plus 和 XS Max 列为过时产品，不再提供官方维修。",
     "ko": "유출된 목업에 따르면 아이폰 18e는 6.3인치 화면, 다이내믹 아일랜드, 카메라 컨트롤 버튼을 갖추고 2027년 봄 출시될 전망입니다. 애플은 아이폰 6s 플러스와 XS 맥스를 구형 제품으로 지정해 공식 수리를 종료했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "19/12/2026",
-   "h": "08:14",
-   "source": "Nhân Dân",
-   "url": "https://nhandan.vn/nang-cao-hieu-qua-phan-bo-giai-ngan-von-khoa-hoc-cong-nghe-doi-moi-sang-tao-chuyen-doi-so-post1011634.html",
-   "t": {
-    "vi": "Chính phủ yêu cầu đẩy nhanh giải ngân vốn khoa học công nghệ, chuyển đổi số",
-    "en": "Vietnam pushes faster disbursement of science, innovation and digital transformation funds",
-    "zh": "越南政府要求加快科技、创新和数字化转型资金拨付",
-    "ko": "베트남 정부, 과학기술·디지털 전환 예산 집행 가속 지시"
-   },
-   "s": {
-    "vi": "Phó Thủ tướng Hồ Quốc Dũng chủ trì họp về phân bổ, giải ngân vốn khoa học công nghệ năm 2026 và kế hoạch 2027. Các bộ ngành phải báo cáo cụ thể nguyên nhân giải ngân chậm và trách nhiệm từng đơn vị.",
-    "en": "Deputy Prime Minister Ho Quoc Dung chaired a meeting on 2026 science and technology fund disbursement and the 2027 plan. Ministries must report why spending is slow and which agency is responsible.",
-    "zh": "副总理胡国勇主持会议，讨论2026年科技资金的分配与拨付以及2027年计划。各部委须具体报告拨付缓慢的原因及各单位责任。",
-    "ko": "호꾸옥중 부총리가 2026년 과학기술 예산 배분·집행과 2027년 계획에 관한 회의를 주재했습니다. 각 부처는 집행 지연 원인과 기관별 책임을 구체적으로 보고해야 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "19/12/2026",
-   "h": "02:08",
-   "source": "Cut.pro",
-   "url": "https://cut.pro/en/blog/weekly-recap-creators-december-18-2026",
-   "t": {
-    "vi": "YouTube Shorts: hạn 15/1 quyết định doanh thu tháng 2 trước khi luật kiếm tiền mới áp dụng",
-    "en": "YouTube Shorts: Jan 15 view window sets February payouts before new monetization rules",
-    "zh": "YouTube Shorts：1月15日截止的播放窗口决定2月收益，新变现规则将实施",
-    "ko": "유튜브 쇼츠, 1월 15일 조회수 집계 마감… 새 수익 규정 앞둬"
-   },
-   "s": {
-    "vi": "Ngày 15/1 YouTube chốt lượt xem Shorts để tính tiền tháng 2, trước khi điều kiện đối tác mới có hiệu lực từ 1/2/2027. Theo đó, chỉ kênh có 10 triệu lượt xem Shorts hợp lệ trong 90 ngày mới được chia doanh thu quảng cáo Shorts.",
-    "en": "YouTube closes the Shorts view window that sets February payouts on Jan 15, ahead of new Partner Program rules from Feb 1, 2027. Only channels with 10 million qualified Shorts views in 90 days will share Shorts ad revenue.",
-    "zh": "YouTube 将于1月15日截止计算2月收益的 Shorts 播放量，新合作伙伴计划规则将于2027年2月1日生效。届时只有90天内有效 Shorts 播放达1000万的频道才能分享广告收入。",
-    "ko": "유튜브는 1월 15일 2월 지급액을 정하는 쇼츠 조회수 집계를 마감하며, 2027년 2월 1일부터 새 파트너 규정이 시행됩니다. 90일간 유효 쇼츠 조회수 1천만 회 이상 채널만 쇼츠 광고 수익을 나눠 받습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "23:42",
-   "source": "Stock Analysis",
-   "url": "https://stockanalysis.com/news/google-gemini-helium-model-coding-costs/",
-   "t": {
-    "vi": "Google ra Gemini Helium, giảm 20–30% chi phí lập trình bằng AI",
-    "en": "Google launches Gemini Helium, cutting some AI coding costs by 20-30%",
-    "zh": "谷歌发布 Gemini Helium，AI编程成本降低20%至30%",
-    "ko": "구글 '제미나이 헬륨' 출시… AI 코딩 비용 20~30% 절감"
-   },
-   "s": {
-    "vi": "Gemini Helium thay bản Hydrogen ra mắt mới một tháng, giữ nguyên giá nhưng tốn ít chữ đầu ra hơn nên rẻ hơn 20–30% khi viết code. Ở mức suy nghĩ sâu nhất, Helium nhanh gấp đôi.",
-    "en": "Gemini Helium replaces the month-old Hydrogen at the same price but uses fewer output tokens, cutting coding costs by 20-30%. At its deepest setting it runs up to twice as fast.",
-    "zh": "Gemini Helium 取代刚发布一个月的 Hydrogen，价格不变但输出更少，编程成本降低20%至30%。在最深推理模式下速度最高提升一倍。",
-    "ko": "제미나이 헬륨은 한 달 된 하이드로젠을 같은 가격에 대체하지만 출력 토큰이 줄어 코딩 비용이 20~30% 낮습니다. 가장 깊은 추론 설정에서는 최대 두 배 빠릅니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "18/12/2026",
-   "h": "20:23",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html",
-   "t": {
-    "vi": "Ra mắt Mạng lưới chuyên gia AI Việt Nam toàn cầu với 33 thành viên",
-    "en": "Global Vietnamese AI Expert Network launches with 33 members",
-    "zh": "全球越南AI专家网络成立，首批33名成员",
-    "ko": "글로벌 베트남 AI 전문가 네트워크 출범… 핵심 멤버 33명"
-   },
-   "s": {
-    "vi": "Mạng lưới ra mắt tối 18/12 tại Hà Nội, quy tụ 33 thành viên nòng cốt gồm chuyên gia người Việt từ Google, Nvidia, Qualcomm. Mạng lưới hoạt động tự nguyện, cùng giải các bài toán lớn về AI cho Việt Nam.",
-    "en": "The network launched in Hanoi on Dec 18 with 33 core members, including Vietnamese experts from Google, Nvidia and Qualcomm. It works on a voluntary basis to tackle major AI problems for Vietnam.",
-    "zh": "该网络于12月18日晚在河内成立，首批33名核心成员包括来自谷歌、英伟达和高通的越南专家。网络以自愿方式运作，共同解决越南的重大AI课题。",
-    "ko": "이 네트워크는 12월 18일 하노이에서 출범했으며 구글·엔비디아·퀄컴 출신 베트남 전문가 등 핵심 멤버 33명이 참여합니다. 자발적으로 운영되며 베트남의 주요 AI 과제 해결에 나섭니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "19/12/2026",
-   "source": "The Daily Star (Reuters)",
-   "url": "https://thedailystar.net/news/technology/news/anthropic-expands-claude-safeguards-ai-research-4364631",
-   "t": {
-    "vi": "Anthropic siết Claude, từ chối hỗ trợ nghiên cứu tiền huấn luyện AI",
-    "en": "Anthropic expands Claude safeguards on AI research",
-    "zh": "Anthropic 扩大 Claude 在AI研究上的防护限制",
-    "ko": "앤트로픽, AI 연구 관련 클로드 안전장치 확대"
-   },
-   "s": {
-    "vi": "Anthropic cho biết Claude sẽ từ chối các yêu cầu về tiền huấn luyện mô hình ngôn ngữ lớn, như dữ liệu, kiến trúc hay mở rộng quy mô. Hãng cũng lùi đợt huấn luyện lớn tiếp theo ít nhất sáu tuần.",
-    "en": "Anthropic said Claude will refuse requests about large language model pretraining, such as training data, architectures and scaling. The company also delayed its next major pretraining run by at least six weeks.",
-    "zh": "Anthropic 表示，Claude 将拒绝有关大语言模型预训练的请求，例如训练数据、架构和规模扩展。公司还将下一次大型预训练推迟至少六周。",
-    "ko": "앤트로픽은 클로드가 학습 데이터, 아키텍처, 확장 등 대규모 언어 모델 사전학습 관련 요청을 거절한다고 밝혔습니다. 회사는 다음 대형 사전학습도 최소 6주 늦췄습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "19/12/2026",
-   "h": "03:48",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "t": {
-    "vi": "JPMorgan, Wells Fargo dự báo Anthropic có thể đạt doanh thu 1.000 tỷ USD/năm",
-    "en": "JPMorgan and Wells Fargo see Anthropic topping $1 trillion in yearly revenue",
-    "zh": "摩根大通与富国银行预测Anthropic年收入或超1万亿美元",
-    "ko": "JP모건·웰스파고, 앤트로픽 연매출 1조 달러 돌파 전망"
-   },
-   "s": {
-    "vi": "Hai ngân hàng Mỹ bắt đầu theo dõi Anthropic với khuyến nghị tích cực, cho rằng doanh thu hằng năm có thể vượt 1.000 tỷ USD vào năm 2031. Trong khi đó Anthropic lại muốn đi chậm, hoãn huấn luyện mô hình mới ít nhất sáu tuần.",
-    "en": "Two US banks began covering Anthropic with overweight ratings, projecting annual revenue above $1 trillion by 2031. Meanwhile Anthropic itself is slowing down, delaying pre-training of its next model by at least six weeks.",
-    "zh": "两家美国银行首次覆盖Anthropic并给予增持评级，预计其年收入到2031年可能超过1万亿美元。与此同时，Anthropic自身却在放慢节奏，将下一代模型的预训练推迟至少六周。",
-    "ko": "미국 두 은행이 앤트로픽 분석을 시작하며 2031년 연매출이 1조 달러를 넘을 수 있다고 내다봤습니다. 반면 앤트로픽은 차기 모델 사전 학습을 최소 6주 늦추며 속도 조절에 나섰습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "19/12/2026",
-   "h": "02:12",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
-   "t": {
-    "vi": "Microsoft đẩy hạn chuyển sang mã hóa hậu lượng tử lên năm 2027",
-    "en": "Microsoft moves its post-quantum encryption deadline up to 2027",
-    "zh": "微软将后量子加密迁移期限提前至2027年",
-    "ko": "마이크로소프트, 양자내성 암호 전환 시한 2027년으로 앞당겨"
-   },
-   "s": {
-    "vi": "Microsoft đặt mục tiêu dùng mã hóa chống máy tính lượng tử cho các sản phẩm quan trọng vào cuối năm 2027, sớm hơn hai năm so với kế hoạch cũ. Lý do là lo ngại AI có thể tìm ra điểm yếu của mã hóa hiện nay.",
-    "en": "Microsoft now aims to protect its critical products with quantum-resistant encryption by the end of 2027, two years earlier than planned. The company cites concern that AI could uncover weaknesses in today's encryption.",
-    "zh": "微软计划在2027年底前为关键产品部署抗量子加密，比原计划提前两年。原因是担心人工智能可能找出现有加密的弱点。",
-    "ko": "마이크로소프트는 핵심 제품에 양자내성 암호를 2027년 말까지 적용하기로 해 기존 계획보다 2년 앞당겼습니다. AI가 현재 암호의 약점을 찾아낼 수 있다는 우려 때문입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "19/12/2026",
-   "h": "02:16",
-   "source": "Baller Alert",
-   "url": "https://balleralert.com/anonymous-accounts-doj-subpoena-bluesky-instagram-x/",
-   "t": {
-    "vi": "Tòa án Mỹ cho phép yêu cầu Bluesky, X, Meta cung cấp thông tin tài khoản ẩn danh",
-    "en": "US judge lets prosecutors subpoena Bluesky, X and Meta over anonymous accounts",
-    "zh": "美国法官允许检方向Bluesky、X和Meta调取匿名账户信息",
-    "ko": "미 법원, 블루스카이·X·메타에 익명 계정 정보 요구 허용"
-   },
-   "s": {
-    "vi": "Một thẩm phán liên bang ở Washington bác yêu cầu khẩn cấp của tổ chức ACLU, cho phép Bộ Tư pháp Mỹ gửi trát tới Bluesky, X và Meta về một số tài khoản ẩn danh. Người dùng liên quan vẫn có thể tự khiếu nại trát của mình.",
-    "en": "A federal judge in Washington denied an ACLU emergency request, allowing the US Justice Department to subpoena Bluesky, X and Meta over several anonymous accounts. The affected users can still challenge their own subpoenas.",
-    "zh": "华盛顿一名联邦法官驳回美国公民自由联盟的紧急请求，允许美国司法部就数个匿名账户向Bluesky、X和Meta发出传票。相关用户仍可各自对传票提出异议。",
-    "ko": "워싱턴 연방 판사가 미국시민자유연맹의 긴급 요청을 기각해, 법무부가 여러 익명 계정과 관련해 블루스카이·X·메타에 소환장을 보낼 수 있게 됐습니다. 해당 이용자들은 각자 소환장에 이의를 제기할 수 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "18/12/2026",
-   "h": "23:00",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "t": {
-    "vi": "ChatGPT có trò chuyện video trực tiếp với GPT-Live-1.2",
-    "en": "ChatGPT gets live video chat with GPT-Live-1.2",
-    "zh": "ChatGPT借助GPT-Live-1.2支持实时视频对话",
-    "ko": "챗GPT, GPT-Live-1.2로 실시간 영상 대화 지원"
-   },
-   "s": {
-    "vi": "OpenAI ra mắt GPT-Live-1.2, cho phép người dùng mở camera hoặc chia sẻ màn hình điện thoại để ChatGPT vừa nhìn vừa trò chuyện. Bản cập nhật có thêm 15 giọng nói mới và đã mở cho nhà phát triển qua API.",
-    "en": "OpenAI launched GPT-Live-1.2, letting users point their phone camera or share their screen so ChatGPT can see and talk at the same time. The update adds 15 new voices and is also available to developers through the API.",
-    "zh": "OpenAI推出GPT-Live-1.2，用户可打开手机摄像头或共享屏幕，让ChatGPT边看边聊。此次更新新增15种声音，并已通过API向开发者开放。",
-    "ko": "오픈AI가 GPT-Live-1.2를 출시해 휴대폰 카메라나 화면 공유로 챗GPT가 보면서 대화할 수 있게 했습니다. 새 목소리 15종이 추가됐고 API로 개발자에게도 제공됩니다."
    }
   }
  ]
