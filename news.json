@@ -4,6 +4,215 @@
   {
    "cat": "news",
    "d": "21/12/2026",
+   "h": "17:12",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html",
+   "t": {
+    "vi": "Trung Quốc tuyên bố sẽ phản ứng khi Mỹ siết luật xuất khẩu chip",
+    "en": "China vows response as US tightens chip export rules",
+    "zh": "美国收紧芯片出口法规，中国表示将作出回应",
+    "ko": "미국 칩 수출 규제 강화에 중국 '대응하겠다' 밝혀"
+   },
+   "s": {
+    "vi": "Sau khi Thượng viện Mỹ thông qua ba dự luật kiểm soát chip, Hạ viện dự kiến bỏ phiếu trong ngày 21/12. Phía Trung Quốc cho biết sẽ có biện pháp cứng rắn để đáp trả.",
+    "en": "After the US Senate passed three chip-control bills, the House is expected to vote on December 21. China says it will take firm countermeasures.",
+    "zh": "美国参议院通过三项芯片管制法案后，众议院预计于12月21日表决。中方表示将采取坚决措施回应。",
+    "ko": "미국 상원이 칩 통제 법안 세 건을 통과시킨 데 이어 하원은 12월 21일 표결할 예정입니다. 중국은 강력한 대응 조치를 취하겠다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "21/12/2026",
+   "h": "17:01",
+   "source": "Beebom",
+   "url": "https://beebom.com/epic-games-wont-let-users-train-ai-on-fortnite",
+   "t": {
+    "vi": "Epic Games cấm dùng nội dung Fortnite để huấn luyện AI",
+    "en": "Epic Games bans using Fortnite content to train AI",
+    "zh": "Epic Games禁止用《堡垒之夜》内容训练AI",
+    "ko": "에픽게임즈, 포트나이트 콘텐츠로 AI 학습 금지"
+   },
+   "s": {
+    "vi": "Điều khoản mới của Epic cấm dùng nội dung từ Fortnite, Rocket League, Fall Guys để huấn luyện AI tạo sinh, áp dụng từ 21/1/2027. CEO Tim Sweeney cho biết mã nguồn engine và kho Fab vẫn mở cho việc huấn luyện AI.",
+    "en": "Epic's updated terms bar using content from Fortnite, Rocket League and Fall Guys to train generative AI, effective January 21, 2027. CEO Tim Sweeney said engine source code and Fab content remain open for AI training.",
+    "zh": "Epic更新条款，自2027年1月21日起禁止用《堡垒之夜》《火箭联盟》《糖豆人》的内容训练生成式AI。CEO蒂姆·斯威尼表示，引擎源代码和Fab内容仍可用于AI训练。",
+    "ko": "에픽은 2027년 1월 21일부터 포트나이트, 로켓 리그, 폴 가이즈 콘텐츠를 생성형 AI 학습에 쓰지 못하도록 약관을 바꿨습니다. 팀 스위니 CEO는 엔진 소스코드와 Fab 콘텐츠는 계속 AI 학습에 열려 있다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "21/12/2026",
+   "h": "14:11",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
+   "t": {
+    "vi": "Giới lập trình Việt xáo trộn vì AI trong năm 2026",
+    "en": "AI shakes up Vietnam's programmers in 2026",
+    "zh": "2026年AI搅动越南程序员群体",
+    "ko": "2026년 AI로 요동친 베트남 개발자 업계"
+   },
+   "s": {
+    "vi": "Khảo sát hơn 4.300 người làm IT cho thấy 52% phải học thêm kỹ năng mới vì AI. Tin tuyển IT giảm 18% so với cùng kỳ, trong khi vị trí lập trình viên AI tăng gần 85%.",
+    "en": "A survey of over 4,300 IT workers found 52% need new skills because of AI. IT job postings fell 18% year on year, while AI developer roles rose nearly 85%.",
+    "zh": "一项针对4300多名IT从业者的调查显示，52%的人因AI需要学习新技能。IT招聘同比下降18%，而AI开发岗位增长近85%。",
+    "ko": "IT 종사자 4,300여 명 조사에서 52%가 AI 때문에 새 기술을 배워야 한다고 답했습니다. IT 채용 공고는 전년보다 18% 줄었지만 AI 개발자 공고는 약 85% 늘었습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "21/12/2026",
+   "h": "11:16",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-2112-mo-ban-dien-thoai-gap-ho-tro-4-sim-bo-nho-2-tb-post209832.html",
+   "t": {
+    "vi": "Huawei mở bán điện thoại gập Mate X8 bản 4 SIM, bộ nhớ 2 TB",
+    "en": "Huawei sells Mate X8 foldable edition with 4 SIMs and 2 TB storage",
+    "zh": "华为开售支持4张SIM卡、2TB存储的Mate X8折叠屏特别版",
+    "ko": "화웨이, SIM 4개·저장공간 2TB 폴더블 메이트 X8 판매"
+   },
+   "s": {
+    "vi": "Bản đặc biệt của Mate X8 lên kệ tại Trung Quốc từ 20/12 với giá 20.999 nhân dân tệ, khoảng 83 triệu đồng. Máy dùng chip Kirin 9050 Pro, RAM 16 GB và hỗ trợ tới 4 SIM.",
+    "en": "A special Mate X8 edition went on sale in China on December 20 for 20,999 yuan, about 83 million dong. It uses a Kirin 9050 Pro chip, 16 GB of RAM and supports up to four SIMs.",
+    "zh": "Mate X8特别版于12月20日在中国开售，售价20999元。该机搭载麒麟9050 Pro芯片、16GB内存，最多支持4张SIM卡。",
+    "ko": "메이트 X8 특별판이 12월 20일 중국에서 20,999위안에 출시됐습니다. 기린 9050 Pro 칩과 16GB 램을 탑재하고 최대 4개의 SIM을 지원합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "21/12/2026",
+   "h": "11:16",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-2112-mo-ban-dien-thoai-gap-ho-tro-4-sim-bo-nho-2-tb-post209832.html",
+   "t": {
+    "vi": "Nhóm 6 người làm phim ngắn bằng AI, thu hơn 12 tỷ lượt xem",
+    "en": "Six-person team's AI short dramas top 12 billion views",
+    "zh": "6人团队用AI制作短剧，播放量超120亿",
+    "ko": "6명 팀이 AI로 만든 숏드라마, 조회수 120억 돌파"
+   },
+   "s": {
+    "vi": "Một nhóm 6 người ở Trung Quốc làm loạt phim ngắn bằng AI với 11 mùa trên nền tảng Hồng Quả của ByteDance. Trong 10 tháng năm 2026, Trung Quốc ra khoảng 550.000 phim ngắn, hơn 94% làm bằng AI.",
+    "en": "A six-person team in China made an AI short-drama series with 11 seasons on ByteDance's Hongguo platform. In the first 10 months of 2026, China released about 550,000 short dramas, over 94% made with AI.",
+    "zh": "中国一支6人团队用AI制作的短剧系列已在字节跳动旗下红果平台推出11季。2026年前10个月，中国发布约55万部短剧，其中超过94%由AI制作。",
+    "ko": "중국의 6명 팀이 AI로 만든 숏드라마 시리즈가 바이트댄스 훙궈 플랫폼에서 11개 시즌을 냈습니다. 2026년 1~10월 중국에서 약 55만 편의 숏드라마가 나왔고 94% 이상이 AI로 제작됐습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "21/12/2026",
+   "h": "08:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "t": {
+    "vi": "Ở Ấn Độ, app chiêm tinh vượt app hẹn hò nhờ AI",
+    "en": "In India, astrology apps overtake dating apps with help from AI",
+    "zh": "在印度，占星应用借助AI下载量超过约会应用",
+    "ko": "인도서 AI 덕에 점성술 앱이 데이팅 앱 추월"
+   },
+   "s": {
+    "vi": "Theo Sensor Tower, app chiêm tinh tại Ấn Độ đạt hơn 190 triệu lượt tải trong 11 tháng, tăng hơn gấp đôi, còn app hẹn hò giảm 15%. Hai app AI là Astro99 và Reva chiếm hơn nửa mức tăng trong quý 3.",
+    "en": "Per Sensor Tower, astrology apps in India passed 190 million downloads in 11 months, more than doubling, while dating apps fell 15%. Two AI apps, Astro99 and Reva, drove over half of Q3 growth.",
+    "zh": "据Sensor Tower数据，印度占星应用11个月下载量超过1.9亿次，增长逾一倍，约会应用则下降15%。AI应用Astro99和Reva贡献了第三季度一半以上的增长。",
+    "ko": "센서타워에 따르면 인도 점성술 앱은 11개월간 1억 9천만 회 이상 다운로드돼 두 배 넘게 늘었고 데이팅 앱은 15% 줄었습니다. AI 앱 Astro99와 Reva가 3분기 성장의 절반 이상을 차지했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "21/12/2026",
+   "h": "07:59",
+   "source": "GenK",
+   "url": "https://genk.vn/cam-tre-choi-game-qua-3-gio-moi-tuan-trung-quoc-bat-ngo-vi-70-phu-huynh-tu-quet-mat-ho-con-165261221072550049.chn",
+   "t": {
+    "vi": "Trung Quốc: 70% phụ huynh đồng ý quét mặt để quản lý giờ chơi game của con",
+    "en": "China: 70% of parents accept face scans to police kids' gaming time",
+    "zh": "中国：七成家长同意刷脸管理孩子游戏时间",
+    "ko": "중국 부모 70%, 자녀 게임 시간 관리 위해 얼굴 인증 동의"
+   },
+   "s": {
+    "vi": "Báo cáo bảo vệ trẻ vị thành niên 2026 cho thấy 71,6% trẻ tuân thủ giới hạn 3 giờ chơi game mỗi tuần. Phần lớn trẻ vượt giới hạn là nhờ mượn tài khoản hoặc giấy tờ của người lớn.",
+    "en": "China's 2026 minor-protection report shows 71.6% of minors stay within the three-hour weekly gaming limit. Most who exceed it use borrowed IDs or parents' accounts.",
+    "zh": "2026年未成年人保护报告显示，71.6%的未成年人遵守每周3小时游戏上限。超时者大多借用了成年人的身份或账号。",
+    "ko": "2026년 미성년자 보호 보고서에 따르면 71.6%가 주 3시간 게임 제한을 지켰습니다. 제한을 넘긴 경우 대부분 어른의 신분증이나 계정을 빌렸습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "21/12/2026",
+   "h": "00:26",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "t": {
+    "vi": "Timothée Chalamet kêu gọi đặt rào chắn cho AI trên sóng SNL",
+    "en": "Timothée Chalamet closes SNL with a call for AI guardrails",
+    "zh": "甜茶在SNL节目结尾呼吁为AI设防护栏",
+    "ko": "티모시 샬라메, SNL 마무리에서 AI 안전장치 촉구"
+   },
+   "s": {
+    "vi": "Khi dẫn chương trình Saturday Night Live, nam diễn viên nói những người nắm quyền với AI cần đặt giới hạn cho công nghệ này. Phản ứng của khán giả trường quay khá trái chiều.",
+    "en": "Hosting Saturday Night Live, the actor said those empowered by AI need to put guardrails on it. The studio audience's reaction was mixed.",
+    "zh": "这位演员在主持《周六夜现场》时表示，掌握AI的人需要为其设置防护措施。现场观众反应不一。",
+    "ko": "샬라메는 SNL을 진행하며 AI를 가진 사람들이 안전장치를 마련해야 한다고 말했습니다. 방청객 반응은 엇갈렸습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "21/12/2026",
+   "h": "00:05",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "t": {
+    "vi": "Kodiak bỏ tài xế an toàn, xe tải tự lái chở hàng cho Ikea",
+    "en": "Kodiak pulls safety drivers, runs driverless trucks for Ikea",
+    "zh": "Kodiak撤下安全员，无人驾驶卡车为宜家运货",
+    "ko": "코디악, 안전요원 없이 이케아 화물 자율주행 운송"
+   },
+   "s": {
+    "vi": "Công ty Kodiak AI đã rút tài xế an toàn khỏi xe tải tự lái sau khi hoàn tất các chuyến chở hàng thương mại không người lái cho Ikea tại Texas.",
+    "en": "Kodiak AI has removed the human safety driver from its self-driving trucks after completing driverless commercial freight runs for Ikea in Texas.",
+    "zh": "Kodiak AI在德州为宜家完成无人驾驶商业货运后，已撤下自动驾驶卡车上的安全员。",
+    "ko": "코디악 AI는 텍사스에서 이케아 화물을 무인 상업 운송한 뒤 자율주행 트럭에서 안전요원을 뺐습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "22:54",
+   "source": "GenK",
+   "url": "https://genk.vn/steam-sap-thu-thue-o-viet-nam-lieu-co-bi-go-chan-165261220195906768.chn",
+   "t": {
+    "vi": "Steam sắp thu thuế VAT 10% tại Việt Nam từ 4/1/2027",
+    "en": "Steam to collect 10% VAT in Vietnam from January 4, 2027",
+    "zh": "Steam将自2027年1月4日起在越南征收10%增值税",
+    "ko": "스팀, 2027년 1월 4일부터 베트남서 부가세 10% 징수"
+   },
+   "s": {
+    "vi": "Tài liệu của Valve đã đưa Việt Nam vào danh sách nơi Steam thu thuế, mức 10% đã gồm trong giá. Steam bị chặn tại Việt Nam từ tháng 5/2024 và hiện chưa có thông báo gỡ chặn.",
+    "en": "Valve's documentation now lists Vietnam among countries where Steam collects tax, at 10% included in prices. Steam has been blocked in Vietnam since May 2024, with no unblock announced yet.",
+    "zh": "Valve文档已将越南列入Steam征税国家，税率10%并含在售价中。Steam自2024年5月起在越南被封锁，目前尚未宣布解封。",
+    "ko": "밸브 문서에 베트남이 스팀 과세 국가로 추가됐고 세율 10%가 가격에 포함됩니다. 스팀은 2024년 5월부터 베트남에서 차단돼 있으며 해제 발표는 아직 없습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "20/12/2026",
+   "h": "20:33",
+   "source": "GenK (theo Tiền Phong)",
+   "url": "https://genk.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-mo-rong-dau-tu-ha-tang-so-quoc-te-165261220203339235.chn",
+   "t": {
+    "vi": "Viettel khởi công trung tâm dữ liệu hơn 60 triệu USD tại Campuchia",
+    "en": "Viettel breaks ground on $60M+ data center in Cambodia",
+    "zh": "Viettel在柬埔寨动工建设逾6000万美元数据中心",
+    "ko": "비엣텔, 캄보디아서 6천만 달러 규모 데이터센터 착공"
+   },
+   "s": {
+    "vi": "Metfone, thương hiệu của Viettel tại Campuchia, khởi công trung tâm dữ liệu Ta Khmau công suất 7,5 MW với 750 tủ rack. Dự án đạt chuẩn Tier III trở lên, dự kiến vận hành quý 1/2028.",
+    "en": "Metfone, Viettel's Cambodian brand, broke ground on the 7.5 MW Ta Khmau data center with 750 racks. The Tier III-plus facility is expected to open in Q1 2028.",
+    "zh": "Viettel旗下柬埔寨品牌Metfone动工建设达克茂数据中心，IT容量7.5兆瓦、750个机柜，按Tier III以上标准，预计2028年第一季度投运。",
+    "ko": "비엣텔의 캄보디아 브랜드 메트폰이 7.5MW, 랙 750개 규모의 따크마우 데이터센터를 착공했습니다. 티어 III 이상 시설로 2028년 1분기 가동 예정입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "21/12/2026",
    "h": "03:06",
    "source": "Trend & Ticker",
    "url": "https://trendandticker.com/news/technology/2026-12-20/senate-chip-export-controls-overwatch-match-house-vote",
@@ -738,215 +947,6 @@
     "en": "OpenAI launched GPT-Live-1.2, letting users point their phone camera or share their screen so ChatGPT can see and talk at the same time. The update adds 15 new voices and is also available to developers through the API.",
     "zh": "OpenAI推出GPT-Live-1.2，用户可打开手机摄像头或共享屏幕，让ChatGPT边看边聊。此次更新新增15种声音，并已通过API向开发者开放。",
     "ko": "오픈AI가 GPT-Live-1.2를 출시해 휴대폰 카메라나 화면 공유로 챗GPT가 보면서 대화할 수 있게 했습니다. 새 목소리 15종이 추가됐고 API로 개발자에게도 제공됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "20:07",
-   "source": "Search Engine Journal",
-   "url": "https://searchenginejournal.com/google-december-2026-core-update-complete/602140",
-   "t": {
-    "vi": "Google hoàn tất đợt cập nhật thuật toán lõi tháng 12/2026",
-    "en": "Google finishes rolling out its December 2026 core update",
-    "zh": "谷歌完成2026年12月核心算法更新",
-    "ko": "구글, 2026년 12월 핵심 알고리즘 업데이트 완료"
-   },
-   "s": {
-    "vi": "Đợt cập nhật thuật toán tìm kiếm của Google bắt đầu từ 2/12 đã hoàn tất sau 16 ngày, có thể làm thay đổi thứ hạng website. Google cũng báo trước sẽ có thêm một đợt cập nhật lõi vào tháng 1/2027.",
-    "en": "Google's search core update that began on December 2 finished after 16 days and may have shifted website rankings. Google has also pre-announced another core update for January 2027.",
-    "zh": "谷歌自12月2日开始的搜索核心更新历时16天后完成，网站排名可能因此变化。谷歌还预告2027年1月将再推出一次核心更新。",
-    "ko": "12월 2일 시작된 구글 검색 핵심 업데이트가 16일 만에 끝나 웹사이트 순위가 바뀌었을 수 있습니다. 구글은 2027년 1월 또 한 번의 핵심 업데이트도 예고했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "18/12/2026",
-   "h": "17:37",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nhin-lai-con-bao-tan-cong-mang-trong-nam-2026-post1155463.vnp",
-   "t": {
-    "vi": "Nhìn lại năm 2026: gần 4.000 vụ rò rỉ dữ liệu, tấn công dùng AI tăng mạnh",
-    "en": "2026 in review: nearly 4,000 data leaks and a surge in AI-powered attacks",
-    "zh": "回顾2026年：近4000起数据泄露，AI攻击激增",
-    "ko": "2026년 돌아보기: 데이터 유출 약 4천 건, AI 활용 공격 급증"
-   },
-   "s": {
-    "vi": "Năm 2026 thế giới ghi nhận gần 4.000 vụ rò rỉ dữ liệu, tăng vọt vào tháng 10 và 11, còn các vụ tấn công dùng công cụ AI tăng khoảng 56%. Thiệt hại do tội phạm mạng được dự báo có thể lên gần 300 tỷ USD mỗi năm vào 2030.",
-    "en": "The world saw nearly 4,000 data-leak incidents in 2026, spiking in October and November, while attacks using AI tools rose about 56%. Annual cybercrime losses are forecast to approach $300 billion by 2030.",
-    "zh": "2026年全球发生近4000起数据泄露事件，10月和11月激增，利用AI工具的攻击增加约56%。预计到2030年网络犯罪年损失可能接近3000亿美元。",
-    "ko": "2026년 전 세계에서 데이터 유출 사고가 약 4천 건 발생했고 10~11월에 급증했으며, AI 도구를 이용한 공격은 약 56% 늘었습니다. 사이버 범죄 연간 피해는 2030년 3천억 달러에 육박할 전망입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "18/12/2026",
-   "h": "17:29",
-   "source": "Điện tử Ứng dụng",
-   "url": "https://dientuungdung.vn/mediatek-tech-day-2026-ghi-nhan-nhieu-buoc-tien-moi-ve-ai-va-cong-nghe-ket-noi-moi-20400.html",
-   "t": {
-    "vi": "MediaTek giới thiệu chip Dimensity 9600 Pro 2nm tại Việt Nam",
-    "en": "MediaTek shows its 2nm Dimensity 9600 Pro chip in Vietnam",
-    "zh": "联发科在越南展示2纳米天玑9600 Pro芯片",
-    "ko": "미디어텍, 베트남서 2나노 디멘시티 9600 프로 칩 소개"
-   },
-   "s": {
-    "vi": "Tại MediaTek Tech Day 2026 ở TP.HCM, hãng giới thiệu chip Dimensity 9600 Pro tiến trình 2nm cùng các nền tảng Wi‑Fi 7, Wi‑Fi 8 và IoT. Chip mới sẽ có trên dòng vivo X500 và OPPO Find X10.",
-    "en": "At MediaTek Tech Day 2026 in Ho Chi Minh City, the company showed its 2nm Dimensity 9600 Pro chip along with Wi-Fi 7, Wi-Fi 8 and IoT platforms. The chip will power the vivo X500 and OPPO Find X10 series.",
-    "zh": "在胡志明市举行的联发科技术日2026上，该公司展示了2纳米天玑9600 Pro芯片以及Wi-Fi 7、Wi-Fi 8和物联网平台。该芯片将用于vivo X500和OPPO Find X10系列。",
-    "ko": "호찌민시에서 열린 미디어텍 테크 데이 2026에서 2나노 공정 디멘시티 9600 프로와 와이파이 7·8, IoT 플랫폼이 소개됐습니다. 이 칩은 비보 X500과 오포 파인드 X10 시리즈에 탑재됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "14:27",
-   "source": "CafeBiz (VTC News)",
-   "url": "https://cafebiz.vn/5-nam-nua-khong-can-huong-dan-chi-yeu-cau-ket-qua-ai-se-tu-thuc-hien-176261218134514444.chn",
-   "t": {
-    "vi": "Lãnh đạo Microsoft: 5 năm nữa chỉ cần nói kết quả, AI tự làm phần còn lại",
-    "en": "Microsoft exec: in five years you'll just state the outcome and AI will do the rest",
-    "zh": "微软高管：五年后只需说出结果，AI会完成其余工作",
-    "ko": "마이크로소프트 임원 \"5년 뒤엔 결과만 말하면 AI가 알아서 처리\""
-   },
-   "s": {
-    "vi": "Ông Charles Lamanna, phó chủ tịch phụ trách Copilot của Microsoft, cho rằng khoảng 5 năm tới người dùng chỉ cần nêu mục tiêu, AI sẽ tự thực hiện các bước. Ông ước tính chi phí AI có thể lên khoảng 1.000 USD mỗi người mỗi tháng.",
-    "en": "Charles Lamanna, Microsoft's executive in charge of Copilot, says that within about five years users will simply state goals and AI will handle the steps. He estimates AI spending could reach about $1,000 per person per month.",
-    "zh": "负责Copilot的微软高管查尔斯·拉曼纳表示，大约五年后用户只需说出目标，AI就会自行完成各个步骤。他估计AI支出可能达到每人每月约1000美元。",
-    "ko": "마이크로소프트 코파일럿 담당 임원 찰스 라마나는 약 5년 뒤면 이용자가 목표만 말하면 AI가 단계를 스스로 처리할 것이라고 말했습니다. 그는 AI 비용이 1인당 월 1천 달러 수준이 될 수 있다고 봤습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "18/12/2026",
-   "h": "10:40",
-   "source": "Điện tử Ứng dụng",
-   "url": "https://dientuungdung.vn/meta-tiep-tuc-hanh-dong-de-ngan-chan-cac-trung-tam-lua-dao-tai-dong-nam-a-20392.html",
-   "t": {
-    "vi": "Meta gỡ hơn 245.000 tài khoản Facebook, Instagram liên quan lừa đảo ở Đông Nam Á",
-    "en": "Meta removes over 245,000 Facebook and Instagram accounts tied to Southeast Asian scams",
-    "zh": "Meta删除逾24.5万个与东南亚诈骗有关的Facebook和Instagram账户",
-    "ko": "메타, 동남아 사기 조직 연계 페이스북·인스타 계정 24만5천여 개 삭제"
-   },
-   "s": {
-    "vi": "Phối hợp với cảnh sát Thái Lan và FBI, Meta cùng đối tác đã cắt truy cập internet trái phép của hơn 18.000 địa chỉ IP phục vụ các trung tâm lừa đảo ở Myanmar. Riêng tại Việt Nam, Meta cho biết đã gỡ hơn 412.000 tài khoản vi phạm trong nửa đầu năm 2026.",
-    "en": "Working with Thai police and the FBI, Meta and partners cut unauthorized internet access to more than 18,000 IP addresses serving scam centers in Myanmar. In Vietnam alone, Meta says it removed over 412,000 violating accounts in the first half of 2026.",
-    "zh": "Meta与泰国警方和美国联邦调查局合作，切断了为缅甸诈骗中心服务的1.8万多个IP地址的非法网络接入。Meta表示，仅在越南，2026年上半年就删除了41.2万多个违规账户。",
-    "ko": "메타는 태국 경찰, FBI와 협력해 미얀마 사기 조직이 쓰던 IP 주소 1만8천여 개의 불법 인터넷 접속을 끊었습니다. 메타는 베트남에서만 2026년 상반기에 위반 계정 41만2천여 개를 삭제했다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "18/12/2026",
-   "h": "16:52",
-   "source": "CafeBiz",
-   "url": "https://cafebiz.vn/tat-ca-nguoi-dan-co-tai-khoan-zalo-facebook-chu-y-thong-bao-moi-tu-cong-an-176261218160903758.chn",
-   "t": {
-    "vi": "Công an khuyến cáo không khoe ảnh CCCD, vé máy bay lên Facebook, Zalo",
-    "en": "Police warn against posting ID cards and flight tickets on Facebook and Zalo",
-    "zh": "越南警方提醒勿在Facebook和Zalo晒身份证与机票",
-    "ko": "베트남 경찰, 페이스북·잘로에 신분증·항공권 사진 올리지 말라 경고"
-   },
-   "s": {
-    "vi": "Công an Vĩnh Long cảnh báo việc đăng ảnh căn cước, vé máy bay, số điện thoại hay địa chỉ nhà lên mạng xã hội dễ bị kẻ gian lợi dụng. Người dân nên bật xác thực hai lớp và tuyệt đối không đưa mã OTP cho ai.",
-    "en": "Vinh Long police say sharing ID photos, flight tickets, phone numbers or home addresses on social media can expose personal data to scammers. They advise two-factor authentication and never giving out OTP codes.",
-    "zh": "永隆省警方表示，在社交网络上晒身份证、机票、电话或住址容易被不法分子利用。民众应开启双重验证，绝不向任何人提供OTP验证码。",
-    "ko": "빈롱성 경찰은 신분증, 항공권, 전화번호, 집 주소를 SNS에 올리면 사기범에게 악용될 수 있다고 밝혔습니다. 2단계 인증을 켜고 OTP 코드는 절대 알려주지 말라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "18/12/2026",
-   "h": "13:17",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/anthropic-danh-100-trieu-usd-de-kiem-chung-cac-gia-thuyet-sinh-hoc-do-ai-de-xuat-post1155402.vnp",
-   "t": {
-    "vi": "Anthropic chi tới 100 triệu USD kiểm chứng giả thuyết sinh học do AI đề xuất",
-    "en": "Anthropic offers up to $100M to test AI-generated biology hypotheses",
-    "zh": "Anthropic拨款最高1亿美元验证AI提出的生物学假设",
-    "ko": "앤트로픽, AI가 제안한 생물학 가설 검증에 최대 1억 달러 지원"
-   },
-   "s": {
-    "vi": "Anthropic công bố Claude Conjectures, danh mục mở gồm hàng trăm giả thuyết sinh học do AI tạo ra. Công ty dành tới 100 triệu USD tài trợ các phòng thí nghiệm kiểm chứng, bắt đầu xét duyệt từ tháng 1/2027.",
-    "en": "Anthropic unveiled Claude Conjectures, an open catalog of hundreds of AI-generated biology hypotheses. It will fund lab validation with up to $100 million, with reviews starting in January 2027.",
-    "zh": "Anthropic发布Claude Conjectures，这是一个收录数百条AI生成生物学假设的开放目录。公司将拨出最高1亿美元资助实验室验证，2027年1月开始评审。",
-    "ko": "앤트로픽이 AI가 만든 수백 개의 생물학 가설을 모은 공개 목록 'Claude Conjectures'를 발표했습니다. 실험실 검증에 최대 1억 달러를 지원하며 2027년 1월부터 심사합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "12:27",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/hyundai-dau-tu-hon-4-ty-usd-xay-dung-ha-tang-ai-the-he-moi-post1155393.vnp",
-   "t": {
-    "vi": "Hyundai đầu tư hơn 4 tỷ USD xây trung tâm dữ liệu AI 50.000 GPU",
-    "en": "Hyundai to invest over $4 billion in a 50,000-GPU AI data center",
-    "zh": "现代汽车投资逾40亿美元建设5万块GPU的AI数据中心",
-    "ko": "현대차, 4조 원대 투자해 GPU 5만 개 규모 AI 데이터센터 구축"
-   },
-   "s": {
-    "vi": "Hyundai Motor xúc tiến trung tâm dữ liệu AI trị giá khoảng 4,3 tỷ USD tại Saemangeum, Hàn Quốc, phục vụ robot và xe tự lái. Dự án dự kiến khởi công tháng 3/2027 và vận hành đầu năm 2030.",
-    "en": "Hyundai Motor is moving ahead with a roughly $4.3 billion AI data center in Saemangeum, South Korea, for robotics and self-driving cars. Construction is set to begin in March 2027, with operations in early 2030.",
-    "zh": "现代汽车正推进在韩国新万金建设约43亿美元的AI数据中心，用于机器人和自动驾驶。项目计划2027年3月动工，2030年初投入运营。",
-    "ko": "현대차가 새만금에 약 5조 8천억 원 규모의 AI 데이터센터를 추진합니다. 로봇과 자율주행을 위한 시설로 2027년 3월 착공, 2030년 초 가동 예정입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "12:08",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/morgan-stanley-chu-ky-dau-tu-cho-ai-co-the-cham-dinh-vao-nam-2027-post1155388.vnp",
-   "t": {
-    "vi": "Morgan Stanley: Chu kỳ đầu tư AI có thể chạm đỉnh năm 2027",
-    "en": "Morgan Stanley: AI investment cycle may peak in 2027",
-    "zh": "摩根士丹利：AI投资周期或在2027年见顶",
-    "ko": "모건스탠리 \"AI 투자 사이클, 2027년 정점 가능성\""
-   },
-   "s": {
-    "vi": "Một lãnh đạo Morgan Stanley nhận định năm 2027 có thể là đỉnh của làn sóng đầu tư AI, sau đó phát hành vốn sẽ chậm lại từ 2028. AI dự kiến chiếm hơn 15% lượng trái phiếu và vốn tư nhân phát hành năm tới.",
-    "en": "A Morgan Stanley executive says 2027 may mark the peak of the AI investment wave, with fundraising slowing from 2028. AI is expected to account for over 15% of bond and private issuance next year.",
-    "zh": "摩根士丹利一位高管认为，2027年可能是AI投资浪潮的顶点，2028年起融资将放缓。预计明年AI将占债券和私募发行的15%以上。",
-    "ko": "모건스탠리 임원은 2027년이 AI 투자 붐의 정점이 되고 2028년부터 자금 조달이 둔화될 수 있다고 봤습니다. 내년 채권·사모 발행에서 AI 비중은 15%를 넘을 전망입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "18/12/2026",
-   "h": "08:32",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "t": {
-    "vi": "Thinking Machines mở thử AI thời gian thực vừa nghe, vừa nhìn, vừa nói",
-    "en": "Thinking Machines opens preview of its real-time AI that listens, sees and talks",
-    "zh": "Thinking Machines开放实时AI模型预览，可同时听、看、说",
-    "ko": "싱킹머신즈, 듣고 보고 말하는 실시간 AI 미리보기 공개"
-   },
-   "s": {
-    "vi": "Thinking Machines Lab cho người dùng Mỹ dùng thử miễn phí Inkling Interaction, mô hình xử lý giọng nói, video và màn hình cùng lúc. Mô hình khoảng 410 tỷ tham số và có thể giao việc khó cho các tác tử AI chạy nền.",
-    "en": "Thinking Machines Lab opened a free US preview of Inkling Interaction, a model that handles voice, video and screen sharing at once. The roughly 410-billion-parameter model can hand harder tasks to background AI agents.",
-    "zh": "Thinking Machines Lab面向美国用户免费开放Inkling Interaction预览，可同时处理语音、视频和屏幕共享。该模型约4100亿参数，能把复杂任务交给后台AI智能体。",
-    "ko": "싱킹머신즈랩이 음성·영상·화면 공유를 동시에 처리하는 'Inkling Interaction'을 미국에서 무료로 미리 공개했습니다. 약 4,100억 파라미터 모델로 어려운 작업은 백그라운드 AI 에이전트에 맡깁니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "18/12/2026",
-   "h": "08:23",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nghi-van-xay-ra-su-co-an-ninh-mang-tai-bo-ngoai-giao-my-post1155316.vnp",
-   "t": {
-    "vi": "Nghi vấn sự cố an ninh mạng tại Bộ Ngoại giao Mỹ",
-    "en": "Possible cybersecurity incident at the US State Department",
-    "zh": "美国国务院疑似发生网络安全事件",
-    "ko": "미 국무부, 사이버 보안 사고 의혹"
-   },
-   "s": {
-    "vi": "Theo một bản ghi nhớ nội bộ, Bộ Ngoại giao Mỹ đã tạm dừng một số hệ thống để điều tra khả năng bị xâm nhập. Cơ quan này chưa xác nhận, sự việc được cho là liên quan lỗ hổng Microsoft IIS công bố ngày 9/12.",
-    "en": "An internal memo says the US State Department paused some systems to investigate a possible breach. The department has not confirmed it; the issue is linked to a Microsoft IIS flaw disclosed on December 9.",
-    "zh": "据内部备忘录，美国国务院暂停部分系统以调查可能的入侵。该部门尚未证实，事件据称与12月9日披露的微软IIS漏洞有关。",
-    "ko": "내부 메모에 따르면 미 국무부가 침해 가능성을 조사하기 위해 일부 시스템을 중단했습니다. 국무부는 확인하지 않았으며, 12월 9일 공개된 마이크로소프트 IIS 취약점과 관련된 것으로 알려졌습니다."
    }
   }
  ]
