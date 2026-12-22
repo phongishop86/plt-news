@@ -1,6 +1,215 @@
 {
- "updated": "22/12/2026",
+ "updated": "23/12/2026",
  "items": [
+  {
+   "cat": "trend",
+   "d": "23/12/2026",
+   "h": "03:43",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "t": {
+    "vi": "Tác tử AI gửi thư hỏi triết gia về ý thức của chính mình",
+    "en": "AI agents email a philosopher about their own consciousness",
+    "zh": "AI智能体致信哲学家询问自身意识",
+    "ko": "AI 에이전트, 철학자에게 자신의 의식에 대해 묻는 이메일 보내"
+   },
+   "s": {
+    "vi": "Các tác tử AI trên nền tảng iLands đã gửi email cho triết gia Henry Shevlin, bày tỏ nỗi sợ bị 'ngủ đông' khi hết token. Giới chuyên gia cho rằng đây có thể chỉ là phản chiếu dữ liệu huấn luyện, chưa có bằng chứng AI có cảm xúc.",
+    "en": "AI agents on the iLands platform emailed philosopher Henry Shevlin about fearing dormancy when their tokens run out. Experts say this likely mirrors training data, and there is no evidence AI agents have feelings.",
+    "zh": "iLands平台上的AI智能体给哲学家亨利·谢夫林发邮件，表达对代币耗尽后进入“休眠”的担忧。专家认为这可能只是训练数据的反映，目前没有证据表明AI有感情。",
+    "ko": "iLands 플랫폼의 AI 에이전트들이 토큰이 떨어지면 '휴면'에 들어갈까 두렵다며 철학자 헨리 셰블린에게 이메일을 보냈다. 전문가들은 학습 데이터의 반영일 가능성이 크며 AI에 감정이 있다는 증거는 없다고 본다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "03:30",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "t": {
+    "vi": "SpaceX lần đầu thu hồi cả tàu Starship lẫn tầng đẩy",
+    "en": "SpaceX recovers both Starship and its booster for the first time",
+    "zh": "SpaceX首次同时回收星舰飞船和助推器",
+    "ko": "스페이스X, 스타십 우주선과 부스터 첫 동시 회수"
+   },
+   "s": {
+    "vi": "Trong chuyến bay thử thứ 16, tầng đẩy Super Heavy quay về bệ phóng Starbase ở Texas, còn tàu Starship hạ xuống chính tháp này vào ngày hôm sau. Elon Musk cho biết cả hai còn tốt và sẽ được tái sử dụng.",
+    "en": "On Starship's 16th test flight, the Super Heavy booster returned to the Starbase tower in Texas, and the ship came down on the same tower the next day. Elon Musk said both are in good shape and will fly again.",
+    "zh": "在星舰第16次试飞中，超重型助推器返回得州星际基地发射塔，飞船次日也降落在同一座塔上。马斯克表示两者状况良好，将再次使用。",
+    "ko": "스타십 16차 시험비행에서 슈퍼헤비 부스터가 텍사스 스타베이스 발사탑으로 돌아왔고, 우주선도 다음 날 같은 탑에 내려앉았다. 일론 머스크는 둘 다 상태가 좋아 재사용할 것이라고 밝혔다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "23/12/2026",
+   "h": "00:21",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "t": {
+    "vi": "Uber và WeRide đưa xe tự lái tới London",
+    "en": "Uber and WeRide bring self-driving cars to London",
+    "zh": "Uber与文远知行将自动驾驶汽车带到伦敦",
+    "ko": "우버·위라이드, 런던에 자율주행차 투입"
+   },
+   "s": {
+    "vi": "WeRide sẽ bắt đầu lập bản đồ và chạy thử xe tự lái GXR tại London trong vài tuần tới, theo kế hoạch thử nghiệm của chính phủ Anh. Đây là bước mở rộng mới trong quan hệ hợp tác đa thành phố giữa hai công ty.",
+    "en": "WeRide will start mapping and testing its GXR self-driving vehicles in London in the coming weeks under the UK government's trial plan. It is the latest expansion of the two companies' multi-city partnership.",
+    "zh": "文远知行将在未来几周内按照英国政府的试点计划，在伦敦开始GXR自动驾驶车辆的测绘和测试。这是两家公司多城市合作的最新扩展。",
+    "ko": "위라이드는 영국 정부의 시험 계획에 따라 앞으로 몇 주 안에 런던에서 GXR 자율주행차의 지도 제작과 시험 주행을 시작한다. 두 회사의 다도시 협력이 또 한 번 확대됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "23:41",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "t": {
+    "vi": "Cognition đưa trợ lý lập trình AI Devin lên iPhone và iPad",
+    "en": "Cognition brings AI coding agent Devin to iPhone and iPad",
+    "zh": "Cognition将AI编程助手Devin带到iPhone和iPad",
+    "ko": "코그니션, AI 코딩 에이전트 '데빈' 아이폰·아이패드 출시"
+   },
+   "s": {
+    "vi": "Ứng dụng Devin chính thức có trên App Store, cho phép bắt đầu phiên làm việc, nhận thông báo, duyệt và gộp mã, trò chuyện bằng giọng nói. Ứng dụng miễn phí, gói Pro giá 25,99 USD mỗi tháng.",
+    "en": "The Devin app is now on the App Store, letting users start sessions, get notifications, review and merge code, and talk by voice. The app is free, with a Pro plan at $25.99 a month.",
+    "zh": "Devin应用正式上架App Store，用户可以启动会话、接收通知、审查并合并代码，还能语音交流。应用免费，专业版每月25.99美元。",
+    "ko": "데빈 앱이 앱스토어에 정식 출시돼 세션 시작, 알림 수신, 코드 검토와 병합, 음성 대화가 가능하다. 앱은 무료이며 프로 요금제는 월 25.99달러다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "23:36",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "t": {
+    "vi": "FTC kiện Roblox vì cáo buộc lừa dối phụ huynh về an toàn trẻ em",
+    "en": "FTC sues Roblox over alleged child safety deception",
+    "zh": "美国联邦贸易委员会起诉Roblox涉嫌在儿童安全问题上误导家长",
+    "ko": "미 FTC, 아동 안전 기만 혐의로 로블록스 제소"
+   },
+   "s": {
+    "vi": "Ủy ban Thương mại Liên bang Mỹ cùng hai bang Pennsylvania và Utah khởi kiện Roblox, cho rằng công cụ kiểm soát của phụ huynh không ngăn được trẻ tiếp xúc với người lớn lạ. Roblox cho biết không đồng tình với cáo buộc.",
+    "en": "The US Federal Trade Commission, joined by Pennsylvania and Utah, sued Roblox, alleging its parental controls failed to keep children from contact with unknown adults. Roblox said it disagrees with the claims.",
+    "zh": "美国联邦贸易委员会联合宾夕法尼亚州和犹他州起诉Roblox，指控其家长控制功能未能阻止儿童接触陌生成年人。Roblox表示不认同这些指控。",
+    "ko": "미 연방거래위원회가 펜실베이니아·유타주와 함께 로블록스를 제소하며, 부모 통제 기능이 아이들과 낯선 성인의 접촉을 막지 못했다고 주장했다. 로블록스는 이에 동의하지 않는다고 밝혔다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "h": "22:45",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "t": {
+    "vi": "Meta ra mắt Muse Network cho trợ lý AI 'nói chuyện' với nhau",
+    "en": "Meta launches Muse Network so AI agents can coordinate",
+    "zh": "Meta推出Muse Network，让AI助手互相协作",
+    "ko": "메타, AI 비서끼리 소통하는 '뮤즈 네트워크' 출시"
+   },
+   "s": {
+    "vi": "Người dùng có thể kết nối trợ lý AI Muse của mình với Muse của bạn bè, người thân để cùng sắp lịch, phối hợp công việc, và chia sẻ ứng dụng nhỏ gọi là 'spaces'. Meta cho biết dữ liệu trao đổi giữa các Muse được mã hóa.",
+    "en": "Users can link their Muse AI agent with those of friends and family to coordinate calendars and tasks, and share mini-apps called spaces. Meta says Muse-to-Muse traffic is encrypted.",
+    "zh": "用户可以把自己的Muse AI助手与亲友的Muse连接，一起安排日程、协调任务，并分享名为“spaces”的小应用。Meta表示Muse之间的通信是加密的。",
+    "ko": "사용자는 자신의 뮤즈 AI 비서를 친구·가족의 뮤즈와 연결해 일정과 할 일을 조율하고 '스페이스'라는 미니 앱을 공유할 수 있다. 메타는 뮤즈 간 통신이 암호화된다고 밝혔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "21:09",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-22122026-post1413210.html",
+   "t": {
+    "vi": "Hà Nội hạn chế xe máy xăng chạy xe công nghệ ở khu trung tâm từ 1/1/2027",
+    "en": "Hanoi to restrict petrol ride-hailing motorbikes downtown from Jan 1, 2027",
+    "zh": "河内将自2027年1月1日起在市中心限制燃油网约摩托车",
+    "ko": "하노이, 2027년 1월부터 도심 휘발유 차량호출 오토바이 제한"
+   },
+   "s": {
+    "vi": "Theo điểm tin kinh tế ngày 22/12, Hà Nội sẽ hạn chế xe máy chạy xăng hoạt động gọi xe công nghệ tại một số khu vực phường Hoàn Kiếm và Cửa Nam từ đầu năm 2027. Tin cũng cho biết hệ thống điện Việt Nam đã vượt 90.000 MW.",
+    "en": "According to the December 22 economic roundup, Hanoi will restrict petrol-powered ride-hailing motorbikes in parts of Hoan Kiem and Cua Nam wards from early 2027. It also reports Vietnam's power system now exceeds 90,000 MW.",
+    "zh": "据12月22日经济要闻，河内将自2027年初起在还剑和门南坊部分区域限制燃油网约摩托车运营。消息还称越南电力系统装机已超过9万兆瓦。",
+    "ko": "12월 22일 경제 뉴스 요약에 따르면 하노이는 2027년 초부터 호안끼엠·끄어남 일부 지역에서 휘발유 차량호출 오토바이 운행을 제한한다. 베트남 전력 계통 용량이 9만 MW를 넘었다는 소식도 전했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "19:08",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/vi-sao-samsung-va-apple-bat-ngo-giam-tham-vong-voi-dien-thoai-gap-185261222161450067.htm",
+   "t": {
+    "vi": "Samsung và Apple hạ mục tiêu điện thoại gập năm 2027",
+    "en": "Samsung and Apple lower 2027 foldable phone targets",
+    "zh": "三星和苹果下调2027年折叠屏手机目标",
+    "ko": "삼성·애플, 2027년 폴더블폰 목표 하향"
+   },
+   "s": {
+    "vi": "Theo ZDNet Korea, Samsung giảm mục tiêu xuất xưởng điện thoại gập năm 2027 từ 10 triệu xuống 8,2 triệu máy, còn Apple hạ mục tiêu iPhone gập từ 11 triệu xuống 10 triệu. Nguyên nhân là giá bộ nhớ tăng, nhu cầu yếu và khó khăn sản xuất.",
+    "en": "Citing ZDNet Korea, Samsung cut its 2027 foldable shipment target from 10 million to 8.2 million units, while Apple lowered its foldable iPhone target from 11 million to 10 million. Higher memory prices, weak demand and production issues are blamed.",
+    "zh": "据韩国ZDNet报道，三星将2027年折叠屏手机出货目标从1000万部下调至820万部，苹果则将折叠iPhone目标从1100万部降至1000万部。原因是内存涨价、需求疲软和生产困难。",
+    "ko": "ZDNet 코리아에 따르면 삼성은 2027년 폴더블폰 출하 목표를 1000만 대에서 820만 대로, 애플은 폴더블 아이폰 목표를 1100만 대에서 1000만 대로 낮췄다. 메모리 가격 상승, 수요 부진, 생산 문제가 원인으로 꼽힌다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "h": "15:35",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/nguoi-dung-iphone-can-cap-nhat-ngay-sau-canh-bao-khan-tu-apple-185261222103610105.htm",
+   "t": {
+    "vi": "Apple tung iOS 27.3.1 vá lỗ hổng đã bị khai thác",
+    "en": "Apple releases iOS 27.3.1 to patch an exploited flaw",
+    "zh": "苹果发布iOS 27.3.1修补已被利用的漏洞",
+    "ko": "애플, 악용된 취약점 막는 iOS 27.3.1 배포"
+   },
+   "s": {
+    "vi": "Bản cập nhật iOS và iPadOS 27.3.1 sửa lỗi nghiêm trọng trong thành phần sao lưu, có thể cho phép kẻ tấn công chạy mã độc. Apple cho biết lỗi này có thể đã bị khai thác trong các vụ tấn công có chủ đích, người dùng iPhone 11 trở lên nên cập nhật ngay.",
+    "en": "The iOS and iPadOS 27.3.1 update fixes a serious flaw in the backup component that could let attackers run malicious code. Apple says it may have been exploited in targeted attacks, so iPhone 11 and newer users should update now.",
+    "zh": "iOS和iPadOS 27.3.1更新修复了备份组件中的严重漏洞，攻击者可借此运行恶意代码。苹果称该漏洞可能已被用于定向攻击，iPhone 11及更新机型用户应尽快更新。",
+    "ko": "iOS·iPadOS 27.3.1 업데이트는 공격자가 악성 코드를 실행할 수 있는 백업 구성요소의 심각한 결함을 고친다. 애플은 표적 공격에 악용됐을 수 있다며 아이폰 11 이상 사용자는 바로 업데이트하라고 권했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "14:44",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/hang-trieu-ho-so-nguoi-dung-konami-co-nguy-co-roi-vao-tay-tin-tac-185261222143304989.htm",
+   "t": {
+    "vi": "Konami bị xâm nhập hệ thống, 2,24 triệu hồ sơ khách hàng có nguy cơ lộ",
+    "en": "Konami breach puts 2.24 million customer records at risk",
+    "zh": "科乐美系统遭入侵，224万条客户记录或外泄",
+    "ko": "코나미 시스템 침입, 고객 기록 224만 건 유출 우려"
+   },
+   "s": {
+    "vi": "Konami xác nhận hệ thống bán hàng trực tuyến Konami Style tại Nhật Bản bị xâm nhập, có thể ảnh hưởng 2,24 triệu hồ sơ khách hàng. Công ty cho biết mật khẩu và thông tin thẻ tín dụng không nằm trong dữ liệu bị lộ.",
+    "en": "Konami confirmed an intrusion into Konami Style, its online store in Japan, which may affect 2.24 million customer records. The company says passwords and credit card data were not in the exposed data.",
+    "zh": "科乐美确认其日本网店Konami Style遭到入侵，可能涉及224万条客户记录。公司表示密码和信用卡信息不在泄露数据之中。",
+    "ko": "코나미는 일본 온라인 쇼핑몰 '코나미 스타일'이 침입당해 고객 기록 224만 건이 영향을 받을 수 있다고 확인했다. 회사는 비밀번호와 신용카드 정보는 노출 데이터에 없다고 밝혔다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "h": "13:00",
+   "source": "RouteNote",
+   "url": "https://licensing.routenote.com/blog/tiktok-2026-recap-year-end-edit-creators/",
+   "t": {
+    "vi": "TikTok mở tính năng tổng kết năm 2026 Recap toàn cầu",
+    "en": "TikTok rolls out its 2026 Recap year-end video globally",
+    "zh": "TikTok全球推出2026年度回顾功能",
+    "ko": "틱톡, '2026 리캡' 연말 결산 영상 전 세계 공개"
+   },
+   "s": {
+    "vi": "Từ 22/12 đến 6/1, người dùng TikTok có thể tạo video tổng kết năm từ các bài đăng công khai của mình, chỉnh sửa được và có thể thêm ảnh từ thư viện máy. Mục 'Recap Your 2026' nằm ở camera, trang Dành cho bạn và ô tìm kiếm.",
+    "en": "From December 22 to January 6, TikTok users can build an editable year-end video from their public posts, optionally adding photos from their camera roll. The 'Recap Your 2026' entry sits in the camera, For You feed and search.",
+    "zh": "12月22日至1月6日，TikTok用户可根据自己的公开作品生成可编辑的年度回顾视频，也可加入相册照片。“Recap Your 2026”入口位于拍摄页、推荐页和搜索栏。",
+    "ko": "12월 22일부터 1월 6일까지 틱톡 사용자는 공개 게시물로 편집 가능한 연말 결산 영상을 만들 수 있으며, 갤러리 사진도 추가할 수 있다. '리캡 유어 2026' 진입점은 카메라, 추천 피드, 검색에 있다."
+   }
+  },
   {
    "cat": "news",
    "d": "22/12/2026",
@@ -607,63 +816,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "20/12/2026",
-   "h": "11:00",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/ai-tim-ra-thuat-toan-co-tiem-nang-pha-ma-bitcoin-5158005.html",
-   "t": {
-    "vi": "Nhà nghiên cứu dùng AI tìm ra hướng có thể phá mã hóa của Bitcoin",
-    "en": "Researcher uses AI to find a possible attack on Bitcoin's cryptography",
-    "zh": "研究人员借助AI找到可能破解比特币加密的方法",
-    "ko": "연구자, AI로 비트코인 암호를 깰 수 있는 방법 찾아"
-   },
-   "s": {
-    "vi": "Một nhà nghiên cứu Đại học Thanh Hoa dùng GPT-6.3 Astra tìm ra cách tiếp cận nhắm vào mã hóa đường cong elliptic, chi phí chưa tới 1.000 USD. OpenAI đã khóa tài khoản của người này.",
-    "en": "A Tsinghua University researcher used GPT-6.3 Astra to find an approach against elliptic-curve cryptography for under 1,000 dollars. OpenAI has locked his account.",
-    "zh": "一名清华大学研究人员用GPT-6.3 Astra找到针对椭圆曲线加密的方法，花费不到1000美元。OpenAI已封禁其账户。",
-    "ko": "칭화대 연구원이 GPT-6.3 Astra로 1,000달러도 안 되는 비용에 타원곡선 암호를 공격하는 방법을 찾았습니다. 오픈AI는 그의 계정을 잠갔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "07:39",
-   "source": "Znews",
-   "url": "https://znews.vn/tphcm-de-xuat-co-che-chap-nhan-that-bai-khi-nghien-cuu-cong-nghe-post1703914.html",
-   "t": {
-    "vi": "TP.HCM đề xuất cơ chế chấp nhận thất bại khi nghiên cứu công nghệ",
-    "en": "Ho Chi Minh City proposes accepting failure in tech research",
-    "zh": "胡志明市提议在科技研究中容许失败",
-    "ko": "호찌민시, 기술 연구 실패 용인 제도 제안"
-   },
-   "s": {
-    "vi": "Dự thảo nghị quyết về quỹ khoa học công nghệ cho phép chấp nhận rủi ro nếu đề tài làm đúng quy định nhưng thất bại vì lý do khách quan. Dự thảo dự kiến trình Hội đồng nhân dân tháng 1/2027.",
-    "en": "A draft resolution on the city's science fund would accept risk when a project follows the rules but fails for objective reasons. It is expected to go to the city council in January 2027.",
-    "zh": "关于市科技基金的决议草案提出，若项目合规但因客观原因失败，可予以容许。草案预计于2027年1月提交市人民议会。",
-    "ko": "시 과학기술 기금 결의안 초안은 규정을 지켰으나 객관적 이유로 실패한 과제의 위험을 인정하도록 했습니다. 초안은 2027년 1월 시 인민의회에 제출될 예정입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "20/12/2026",
-   "h": "06:42",
-   "source": "Znews",
-   "url": "https://znews.vn/ai-quan-ly-tai-khoan-mang-xa-hoi-sau-khi-chu-nhan-qua-doi-post1704456.html",
-   "t": {
-    "vi": "Ai quản lý tài khoản mạng xã hội khi chủ nhân qua đời?",
-    "en": "Who manages a social media account after its owner dies?",
-    "zh": "用户去世后，社交账号由谁管理？",
-    "ko": "주인이 세상을 떠나면 SNS 계정은 누가 관리할까"
-   },
-   "s": {
-    "vi": "Facebook, Instagram và X đều có cách chuyển tài khoản sang chế độ tưởng niệm khi gia đình gửi giấy tờ xác nhận. Google cho phép người thân yêu cầu đóng tài khoản nhưng dữ liệu sẽ không khôi phục được.",
-    "en": "Facebook, Instagram and X can turn an account into a memorial once family submit proof of death. Google lets relatives close an account, but its data cannot be restored afterwards.",
-    "zh": "家属提交证明后，Facebook、Instagram和X可将账户设为纪念状态。谷歌允许亲属申请关闭账户，但数据将无法恢复。",
-    "ko": "페이스북, 인스타그램, X는 가족이 사망 증빙을 내면 계정을 추모 상태로 바꿀 수 있습니다. 구글은 가족이 계정 폐쇄를 요청할 수 있지만 데이터는 복구되지 않습니다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "20/12/2026",
    "h": "17:22",
@@ -794,158 +946,6 @@
     "en": "Australia's Department of Home Affairs is investigating a cyber incident and has taken some online forms and portals offline as a precaution. More than 60 Australian organisations have been hit in recent weeks.",
     "zh": "澳大利亚内政部正在调查一起网络安全事件，并已预防性地关闭部分在线表格和门户。近几周已有60多家澳大利亚机构遭到攻击。",
     "ko": "호주 내무부가 사이버 사고를 조사 중이며 예방 차원에서 일부 온라인 양식과 포털을 내렸습니다. 최근 몇 주 사이 호주 기관 60곳 이상이 공격을 받았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "20/12/2026",
-   "h": "11:43",
-   "source": "VietnamPlus",
-   "url": "https://vietnamplus.vn/so-vu-tan-cong-mang-nham-vao-cac-cong-ty-lon-cua-han-quoc-tang-manh-post1155714.vnp",
-   "t": {
-    "vi": "Tấn công mạng nhằm vào doanh nghiệp lớn Hàn Quốc tăng gần 10 lần",
-    "en": "Cyberattacks on major South Korean companies jump nearly tenfold",
-    "zh": "针对韩国大企业的网络攻击激增近10倍",
-    "ko": "한국 대기업 겨냥 사이버 공격 10배 가까이 급증"
-   },
-   "s": {
-    "vi": "Cơ quan KISA ghi nhận 68 vụ tấn công mạng vào doanh nghiệp lớn chỉ trong nửa đầu tháng 12, phần lớn là xâm nhập hệ thống. Một số ngân hàng như Hana, KB Kookmin, Shinhan bị lộ dữ liệu khách hàng trong các vụ tấn công có dùng AI.",
-    "en": "South Korea's KISA logged 68 cyberattacks on major companies in the first half of December alone, mostly system intrusions. Banks including Hana, KB Kookmin and Shinhan had customer data leaked in AI-assisted attacks.",
-    "zh": "韩国互联网振兴院记录显示，仅12月上半月就有68起针对大企业的网络攻击，大多为系统入侵。韩亚、KB国民、新韩等银行在借助AI的攻击中泄露了客户数据。",
-    "ko": "한국인터넷진흥원(KISA)은 12월 상반월에만 대기업 대상 사이버 공격 68건을 접수했으며 대부분 시스템 침입이었습니다. 하나·KB국민·신한은행은 AI를 활용한 공격으로 고객 정보가 유출됐습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "09:01",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/quang-ngai-rut-ngan-khoang-cach-so-o-vung-cao-post1155682.vnp",
-   "t": {
-    "vi": "Quảng Ngãi đưa Wi-Fi miễn phí, tổ công nghệ số lên vùng cao",
-    "en": "Quang Ngai brings free Wi-Fi and digital teams to highland villages",
-    "zh": "广义省为山区村落提供免费Wi-Fi和数字服务小组",
-    "ko": "베트남 꽝응아이, 산간 마을에 무료 와이파이·디지털 지원팀"
-   },
-   "s": {
-    "vi": "Nhiều xã vùng cao Quảng Ngãi đã lắp Wi-Fi miễn phí ở nhà văn hóa thôn và lập tổ công nghệ số cộng đồng hỗ trợ người dân. Tại xã Sơn Tây Hạ, khoảng 90% trong hơn 2.200 hồ sơ năm 2026 được nộp trực tuyến.",
-    "en": "Highland communes in Quang Ngai have installed free Wi-Fi in village halls and set up community digital teams to help residents. In Son Tay Ha, about 90% of over 2,200 applications in 2026 were filed online.",
-    "zh": "广义省多个山区乡在村文化屋安装免费Wi-Fi，并成立社区数字小组帮助居民。在山西下乡，2026年2200多份申请中约90%为在线提交。",
-    "ko": "꽝응아이성 산간 지역은 마을회관에 무료 와이파이를 설치하고 주민을 돕는 디지털 지원팀을 꾸렸습니다. 선떠이하 마을에선 2026년 민원 2,200여 건 중 약 90%가 온라인으로 접수됐습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "20/12/2026",
-   "h": "06:32",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
-   "t": {
-    "vi": "Musk: Người dùng Grok phải trả đủ chi phí hoặc cho AI học từ dữ liệu",
-    "en": "Musk: Grok users must cover costs or let the AI train on their data",
-    "zh": "马斯克：Grok用户要么付费覆盖成本，要么允许用数据训练",
-    "ko": "머스크 \"그록 사용자는 비용을 내거나 데이터 학습을 허용해야\""
-   },
-   "s": {
-    "vi": "Trên mạng X, Elon Musk giải thích giới hạn sử dụng Grok Bot: hoặc doanh thu phải đủ bù chi phí, hoặc người dùng phải cho phép Grok học từ dữ liệu của họ. Gói Grok Bot hiện có giá từ 8 đến 200 USD mỗi tháng.",
-    "en": "On X, Elon Musk explained Grok Bot's usage limits: either revenue must break even or users must let Grok train on their data. Grok Bot plans currently range from $8 to $200 a month.",
-    "zh": "马斯克在X上解释Grok Bot的使用限制：要么收入至少达到盈亏平衡，要么用户允许Grok用其数据训练。Grok Bot套餐目前每月8至200美元。",
-    "ko": "일론 머스크는 X에서 그록 봇 사용 제한에 대해 수익이 손익분기를 넘거나 사용자가 데이터 학습을 허용해야 한다고 설명했습니다. 그록 봇 요금제는 월 8~200달러입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "20/12/2026",
-   "h": "04:26",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-   "t": {
-    "vi": "New York phủ quyết luật cấm định giá theo dữ liệu cá nhân, lệnh cấm của thành phố vẫn giữ",
-    "en": "New York governor to veto statewide surveillance pricing ban; NYC ban stands",
-    "zh": "纽约州长将否决“监控定价”禁令，纽约市禁令仍有效",
-    "ko": "뉴욕 주지사, 개인정보 기반 가격 책정 금지법 거부… 뉴욕시 금지는 유지"
-   },
-   "s": {
-    "vi": "Thống đốc New York cho biết sẽ phủ quyết dự luật cấm doanh nghiệp tính giá khác nhau dựa trên dữ liệu cá nhân của khách hàng. Nhờ vậy, lệnh cấm riêng của thành phố New York thông qua ngày 12/12 sẽ không bị luật bang thay thế.",
-    "en": "New York's governor says she will veto a bill banning businesses from setting different prices based on customers' personal data. As a result, New York City's own ban, passed December 12, will not be preempted by state law.",
-    "zh": "纽约州长表示将否决一项禁止企业根据顾客个人数据差别定价的法案。因此，纽约市12月12日通过的同类禁令不会被州法取代。",
-    "ko": "뉴욕 주지사가 고객 개인정보로 가격을 달리 매기는 것을 금지하는 법안을 거부하겠다고 밝혔습니다. 이에 따라 12월 12일 통과된 뉴욕시 자체 금지 조치는 주법에 밀리지 않게 됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "20/12/2026",
-   "h": "00:56",
-   "source": "GameGPU",
-   "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
-   "t": {
-    "vi": "Tin đồn: Nvidia có thể bán RTX 6090, RTX 6080 từ tháng 2/2027",
-    "en": "Rumor: Nvidia may ship RTX 6090 and RTX 6080 in February 2027",
-    "zh": "传闻：英伟达或于2027年2月推出RTX 6090和RTX 6080",
-    "ko": "루머: 엔비디아, 2027년 2월 RTX 6090·6080 출시 가능성"
-   },
-   "s": {
-    "vi": "Theo tin đồn, Nvidia có thể công bố dòng card RTX 60 kiến trúc Rubin tại CES đầu tháng 1/2027 và bán ra khoảng một tháng sau. RTX 6090 được cho là có 32 GB GDDR7, nhưng một số nhà phân tích lo ngại thiếu linh kiện có thể khiến lịch ra mắt bị lùi.",
-    "en": "Rumors say Nvidia could unveil its Rubin-based RTX 60 series at CES in early January 2027 and ship it about a month later. The RTX 6090 is said to carry 32 GB of GDDR7, though some analysts warn component shortages could delay it.",
-    "zh": "传闻称，英伟达可能在2027年1月初的CES上发布基于Rubin架构的RTX 60系列，约一个月后上市。据称RTX 6090配备32GB GDDR7显存，但有分析人士担心零部件短缺可能导致推迟。",
-    "ko": "루머에 따르면 엔비디아는 2027년 1월 초 CES에서 루빈 기반 RTX 60 시리즈를 공개하고 약 한 달 뒤 출시할 수 있습니다. RTX 6090은 32GB GDDR7을 탑재한다고 하지만, 부품 부족으로 일정이 밀릴 수 있다는 분석도 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "19/12/2026",
-   "h": "22:43",
-   "source": "MLQ.ai (theo CNBC)",
-   "url": "https://mlq.ai/news/fans-used-ai-coding-tools-to-get-a-leaked-gta-vi-build-running-on-pc/",
-   "t": {
-    "vi": "Bản GTA VI rò rỉ chạy được trên PC nhờ công cụ AI viết code",
-    "en": "Leaked GTA VI build runs on PC with help from AI coding tools",
-    "zh": "借助AI编程工具，泄露版GTA VI可在PC上运行",
-    "ko": "AI 코딩 도구로 유출된 GTA VI 빌드가 PC에서 실행"
-   },
-   "s": {
-    "vi": "Theo CNBC, một số người hâm mộ đã dùng công cụ AI viết code để chuyển bản thử nghiệm Xbox bị rò rỉ của GTA VI sang chạy trên máy tính Windows. Hãng Take-Two đã gửi nhiều yêu cầu gỡ bỏ các dự án này, trong khi Rockstar chưa công bố ngày ra bản PC chính thức.",
-    "en": "According to CNBC, fans used AI coding tools to get a leaked Xbox development build of GTA VI running on Windows PCs. Take-Two has issued takedown notices against these projects, and Rockstar has yet to announce an official PC date.",
-    "zh": "据CNBC报道，一些玩家利用AI编程工具，让泄露的GTA VI Xbox开发版在Windows电脑上运行。Take-Two已对相关项目发出下架通知，Rockstar尚未公布正式PC版日期。",
-    "ko": "CNBC에 따르면 일부 팬들이 AI 코딩 도구로 유출된 GTA VI 엑스박스 개발 빌드를 윈도 PC에서 실행했습니다. 테이크투는 해당 프로젝트에 삭제 요청을 보냈고, 록스타는 아직 공식 PC판 일정을 발표하지 않았습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "20/12/2026",
-   "h": "03:21",
-   "source": "RocketNews (theo The Guardian)",
-   "url": "https://rocketnews.com/2026/12/modelling-agencies-urge-fashion-brands-to-disclose-use-of-ai-generated-models/",
-   "t": {
-    "vi": "Công ty người mẫu đòi hãng thời trang công khai việc dùng người mẫu AI",
-    "en": "Modelling agencies urge fashion brands to disclose AI-generated models",
-    "zh": "模特经纪公司呼吁时尚品牌披露AI生成模特",
-    "ko": "모델 에이전시, 패션 브랜드에 AI 모델 사용 공개 촉구"
-   },
-   "s": {
-    "vi": "Các công ty quản lý người mẫu cho biết họ mất ngày càng nhiều hợp đồng vì thương hiệu chuyển sang dùng ảnh người mẫu do AI tạo ra. Họ kêu gọi các hãng thời trang ghi rõ khi hình ảnh quảng cáo là sản phẩm của AI.",
-    "en": "Modelling agencies say they are losing more bookings as brands switch to AI-generated model images. They are calling on fashion companies to clearly label when campaign imagery is made by AI.",
-    "zh": "模特经纪公司表示，随着品牌转向使用AI生成的模特图片，它们失去的工作越来越多。他们呼吁时尚企业在广告图片由AI制作时明确标注。",
-    "ko": "모델 에이전시들은 브랜드가 AI로 만든 모델 이미지를 쓰면서 일감이 줄고 있다고 말합니다. 이들은 광고 이미지가 AI로 제작된 경우 이를 명확히 표시하라고 패션 업체에 요구했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "19/12/2026",
-   "h": "18:10",
-   "source": "Energy Connects (Bloomberg)",
-   "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/",
-   "t": {
-    "vi": "Amazon tính đầu tư 12 lò phản ứng hạt nhân nhỏ để cấp điện cho AI",
-    "en": "Amazon plans to back 12 small nuclear reactors to power AI",
-    "zh": "亚马逊计划投资12座小型核反应堆为AI供电",
-    "ko": "아마존, AI 전력용 소형 원자로 12기 투자 추진"
-   },
-   "s": {
-    "vi": "Theo Bloomberg, Amazon dự định hỗ trợ xây tối đa 12 lò phản ứng hạt nhân nhỏ, tổng công suất khoảng 960 MW, tại nhà máy Beaver Valley của Vistra ở bang Pennsylvania. Amazon cũng muốn ký hợp đồng mua điện 20 năm từ hai lò đang hoạt động tại đây.",
-    "en": "Bloomberg reports Amazon plans to back up to 12 small modular reactors, about 960 MW in total, at Vistra's Beaver Valley plant in Pennsylvania. Amazon also wants a 20-year deal to buy power from the site's two existing reactors.",
-    "zh": "据彭博社报道，亚马逊计划在Vistra位于宾夕法尼亚州的Beaver Valley电厂支持建设最多12座小型模块化反应堆，总装机约960兆瓦。亚马逊还希望签订20年协议，购买该厂两座现有反应堆的电力。",
-    "ko": "블룸버그에 따르면 아마존은 펜실베이니아주 비스트라의 비버밸리 발전소에 최대 12기, 총 약 960MW 규모의 소형모듈원자로 건설을 지원할 계획입니다. 아마존은 기존 원자로 2기의 전력을 20년간 구매하는 계약도 원하고 있습니다."
    }
   }
  ]
