@@ -4,6 +4,155 @@
   {
    "cat": "news",
    "d": "22/12/2026",
+   "h": "17:42",
+   "source": "GenK (theo Đời sống & Pháp luật)",
+   "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+   "t": {
+    "vi": "Quốc hội Mỹ thông qua gói luật siết xuất khẩu chip AI",
+    "en": "US Congress passes sweeping AI chip export control package",
+    "zh": "美国国会通过AI芯片出口管制法案组合",
+    "ko": "미 의회, AI 칩 수출 통제 법안 패키지 통과"
+   },
+   "s": {
+    "vi": "Sau Thượng viện, Hạ viện Mỹ bỏ phiếu 331-0 thông qua gói năm dự luật, gồm yêu cầu chip xuất khẩu phải có tính năng xác minh vị trí và siết dịch vụ bảo trì máy làm chip. Văn bản đã được chuyển tới Tổng thống Trump để ký.",
+    "en": "Following the Senate, the US House voted 331-0 for a five-bill package that includes location verification on exported chips and tighter rules on servicing chipmaking tools. It now goes to President Trump for signature.",
+    "zh": "继参议院之后，美国众议院以331票对0票通过五项法案组合，要求出口芯片具备位置验证功能，并收紧芯片制造设备的维护服务。法案已提交特朗普总统签署。",
+    "ko": "상원에 이어 미 하원이 331대 0으로 5개 법안 패키지를 통과시켰다. 수출 칩의 위치 확인 기능 의무화와 반도체 장비 유지보수 규제 강화가 담겼으며, 트럼프 대통령의 서명만 남았다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "source": "Phemex News (theo PANews)",
+   "url": "https://phemex.com/news/article/moonshot-ai-launches-kimi-k32-flash-with-1mtoken-context-native-image-and-video-support-107293",
+   "t": {
+    "vi": "Moonshot AI ra mắt Kimi K3.2 Flash với ngữ cảnh 1 triệu token",
+    "en": "Moonshot AI launches Kimi K3.2 Flash with a 1M-token context",
+    "zh": "月之暗面发布Kimi K3.2 Flash，支持百万token上下文",
+    "ko": "문샷 AI, 100만 토큰 문맥의 Kimi K3.2 Flash 출시"
+   },
+   "s": {
+    "vi": "Mô hình Flash đầu tiên của Moonshot hỗ trợ ngữ cảnh 1 triệu token, hiểu cả ảnh và video, đang được đưa lên ứng dụng Kimi. API và trọng số mở sẽ có trong vài tuần tới, mô hình được tối ưu cho chip nội địa Trung Quốc như Huawei Ascend.",
+    "en": "Moonshot's first Flash model offers a 1M-token context with native image and video input and is rolling out in the Kimi apps. The API and open weights are due in the coming weeks, and it is tuned for Chinese chips such as Huawei Ascend.",
+    "zh": "月之暗面首款Flash模型支持百万token上下文，原生理解图像和视频，正在Kimi应用中上线。API和开放权重将在未来几周推出，并针对华为昇腾等国产芯片优化。",
+    "ko": "문샷의 첫 Flash 모델은 100만 토큰 문맥과 이미지·영상 입력을 지원하며 Kimi 앱에 배포되고 있다. API와 공개 가중치는 수주 내 나오며, 화웨이 어센드 등 중국산 칩에 최적화됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "source": "Al Jazeera (theo AFP, Reuters)",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+   "t": {
+    "vi": "Anthropic cập nhật 'hiến pháp' của Claude để hạn chế lạm dụng AI",
+    "en": "Anthropic updates Claude's 'constitution' to curb AI misuse",
+    "zh": "Anthropic更新Claude“宪法”以遏制AI滥用",
+    "ko": "앤트로픽, AI 오용 막기 위해 Claude '헌법' 개정"
+   },
+   "s": {
+    "vi": "Bản sửa đổi đặt quy tắc khi Claude làm việc với các tác tử AI khác: gắn cờ chỉ dẫn đáng ngờ, báo cáo hành vi trái phép và xin con người duyệt trước các thao tác có thể gây hại.",
+    "en": "The revision sets rules for how Claude works with other AI agents: flag suspicious instructions, report unauthorised behaviour and seek human approval before potentially destructive actions.",
+    "zh": "修订版规定了Claude与其他AI代理协作时的规则：标记可疑指令、报告未经授权的行为，并在执行可能有破坏性的操作前征得人类批准。",
+    "ko": "개정안은 Claude가 다른 AI 에이전트와 협업할 때 의심스러운 지시를 표시하고, 무단 행위를 보고하며, 위험할 수 있는 작업 전에 사람의 승인을 받도록 규정했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "14:46",
+   "source": "Vietstock (qua Investing.com Việt Nam)",
+   "url": "https://vn.investing.com/news/economy-news/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-so-voi-nam-truoc-2790897",
+   "t": {
+    "vi": "Doanh thu công nghiệp công nghệ số Việt Nam năm 2026 ước đạt 327 tỷ USD",
+    "en": "Vietnam's digital tech industry revenue estimated at $327 billion in 2026",
+    "zh": "越南2026年数字技术产业收入预计达3270亿美元",
+    "ko": "베트남 디지털 기술 산업 2026년 매출 3,270억 달러 추정"
+   },
+   "s": {
+    "vi": "Theo hội nghị tổng kết của Bộ Khoa học và Công nghệ, doanh thu ngành tăng khoảng 52% so với năm trước. Cả nước có hơn 83.000 doanh nghiệp công nghệ số.",
+    "en": "According to the Ministry of Science and Technology's year-end review, sector revenue rose about 52% year on year. Vietnam now has more than 83,000 digital technology firms.",
+    "zh": "据越南科技部年终总结会议，该行业收入同比增长约52%。全国数字技术企业已超过8.3万家。",
+    "ko": "과학기술부 연말 결산 회의에 따르면 업계 매출은 전년 대비 약 52% 늘었다. 베트남의 디지털 기술 기업은 8만 3천 곳을 넘었다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "17:17",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/ket-noi-du-lieu-tao-nen-tang-cho-quan-tri-thong-minh-post1413142.html",
+   "t": {
+    "vi": "Cần Thơ đề xuất kho dữ liệu mã nguồn mở cho quản trị thông minh",
+    "en": "Can Tho proposes an open-source data platform for smart governance",
+    "zh": "芹苴提出以开源数据平台支撑智慧治理",
+    "ko": "껀터, 스마트 행정 위한 오픈소스 데이터 플랫폼 제안"
+   },
+   "s": {
+    "vi": "Hội thảo của Sở Khoa học và Công nghệ Cần Thơ cùng Đại học Cần Thơ giới thiệu mô hình Data Lakehouse dùng chung, với các ứng dụng thử như AI trích xuất chỉ số từ báo cáo PDF. Giải pháp mã nguồn mở được cho là tiết kiệm khoảng 45% chi phí sau năm năm.",
+    "en": "A workshop by Can Tho's science department and Can Tho University presented a shared data lakehouse, with pilots such as AI pulling indicators from PDF reports. The open-source approach is said to save about 45% over five years.",
+    "zh": "芹苴科技厅与芹苴大学举办研讨会，介绍共享“数据湖仓”模式，并试点用AI从PDF报告中提取指标。开源方案据称五年可节省约45%成本。",
+    "ko": "껀터 과학기술국과 껀터대학교는 세미나에서 공용 데이터 레이크하우스 모델과 PDF 보고서에서 지표를 뽑아내는 AI 등 시범 사례를 소개했다. 오픈소스 방식으로 5년간 약 45%를 절감할 수 있다고 밝혔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "08:55",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nhung-dau-an-noi-bat-cua-bo-khoa-hoc-va-cong-nghe-trong-nam-2026-post1156040.vnp",
+   "t": {
+    "vi": "Bộ Khoa học và Công nghệ tổng kết năm 2026: phủ sóng 5G đạt 93,4% dân số",
+    "en": "Vietnam's science ministry reviews 2026: 5G reaches 93.4% of the population",
+    "zh": "越南科技部总结2026年：5G覆盖93.4%人口",
+    "ko": "베트남 과기부 2026년 결산: 5G 인구 커버리지 93.4%"
+   },
+   "s": {
+    "vi": "Tại hội nghị tổng kết sáng 22/12, Bộ cho biết Việt Nam xếp hạng 43 trên 139 về Chỉ số Đổi mới sáng tạo toàn cầu. Ngân sách khoa học công nghệ dự kiến năm 2027 khoảng 120.000 tỷ đồng.",
+    "en": "At its year-end conference on 22 December, the ministry said Vietnam ranks 43rd of 139 in the Global Innovation Index. The 2027 science and technology budget is estimated at about 120 trillion dong.",
+    "zh": "在12月22日上午的总结会议上，该部表示越南在全球创新指数中排名139个经济体中的第43位。2027年科技预算预计约120万亿越南盾。",
+    "ko": "12월 22일 오전 결산 회의에서 과기부는 베트남이 글로벌 혁신지수에서 139개국 중 43위라고 밝혔다. 2027년 과학기술 예산은 약 120조 동으로 예상된다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "source": "Reuters (qua Investing.com)",
+   "url": "https://investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
+   "t": {
+    "vi": "Italy mở rộng truy thu thuế VAT sang Spotify, TikTok và Google",
+    "en": "Italy widens VAT crackdown to Spotify, TikTok and Google",
+    "zh": "意大利将增值税追缴扩大至Spotify、TikTok和谷歌",
+    "ko": "이탈리아, 부가세 단속을 스포티파이·틱톡·구글로 확대"
+   },
+   "s": {
+    "vi": "Theo các nguồn tin, Italy đang truy thu VAT với lập luận dữ liệu người dùng là một dạng thanh toán, sau khi đã nhắm tới Meta, X và LinkedIn. TikTok bị đề nghị khoảng 11,6 triệu euro, Spotify khoảng 93 triệu euro.",
+    "en": "Sources say Italy is pursuing unpaid VAT after already targeting Meta, X and LinkedIn. TikTok faces a preliminary claim of about €11.6 million and Spotify about €93 million.",
+    "zh": "知情人士称，意大利在已针对Meta、X和领英之后，继续追缴增值税。TikTok面临约1160万欧元的初步追缴，Spotify约9300万欧元。",
+    "ko": "소식통에 따르면 이탈리아는 메타, X, 링크드인에 이어 미납 부가세 추징에 나섰다. 틱톡은 약 1,160만 유로, 스포티파이는 약 9,300만 유로를 요구받고 있다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "h": "12:50",
+   "source": "The Korea Times",
+   "url": "https://koreatimes.co.kr/opinion/20261222/youtube-and-tiktok-should-get-on-board-with-teen-safety-restrictions",
+   "t": {
+    "vi": "Báo chí kêu gọi YouTube và TikTok áp giới hạn an toàn cho thiếu niên như Meta",
+    "en": "Editorial urges YouTube and TikTok to match Meta's teen safety limits",
+    "zh": "社论呼吁YouTube和TikTok跟进Meta的青少年保护限制",
+    "ko": "사설, 유튜브·틱톡에 메타 수준의 청소년 보호 제한 촉구"
+   },
+   "s": {
+    "vi": "Meta đã áp giới hạn hai giờ mỗi ngày và chặn truy cập từ nửa đêm đến 6 giờ sáng cho tài khoản thiếu niên. Theo thỏa thuận dàn xếp, 5,3 tỷ USD trong khoản chi trả của Meta phụ thuộc vào việc TikTok và YouTube làm theo.",
+    "en": "Meta now limits teen accounts to two hours a day and blocks access from midnight to 6 a.m. Under its settlement, $5.3 billion of Meta's payout depends on TikTok and YouTube adopting similar steps.",
+    "zh": "Meta已为青少年账户设定每日两小时上限，并在午夜至早上6点禁止访问。根据和解协议，Meta赔付中的53亿美元取决于TikTok和YouTube是否采取类似措施。",
+    "ko": "메타는 청소년 계정에 하루 2시간 제한과 자정~오전 6시 접속 차단을 적용했다. 합의에 따라 메타 지급액 중 53억 달러는 틱톡과 유튜브의 유사 조치 도입 여부에 달려 있다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "22/12/2026",
    "h": "04:55",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -797,158 +946,6 @@
     "en": "Bloomberg reports Amazon plans to back up to 12 small modular reactors, about 960 MW in total, at Vistra's Beaver Valley plant in Pennsylvania. Amazon also wants a 20-year deal to buy power from the site's two existing reactors.",
     "zh": "据彭博社报道，亚马逊计划在Vistra位于宾夕法尼亚州的Beaver Valley电厂支持建设最多12座小型模块化反应堆，总装机约960兆瓦。亚马逊还希望签订20年协议，购买该厂两座现有反应堆的电力。",
     "ko": "블룸버그에 따르면 아마존은 펜실베이니아주 비스트라의 비버밸리 발전소에 최대 12기, 총 약 960MW 규모의 소형모듈원자로 건설을 지원할 계획입니다. 아마존은 기존 원자로 2기의 전력을 20년간 구매하는 계약도 원하고 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "19/12/2026",
-   "h": "15:55",
-   "source": "PPC Land",
-   "url": "https://ppc.land/youtube-channel-banners-can-now-loop-video-but-tvs-still-get-the-still/",
-   "t": {
-    "vi": "YouTube cho dùng video lặp làm ảnh bìa kênh",
-    "en": "YouTube channel banners can now be looping video",
-    "zh": "YouTube频道横幅现可使用循环视频",
-    "ko": "유튜브 채널 배너에 반복 재생 영상 사용 가능"
-   },
-   "s": {
-    "vi": "Chủ kênh YouTube giờ có thể chọn một đoạn video không tiếng, dài từ 6 giây trở lên, phát lặp lại làm ảnh bìa kênh; trên TV vẫn hiển thị ảnh tĩnh. Từ tháng 1/2027, video hợp tác cũng sẽ mặc định hiện trên kênh của các nhà sáng tạo cùng tham gia.",
-    "en": "YouTube creators can now use a silent looping clip of six seconds or more as their channel banner, while TVs still show a static image. From January 2027, collaboration videos will also appear on collaborators' channels by default.",
-    "zh": "YouTube创作者现在可以用6秒以上的无声循环片段作为频道横幅，电视端仍显示静态图片。从2027年1月起，合作视频还将默认显示在所有合作者的频道上。",
-    "ko": "유튜브 크리에이터는 이제 6초 이상의 무음 반복 영상을 채널 배너로 쓸 수 있으며, TV에서는 여전히 정지 이미지가 표시됩니다. 2027년 1월부터는 협업 영상이 참여 크리에이터 채널에도 기본으로 표시됩니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "19/12/2026",
-   "h": "10:45",
-   "source": "Điện tử và Ứng dụng",
-   "url": "https://dientuungdung.vn/viettel-de-xuat-nha-nuoc-doanh-nghiep-va-nha-khoa-hoc-cung-phat-trien-6g-20410.html",
-   "t": {
-    "vi": "Viettel đề xuất Nhà nước, doanh nghiệp, nhà khoa học cùng làm 6G",
-    "en": "Viettel proposes state, business and scientists jointly develop 6G",
-    "zh": "Viettel提议政府、企业与科学家共同发展6G",
-    "ko": "비엣텔, 정부·기업·과학자 6G 공동 개발 제안"
-   },
-   "s": {
-    "vi": "Tại hội nghị REV-ECIT 2026, Viettel đề xuất lập Ban Chỉ đạo 6G, doanh nghiệp tham gia xây dựng tiêu chuẩn quốc tế và trường, viện lo thuật toán, nhân lực. Lộ trình dự kiến thử nghiệm 6G năm 2027–2028 và thương mại hóa năm 2030.",
-    "en": "At REV-ECIT 2026, Viettel proposed a national 6G steering board, with businesses joining global standards work and universities handling algorithms and talent. The roadmap targets 6G trials in 2027–2028 and commercial launch in 2030.",
-    "zh": "在REV-ECIT 2026会议上，Viettel提议成立国家6G指导委员会，由企业参与国际标准制定，高校和研究院负责算法与人才。路线图计划2027至2028年试验6G，2030年商用。",
-    "ko": "비엣텔은 REV-ECIT 2026에서 6G 운영위원회 설립과 함께 기업은 국제 표준, 대학·연구소는 알고리즘과 인재 양성을 맡자고 제안했습니다. 로드맵은 2027~2028년 시험, 2030년 상용화를 목표로 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "19/12/2026",
-   "h": "10:23",
-   "source": "Điện tử và Ứng dụng",
-   "url": "https://dientuungdung.vn/khai-mac-rev-ecit-2026-lam-chu-cong-nghe-chien-luoc-kien-tao-tuong-lai-so-viet-nam-20409.html",
-   "t": {
-    "vi": "Khai mạc hội nghị quốc gia REV-ECIT 2026 về điện tử, viễn thông, CNTT",
-    "en": "Vietnam's REV-ECIT 2026 electronics and IT conference opens",
-    "zh": "越南REV-ECIT 2026电子通信与信息技术会议开幕",
-    "ko": "베트남 전자·통신·IT 학술대회 REV-ECIT 2026 개막"
-   },
-   "s": {
-    "vi": "Sáng 19/12 tại Hà Nội, Hội nghị quốc gia lần thứ 29 về Điện tử, Truyền thông và CNTT khai mạc với hơn 300 nhà khoa học, chuyên gia tham dự. Ban tổ chức chọn 163 công trình từ hơn 210 bài gửi, tập trung vào các nhóm công nghệ chiến lược.",
-    "en": "Vietnam's 29th national conference on electronics, communications and IT opened in Hanoi on December 19 with over 300 scientists and experts. Organizers selected 163 papers from more than 210 submissions, focused on strategic technologies.",
-    "zh": "12月19日，越南第29届全国电子、通信与信息技术会议在河内开幕，300多名科学家和专家出席。主办方从210多篇投稿中选出163项成果，聚焦战略技术领域。",
-    "ko": "12월 19일 하노이에서 제29회 전자·통신·IT 국가학술대회가 300여 명의 과학자와 전문가가 참석한 가운데 개막했습니다. 주최 측은 210여 편의 투고 중 전략기술 분야를 중심으로 163편을 선정했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "19/12/2026",
-   "h": "14:00",
-   "source": "Gadgets Magazine",
-   "url": "https://gadgetsmagazine.com.ph/technology/apps/canva-youtube-shorts",
-   "t": {
-    "vi": "Canva cho đăng thẳng video lên YouTube Shorts",
-    "en": "Canva now publishes straight to YouTube Shorts",
-    "zh": "Canva 支持直接发布到 YouTube Shorts",
-    "ko": "Canva, 유튜브 쇼츠에 바로 게시 기능 추가"
-   },
-   "s": {
-    "vi": "Canva tích hợp với YouTube Shorts, thêm hơn 20.000 mẫu video dọc và nút đăng chỉ một lần bấm. Shorts làm từ mẫu miễn phí còn có nút chỉnh sửa lại ngay trong Canva.",
-    "en": "Canva's new YouTube Shorts integration adds over 20,000 vertical templates and one-click publishing. Shorts made from free templates also get an 'Edit in Canva' button.",
-    "zh": "Canva 与 YouTube Shorts 打通，新增两万多个竖屏模板和一键发布功能。用免费模板制作的 Shorts 还会出现“在 Canva 中编辑”按钮。",
-    "ko": "Canva가 유튜브 쇼츠와 연동돼 2만 개 이상의 세로 템플릿과 원클릭 게시 기능을 제공합니다. 무료 템플릿으로 만든 쇼츠에는 'Canva에서 편집' 버튼도 붙습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "19/12/2026",
-   "h": "12:21",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-1912-lo-dien-3-mau-iphone-moi-post209796.html",
-   "t": {
-    "vi": "Trung Quốc chế tạo pin nuốt được, tự phân hủy sau khoảng 24 giờ",
-    "en": "China develops a swallowable battery that dissolves after about 24 hours",
-    "zh": "中国研制可吞服电池，约24小时后自行降解",
-    "ko": "중국, 삼킬 수 있고 약 24시간 뒤 분해되는 배터리 개발"
-   },
-   "s": {
-    "vi": "Nhóm nghiên cứu Đại học Phúc Đán làm ra viên pin dài 5 cm, chạy bằng dịch tiêu hóa trong khoảng 24 giờ rồi tự phân hủy. Pin đã được thử trên lợn, hướng tới các thiết bị y tế đưa vào cơ thể.",
-    "en": "Fudan University researchers built a 5 cm battery that runs on digestive fluid for about a day and then breaks down. It has been tested in pigs and targets ingestible medical devices.",
-    "zh": "复旦大学团队研制出长5厘米的电池，可依靠消化液工作约一天后自行降解。该电池已在猪身上测试，目标是可吞服的医疗设备。",
-    "ko": "푸단대 연구팀이 소화액으로 약 하루 동안 작동한 뒤 분해되는 길이 5cm 배터리를 만들었습니다. 돼지 실험을 거쳤으며 삼키는 의료기기에 쓰일 전망입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "19/12/2026",
-   "h": "10:48",
-   "source": "Báo Thế giới và Việt Nam",
-   "url": "https://baoquocte.vn/cong-nghe-the-gioi-ngay-19-12-ai-tang-toc-cuoc-dua-ban-dan-nong-len-va-nhung-chuyen-dong-dinh-hinh-nam-2027-483337.html",
-   "t": {
-    "vi": "Meta lên kế hoạch 4 thế hệ chip AI tự thiết kế trong năm 2027",
-    "en": "Meta plans four generations of in-house AI chips in 2027",
-    "zh": "Meta 计划2027年推出四代自研AI芯片",
-    "ko": "메타, 2027년 자체 AI 칩 4세대 출시 계획"
-   },
-   "s": {
-    "vi": "Meta dự kiến ra mắt các chip MTIA 300, 400, 450 và 500, mỗi thế hệ cách nhau khoảng sáu tháng. Cùng lúc, Huawei đặt mục tiêu giao hơn 2 triệu chip AI năm 2027, gần gấp đôi năm nay.",
-    "en": "Meta plans MTIA 300, 400, 450 and 500 chips, roughly six months apart. Meanwhile Huawei aims to ship over 2 million AI chips in 2027, nearly double this year.",
-    "zh": "Meta 计划推出 MTIA 300、400、450 和 500 芯片，每代间隔约六个月。与此同时，华为目标在2027年出货超过200万颗AI芯片，接近今年的两倍。",
-    "ko": "메타는 MTIA 300·400·450·500 칩을 약 6개월 간격으로 내놓을 계획입니다. 화웨이는 2027년 AI 칩 출하 200만 개 이상을 목표로 해 올해의 두 배 가까이 늘립니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "19/12/2026",
-   "h": "09:45",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-   "t": {
-    "vi": "Lãnh đạo an ninh mạng kiệt sức vì làn sóng tấn công dùng AI",
-    "en": "Cybersecurity leaders are not alright as AI-driven attacks surge",
-    "zh": "AI驱动的攻击激增，网络安全负责人不堪重负",
-    "ko": "AI 기반 공격 급증에 보안 책임자들 '한계'"
-   },
-   "s": {
-    "vi": "Gần chục giám đốc bảo mật cho biết tấn công dùng AI đã lên quy mô chưa từng có, một số hãng ứng cứu sự cố bận gấp 3 đến 4 lần. Họ dự báo năm 2027 còn căng hơn và phải vài năm nữa mới lắng xuống.",
-    "en": "Nearly a dozen security leaders say AI-powered attacks have reached unprecedented scale, with some incident-response firms seeing three to four times more work. They expect 2027 to be worse, with years before things calm down.",
-    "zh": "近十位安全负责人表示，AI驱动的攻击规模空前，一些应急响应公司的工作量增加了三到四倍。他们预计2027年形势更严峻，可能要数年才会缓和。",
-    "ko": "보안 책임자 10여 명은 AI 기반 공격이 전례 없는 규모에 이르렀고 일부 사고 대응 업체의 업무가 3~4배 늘었다고 말합니다. 이들은 2027년이 더 힘들고 진정까지 수년이 걸릴 것으로 봅니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "19/12/2026",
-   "h": "08:45",
-   "source": "VTC News",
-   "url": "https://vtcnews.vn/cong-nghe-19-12-iphone-18e-lo-thiet-ke-moi-apple-ngung-ho-tro-hai-mau-iphone-ar1058450.html",
-   "t": {
-    "vi": "iPhone 18e lộ thiết kế màn 6,3 inch có Dynamic Island",
-    "en": "iPhone 18e design leak shows a 6.3-inch screen with Dynamic Island",
-    "zh": "iPhone 18e 设计曝光：6.3英寸屏并配灵动岛",
-    "ko": "아이폰 18e, 6.3인치 화면·다이내믹 아일랜드 디자인 유출"
-   },
-   "s": {
-    "vi": "Mô hình rò rỉ cho thấy iPhone 18e có màn 6,3 inch, Dynamic Island và nút Camera Control, dự kiến ra mắt mùa xuân 2027. Apple cũng đưa iPhone 6s Plus và iPhone XS Max vào danh sách lỗi thời, không còn sửa chữa chính hãng.",
-    "en": "A leaked dummy shows the iPhone 18e with a 6.3-inch screen, Dynamic Island and a Camera Control button, expected in spring 2027. Apple also moved the iPhone 6s Plus and XS Max to its obsolete list, ending official repairs.",
-    "zh": "曝光的模型显示 iPhone 18e 配备6.3英寸屏、灵动岛和相机控制按钮，预计2027年春季发布。苹果还将 iPhone 6s Plus 和 XS Max 列为过时产品，不再提供官方维修。",
-    "ko": "유출된 목업에 따르면 아이폰 18e는 6.3인치 화면, 다이내믹 아일랜드, 카메라 컨트롤 버튼을 갖추고 2027년 봄 출시될 전망입니다. 애플은 아이폰 6s 플러스와 XS 맥스를 구형 제품으로 지정해 공식 수리를 종료했습니다."
    }
   }
  ]
