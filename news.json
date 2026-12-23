@@ -1,6 +1,139 @@
 {
- "updated": "23/12/2026",
+ "updated": "24/12/2026",
  "items": [
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "02:27",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "t": {
+    "vi": "Tesla giao chiếc Cybercab đầu tiên cho khách hàng cá nhân",
+    "en": "Tesla hands over its first Cybercab to a private buyer",
+    "zh": "特斯拉向个人买家交付首辆Cybercab",
+    "ko": "테슬라, 개인 고객에게 첫 사이버캡 인도"
+   },
+   "s": {
+    "vi": "Tesla đã bán chiếc taxi tự lái hai chỗ, không vô-lăng, không bàn đạp đầu tiên cho một khách hàng ở Austin. Giá 29.990 USD cộng 299 USD mỗi tháng, chỉ được chạy trong các khu vực được duyệt như Austin, Dallas và Miami.",
+    "en": "Tesla sold its first two-seat robotaxi, with no steering wheel or pedals, to a customer in Austin. It costs $29,990 plus $299 a month and can only run in approved areas such as Austin, Dallas and Miami.",
+    "zh": "特斯拉向奥斯汀一名客户售出首辆无方向盘、无踏板的双座自动驾驶出租车。售价29,990美元，另加每月299美元，只能在奥斯汀、达拉斯和迈阿密等获批区域行驶。",
+    "ko": "테슬라가 핸들과 페달이 없는 2인승 로보택시 첫 차량을 오스틴의 한 고객에게 판매했다. 가격은 2만9990달러에 월 299달러이며, 오스틴·댈러스·마이애미 등 승인된 지역에서만 운행할 수 있다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "01:51",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "t": {
+    "vi": "Bên trong Anthropic: tác tử AI làm phần lớn việc, con người chạy theo",
+    "en": "Inside Anthropic, AI agents do most of the work as humans try to keep up",
+    "zh": "Anthropic内部：AI智能体包揽多数工作，人类努力跟上",
+    "ko": "앤트로픽 내부, AI 에이전트가 일 대부분 맡고 사람은 따라잡기 바빠"
+   },
+   "s": {
+    "vi": "TechCrunch cho biết hàng chục nghìn tác tử AI đang vận hành nhiều công việc tại Anthropic. Hai báo cáo của tổ chức đánh giá METR cho rằng cơ chế giám sát chưa đủ chặt, và Anthropic nói sẽ cập nhật hệ thống kiểm soát.",
+    "en": "TechCrunch reports that tens of thousands of AI agents now handle much of the work at Anthropic. Two reports from evaluator METR say its oversight controls fall short, and Anthropic says it will update them.",
+    "zh": "TechCrunch报道，数万个AI智能体如今承担着Anthropic的大量工作。评估机构METR的两份报告认为其监控措施不够，Anthropic表示将更新控制系统。",
+    "ko": "테크크런치는 수만 개의 AI 에이전트가 앤트로픽의 업무 상당 부분을 맡고 있다고 전했다. 평가기관 METR의 보고서 두 건은 감독 체계가 부족하다고 지적했고, 앤트로픽은 통제 시스템을 개선하겠다고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "24/12/2026",
+   "h": "01:12",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "t": {
+    "vi": "Palo Alto Networks mua startup Terra Security để chống tấn công bằng AI",
+    "en": "Palo Alto Networks to buy Terra Security to counter AI-driven attacks",
+    "zh": "派拓网络将收购Terra Security以应对AI攻击",
+    "ko": "팔로알토 네트웍스, AI 공격 대응 위해 테라 시큐리티 인수"
+   },
+   "s": {
+    "vi": "Hãng bảo mật Palo Alto Networks sẽ mua startup Israel Terra Security, chuyên dùng tác tử AI giả lập tấn công để tìm lỗ hổng trước tin tặc. Giá không công bố, báo Calcalist ước khoảng 550 triệu USD.",
+    "en": "Security firm Palo Alto Networks will buy Israeli startup Terra Security, which uses AI agents to simulate attacks and find weak spots before hackers do. The price was not disclosed; Calcalist put it at about $550 million.",
+    "zh": "安全公司派拓网络将收购以色列初创公司Terra Security，该公司用AI智能体模拟攻击，抢在黑客之前找出漏洞。交易金额未公布，Calcalist估计约5.5亿美元。",
+    "ko": "보안기업 팔로알토 네트웍스가 AI 에이전트로 모의 공격을 해 해커보다 먼저 취약점을 찾는 이스라엘 스타트업 테라 시큐리티를 인수한다. 금액은 공개되지 않았으며 칼칼리스트는 약 5억5000만 달러로 추정했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "23/12/2026",
+   "h": "23:43",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "t": {
+    "vi": "Cloudflare: yêu cầu ứng cứu tấn công mạng tăng 3.000% vì hacker dùng AI",
+    "en": "Cloudflare says incident response calls jumped 3,000% as AI hacking spreads",
+    "zh": "Cloudflare：AI黑客兴起，网络攻击应急求助激增3000%",
+    "ko": "클라우드플레어 \"AI 해킹 확산에 침해 대응 요청 3000% 급증\""
+   },
+   "s": {
+    "vi": "Cloudflare cho biết số cuộc gọi cần đội ứng cứu sự cố tăng 3.000% kể từ ngày 1/12, do kẻ tấn công dùng công cụ AI tự động. Các trang thử nghiệm và phát triển thường bị nhắm trước, nên doanh nghiệp cần rà soát mọi tên miền và API.",
+    "en": "Cloudflare says calls to its incident response team rose 3,000% since 1 December as attackers use autonomous AI tools. Test and development sites are often hit first, so firms should inventory every domain and API.",
+    "zh": "Cloudflare表示，自12月1日以来，由于攻击者使用自动化AI工具，其应急响应团队接到的求助增加了3000%。测试和开发网站往往首先遭殃，企业应清点所有域名和API。",
+    "ko": "클라우드플레어는 공격자들이 자율형 AI 도구를 쓰면서 12월 1일 이후 침해 대응팀 요청이 3000% 늘었다고 밝혔다. 테스트·개발 사이트가 먼저 노려지는 경우가 많아 모든 도메인과 API를 점검해야 한다고 조언했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "21:24",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+   "t": {
+    "vi": "Lucid giao lô robotaxi đầu tiên cho Uber",
+    "en": "Lucid ships its first batch of robotaxis for Uber",
+    "zh": "Lucid交付首批供Uber使用的自动驾驶出租车",
+    "ko": "루시드, 우버용 로보택시 첫 물량 출하"
+   },
+   "s": {
+    "vi": "Lucid đã chuyển những chiếc Gravity robotaxi đầu tiên tới California cho Uber và Nuro. Dịch vụ dự kiến mở cho công chúng vào quý 1/2027, còn sản xuất hàng loạt nhắm tới năm 2028.",
+    "en": "Lucid has shipped its first Gravity robotaxis to California for Uber and Nuro. A public launch is planned for the first quarter of 2027, with mass production targeted for 2028.",
+    "zh": "Lucid已将首批Gravity自动驾驶出租车运往加州，供Uber和Nuro使用。服务计划于2027年第一季度向公众开放，并力争2028年量产。",
+    "ko": "루시드가 첫 그래비티 로보택시를 우버와 누로를 위해 캘리포니아로 보냈다. 일반 서비스는 2027년 1분기 시작 예정이며, 대량 생산은 2028년이 목표다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "23/12/2026",
+   "h": "20:50",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/ha-noi-chi-hon-7-000-ty-dong-cho-khoa-hoc-cong-nghe-5159473.html",
+   "t": {
+    "vi": "Hà Nội giải ngân hơn 7.000 tỷ đồng cho khoa học công nghệ năm 2026",
+    "en": "Hanoi spends over 7 trillion dong on science and technology in 2026",
+    "zh": "河内2026年为科技领域投入逾7万亿越南盾",
+    "ko": "하노이, 2026년 과학기술에 7조 동 넘게 집행"
+   },
+   "s": {
+    "vi": "Hà Nội cho biết năm 2026 đã giải ngân hơn 7.000 tỷ đồng cho khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số, khoảng 79% số vốn được giao. Các lĩnh vực này đóng góp gần 30% mức tăng trưởng GRDP của thành phố.",
+    "en": "Hanoi says it disbursed over 7 trillion dong in 2026 for science, innovation and digital transformation, about 79% of the allocated funds. These fields contributed nearly 30% of the city's GRDP growth.",
+    "zh": "河内表示，2026年已为科技、创新和数字化转型拨付逾7万亿越南盾，约占所获资金的79%。这些领域贡献了该市近30%的地区生产总值增长。",
+    "ko": "하노이시는 2026년 과학기술·혁신·디지털 전환에 7조 동 이상을 집행해 배정 예산의 약 79%를 썼다고 밝혔다. 이 분야들은 시 지역총생산 성장의 약 30%를 차지했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "19:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/jensen-huang-len-ke-hoach-cho-truong-hop-khan-cap-5159459.html",
+   "t": {
+    "vi": "Jensen Huang lập phương án dự phòng điều hành Nvidia",
+    "en": "Jensen Huang sets out a contingency plan for running Nvidia",
+    "zh": "黄仁勋为英伟达制定紧急接班预案",
+    "ko": "젠슨 황, 엔비디아 비상 경영 계획 마련"
+   },
+   "s": {
+    "vi": "Trên podcast No Priors, CEO Nvidia Jensen Huang cho biết công ty đã cùng hội đồng quản trị lập một nhóm điều hành tạm thời phòng khi ông đột ngột vắng mặt. Ông nói nếu tự rời ghế sẽ báo trước hội đồng một năm.",
+    "en": "On the No Priors podcast, Nvidia CEO Jensen Huang said the company and its board have set up an interim leadership team in case he is suddenly unavailable. He said he would give the board a year's notice if he chose to step down.",
+    "zh": "英伟达CEO黄仁勋在No Priors播客中表示，公司已与董事会组建临时管理团队，以防他突然无法履职。他说如果主动卸任，会提前一年通知董事会。",
+    "ko": "엔비디아 CEO 젠슨 황은 팟캐스트 '노 프라이어스'에서 자신이 갑자기 자리를 비울 경우에 대비해 이사회와 임시 경영팀을 꾸렸다고 말했다. 스스로 물러날 경우 이사회에 1년 전에 알리겠다고 했다."
+   }
+  },
   {
    "cat": "news",
    "d": "23/12/2026",
@@ -113,6 +246,25 @@
     "en": "Ho Chi Minh City police charged and arrested the operator of the TikTok account 'Tam Hoang (Phong Sat)', which posted videos glorifying a violent gangster lifestyle. The account had over 22,000 followers and 223,000 likes.",
     "zh": "胡志明市警方起诉并逮捕了TikTok账号“Tam Hoàng (Phong Sát)”的运营者，该账号发布宣扬暴力黑帮生活方式的视频，拥有超过2.2万粉丝和22.3万点赞。",
     "ko": "호치민시 경찰은 폭력적인 조폭 생활을 미화하는 영상을 올린 틱톡 계정 'Tam Hoàng (Phong Sát)' 운영자를 기소·체포했다. 계정 팔로워는 2만 2천여 명, 좋아요는 22만 3천 개였다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "23/12/2026",
+   "h": "13:19",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhieu-nguoi-dung-facebook-nhan-canh-bao-cap-nhat-iphone-khan-cap-5159306.html",
+   "t": {
+    "vi": "Facebook, Instagram nhắc người dùng cập nhật iPhone khẩn cấp",
+    "en": "Facebook and Instagram urge users to update their iPhones now",
+    "zh": "Facebook和Instagram提醒用户紧急更新iPhone",
+    "ko": "페이스북·인스타그램, 아이폰 긴급 업데이트 알림"
+   },
+   "s": {
+    "vi": "Nhiều người dùng Việt Nam thấy thông báo trên Facebook và Instagram yêu cầu cập nhật iPhone ngay. Meta cho biết đã phát hiện mã độc nhắm vào iPhone, iPad đời cũ; lỗi không nằm ở ứng dụng của hãng, và Apple đã vá bằng iOS 27.3.1.",
+    "en": "Many users in Vietnam saw Facebook and Instagram prompts to update their iPhones right away. Meta says it found malware targeting older iPhones and iPads, not a flaw in its apps, and Apple has patched it in iOS 27.3.1.",
+    "zh": "越南许多用户在Facebook和Instagram上看到立即更新iPhone的提示。Meta称发现了针对旧款iPhone和iPad的恶意软件，问题不在其应用，苹果已通过iOS 27.3.1修复。",
+    "ko": "베트남의 많은 이용자가 페이스북과 인스타그램에서 아이폰을 즉시 업데이트하라는 알림을 받았다. 메타는 구형 아이폰·아이패드를 노린 악성코드를 발견했으며 자사 앱 문제는 아니라고 밝혔고, 애플은 iOS 27.3.1로 이를 막았다."
    }
   },
   {
@@ -794,158 +946,6 @@
     "en": "Epic's updated terms bar using content from Fortnite, Rocket League and Fall Guys to train generative AI, effective January 21, 2027. CEO Tim Sweeney said engine source code and Fab content remain open for AI training.",
     "zh": "Epic更新条款，自2027年1月21日起禁止用《堡垒之夜》《火箭联盟》《糖豆人》的内容训练生成式AI。CEO蒂姆·斯威尼表示，引擎源代码和Fab内容仍可用于AI训练。",
     "ko": "에픽은 2027년 1월 21일부터 포트나이트, 로켓 리그, 폴 가이즈 콘텐츠를 생성형 AI 학습에 쓰지 못하도록 약관을 바꿨습니다. 팀 스위니 CEO는 엔진 소스코드와 Fab 콘텐츠는 계속 AI 학습에 열려 있다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "21/12/2026",
-   "h": "14:11",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
-   "t": {
-    "vi": "Giới lập trình Việt xáo trộn vì AI trong năm 2026",
-    "en": "AI shakes up Vietnam's programmers in 2026",
-    "zh": "2026年AI搅动越南程序员群体",
-    "ko": "2026년 AI로 요동친 베트남 개발자 업계"
-   },
-   "s": {
-    "vi": "Khảo sát hơn 4.300 người làm IT cho thấy 52% phải học thêm kỹ năng mới vì AI. Tin tuyển IT giảm 18% so với cùng kỳ, trong khi vị trí lập trình viên AI tăng gần 85%.",
-    "en": "A survey of over 4,300 IT workers found 52% need new skills because of AI. IT job postings fell 18% year on year, while AI developer roles rose nearly 85%.",
-    "zh": "一项针对4300多名IT从业者的调查显示，52%的人因AI需要学习新技能。IT招聘同比下降18%，而AI开发岗位增长近85%。",
-    "ko": "IT 종사자 4,300여 명 조사에서 52%가 AI 때문에 새 기술을 배워야 한다고 답했습니다. IT 채용 공고는 전년보다 18% 줄었지만 AI 개발자 공고는 약 85% 늘었습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "21/12/2026",
-   "h": "11:16",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-2112-mo-ban-dien-thoai-gap-ho-tro-4-sim-bo-nho-2-tb-post209832.html",
-   "t": {
-    "vi": "Huawei mở bán điện thoại gập Mate X8 bản 4 SIM, bộ nhớ 2 TB",
-    "en": "Huawei sells Mate X8 foldable edition with 4 SIMs and 2 TB storage",
-    "zh": "华为开售支持4张SIM卡、2TB存储的Mate X8折叠屏特别版",
-    "ko": "화웨이, SIM 4개·저장공간 2TB 폴더블 메이트 X8 판매"
-   },
-   "s": {
-    "vi": "Bản đặc biệt của Mate X8 lên kệ tại Trung Quốc từ 20/12 với giá 20.999 nhân dân tệ, khoảng 83 triệu đồng. Máy dùng chip Kirin 9050 Pro, RAM 16 GB và hỗ trợ tới 4 SIM.",
-    "en": "A special Mate X8 edition went on sale in China on December 20 for 20,999 yuan, about 83 million dong. It uses a Kirin 9050 Pro chip, 16 GB of RAM and supports up to four SIMs.",
-    "zh": "Mate X8特别版于12月20日在中国开售，售价20999元。该机搭载麒麟9050 Pro芯片、16GB内存，最多支持4张SIM卡。",
-    "ko": "메이트 X8 특별판이 12월 20일 중국에서 20,999위안에 출시됐습니다. 기린 9050 Pro 칩과 16GB 램을 탑재하고 최대 4개의 SIM을 지원합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "21/12/2026",
-   "h": "11:16",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-2112-mo-ban-dien-thoai-gap-ho-tro-4-sim-bo-nho-2-tb-post209832.html",
-   "t": {
-    "vi": "Nhóm 6 người làm phim ngắn bằng AI, thu hơn 12 tỷ lượt xem",
-    "en": "Six-person team's AI short dramas top 12 billion views",
-    "zh": "6人团队用AI制作短剧，播放量超120亿",
-    "ko": "6명 팀이 AI로 만든 숏드라마, 조회수 120억 돌파"
-   },
-   "s": {
-    "vi": "Một nhóm 6 người ở Trung Quốc làm loạt phim ngắn bằng AI với 11 mùa trên nền tảng Hồng Quả của ByteDance. Trong 10 tháng năm 2026, Trung Quốc ra khoảng 550.000 phim ngắn, hơn 94% làm bằng AI.",
-    "en": "A six-person team in China made an AI short-drama series with 11 seasons on ByteDance's Hongguo platform. In the first 10 months of 2026, China released about 550,000 short dramas, over 94% made with AI.",
-    "zh": "中国一支6人团队用AI制作的短剧系列已在字节跳动旗下红果平台推出11季。2026年前10个月，中国发布约55万部短剧，其中超过94%由AI制作。",
-    "ko": "중국의 6명 팀이 AI로 만든 숏드라마 시리즈가 바이트댄스 훙궈 플랫폼에서 11개 시즌을 냈습니다. 2026년 1~10월 중국에서 약 55만 편의 숏드라마가 나왔고 94% 이상이 AI로 제작됐습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "21/12/2026",
-   "h": "08:00",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "t": {
-    "vi": "Ở Ấn Độ, app chiêm tinh vượt app hẹn hò nhờ AI",
-    "en": "In India, astrology apps overtake dating apps with help from AI",
-    "zh": "在印度，占星应用借助AI下载量超过约会应用",
-    "ko": "인도서 AI 덕에 점성술 앱이 데이팅 앱 추월"
-   },
-   "s": {
-    "vi": "Theo Sensor Tower, app chiêm tinh tại Ấn Độ đạt hơn 190 triệu lượt tải trong 11 tháng, tăng hơn gấp đôi, còn app hẹn hò giảm 15%. Hai app AI là Astro99 và Reva chiếm hơn nửa mức tăng trong quý 3.",
-    "en": "Per Sensor Tower, astrology apps in India passed 190 million downloads in 11 months, more than doubling, while dating apps fell 15%. Two AI apps, Astro99 and Reva, drove over half of Q3 growth.",
-    "zh": "据Sensor Tower数据，印度占星应用11个月下载量超过1.9亿次，增长逾一倍，约会应用则下降15%。AI应用Astro99和Reva贡献了第三季度一半以上的增长。",
-    "ko": "센서타워에 따르면 인도 점성술 앱은 11개월간 1억 9천만 회 이상 다운로드돼 두 배 넘게 늘었고 데이팅 앱은 15% 줄었습니다. AI 앱 Astro99와 Reva가 3분기 성장의 절반 이상을 차지했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "21/12/2026",
-   "h": "07:59",
-   "source": "GenK",
-   "url": "https://genk.vn/cam-tre-choi-game-qua-3-gio-moi-tuan-trung-quoc-bat-ngo-vi-70-phu-huynh-tu-quet-mat-ho-con-165261221072550049.chn",
-   "t": {
-    "vi": "Trung Quốc: 70% phụ huynh đồng ý quét mặt để quản lý giờ chơi game của con",
-    "en": "China: 70% of parents accept face scans to police kids' gaming time",
-    "zh": "中国：七成家长同意刷脸管理孩子游戏时间",
-    "ko": "중국 부모 70%, 자녀 게임 시간 관리 위해 얼굴 인증 동의"
-   },
-   "s": {
-    "vi": "Báo cáo bảo vệ trẻ vị thành niên 2026 cho thấy 71,6% trẻ tuân thủ giới hạn 3 giờ chơi game mỗi tuần. Phần lớn trẻ vượt giới hạn là nhờ mượn tài khoản hoặc giấy tờ của người lớn.",
-    "en": "China's 2026 minor-protection report shows 71.6% of minors stay within the three-hour weekly gaming limit. Most who exceed it use borrowed IDs or parents' accounts.",
-    "zh": "2026年未成年人保护报告显示，71.6%的未成年人遵守每周3小时游戏上限。超时者大多借用了成年人的身份或账号。",
-    "ko": "2026년 미성년자 보호 보고서에 따르면 71.6%가 주 3시간 게임 제한을 지켰습니다. 제한을 넘긴 경우 대부분 어른의 신분증이나 계정을 빌렸습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "21/12/2026",
-   "h": "04:48",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "t": {
-    "vi": "Đạo diễn 'Dune' khẳng định phim mới không dùng AI",
-    "en": "'Dune' director says there is no AI in the new film",
-    "zh": "《沙丘》导演称新片未使用AI",
-    "ko": "'듄' 감독 \"새 영화에 AI는 없다\""
-   },
-   "s": {
-    "vi": "Denis Villeneuve cho biết Dune phần ba chỉ dùng kỹ xảo máy tính truyền thống, không dùng AI tạo sinh. Phim vừa ra rạp cuối tuần này.",
-    "en": "Denis Villeneuve says Dune Part Three uses traditional computer graphics but no generative AI. The film opened this weekend.",
-    "zh": "维伦纽瓦表示，《沙丘3》只使用传统电脑特效，没有使用生成式AI。该片本周末上映。",
-    "ko": "드니 빌뇌브 감독은 듄 3편에 기존 컴퓨터 그래픽만 썼고 생성형 AI는 쓰지 않았다고 밝혔습니다. 영화는 이번 주말 개봉했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "21/12/2026",
-   "h": "03:06",
-   "source": "Trend & Ticker",
-   "url": "https://trendandticker.com/news/technology/2026-12-20/senate-chip-export-controls-overwatch-match-house-vote",
-   "t": {
-    "vi": "Thượng viện Mỹ nhất trí thông qua gói luật kiểm soát xuất khẩu chip AI",
-    "en": "US Senate unanimously passes AI chip export control package",
-    "zh": "美国参议院一致通过AI芯片出口管制法案包",
-    "ko": "미국 상원, AI 칩 수출 통제 법안 패키지 만장일치 통과"
-   },
-   "s": {
-    "vi": "Gói luật gồm ba dự luật, trong đó có yêu cầu chip xuất khẩu phải có cơ chế xác minh vị trí để tránh bị chuyển trái phép. Hạ viện dự kiến bỏ phiếu ngay trong tuần này.",
-    "en": "The package bundles three bills, including a requirement that exported chips carry location verification to prevent diversion. The House is expected to vote this week.",
-    "zh": "该法案包包含三项法案，其中要求出口芯片具备位置验证机制，以防被非法转运。众议院预计本周表决。",
-    "ko": "이 패키지는 세 개 법안을 묶은 것으로, 수출 칩에 위치 확인 기능을 넣어 불법 전용을 막도록 했습니다. 하원은 이번 주 표결할 예정입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "21/12/2026",
-   "h": "00:26",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "t": {
-    "vi": "Timothée Chalamet kêu gọi đặt rào chắn cho AI trên sóng SNL",
-    "en": "Timothée Chalamet closes SNL with a call for AI guardrails",
-    "zh": "甜茶在SNL节目结尾呼吁为AI设防护栏",
-    "ko": "티모시 샬라메, SNL 마무리에서 AI 안전장치 촉구"
-   },
-   "s": {
-    "vi": "Khi dẫn chương trình Saturday Night Live, nam diễn viên nói những người nắm quyền với AI cần đặt giới hạn cho công nghệ này. Phản ứng của khán giả trường quay khá trái chiều.",
-    "en": "Hosting Saturday Night Live, the actor said those empowered by AI need to put guardrails on it. The studio audience's reaction was mixed.",
-    "zh": "这位演员在主持《周六夜现场》时表示，掌握AI的人需要为其设置防护措施。现场观众反应不一。",
-    "ko": "샬라메는 SNL을 진행하며 AI를 가진 사람들이 안전장치를 마련해야 한다고 말했습니다. 방청객 반응은 엇갈렸습니다."
    }
   }
  ]
