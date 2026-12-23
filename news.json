@@ -2,6 +2,196 @@
  "updated": "23/12/2026",
  "items": [
   {
+   "cat": "news",
+   "d": "23/12/2026",
+   "h": "17:32",
+   "source": "Công Luận (theo Reuters, CNA)",
+   "url": "https://congluan.vn/tan-cong-mang-gia-tang-bo-dao-nha-dat-tinh-trang-bao-dong-post372164.html",
+   "t": {
+    "vi": "Bồ Đào Nha bật chế độ báo động vì tấn công mạng gia tăng",
+    "en": "Portugal raises cyber alert level as attacks surge",
+    "zh": "网络攻击激增，葡萄牙启动警戒状态",
+    "ko": "사이버 공격 급증에 포르투갈, 경보 단계 발령"
+   },
+   "s": {
+    "vi": "Chính phủ Bồ Đào Nha đưa văn phòng ứng phó khủng hoảng mạng lên mức 'Cảnh báo', sau khi các vụ tấn công tăng mạnh. Trước đó, trang web và ứng dụng của ngân hàng nhà nước Caixa Geral de Depósitos bị đánh sập ngày 20/12.",
+    "en": "Portugal's government moved its cyber crisis office to 'Alert' mode after a sharp rise in attacks. On 20 December, the website and app of state bank Caixa Geral de Depósitos were knocked offline.",
+    "zh": "葡萄牙政府在网络攻击大幅增加后，将网络危机办公室提升至“警戒”模式。12月20日，国有银行Caixa Geral de Depósitos的网站和应用曾遭攻击瘫痪。",
+    "ko": "포르투갈 정부는 공격이 급증하자 사이버 위기 대응 사무소를 '경보' 단계로 올렸다. 앞서 12월 20일 국영 은행 Caixa Geral de Depósitos의 웹사이트와 앱이 공격으로 마비됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "17:30",
+   "source": "GenK",
+   "url": "https://genk.vn/asus-nham-ngoi-so-1-may-tinh-doanh-nghiep-viet-nam-giua-con-bao-gia-linh-kien-165261223171931122.chn",
+   "t": {
+    "vi": "ASUS đặt mục tiêu số 1 máy tính doanh nghiệp tại Việt Nam",
+    "en": "ASUS targets top spot in Vietnam's business PC market",
+    "zh": "华硕目标成为越南企业电脑市场第一",
+    "ko": "ASUS, 베트남 기업용 PC 시장 1위 목표"
+   },
+   "s": {
+    "vi": "ASUS cho biết mảng máy tính doanh nghiệp tại Việt Nam dự kiến tăng 75% trong năm 2026, lên khoảng 149.000 máy, và đặt mục tiêu dẫn đầu thị trường vào năm 2027. Hãng cũng mở cửa hàng ASUS Business Store đầu tiên tại Hà Nội.",
+    "en": "ASUS expects its business PC segment in Vietnam to grow 75% in 2026 to about 149,000 units, aiming for market leadership by 2027. It also opened its first ASUS Business Store in Hanoi.",
+    "zh": "华硕预计2026年其越南企业电脑业务增长75%，达到约14.9万台，并计划在2027年成为市场第一。华硕还在河内开设了首家商用产品体验店。",
+    "ko": "ASUS는 베트남 기업용 PC 부문이 2026년 75% 성장해 약 14만 9천 대에 이를 것으로 보고, 2027년 시장 1위를 목표로 한다. 하노이에 첫 ASUS 비즈니스 스토어도 열었다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "23/12/2026",
+   "h": "16:29",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/cong-bo-10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-post1156383.vnp",
+   "t": {
+    "vi": "Công bố 10 sự kiện khoa học và công nghệ nổi bật năm 2026",
+    "en": "Vietnam names its top 10 science and technology events of 2026",
+    "zh": "越南公布2026年十大科技事件",
+    "ko": "베트남, 2026년 10대 과학기술 사건 발표"
+   },
+   "s": {
+    "vi": "Câu lạc bộ Nhà báo Khoa học và Công nghệ Việt Nam công bố 10 sự kiện nổi bật năm 2026, trong đó có chip bảo mật VGC v1.0 của Viettel và lễ khởi công tuyến cáp quang biển Việt Nam – Thái Lan – Singapore.",
+    "en": "Vietnam's science and technology journalists' club announced the top 10 events of 2026, including Viettel's VGC v1.0 security chip and the start of the Vietnam–Thailand–Singapore subsea cable.",
+    "zh": "越南科技记者俱乐部公布2026年十大科技事件，其中包括Viettel的VGC v1.0安全芯片，以及越南—泰国—新加坡海底光缆开工。",
+    "ko": "베트남 과학기술기자클럽이 2026년 10대 사건을 발표했다. Viettel의 VGC v1.0 보안 칩과 베트남-태국-싱가포르 해저 케이블 착공 등이 포함됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "16:25",
+   "source": "GenK",
+   "url": "https://genk.vn/con-khat-linh-kien-phoi-bay-mat-toi-cua-microsoft-165261223155515056.chn",
+   "t": {
+    "vi": "Giá RAM tăng buộc Microsoft tối ưu Windows 11 cho máy 8 GB",
+    "en": "Rising RAM prices push Microsoft to optimize Windows 11 for 8GB PCs",
+    "zh": "内存涨价促使微软为8GB电脑优化Windows 11",
+    "ko": "RAM 가격 상승에 MS, 8GB PC용 윈도우 11 최적화"
+   },
+   "s": {
+    "vi": "Khi giá bộ nhớ tăng vọt, Microsoft công bố tối ưu Windows 11 cho máy 8 GB RAM, giúp phản hồi nhanh hơn tới 20%. Bài viết đặt câu hỏi vì sao việc này chỉ đến sau khi giá linh kiện tăng.",
+    "en": "As memory prices soar, Microsoft says it has optimized Windows 11 for 8GB RAM PCs, with up to 20% better responsiveness. The article asks why this came only after component prices spiked.",
+    "zh": "随着内存价格飙升，微软表示已为8GB内存电脑优化Windows 11，响应速度最高提升20%。文章质疑为何直到零件涨价后才这样做。",
+    "ko": "메모리 가격이 치솟자 MS는 8GB RAM PC용으로 윈도우 11을 최적화해 반응 속도를 최대 20% 높였다고 밝혔다. 기사는 왜 부품 가격이 오른 뒤에야 이런 조치가 나왔는지 묻는다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "23/12/2026",
+   "h": "16:24",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/nu-chien-si-robot-ai-huong-dan-nguoi-dan-lam-thu-tuc-tai-cong-an-ninh-binh-100261223155332772.htm",
+   "t": {
+    "vi": "Công an Ninh Bình dùng robot AI hướng dẫn người dân làm thủ tục",
+    "en": "Ninh Binh police deploy an AI robot to guide residents through paperwork",
+    "zh": "宁平省公安启用AI机器人指导民众办理手续",
+    "ko": "닌빈성 공안, AI 로봇으로 민원 절차 안내"
+   },
+   "s": {
+    "vi": "Công an tỉnh Ninh Bình đưa vào hoạt động robot AI hình người, có thể trò chuyện và hướng dẫn người dân tra cứu, nộp hồ sơ trực tuyến. Robot làm việc tại bộ phận một cửa mới với 10 quầy, phục vụ 5 lĩnh vực như xuất nhập cảnh và giao thông.",
+    "en": "Ninh Binh provincial police launched a humanoid AI robot that talks with residents and guides them through online filing. It works at a new one-stop desk with 10 counters covering five areas, including immigration and traffic.",
+    "zh": "宁平省公安启用一款人形AI机器人，可与民众交谈并指导其在线查询和提交材料。机器人在新设的一站式窗口工作，共10个柜台，涵盖出入境、交通等五个领域。",
+    "ko": "닌빈성 공안은 주민과 대화하며 온라인 민원 조회·접수를 안내하는 휴머노이드 AI 로봇을 도입했다. 로봇은 출입국, 교통 등 5개 분야를 담당하는 10개 창구의 새 원스톱 창구에서 일한다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "23/12/2026",
+   "h": "15:47",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/cong-an-tphcm-bat-chu-kenh-tiktok-tam-hoang-phong-sat-185261223153523891.htm",
+   "t": {
+    "vi": "TP.HCM bắt chủ kênh TikTok 'Tam Hoàng (Phong Sát)' vì câu view bằng hình ảnh giang hồ",
+    "en": "HCMC police arrest owner of TikTok channel promoting a gangster image",
+    "zh": "胡志明市警方逮捕宣扬黑帮形象的TikTok账号主",
+    "ko": "호치민시 경찰, 조폭 이미지로 조회수 끈 틱톡 계정주 체포"
+   },
+   "s": {
+    "vi": "Công an TP.HCM khởi tố, bắt người điều hành tài khoản TikTok 'Tam Hoàng (Phong Sát)', kênh đăng video cổ xúy lối sống giang hồ, bạo lực. Tài khoản có hơn 22.000 người theo dõi và 223.000 lượt thích.",
+    "en": "Ho Chi Minh City police charged and arrested the operator of the TikTok account 'Tam Hoang (Phong Sat)', which posted videos glorifying a violent gangster lifestyle. The account had over 22,000 followers and 223,000 likes.",
+    "zh": "胡志明市警方起诉并逮捕了TikTok账号“Tam Hoàng (Phong Sát)”的运营者，该账号发布宣扬暴力黑帮生活方式的视频，拥有超过2.2万粉丝和22.3万点赞。",
+    "ko": "호치민시 경찰은 폭력적인 조폭 생활을 미화하는 영상을 올린 틱톡 계정 'Tam Hoàng (Phong Sát)' 운영자를 기소·체포했다. 계정 팔로워는 2만 2천여 명, 좋아요는 22만 3천 개였다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "23/12/2026",
+   "h": "09:01",
+   "source": "GenK",
+   "url": "https://genk.vn/5-nam-cong-suc-bi-danh-cap-chi-voi-11-usd-va-20-phut-nha-lam-game-cay-dang-tuyen-bo-bo-nghe-vi-ai-165261223010139464.chn",
+   "t": {
+    "vi": "Nhà làm game độc lập bỏ nghề vì game bị sao chép bằng AI",
+    "en": "Indie developer quits games after AI-made copy of their work",
+    "zh": "独立游戏开发者因作品被AI复制而宣布退行",
+    "ko": "AI로 게임 복제당한 인디 개발자, 업계 떠나기로"
+   },
+   "s": {
+    "vi": "Nhà phát triển Rozz Games cho biết sẽ rời ngành game vào tháng 2/2027, sau khi tựa game làm suốt 5 năm bị người khác sao chép bằng ChatGPT chỉ với khoảng 11 USD trong 20 phút.",
+    "en": "The developer behind Rozz Games says they will leave the industry in February 2027, after a game built over five years was copied with ChatGPT for about $11 in 20 minutes.",
+    "zh": "Rozz Games的开发者表示将于2027年2月离开游戏行业，因为其耗时五年开发的游戏被他人用ChatGPT花约11美元、20分钟复制。",
+    "ko": "Rozz Games 개발자는 5년간 만든 게임이 ChatGPT로 약 11달러, 20분 만에 복제되자 2027년 2월 업계를 떠나겠다고 밝혔다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "23/12/2026",
+   "h": "08:52",
+   "source": "Newsy Today",
+   "url": "https://www.newsy-today.com/judge-approves-teens-addiction-settlement-meta-google-tiktok-snap/",
+   "t": {
+    "vi": "Tòa Los Angeles duyệt thỏa thuận vụ thiếu niên kiện Meta, Google, TikTok, Snap vì nghiện mạng xã hội",
+    "en": "LA judge approves teen's social media addiction settlement with Meta, Google, TikTok, Snap",
+    "zh": "洛杉矶法官批准青少年起诉Meta、谷歌、TikTok、Snap成瘾案和解",
+    "ko": "LA 법원, 메타·구글·틱톡·스냅 상대 청소년 SNS 중독 소송 합의 승인"
+   },
+   "s": {
+    "vi": "Thẩm phán Los Angeles đã phê duyệt thỏa thuận dàn xếp vụ kiện của một thiếu niên 16 tuổi cáo buộc các nền tảng gây nghiện. Số tiền dàn xếp vẫn được giữ kín trong hồ sơ tòa.",
+    "en": "A Los Angeles judge approved a settlement in a 16-year-old's lawsuit accusing the platforms of fostering addiction. The settlement amounts remain redacted in court filings.",
+    "zh": "洛杉矶一名法官批准了一名16岁青少年指控平台致瘾诉讼的和解协议，和解金额在法庭文件中仍被隐去。",
+    "ko": "로스앤젤레스 법원이 플랫폼이 중독을 유발했다며 16세 청소년이 낸 소송의 합의를 승인했다. 합의 금액은 법원 문서에서 비공개 처리됐다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "23/12/2026",
+   "h": "04:13",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "t": {
+    "vi": "Mặt dây chuyền AI Friend làm việc vặt, giá 999 USD mỗi tháng",
+    "en": "Friend's AI pendant now runs errands for $999 a month",
+    "zh": "Friend AI吊坠可代办杂事，月费999美元",
+    "ko": "Friend AI 펜던트, 심부름 기능 추가…월 999달러"
+   },
+   "s": {
+    "vi": "Startup Friend biến mặt dây chuyền AI thành trợ lý có thể duyệt web và mua hàng thay người dùng. Người sở hữu thiết bị sẽ trả 999 USD mỗi tháng, còn bản chatbot web có 50 tin nhắn miễn phí rồi thu 199 USD mỗi tháng.",
+    "en": "Startup Friend is turning its AI pendant into an agent that can browse the web and make purchases. Pendant owners will pay $999 a month, while the web chatbot gets 50 free messages before costing $199 a month.",
+    "zh": "初创公司Friend将其AI吊坠改造成可浏览网页、代为购物的智能体。吊坠用户每月需付999美元，网页聊天机器人则提供50条免费消息，之后每月199美元。",
+    "ko": "스타트업 Friend는 AI 펜던트를 웹 검색과 구매를 대신하는 에이전트로 바꾼다. 펜던트 사용자는 월 999달러를 내고, 웹 챗봇은 50개 무료 메시지 이후 월 199달러다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "23/12/2026",
+   "h": "03:56",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
+   "t": {
+    "vi": "Startup Thượng Hải AetherQuist gọi vốn 14 triệu USD làm chip truyền dữ liệu cho AI",
+    "en": "Shanghai's AetherQuist raises $14M seed for AI data-link chips",
+    "zh": "上海AetherQuist获约1400万美元种子轮融资，研发AI数据互连芯片",
+    "ko": "상하이 AetherQuist, AI 데이터 연결 칩으로 1,400만 달러 시드 투자 유치"
+   },
+   "s": {
+    "vi": "AetherQuist huy động gần 100 triệu nhân dân tệ, khoảng 14 triệu USD, để phát triển chip chuyên truyền dữ liệu giữa các bộ xử lý AI qua cáp đồng hoặc cáp quang. Các thông số tốc độ hiện mới là thiết kế, chưa qua thử nghiệm.",
+    "en": "AetherQuist raised nearly 100 million yuan, about $14 million, to build chips that move data between AI processors over copper or optical links. Its speed figures are design targets, not tested results.",
+    "zh": "AetherQuist融资近1亿元人民币（约1400万美元），研发通过铜缆或光纤在AI处理器之间传输数据的芯片。其速度指标仍为设计目标，尚未经过测试。",
+    "ko": "AetherQuist는 약 1억 위안(약 1,400만 달러)을 유치해 구리선이나 광케이블로 AI 프로세서 간 데이터를 옮기는 칩을 개발한다. 속도 수치는 아직 설계 목표다."
+   }
+  },
+  {
    "cat": "trend",
    "d": "23/12/2026",
    "h": "03:43",
@@ -37,6 +227,25 @@
     "en": "On Starship's 16th test flight, the Super Heavy booster returned to the Starbase tower in Texas, and the ship came down on the same tower the next day. Elon Musk said both are in good shape and will fly again.",
     "zh": "在星舰第16次试飞中，超重型助推器返回得州星际基地发射塔，飞船次日也降落在同一座塔上。马斯克表示两者状况良好，将再次使用。",
     "ko": "스타십 16차 시험비행에서 슈퍼헤비 부스터가 텍사스 스타베이스 발사탑으로 돌아왔고, 우주선도 다음 날 같은 탑에 내려앉았다. 일론 머스크는 둘 다 상태가 좋아 재사용할 것이라고 밝혔다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "23/12/2026",
+   "h": "02:58",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+   "t": {
+    "vi": "OpenAI đưa GPT-6.3 Astra và công cụ tìm kiếm mới vào ChatGPT cho ngành tài chính",
+    "en": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+    "zh": "OpenAI为金融版ChatGPT加入GPT-6.3 Astra和新搜索",
+    "ko": "오픈AI, 금융용 ChatGPT에 GPT-6.3 Astra와 새 검색 추가"
+   },
+   "s": {
+    "vi": "OpenAI bổ sung mô hình GPT-6.3 Astra và công cụ tìm kiếm báo cáo tài chính mới vào ChatGPT cho dịch vụ tài chính. Theo bài kiểm tra do chính OpenAI thực hiện, mô hình đạt điểm trung bình 50,9% trên 56 tác vụ ngân hàng đầu tư.",
+    "en": "OpenAI added its GPT-6.3 Astra model and a rebuilt search over financial filings to ChatGPT for Financial Services. In OpenAI's own test of 56 investment banking tasks, the model averaged 50.9%.",
+    "zh": "OpenAI为金融服务版ChatGPT加入GPT-6.3 Astra模型和重建的财报搜索功能。在OpenAI自行设计的56项投行任务测试中，该模型平均得分50.9%。",
+    "ko": "오픈AI는 금융 서비스용 ChatGPT에 GPT-6.3 Astra 모델과 재구축한 재무 공시 검색을 추가했다. 오픈AI 자체 시험에서 이 모델은 투자은행 업무 56개 과제 평균 50.9%를 기록했다."
    }
   },
   {
@@ -154,6 +363,44 @@
    }
   },
   {
+   "cat": "news",
+   "d": "22/12/2026",
+   "h": "17:42",
+   "source": "GenK (theo Đời sống & Pháp luật)",
+   "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+   "t": {
+    "vi": "Quốc hội Mỹ thông qua gói luật siết xuất khẩu chip AI",
+    "en": "US Congress passes sweeping AI chip export control package",
+    "zh": "美国国会通过AI芯片出口管制法案组合",
+    "ko": "미 의회, AI 칩 수출 통제 법안 패키지 통과"
+   },
+   "s": {
+    "vi": "Sau Thượng viện, Hạ viện Mỹ bỏ phiếu 331-0 thông qua gói năm dự luật, gồm yêu cầu chip xuất khẩu phải có tính năng xác minh vị trí và siết dịch vụ bảo trì máy làm chip. Văn bản đã được chuyển tới Tổng thống Trump để ký.",
+    "en": "Following the Senate, the US House voted 331-0 for a five-bill package that includes location verification on exported chips and tighter rules on servicing chipmaking tools. It now goes to President Trump for signature.",
+    "zh": "继参议院之后，美国众议院以331票对0票通过五项法案组合，要求出口芯片具备位置验证功能，并收紧芯片制造设备的维护服务。法案已提交特朗普总统签署。",
+    "ko": "상원에 이어 미 하원이 331대 0으로 5개 법안 패키지를 통과시켰다. 수출 칩의 위치 확인 기능 의무화와 반도체 장비 유지보수 규제 강화가 담겼으며, 트럼프 대통령의 서명만 남았다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "17:17",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/ket-noi-du-lieu-tao-nen-tang-cho-quan-tri-thong-minh-post1413142.html",
+   "t": {
+    "vi": "Cần Thơ đề xuất kho dữ liệu mã nguồn mở cho quản trị thông minh",
+    "en": "Can Tho proposes an open-source data platform for smart governance",
+    "zh": "芹苴提出以开源数据平台支撑智慧治理",
+    "ko": "껀터, 스마트 행정 위한 오픈소스 데이터 플랫폼 제안"
+   },
+   "s": {
+    "vi": "Hội thảo của Sở Khoa học và Công nghệ Cần Thơ cùng Đại học Cần Thơ giới thiệu mô hình Data Lakehouse dùng chung, với các ứng dụng thử như AI trích xuất chỉ số từ báo cáo PDF. Giải pháp mã nguồn mở được cho là tiết kiệm khoảng 45% chi phí sau năm năm.",
+    "en": "A workshop by Can Tho's science department and Can Tho University presented a shared data lakehouse, with pilots such as AI pulling indicators from PDF reports. The open-source approach is said to save about 45% over five years.",
+    "zh": "芹苴科技厅与芹苴大学举办研讨会，介绍共享“数据湖仓”模式，并试点用AI从PDF报告中提取指标。开源方案据称五年可节省约45%成本。",
+    "ko": "껀터 과학기술국과 껀터대학교는 세미나에서 공용 데이터 레이크하우스 모델과 PDF 보고서에서 지표를 뽑아내는 AI 등 시범 사례를 소개했다. 오픈소스 방식으로 5년간 약 45%를 절감할 수 있다고 밝혔다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "22/12/2026",
    "h": "15:35",
@@ -170,6 +417,25 @@
     "en": "The iOS and iPadOS 27.3.1 update fixes a serious flaw in the backup component that could let attackers run malicious code. Apple says it may have been exploited in targeted attacks, so iPhone 11 and newer users should update now.",
     "zh": "iOS和iPadOS 27.3.1更新修复了备份组件中的严重漏洞，攻击者可借此运行恶意代码。苹果称该漏洞可能已被用于定向攻击，iPhone 11及更新机型用户应尽快更新。",
     "ko": "iOS·iPadOS 27.3.1 업데이트는 공격자가 악성 코드를 실행할 수 있는 백업 구성요소의 심각한 결함을 고친다. 애플은 표적 공격에 악용됐을 수 있다며 아이폰 11 이상 사용자는 바로 업데이트하라고 권했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "22/12/2026",
+   "h": "14:46",
+   "source": "Vietstock (qua Investing.com Việt Nam)",
+   "url": "https://vn.investing.com/news/economy-news/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-so-voi-nam-truoc-2790897",
+   "t": {
+    "vi": "Doanh thu công nghiệp công nghệ số Việt Nam năm 2026 ước đạt 327 tỷ USD",
+    "en": "Vietnam's digital tech industry revenue estimated at $327 billion in 2026",
+    "zh": "越南2026年数字技术产业收入预计达3270亿美元",
+    "ko": "베트남 디지털 기술 산업 2026년 매출 3,270억 달러 추정"
+   },
+   "s": {
+    "vi": "Theo hội nghị tổng kết của Bộ Khoa học và Công nghệ, doanh thu ngành tăng khoảng 52% so với năm trước. Cả nước có hơn 83.000 doanh nghiệp công nghệ số.",
+    "en": "According to the Ministry of Science and Technology's year-end review, sector revenue rose about 52% year on year. Vietnam now has more than 83,000 digital technology firms.",
+    "zh": "据越南科技部年终总结会议，该行业收入同比增长约52%。全国数字技术企业已超过8.3万家。",
+    "ko": "과학기술부 연말 결산 회의에 따르면 업계 매출은 전년 대비 약 52% 늘었다. 베트남의 디지털 기술 기업은 8만 3천 곳을 넘었다."
    }
   },
   {
@@ -211,96 +477,22 @@
    }
   },
   {
-   "cat": "news",
+   "cat": "social",
    "d": "22/12/2026",
-   "h": "17:42",
-   "source": "GenK (theo Đời sống & Pháp luật)",
-   "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+   "h": "12:50",
+   "source": "The Korea Times",
+   "url": "https://koreatimes.co.kr/opinion/20261222/youtube-and-tiktok-should-get-on-board-with-teen-safety-restrictions",
    "t": {
-    "vi": "Quốc hội Mỹ thông qua gói luật siết xuất khẩu chip AI",
-    "en": "US Congress passes sweeping AI chip export control package",
-    "zh": "美国国会通过AI芯片出口管制法案组合",
-    "ko": "미 의회, AI 칩 수출 통제 법안 패키지 통과"
+    "vi": "Báo chí kêu gọi YouTube và TikTok áp giới hạn an toàn cho thiếu niên như Meta",
+    "en": "Editorial urges YouTube and TikTok to match Meta's teen safety limits",
+    "zh": "社论呼吁YouTube和TikTok跟进Meta的青少年保护限制",
+    "ko": "사설, 유튜브·틱톡에 메타 수준의 청소년 보호 제한 촉구"
    },
    "s": {
-    "vi": "Sau Thượng viện, Hạ viện Mỹ bỏ phiếu 331-0 thông qua gói năm dự luật, gồm yêu cầu chip xuất khẩu phải có tính năng xác minh vị trí và siết dịch vụ bảo trì máy làm chip. Văn bản đã được chuyển tới Tổng thống Trump để ký.",
-    "en": "Following the Senate, the US House voted 331-0 for a five-bill package that includes location verification on exported chips and tighter rules on servicing chipmaking tools. It now goes to President Trump for signature.",
-    "zh": "继参议院之后，美国众议院以331票对0票通过五项法案组合，要求出口芯片具备位置验证功能，并收紧芯片制造设备的维护服务。法案已提交特朗普总统签署。",
-    "ko": "상원에 이어 미 하원이 331대 0으로 5개 법안 패키지를 통과시켰다. 수출 칩의 위치 확인 기능 의무화와 반도체 장비 유지보수 규제 강화가 담겼으며, 트럼프 대통령의 서명만 남았다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "source": "Phemex News (theo PANews)",
-   "url": "https://phemex.com/news/article/moonshot-ai-launches-kimi-k32-flash-with-1mtoken-context-native-image-and-video-support-107293",
-   "t": {
-    "vi": "Moonshot AI ra mắt Kimi K3.2 Flash với ngữ cảnh 1 triệu token",
-    "en": "Moonshot AI launches Kimi K3.2 Flash with a 1M-token context",
-    "zh": "月之暗面发布Kimi K3.2 Flash，支持百万token上下文",
-    "ko": "문샷 AI, 100만 토큰 문맥의 Kimi K3.2 Flash 출시"
-   },
-   "s": {
-    "vi": "Mô hình Flash đầu tiên của Moonshot hỗ trợ ngữ cảnh 1 triệu token, hiểu cả ảnh và video, đang được đưa lên ứng dụng Kimi. API và trọng số mở sẽ có trong vài tuần tới, mô hình được tối ưu cho chip nội địa Trung Quốc như Huawei Ascend.",
-    "en": "Moonshot's first Flash model offers a 1M-token context with native image and video input and is rolling out in the Kimi apps. The API and open weights are due in the coming weeks, and it is tuned for Chinese chips such as Huawei Ascend.",
-    "zh": "月之暗面首款Flash模型支持百万token上下文，原生理解图像和视频，正在Kimi应用中上线。API和开放权重将在未来几周推出，并针对华为昇腾等国产芯片优化。",
-    "ko": "문샷의 첫 Flash 모델은 100만 토큰 문맥과 이미지·영상 입력을 지원하며 Kimi 앱에 배포되고 있다. API와 공개 가중치는 수주 내 나오며, 화웨이 어센드 등 중국산 칩에 최적화됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "source": "Al Jazeera (theo AFP, Reuters)",
-   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-   "t": {
-    "vi": "Anthropic cập nhật 'hiến pháp' của Claude để hạn chế lạm dụng AI",
-    "en": "Anthropic updates Claude's 'constitution' to curb AI misuse",
-    "zh": "Anthropic更新Claude“宪法”以遏制AI滥用",
-    "ko": "앤트로픽, AI 오용 막기 위해 Claude '헌법' 개정"
-   },
-   "s": {
-    "vi": "Bản sửa đổi đặt quy tắc khi Claude làm việc với các tác tử AI khác: gắn cờ chỉ dẫn đáng ngờ, báo cáo hành vi trái phép và xin con người duyệt trước các thao tác có thể gây hại.",
-    "en": "The revision sets rules for how Claude works with other AI agents: flag suspicious instructions, report unauthorised behaviour and seek human approval before potentially destructive actions.",
-    "zh": "修订版规定了Claude与其他AI代理协作时的规则：标记可疑指令、报告未经授权的行为，并在执行可能有破坏性的操作前征得人类批准。",
-    "ko": "개정안은 Claude가 다른 AI 에이전트와 협업할 때 의심스러운 지시를 표시하고, 무단 행위를 보고하며, 위험할 수 있는 작업 전에 사람의 승인을 받도록 규정했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "14:46",
-   "source": "Vietstock (qua Investing.com Việt Nam)",
-   "url": "https://vn.investing.com/news/economy-news/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-so-voi-nam-truoc-2790897",
-   "t": {
-    "vi": "Doanh thu công nghiệp công nghệ số Việt Nam năm 2026 ước đạt 327 tỷ USD",
-    "en": "Vietnam's digital tech industry revenue estimated at $327 billion in 2026",
-    "zh": "越南2026年数字技术产业收入预计达3270亿美元",
-    "ko": "베트남 디지털 기술 산업 2026년 매출 3,270억 달러 추정"
-   },
-   "s": {
-    "vi": "Theo hội nghị tổng kết của Bộ Khoa học và Công nghệ, doanh thu ngành tăng khoảng 52% so với năm trước. Cả nước có hơn 83.000 doanh nghiệp công nghệ số.",
-    "en": "According to the Ministry of Science and Technology's year-end review, sector revenue rose about 52% year on year. Vietnam now has more than 83,000 digital technology firms.",
-    "zh": "据越南科技部年终总结会议，该行业收入同比增长约52%。全国数字技术企业已超过8.3万家。",
-    "ko": "과학기술부 연말 결산 회의에 따르면 업계 매출은 전년 대비 약 52% 늘었다. 베트남의 디지털 기술 기업은 8만 3천 곳을 넘었다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "17:17",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/ket-noi-du-lieu-tao-nen-tang-cho-quan-tri-thong-minh-post1413142.html",
-   "t": {
-    "vi": "Cần Thơ đề xuất kho dữ liệu mã nguồn mở cho quản trị thông minh",
-    "en": "Can Tho proposes an open-source data platform for smart governance",
-    "zh": "芹苴提出以开源数据平台支撑智慧治理",
-    "ko": "껀터, 스마트 행정 위한 오픈소스 데이터 플랫폼 제안"
-   },
-   "s": {
-    "vi": "Hội thảo của Sở Khoa học và Công nghệ Cần Thơ cùng Đại học Cần Thơ giới thiệu mô hình Data Lakehouse dùng chung, với các ứng dụng thử như AI trích xuất chỉ số từ báo cáo PDF. Giải pháp mã nguồn mở được cho là tiết kiệm khoảng 45% chi phí sau năm năm.",
-    "en": "A workshop by Can Tho's science department and Can Tho University presented a shared data lakehouse, with pilots such as AI pulling indicators from PDF reports. The open-source approach is said to save about 45% over five years.",
-    "zh": "芹苴科技厅与芹苴大学举办研讨会，介绍共享“数据湖仓”模式，并试点用AI从PDF报告中提取指标。开源方案据称五年可节省约45%成本。",
-    "ko": "껀터 과학기술국과 껀터대학교는 세미나에서 공용 데이터 레이크하우스 모델과 PDF 보고서에서 지표를 뽑아내는 AI 등 시범 사례를 소개했다. 오픈소스 방식으로 5년간 약 45%를 절감할 수 있다고 밝혔다."
+    "vi": "Meta đã áp giới hạn hai giờ mỗi ngày và chặn truy cập từ nửa đêm đến 6 giờ sáng cho tài khoản thiếu niên. Theo thỏa thuận dàn xếp, 5,3 tỷ USD trong khoản chi trả của Meta phụ thuộc vào việc TikTok và YouTube làm theo.",
+    "en": "Meta now limits teen accounts to two hours a day and blocks access from midnight to 6 a.m. Under its settlement, $5.3 billion of Meta's payout depends on TikTok and YouTube adopting similar steps.",
+    "zh": "Meta已为青少年账户设定每日两小时上限，并在午夜至早上6点禁止访问。根据和解协议，Meta赔付中的53亿美元取决于TikTok和YouTube是否采取类似措施。",
+    "ko": "메타는 청소년 계정에 하루 2시간 제한과 자정~오전 6시 접속 차단을 적용했다. 합의에 따라 메타 지급액 중 53억 달러는 틱톡과 유튜브의 유사 조치 도입 여부에 달려 있다."
    }
   },
   {
@@ -320,43 +512,6 @@
     "en": "At its year-end conference on 22 December, the ministry said Vietnam ranks 43rd of 139 in the Global Innovation Index. The 2027 science and technology budget is estimated at about 120 trillion dong.",
     "zh": "在12月22日上午的总结会议上，该部表示越南在全球创新指数中排名139个经济体中的第43位。2027年科技预算预计约120万亿越南盾。",
     "ko": "12월 22일 오전 결산 회의에서 과기부는 베트남이 글로벌 혁신지수에서 139개국 중 43위라고 밝혔다. 2027년 과학기술 예산은 약 120조 동으로 예상된다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "source": "Reuters (qua Investing.com)",
-   "url": "https://investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
-   "t": {
-    "vi": "Italy mở rộng truy thu thuế VAT sang Spotify, TikTok và Google",
-    "en": "Italy widens VAT crackdown to Spotify, TikTok and Google",
-    "zh": "意大利将增值税追缴扩大至Spotify、TikTok和谷歌",
-    "ko": "이탈리아, 부가세 단속을 스포티파이·틱톡·구글로 확대"
-   },
-   "s": {
-    "vi": "Theo các nguồn tin, Italy đang truy thu VAT với lập luận dữ liệu người dùng là một dạng thanh toán, sau khi đã nhắm tới Meta, X và LinkedIn. TikTok bị đề nghị khoảng 11,6 triệu euro, Spotify khoảng 93 triệu euro.",
-    "en": "Sources say Italy is pursuing unpaid VAT after already targeting Meta, X and LinkedIn. TikTok faces a preliminary claim of about €11.6 million and Spotify about €93 million.",
-    "zh": "知情人士称，意大利在已针对Meta、X和领英之后，继续追缴增值税。TikTok面临约1160万欧元的初步追缴，Spotify约9300万欧元。",
-    "ko": "소식통에 따르면 이탈리아는 메타, X, 링크드인에 이어 미납 부가세 추징에 나섰다. 틱톡은 약 1,160만 유로, 스포티파이는 약 9,300만 유로를 요구받고 있다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "12:50",
-   "source": "The Korea Times",
-   "url": "https://koreatimes.co.kr/opinion/20261222/youtube-and-tiktok-should-get-on-board-with-teen-safety-restrictions",
-   "t": {
-    "vi": "Báo chí kêu gọi YouTube và TikTok áp giới hạn an toàn cho thiếu niên như Meta",
-    "en": "Editorial urges YouTube and TikTok to match Meta's teen safety limits",
-    "zh": "社论呼吁YouTube和TikTok跟进Meta的青少年保护限制",
-    "ko": "사설, 유튜브·틱톡에 메타 수준의 청소년 보호 제한 촉구"
-   },
-   "s": {
-    "vi": "Meta đã áp giới hạn hai giờ mỗi ngày và chặn truy cập từ nửa đêm đến 6 giờ sáng cho tài khoản thiếu niên. Theo thỏa thuận dàn xếp, 5,3 tỷ USD trong khoản chi trả của Meta phụ thuộc vào việc TikTok và YouTube làm theo.",
-    "en": "Meta now limits teen accounts to two hours a day and blocks access from midnight to 6 a.m. Under its settlement, $5.3 billion of Meta's payout depends on TikTok and YouTube adopting similar steps.",
-    "zh": "Meta已为青少年账户设定每日两小时上限，并在午夜至早上6点禁止访问。根据和解协议，Meta赔付中的53亿美元取决于TikTok和YouTube是否采取类似措施。",
-    "ko": "메타는 청소년 계정에 하루 2시간 제한과 자정~오전 6시 접속 차단을 적용했다. 합의에 따라 메타 지급액 중 53억 달러는 틱톡과 유튜브의 유사 조치 도입 여부에 달려 있다."
    }
   },
   {
@@ -509,6 +664,60 @@
     "en": "Proton Translate supports 75 languages for text, images and documents, powered by the Lumo AI assistant. Proton says it keeps no server logs and does not train AI on user data.",
     "zh": "Proton Translate支持75种语言的文本、图片和文档翻译，由Lumo AI助手驱动。Proton表示不保存服务器日志，也不使用用户数据训练AI。",
     "ko": "프로톤 번역은 루모 AI 비서를 기반으로 텍스트, 이미지, 문서를 75개 언어로 번역합니다. 프로톤은 서버 로그를 남기지 않고 사용자 데이터로 AI를 학습하지 않는다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "source": "Phemex News (theo PANews)",
+   "url": "https://phemex.com/news/article/moonshot-ai-launches-kimi-k32-flash-with-1mtoken-context-native-image-and-video-support-107293",
+   "t": {
+    "vi": "Moonshot AI ra mắt Kimi K3.2 Flash với ngữ cảnh 1 triệu token",
+    "en": "Moonshot AI launches Kimi K3.2 Flash with a 1M-token context",
+    "zh": "月之暗面发布Kimi K3.2 Flash，支持百万token上下文",
+    "ko": "문샷 AI, 100만 토큰 문맥의 Kimi K3.2 Flash 출시"
+   },
+   "s": {
+    "vi": "Mô hình Flash đầu tiên của Moonshot hỗ trợ ngữ cảnh 1 triệu token, hiểu cả ảnh và video, đang được đưa lên ứng dụng Kimi. API và trọng số mở sẽ có trong vài tuần tới, mô hình được tối ưu cho chip nội địa Trung Quốc như Huawei Ascend.",
+    "en": "Moonshot's first Flash model offers a 1M-token context with native image and video input and is rolling out in the Kimi apps. The API and open weights are due in the coming weeks, and it is tuned for Chinese chips such as Huawei Ascend.",
+    "zh": "月之暗面首款Flash模型支持百万token上下文，原生理解图像和视频，正在Kimi应用中上线。API和开放权重将在未来几周推出，并针对华为昇腾等国产芯片优化。",
+    "ko": "문샷의 첫 Flash 모델은 100만 토큰 문맥과 이미지·영상 입력을 지원하며 Kimi 앱에 배포되고 있다. API와 공개 가중치는 수주 내 나오며, 화웨이 어센드 등 중국산 칩에 최적화됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "22/12/2026",
+   "source": "Al Jazeera (theo AFP, Reuters)",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+   "t": {
+    "vi": "Anthropic cập nhật 'hiến pháp' của Claude để hạn chế lạm dụng AI",
+    "en": "Anthropic updates Claude's 'constitution' to curb AI misuse",
+    "zh": "Anthropic更新Claude“宪法”以遏制AI滥用",
+    "ko": "앤트로픽, AI 오용 막기 위해 Claude '헌법' 개정"
+   },
+   "s": {
+    "vi": "Bản sửa đổi đặt quy tắc khi Claude làm việc với các tác tử AI khác: gắn cờ chỉ dẫn đáng ngờ, báo cáo hành vi trái phép và xin con người duyệt trước các thao tác có thể gây hại.",
+    "en": "The revision sets rules for how Claude works with other AI agents: flag suspicious instructions, report unauthorised behaviour and seek human approval before potentially destructive actions.",
+    "zh": "修订版规定了Claude与其他AI代理协作时的规则：标记可疑指令、报告未经授权的行为，并在执行可能有破坏性的操作前征得人类批准。",
+    "ko": "개정안은 Claude가 다른 AI 에이전트와 협업할 때 의심스러운 지시를 표시하고, 무단 행위를 보고하며, 위험할 수 있는 작업 전에 사람의 승인을 받도록 규정했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "22/12/2026",
+   "source": "Reuters (qua Investing.com)",
+   "url": "https://investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
+   "t": {
+    "vi": "Italy mở rộng truy thu thuế VAT sang Spotify, TikTok và Google",
+    "en": "Italy widens VAT crackdown to Spotify, TikTok and Google",
+    "zh": "意大利将增值税追缴扩大至Spotify、TikTok和谷歌",
+    "ko": "이탈리아, 부가세 단속을 스포티파이·틱톡·구글로 확대"
+   },
+   "s": {
+    "vi": "Theo các nguồn tin, Italy đang truy thu VAT với lập luận dữ liệu người dùng là một dạng thanh toán, sau khi đã nhắm tới Meta, X và LinkedIn. TikTok bị đề nghị khoảng 11,6 triệu euro, Spotify khoảng 93 triệu euro.",
+    "en": "Sources say Italy is pursuing unpaid VAT after already targeting Meta, X and LinkedIn. TikTok faces a preliminary claim of about €11.6 million and Spotify about €93 million.",
+    "zh": "知情人士称，意大利在已针对Meta、X和领英之后，继续追缴增值税。TikTok面临约1160万欧元的初步追缴，Spotify约9300万欧元。",
+    "ko": "소식통에 따르면 이탈리아는 메타, X, 링크드인에 이어 미납 부가세 추징에 나섰다. 틱톡은 약 1,160만 유로, 스포티파이는 약 9,300만 유로를 요구받고 있다."
    }
   },
   {
@@ -685,77 +894,20 @@
   {
    "cat": "trend",
    "d": "21/12/2026",
-   "h": "00:26",
+   "h": "04:48",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "t": {
-    "vi": "Timothée Chalamet kêu gọi đặt rào chắn cho AI trên sóng SNL",
-    "en": "Timothée Chalamet closes SNL with a call for AI guardrails",
-    "zh": "甜茶在SNL节目结尾呼吁为AI设防护栏",
-    "ko": "티모시 샬라메, SNL 마무리에서 AI 안전장치 촉구"
+    "vi": "Đạo diễn 'Dune' khẳng định phim mới không dùng AI",
+    "en": "'Dune' director says there is no AI in the new film",
+    "zh": "《沙丘》导演称新片未使用AI",
+    "ko": "'듄' 감독 \"새 영화에 AI는 없다\""
    },
    "s": {
-    "vi": "Khi dẫn chương trình Saturday Night Live, nam diễn viên nói những người nắm quyền với AI cần đặt giới hạn cho công nghệ này. Phản ứng của khán giả trường quay khá trái chiều.",
-    "en": "Hosting Saturday Night Live, the actor said those empowered by AI need to put guardrails on it. The studio audience's reaction was mixed.",
-    "zh": "这位演员在主持《周六夜现场》时表示，掌握AI的人需要为其设置防护措施。现场观众反应不一。",
-    "ko": "샬라메는 SNL을 진행하며 AI를 가진 사람들이 안전장치를 마련해야 한다고 말했습니다. 방청객 반응은 엇갈렸습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "21/12/2026",
-   "h": "00:05",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-   "t": {
-    "vi": "Kodiak bỏ tài xế an toàn, xe tải tự lái chở hàng cho Ikea",
-    "en": "Kodiak pulls safety drivers, runs driverless trucks for Ikea",
-    "zh": "Kodiak撤下安全员，无人驾驶卡车为宜家运货",
-    "ko": "코디악, 안전요원 없이 이케아 화물 자율주행 운송"
-   },
-   "s": {
-    "vi": "Công ty Kodiak AI đã rút tài xế an toàn khỏi xe tải tự lái sau khi hoàn tất các chuyến chở hàng thương mại không người lái cho Ikea tại Texas.",
-    "en": "Kodiak AI has removed the human safety driver from its self-driving trucks after completing driverless commercial freight runs for Ikea in Texas.",
-    "zh": "Kodiak AI在德州为宜家完成无人驾驶商业货运后，已撤下自动驾驶卡车上的安全员。",
-    "ko": "코디악 AI는 텍사스에서 이케아 화물을 무인 상업 운송한 뒤 자율주행 트럭에서 안전요원을 뺐습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "22:54",
-   "source": "GenK",
-   "url": "https://genk.vn/steam-sap-thu-thue-o-viet-nam-lieu-co-bi-go-chan-165261220195906768.chn",
-   "t": {
-    "vi": "Steam sắp thu thuế VAT 10% tại Việt Nam từ 4/1/2027",
-    "en": "Steam to collect 10% VAT in Vietnam from January 4, 2027",
-    "zh": "Steam将自2027年1月4日起在越南征收10%增值税",
-    "ko": "스팀, 2027년 1월 4일부터 베트남서 부가세 10% 징수"
-   },
-   "s": {
-    "vi": "Tài liệu của Valve đã đưa Việt Nam vào danh sách nơi Steam thu thuế, mức 10% đã gồm trong giá. Steam bị chặn tại Việt Nam từ tháng 5/2024 và hiện chưa có thông báo gỡ chặn.",
-    "en": "Valve's documentation now lists Vietnam among countries where Steam collects tax, at 10% included in prices. Steam has been blocked in Vietnam since May 2024, with no unblock announced yet.",
-    "zh": "Valve文档已将越南列入Steam征税国家，税率10%并含在售价中。Steam自2024年5月起在越南被封锁，目前尚未宣布解封。",
-    "ko": "밸브 문서에 베트남이 스팀 과세 국가로 추가됐고 세율 10%가 가격에 포함됩니다. 스팀은 2024년 5월부터 베트남에서 차단돼 있으며 해제 발표는 아직 없습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "20:33",
-   "source": "GenK (theo Tiền Phong)",
-   "url": "https://genk.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-mo-rong-dau-tu-ha-tang-so-quoc-te-165261220203339235.chn",
-   "t": {
-    "vi": "Viettel khởi công trung tâm dữ liệu hơn 60 triệu USD tại Campuchia",
-    "en": "Viettel breaks ground on $60M+ data center in Cambodia",
-    "zh": "Viettel在柬埔寨动工建设逾6000万美元数据中心",
-    "ko": "비엣텔, 캄보디아서 6천만 달러 규모 데이터센터 착공"
-   },
-   "s": {
-    "vi": "Metfone, thương hiệu của Viettel tại Campuchia, khởi công trung tâm dữ liệu Ta Khmau công suất 7,5 MW với 750 tủ rack. Dự án đạt chuẩn Tier III trở lên, dự kiến vận hành quý 1/2028.",
-    "en": "Metfone, Viettel's Cambodian brand, broke ground on the 7.5 MW Ta Khmau data center with 750 racks. The Tier III-plus facility is expected to open in Q1 2028.",
-    "zh": "Viettel旗下柬埔寨品牌Metfone动工建设达克茂数据中心，IT容量7.5兆瓦、750个机柜，按Tier III以上标准，预计2028年第一季度投运。",
-    "ko": "비엣텔의 캄보디아 브랜드 메트폰이 7.5MW, 랙 750개 규모의 따크마우 데이터센터를 착공했습니다. 티어 III 이상 시설로 2028년 1분기 가동 예정입니다."
+    "vi": "Denis Villeneuve cho biết Dune phần ba chỉ dùng kỹ xảo máy tính truyền thống, không dùng AI tạo sinh. Phim vừa ra rạp cuối tuần này.",
+    "en": "Denis Villeneuve says Dune Part Three uses traditional computer graphics but no generative AI. The film opened this weekend.",
+    "zh": "维伦纽瓦表示，《沙丘3》只使用传统电脑特效，没有使用生成式AI。该片本周末上映。",
+    "ko": "드니 빌뇌브 감독은 듄 3편에 기존 컴퓨터 그래픽만 썼고 생성형 AI는 쓰지 않았다고 밝혔습니다. 영화는 이번 주말 개봉했습니다."
    }
   },
   {
@@ -780,172 +932,20 @@
   {
    "cat": "trend",
    "d": "21/12/2026",
-   "h": "04:48",
+   "h": "00:26",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
    "t": {
-    "vi": "Đạo diễn 'Dune' khẳng định phim mới không dùng AI",
-    "en": "'Dune' director says there is no AI in the new film",
-    "zh": "《沙丘》导演称新片未使用AI",
-    "ko": "'듄' 감독 \"새 영화에 AI는 없다\""
+    "vi": "Timothée Chalamet kêu gọi đặt rào chắn cho AI trên sóng SNL",
+    "en": "Timothée Chalamet closes SNL with a call for AI guardrails",
+    "zh": "甜茶在SNL节目结尾呼吁为AI设防护栏",
+    "ko": "티모시 샬라메, SNL 마무리에서 AI 안전장치 촉구"
    },
    "s": {
-    "vi": "Denis Villeneuve cho biết Dune phần ba chỉ dùng kỹ xảo máy tính truyền thống, không dùng AI tạo sinh. Phim vừa ra rạp cuối tuần này.",
-    "en": "Denis Villeneuve says Dune Part Three uses traditional computer graphics but no generative AI. The film opened this weekend.",
-    "zh": "维伦纽瓦表示，《沙丘3》只使用传统电脑特效，没有使用生成式AI。该片本周末上映。",
-    "ko": "드니 빌뇌브 감독은 듄 3편에 기존 컴퓨터 그래픽만 썼고 생성형 AI는 쓰지 않았다고 밝혔습니다. 영화는 이번 주말 개봉했습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "20/12/2026",
-   "h": "18:50",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
-   "t": {
-    "vi": "Nhà nghiên cứu Google DeepMind từ chức, cảnh báo 'thảm họa AI'",
-    "en": "Google DeepMind researcher resigns, warns of an 'AI disaster'",
-    "zh": "谷歌DeepMind研究员辞职，警告可能出现“AI灾难”",
-    "ko": "구글 딥마인드 연구원 사임, 'AI 재앙' 경고"
-   },
-   "s": {
-    "vi": "Neel Nanda, trưởng nhóm nghiên cứu khả năng diễn giải AI tại Google DeepMind, đã nghỉ việc và chuyển sang tổ chức đánh giá rủi ro AI METR. Ông cảnh báo ngành AI đang chạy quá nhanh.",
-    "en": "Neel Nanda, who led AI interpretability research at Google DeepMind, has left to join the AI risk evaluator METR. He warns the industry is moving too fast.",
-    "zh": "谷歌DeepMind可解释性研究负责人尼尔·南达已离职，加入AI风险评估机构METR。他警告行业发展过快。",
-    "ko": "구글 딥마인드에서 AI 해석 가능성 연구를 이끈 닐 난다가 회사를 떠나 AI 위험 평가 기관 METR에 합류했습니다. 그는 업계가 너무 빠르게 움직인다고 경고했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "20/12/2026",
-   "h": "17:22",
-   "source": "RocketNews (theo BBC)",
-   "url": "https://rocketnews.com/2026/12/ai-bot-phone-calls-are-turning-the-tables-on-call-centres/",
-   "t": {
-    "vi": "Hàng triệu cuộc gọi do bot AI thực hiện đổ về tổng đài doanh nghiệp Mỹ",
-    "en": "Millions of AI bot calls are flooding US business call centres",
-    "zh": "数百万通AI机器人电话涌入美国企业客服中心",
-    "ko": "AI 봇 전화 수백만 건, 미국 기업 콜센터로 몰려"
-   },
-   "s": {
-    "vi": "Hãng bảo mật Pindrop ghi nhận hơn 2,6 triệu cuộc gọi do AI thực hiện tới các doanh nghiệp Mỹ từ tháng 7. Wells Fargo đã sửa điều khoản để khách hàng tự chịu trách nhiệm về giao dịch do trợ lý AI thay mặt thực hiện.",
-    "en": "Security firm Pindrop has counted more than 2.6 million AI-made calls to US businesses since July. Wells Fargo has updated its terms so customers are responsible for transactions an AI agent makes on their behalf.",
-    "zh": "安全公司Pindrop统计，自7月以来已有超过260万通由AI拨打的电话打给美国企业。富国银行已修改条款，客户需对AI代理代为发起的交易负责。",
-    "ko": "보안업체 핀드롭은 7월 이후 미국 기업에 걸려 온 AI 전화가 260만 건을 넘었다고 밝혔습니다. 웰스파고는 AI 에이전트가 대신 한 거래의 책임을 고객이 지도록 약관을 바꿨습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "16:47",
-   "source": "Arab News Pakistan",
-   "url": "https://arabnews.pk/pakistan/pakistan-rolls-out-first-iot-network-to-modernize-cities-cut-waste-and-improve-utilities-3010550",
-   "t": {
-    "vi": "Pakistan khai trương mạng Internet vạn vật (IoT) đầu tiên",
-    "en": "Pakistan launches its first Internet of Things network",
-    "zh": "巴基斯坦启用首个物联网网络",
-    "ko": "파키스탄, 첫 사물인터넷(IoT) 네트워크 개통"
-   },
-   "s": {
-    "vi": "Cơ quan viễn thông Pakistan khai trương mạng LPWAN đầu tiên, phục vụ đô thị thông minh, nông nghiệp và tiện ích công cộng. Bộ trưởng CNTT cho biết đèn đường có thể tự báo hỏng, rò rỉ nước được phát hiện sớm và đồng hồ đo được đọc từ xa.",
-    "en": "Pakistan's telecom authority launched the country's first LPWAN network for smart cities, farming and utilities. The IT minister said streetlights can report faults, water leaks can be caught early and meters read remotely.",
-    "zh": "巴基斯坦电信管理局启用该国首个低功耗广域网，用于智慧城市、农业和公共事业。IT部长表示，路灯可自动报修，漏水可及早发现，电表可远程读取。",
-    "ko": "파키스탄 통신청이 스마트시티·농업·공공설비용 첫 LPWAN 네트워크를 개통했습니다. IT 장관은 가로등 고장 자동 보고, 누수 조기 발견, 원격 검침이 가능해진다고 말했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "16:45",
-   "source": "Reuters (qua The Daily Guardian)",
-   "url": "https://thedailyguardian.com/news/science-tech/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-e220-million-les-echos-reports-785232",
-   "t": {
-    "vi": "Pháp: Vụ tấn công mạng ngân hàng Crédit Mutuel Arkéa thiệt hại 220 triệu euro",
-    "en": "France puts Crédit Mutuel Arkéa cyber heist at €220 million",
-    "zh": "法国检方：Crédit Mutuel Arkéa银行网络盗窃案损失达2.2亿欧元",
-    "ko": "프랑스 검찰, 크레디 뮈튀엘 아르케아 해킹 피해 2억2천만 유로로 추산"
-   },
-   "s": {
-    "vi": "Theo báo Les Echos, công tố viên Pháp ước tính số tiền bị đánh cắp trong vụ tấn công mạng nhằm vào ngân hàng Crédit Mutuel Arkéa lên tới 220 triệu euro, khoảng 235 triệu USD. Con số này cao hơn nhiều so với ước tính ban đầu.",
-    "en": "According to Les Echos, French prosecutors estimate the funds stolen in the cyberattack on Crédit Mutuel Arkéa at €220 million, about $235 million. That is well above earlier estimates.",
-    "zh": "据《回声报》报道，法国检方估计Crédit Mutuel Arkéa银行遭网络攻击被盗资金达2.2亿欧元，约合2.35亿美元，远高于此前估计。",
-    "ko": "레제코에 따르면 프랑스 검찰은 크레디 뮈튀엘 아르케아 은행 해킹으로 도난당한 자금을 2억2천만 유로(약 2억3500만 달러)로 추산했습니다. 이는 초기 추정치보다 훨씬 큰 규모입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "20/12/2026",
-   "h": "15:16",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/ton-vinh-15-nhom-giai-phap-doi-moi-sang-tao-chuyen-doi-so-nganh-cong-thuong-post1155753.vnp",
-   "t": {
-    "vi": "Bộ Công Thương trao giải giải pháp đổi mới sáng tạo, có trợ lý AI của Rạng Đông",
-    "en": "Vietnam's trade ministry honours innovation solutions, including Rang Dong's AI assistant",
-    "zh": "越南工贸部表彰创新与数字化方案，含Rạng Đông的AI助手",
-    "ko": "베트남 산업통상부, 랑동 AI 비서 등 혁신 솔루션 시상"
-   },
-   "s": {
-    "vi": "Cuộc thi đổi mới sáng tạo, chuyển đổi số ngành Công Thương nhận 76 giải pháp từ 26 đơn vị. Giải nhất thuộc về công cụ đánh giá an ninh lưới điện theo thời gian thực của NSMO, giải ba là trợ lý AI Ralli của Rạng Đông.",
-    "en": "The industry and trade sector's innovation and digital transformation contest drew 76 solutions from 26 units. First prize went to NSMO's real-time grid security tool, and third prize to Rang Dong's Ralli AI assistant.",
-    "zh": "越南工贸行业创新与数字化转型竞赛共收到26家单位的76个方案。一等奖为国家电力系统调度中心的实时电网安全评估工具，三等奖为Rạng Đông的AI助手Ralli。",
-    "ko": "베트남 산업통상 분야 혁신·디지털 전환 대회에 26개 기관이 76개 솔루션을 냈습니다. 1등은 국가전력계통운영사의 실시간 전력망 보안 평가 도구, 3등은 랑동의 AI 비서 랄리가 차지했습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "20/12/2026",
-   "h": "12:16",
-   "source": "OfficeChai",
-   "url": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/",
-   "t": {
-    "vi": "OpenAI tuyên bố AI chứng minh được một phần bài toán thiên niên kỷ Birch–Swinnerton-Dyer",
-    "en": "OpenAI claims AI proof of the Birch–Swinnerton-Dyer rank conjecture",
-    "zh": "OpenAI称AI证明了贝赫和斯维纳通-戴尔猜想的秩部分",
-    "ko": "오픈AI, AI로 버치-스위너턴다이어 추측 계수 부분 증명 주장"
-   },
-   "s": {
-    "vi": "OpenAI công bố bản thảo dài 896 trang, khẳng định mô hình AI nội bộ đã chứng minh phần về hạng của giả thuyết Birch–Swinnerton-Dyer, một bài toán giải thưởng 1 triệu USD. Giới toán học chưa kiểm chứng độc lập và Viện Clay vẫn xếp bài toán là chưa có lời giải.",
-    "en": "OpenAI posted an 896-page preprint claiming its internal AI model proved the rank part of the Birch–Swinnerton-Dyer conjecture, a $1 million prize problem. No outside mathematicians have verified it yet, and the Clay Institute still lists it as unsolved.",
-    "zh": "OpenAI发布一篇896页的预印本，称其内部AI模型证明了价值100万美元难题贝赫和斯维纳通-戴尔猜想的秩部分。目前尚无外部数学家独立验证，克雷研究所仍将其列为未解决问题。",
-    "ko": "오픈AI는 내부 AI 모델이 상금 100만 달러 난제인 버치-스위너턴다이어 추측의 계수 부분을 증명했다는 896쪽 논문을 공개했습니다. 아직 외부 수학자의 검증은 없으며 클레이 연구소는 여전히 미해결 문제로 분류합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "20/12/2026",
-   "h": "12:09",
-   "source": "Trend & Ticker",
-   "url": "https://trendandticker.com/news/technology/2026-12-20/meta-muse-interests-summary-facebook-instagram-ads",
-   "t": {
-    "vi": "Meta sẽ dùng tóm tắt trò chuyện với AI Muse để cá nhân hóa quảng cáo Facebook, Instagram",
-    "en": "Meta to use Muse AI chat summaries to personalise Facebook and Instagram ads",
-    "zh": "Meta将用Muse AI聊天摘要为Facebook和Instagram广告做个性化",
-    "ko": "메타, 뮤즈 AI 대화 요약으로 페이스북·인스타그램 광고 맞춤화"
-   },
-   "s": {
-    "vi": "Tính năng Interests của trợ lý Muse sẽ chuyển bản tóm tắt sở thích từ các cuộc trò chuyện sang tài khoản Facebook, Instagram, bật sẵn với người dùng mới. Meta cho biết việc dùng dữ liệu này cho quảng cáo sớm nhất từ ngày 31/3/2027 và người dùng có thể tắt.",
-    "en": "Muse's new Interests connector passes a summary of users' chat interests to their Facebook and Instagram profiles, on by default for new users. Meta says ad use starts no earlier than March 31, 2027, and users can switch it off.",
-    "zh": "Muse新的“兴趣”连接器会把用户聊天中的兴趣摘要传给其Facebook和Instagram账户，新用户默认开启。Meta表示最早2027年3月31日才用于广告，用户可以关闭。",
-    "ko": "뮤즈의 새 '관심사' 기능은 대화에서 뽑은 관심사 요약을 페이스북·인스타그램 계정에 전달하며 신규 사용자에겐 기본으로 켜집니다. 메타는 광고 활용은 빨라야 2027년 3월 31일부터이며 끌 수 있다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "20/12/2026",
-   "h": "11:59",
-   "source": "ABC News (Úc)",
-   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-   "t": {
-    "vi": "Bộ Nội vụ Úc bị tấn công mạng, phải tạm đóng một số cổng dịch vụ trực tuyến",
-    "en": "Australia's Home Affairs hit by cyber attack, takes some portals offline",
-    "zh": "澳大利亚内政部遭网络攻击，部分在线服务下线",
-    "ko": "호주 내무부 사이버 공격 받아 일부 온라인 서비스 중단"
-   },
-   "s": {
-    "vi": "Bộ Nội vụ Úc đang điều tra một sự cố an ninh mạng và đã tạm gỡ một số biểu mẫu, cổng trực tuyến để phòng ngừa. Hơn 60 tổ chức tại Úc đã bị tấn công trong vài tuần gần đây.",
-    "en": "Australia's Department of Home Affairs is investigating a cyber incident and has taken some online forms and portals offline as a precaution. More than 60 Australian organisations have been hit in recent weeks.",
-    "zh": "澳大利亚内政部正在调查一起网络安全事件，并已预防性地关闭部分在线表格和门户。近几周已有60多家澳大利亚机构遭到攻击。",
-    "ko": "호주 내무부가 사이버 사고를 조사 중이며 예방 차원에서 일부 온라인 양식과 포털을 내렸습니다. 최근 몇 주 사이 호주 기관 60곳 이상이 공격을 받았습니다."
+    "vi": "Khi dẫn chương trình Saturday Night Live, nam diễn viên nói những người nắm quyền với AI cần đặt giới hạn cho công nghệ này. Phản ứng của khán giả trường quay khá trái chiều.",
+    "en": "Hosting Saturday Night Live, the actor said those empowered by AI need to put guardrails on it. The studio audience's reaction was mixed.",
+    "zh": "这位演员在主持《周六夜现场》时表示，掌握AI的人需要为其设置防护措施。现场观众反应不一。",
+    "ko": "샬라메는 SNL을 진행하며 AI를 가진 사람들이 안전장치를 마련해야 한다고 말했습니다. 방청객 반응은 엇갈렸습니다."
    }
   }
  ]
