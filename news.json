@@ -1,6 +1,101 @@
 {
- "updated": "24/12/2026",
+ "updated": "25/12/2026",
  "items": [
+  {
+   "cat": "social",
+   "d": "25/12/2026",
+   "h": "04:39",
+   "source": "Michigan Public (WCMU)",
+   "url": "https://www.wcmu.org/local-regional-news/2026-12-24/michigan-ag-sues-tiktok-alleging-harm-to-kids",
+   "t": {
+    "vi": "Bang Michigan kiện TikTok vì cáo buộc gây hại cho trẻ em",
+    "en": "Michigan sues TikTok over alleged harm to children",
+    "zh": "美国密歇根州起诉TikTok，指其危害儿童",
+    "ko": "미국 미시간주, 아동 피해 이유로 틱톡 제소"
+   },
+   "s": {
+    "vi": "Tổng chưởng lý Michigan cáo buộc TikTok dùng bảng tin gây nghiện, kiếm tiền thiếu minh bạch và phóng đại tính năng an toàn. Đơn kiện dài 101 trang cho rằng bước kiểm tra tuổi của ứng dụng rất dễ bị vượt qua.",
+    "en": "Michigan's attorney general accuses TikTok of an addictive feed, deceptive monetization and overstated safety features. The 101-page complaint says the app's age checks are easy to bypass.",
+    "zh": "密歇根州总检察长指控TikTok采用令人上瘾的信息流、不透明的变现方式并夸大安全功能。长达101页的诉状称该应用的年龄验证很容易被绕过。",
+    "ko": "미시간주 법무장관은 틱톡이 중독성 피드와 기만적 수익화, 과장된 안전 기능을 썼다고 주장했습니다. 101쪽 분량의 소장은 앱의 연령 확인을 쉽게 우회할 수 있다고 지적했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "25/12/2026",
+   "h": "01:33",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+   "t": {
+    "vi": "Ông Trump cho biết sẽ ký luật siết xuất khẩu chip AI",
+    "en": "Trump says he will sign sweeping AI chip export bill",
+    "zh": "特朗普表示将签署全面的AI芯片出口法案",
+    "ko": "트럼프, AI 칩 수출 통제 법안 서명 예정 밝혀"
+   },
+   "s": {
+    "vi": "Tổng thống Mỹ nói với NBC News rằng ông sẽ ký Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu thay vì phủ quyết. Đây được xem là dự luật kiểm soát xuất khẩu lớn nhất kể từ năm 2018, cổ phiếu Nvidia giảm nhẹ sau tin này.",
+    "en": "The US president told NBC News he will sign the Export Controls Modernization Act rather than veto it. It is seen as the broadest export-control law since 2018, and Nvidia shares dipped slightly after the news.",
+    "zh": "美国总统对NBC新闻表示，他将签署《出口管制现代化法案》而不会否决。该法案被视为2018年以来范围最广的出口管制立法，英伟达股价随后小幅下跌。",
+    "ko": "미국 대통령은 NBC 뉴스에 수출통제현대화법에 거부권을 행사하지 않고 서명하겠다고 말했습니다. 2018년 이후 가장 광범위한 수출 통제 법안으로 평가되며, 엔비디아 주가는 소폭 하락했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "20:50",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/story/86-of-indian-firms-are-scaling-ai-but-only-13-have-achieved-advanced-maturity-pwc-575625-2026-12-24",
+   "t": {
+    "vi": "PwC: 86% doanh nghiệp Ấn Độ mở rộng AI nhưng chỉ 13% thật sự trưởng thành",
+    "en": "PwC: 86% of Indian firms scale AI, but only 13% reach advanced maturity",
+    "zh": "普华永道：86%的印度企业扩大AI应用，仅13%达到高成熟度",
+    "ko": "PwC \"인도 기업 86% AI 확대, 고도 성숙 단계는 13%뿐\""
+   },
+   "s": {
+    "vi": "Khảo sát 230 doanh nghiệp cho thấy 76% đã bắt đầu thu lợi từ AI, nhưng chỉ 40% đưa được hơn một nửa dự án thử nghiệm vào vận hành. Gần như tất cả đã thử tác tử AI, song chỉ 23% dùng thật trong sản xuất.",
+    "en": "A survey of 230 firms found 76% already see returns from AI, yet only 40% move more than half their pilots into production. Nearly all are experimenting with AI agents, but just 23% run them in production.",
+    "zh": "对230家企业的调查显示，76%已开始从AI获得回报，但只有40%能将一半以上试点项目投入生产。几乎所有企业都在尝试AI智能体，但仅23%真正投入使用。",
+    "ko": "230개 기업 조사에서 76%가 이미 AI 성과를 보고 있지만, 시범 사업의 절반 이상을 실제 운영에 옮긴 곳은 40%에 그쳤습니다. 거의 모두 AI 에이전트를 시험 중이나 실제 운영 중인 곳은 23%입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "24/12/2026",
+   "h": "17:54",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Oppo-launches-5G-phone-with-huge-12-000-mAh-battery-dual-50-MP-cameras-and-up-to-512-GB-storage.1487755.0.html",
+   "t": {
+    "vi": "Oppo ra mắt A7 Ultra pin 12.000 mAh, lớn nhất từ trước tới nay của hãng",
+    "en": "Oppo launches A7 Ultra with a 12,000 mAh battery, its biggest yet",
+    "zh": "OPPO发布A7 Ultra，搭载12000毫安时电池创品牌纪录",
+    "ko": "오포, 역대 최대 1만2000mAh 배터리 탑재 A7 울트라 출시"
+   },
+   "s": {
+    "vi": "Máy dùng chip Dimensity 7400 Max, màn AMOLED 6,78 inch 120 Hz và sạc nhanh 80 W. Giá tại Trung Quốc từ 3.099 nhân dân tệ, khoảng 462 USD, mở bán ngày 26/12.",
+    "en": "The phone uses a Dimensity 7400 Max chip, a 6.78-inch 120 Hz AMOLED screen and 80 W fast charging. It starts at 3,099 yuan, about 462 US dollars, in China, with sales from December 26.",
+    "zh": "该机搭载天玑7400 Max芯片、6.78英寸120Hz AMOLED屏幕和80W快充。中国售价3099元起，约合462美元，12月26日开售。",
+    "ko": "디멘시티 7400 맥스 칩, 6.78인치 120Hz AMOLED 화면, 80W 고속 충전을 갖췄습니다. 중국 가격은 3099위안(약 462달러)부터이며 12월 26일 판매를 시작합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "24/12/2026",
+   "h": "17:53",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html",
+   "t": {
+    "vi": "Lộ điểm chip Intel Core Ultra 9 4950K Nova Lake, đơn nhân vượt chip Zen 6 của AMD",
+    "en": "Leaked Intel Core Ultra 9 4950K Nova Lake score beats an AMD Zen 6 chip in single-core",
+    "zh": "英特尔酷睿Ultra 9 4950K Nova Lake跑分曝光，单核超越AMD Zen 6芯片",
+    "ko": "인텔 코어 울트라 9 4950K 노바레이크 점수 유출, 싱글코어서 AMD 젠6 앞서"
+   },
+   "s": {
+    "vi": "Bản thử nghiệm 28 nhân đạt 3.695 điểm đơn nhân trên Geekbench, cao hơn khoảng 8% so với một chip laptop Zen 6. Đây mới là kết quả rò rỉ của mẫu chưa bán ra, dự kiến ra mắt năm 2027.",
+    "en": "A 28-core test sample scored 3,695 in Geekbench single-core, about 8 percent above a Zen 6 laptop chip. It is only a leak from a pre-release sample, with launch expected in 2027.",
+    "zh": "一款28核测试样品在Geekbench单核测试中获得3695分，比一款Zen 6笔记本芯片高约8%。这只是未上市样品的泄露成绩，预计2027年发布。",
+    "ko": "28코어 시험 샘플이 긱벤치 싱글코어 3695점을 기록해 젠6 노트북 칩보다 약 8% 높았습니다. 출시 전 샘플의 유출 결과이며 출시는 2027년으로 예상됩니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "24/12/2026",
@@ -18,6 +113,44 @@
     "en": "After Nvidia paused some AI chip shipments to China, the three giants committed to buy over 2 million Intel Crescent Island chips worth more than 20 billion dollars. Orders are not final, and Intel plans mass production from the second quarter of 2027.",
     "zh": "在英伟达暂停向中国交付部分AI芯片后，三家巨头承诺采购逾200万颗英特尔Crescent Island芯片，价值超200亿美元。订单尚未敲定，英特尔预计2027年第二季度量产。",
     "ko": "엔비디아가 일부 AI 칩의 중국 공급을 멈추자 세 기업이 200억 달러가 넘는 인텔 크레센트 아일랜드 칩 200만 개 이상 구매를 약속했다. 주문은 아직 확정되지 않았고 인텔은 2027년 2분기 양산을 계획한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "13:54",
+   "source": "Business Standard (theo The Conversation)",
+   "url": "https://www.business-standard.com/technology/tech-news/where-is-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-126122400361_1.html",
+   "t": {
+    "vi": "AI năm 2027: bốn xu hướng có thể định hình năm tới",
+    "en": "Where AI is heading in 2027: four trends to watch",
+    "zh": "2027年AI走向：值得关注的四大趋势",
+    "ko": "2027년 AI 전망: 주목할 네 가지 흐름"
+   },
+   "s": {
+    "vi": "Bài phân tích dự báo tác tử AI sẽ nhận nhiều việc hơn và chi tiêu cho AI của các hãng lớn Mỹ có thể gần 1.000 tỷ USD. Tác giả cũng cảnh báo rủi ro sự cố lan rộng khi nhiều nơi dùng chung nhà cung cấp AI.",
+    "en": "The analysis expects AI agents to take on more tasks and big US tech AI spending to approach one trillion dollars. It also warns that a failure could spread widely as many firms share the same AI providers.",
+    "zh": "分析预计AI智能体将承担更多任务，美国大型科技公司的AI支出可能接近1万亿美元。作者还警告，由于许多企业共用同一AI供应商，一次故障可能广泛扩散。",
+    "ko": "분석은 AI 에이전트가 더 많은 업무를 맡고 미국 빅테크의 AI 지출이 1조 달러에 육박할 것으로 내다봤습니다. 많은 기업이 같은 AI 공급업체를 쓰는 만큼 장애가 넓게 번질 위험도 경고했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "13:30",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/buc-xuc-vi-ung-dung-ngan-hang-bao-tri-dot-xuat-keo-dai-5159496.html",
+   "t": {
+    "vi": "Ngân hàng số Timo gián đoạn gần một ngày, nghi do tấn công mạng",
+    "en": "Digital bank Timo down for nearly a day, cyberattack suspected",
+    "zh": "数字银行Timo中断近一天，疑遭网络攻击",
+    "ko": "디지털은행 티모, 사이버 공격 의심 속 하루 가까이 먹통"
+   },
+   "s": {
+    "vi": "Ứng dụng và Internet Banking của Timo ngừng từ ngày 23/12 đến chiều 24/12, người dùng không đăng nhập hay giao dịch được. Nguồn tin từ Timo cho biết sự cố do tấn công từ bên ngoài, tiền của khách vẫn an toàn và chức năng được khôi phục dần.",
+    "en": "Timo's app and internet banking were down from December 23 until the afternoon of December 24, leaving users unable to log in or transact. A Timo source blamed an outside attack, said customer money is safe, and services are being restored step by step.",
+    "zh": "Timo的应用和网上银行从12月23日中断到24日下午，用户无法登录或交易。Timo消息人士称事故源于外部攻击，客户资金安全，功能正逐步恢复。",
+    "ko": "티모 앱과 인터넷뱅킹이 12월 23일부터 24일 오후까지 멈춰 이용자들이 로그인이나 거래를 못 했다. 티모 측은 외부 공격 때문이며 고객 자금은 안전하고 기능을 차례로 복구 중이라고 밝혔다."
    }
   },
   {
@@ -40,22 +173,136 @@
    }
   },
   {
-   "cat": "news",
+   "cat": "social",
    "d": "24/12/2026",
-   "h": "13:30",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/buc-xuc-vi-ung-dung-ngan-hang-bao-tri-dot-xuat-keo-dai-5159496.html",
+   "h": "12:01",
+   "source": "Digiday",
+   "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere",
    "t": {
-    "vi": "Ngân hàng số Timo gián đoạn gần một ngày, nghi do tấn công mạng",
-    "en": "Digital bank Timo down for nearly a day, cyberattack suspected",
-    "zh": "数字银行Timo中断近一天，疑遭网络攻击",
-    "ko": "디지털은행 티모, 사이버 공격 의심 속 하루 가까이 먹통"
+    "vi": "TikTok Shop: hơn 2,5 triệu nhà sáng tạo nhận hoa hồng mùa mua sắm cuối năm",
+    "en": "TikTok Shop: over 2.5 million creators earned commissions in the holiday sales season",
+    "zh": "TikTok Shop：年末购物季超250万创作者获得佣金",
+    "ko": "틱톡샵 \"연말 쇼핑 시즌 크리에이터 250만 명 이상 수수료 수익\""
    },
    "s": {
-    "vi": "Ứng dụng và Internet Banking của Timo ngừng từ ngày 23/12 đến chiều 24/12, người dùng không đăng nhập hay giao dịch được. Nguồn tin từ Timo cho biết sự cố do tấn công từ bên ngoài, tiền của khách vẫn an toàn và chức năng được khôi phục dần.",
-    "en": "Timo's app and internet banking were down from December 23 until the afternoon of December 24, leaving users unable to log in or transact. A Timo source blamed an outside attack, said customer money is safe, and services are being restored step by step.",
-    "zh": "Timo的应用和网上银行从12月23日中断到24日下午，用户无法登录或交易。Timo消息人士称事故源于外部攻击，客户资金安全，功能正逐步恢复。",
-    "ko": "티모 앱과 인터넷뱅킹이 12월 23일부터 24일 오후까지 멈춰 이용자들이 로그인이나 거래를 못 했다. 티모 측은 외부 공격 때문이며 고객 자금은 안전하고 기능을 차례로 복구 중이라고 밝혔다."
+    "vi": "Theo TikTok Shop, nhà sáng tạo và livestream là lợi thế chính, giúp tạo hơn 1 tỷ USD doanh số dịp Black Friday. Doanh số livestream tại Mỹ tăng 255% so với cùng kỳ, mở thêm cơ hội cho người làm tiếp thị liên kết.",
+    "en": "TikTok Shop says creators and livestreams are its main edge, driving over one billion dollars in Black Friday sales. US livestream sales rose 255 percent year on year, opening more room for affiliate marketers.",
+    "zh": "TikTok Shop表示，创作者和直播是其主要优势，推动黑五期间销售额超过10亿美元。美国直播销售额同比增长255%，为联盟营销者带来更多机会。",
+    "ko": "틱톡샵은 크리에이터와 라이브 방송이 핵심 강점이며 블랙프라이데이 매출 10억 달러 이상을 이끌었다고 밝혔습니다. 미국 라이브 판매는 전년 대비 255% 늘어 제휴 마케터에게 기회가 커졌습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "11:30",
+   "source": "GenK",
+   "url": "https://genk.vn/nguoi-dung-cham-diem-giao-dien-he-dieu-hanh-dung-dau-la-cai-ten-la-hoac-xiaomi-chi-xep-thu-6-165261224001223462.chn",
+   "t": {
+    "vi": "Bảng chấm điểm giao diện điện thoại: ObricUI của ByteDance đứng đầu, HyperOS thứ 6",
+    "en": "Phone interface ratings: ByteDance's ObricUI tops, HyperOS sixth",
+    "zh": "手机系统界面评分：字节ObricUI居首，HyperOS第六",
+    "ko": "스마트폰 UI 평점: 바이트댄스 ObricUI 1위, 하이퍼OS 6위"
+   },
+   "s": {
+    "vi": "Trên Coolapk, giao diện ObricUI 2.0 của ByteDance đạt 10 điểm nhưng chỉ có 41 lượt đánh giá, tiếp theo là realme UI và NothingOS. Bài viết lưu ý số đánh giá ít có thể làm điểm số sai lệch.",
+    "en": "On Coolapk, ByteDance's ObricUI 2.0 scores 10 points from only 41 reviews, followed by realme UI and NothingOS. The article warns that small samples can skew the scores.",
+    "zh": "在酷安上，字节跳动的ObricUI 2.0获得10分，但仅有41条评价，其后是realme UI和NothingOS。文章提醒，样本少可能使评分失真。",
+    "ko": "쿨안에서 바이트댄스 ObricUI 2.0이 10점을 받았지만 평가는 41건뿐이고, 리얼미 UI와 낫싱OS가 뒤를 이었다. 기사는 표본이 적으면 점수가 왜곡될 수 있다고 지적했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "10:48",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/kinh-doanh/ai-trung-tam-du-lieu-nang-luong-go-nut-that-cho-tang-truong-cong-nghiep-hai-con-so-20261224101430559.htm",
+   "t": {
+    "vi": "Hà Nội bàn AI, trung tâm dữ liệu và năng lượng cho tăng trưởng hai con số",
+    "en": "Hanoi forum weighs AI, data centers and energy for double-digit growth",
+    "zh": "河内论坛探讨AI、数据中心与能源助力两位数增长",
+    "ko": "하노이 포럼, 두 자릿수 성장 위한 AI·데이터센터·에너지 논의"
+   },
+   "s": {
+    "vi": "Tại hội thảo, chuyên gia cho biết nhu cầu trung tâm dữ liệu của Việt Nam khoảng 500 MW và có thể tăng gấp ba vào năm 2030. Hà Nội đặt mục tiêu tăng trưởng 11,1% năm 2027.",
+    "en": "Experts at the forum said Vietnam's data center demand is about 500 megawatts and could triple by 2030. Hanoi targets 11.1 percent growth in 2027.",
+    "zh": "论坛专家表示，越南数据中心需求约为500兆瓦，到2030年可能增至三倍。河内设定2027年增长11.1%的目标。",
+    "ko": "포럼 전문가들은 베트남 데이터센터 수요가 약 500MW이며 2030년까지 세 배로 늘 수 있다고 말했습니다. 하노이는 2027년 11.1% 성장을 목표로 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "24/12/2026",
+   "h": "10:22",
+   "source": "GenK (theo Đời sống & Pháp luật)",
+   "url": "https://genk.vn/kenh-tiktok-123-trieu-nguoi-theo-doi-cua-apple-bong-mat-ten-chuyen-gi-da-xay-ra-165261224013421154.chn",
+   "t": {
+    "vi": "Kênh TikTok 12,3 triệu người theo dõi của Apple bất ngờ bị đổi tên",
+    "en": "Apple's 12.3-million-follower TikTok channel suddenly renamed",
+    "zh": "苹果1230万粉丝的TikTok账号突遭改名",
+    "ko": "팔로워 1230만 애플 틱톡 계정, 갑자기 이름 바뀌어"
+   },
+   "s": {
+    "vi": "Ngày 23/12 giờ Mỹ, kênh TikTok chính thức của Apple bị đổi thành một chuỗi ký tự lạ, còn tên @apple chuyển sang một tài khoản trống. Tên kênh sau đó được khôi phục, Apple và TikTok chưa giải thích nguyên nhân.",
+    "en": "On December 23 US time, Apple's official TikTok channel was renamed to a random string, and the @apple handle moved to an empty account. The name was later restored, and neither Apple nor TikTok has explained why.",
+    "zh": "美国时间12月23日，苹果官方TikTok账号被改成一串奇怪字符，@apple用户名则转到一个空账号。账号名称随后恢复，苹果和TikTok均未说明原因。",
+    "ko": "미국 시간 12월 23일 애플 공식 틱톡 계정 이름이 이상한 문자열로 바뀌고 @apple 핸들은 빈 계정으로 넘어갔다. 이후 이름은 복구됐지만 애플과 틱톡은 원인을 밝히지 않았다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "08:40",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
+   "t": {
+    "vi": "Amazon trả 3,25 triệu USD vì đồ trẻ em chứa kim loại độc",
+    "en": "Amazon pays 3.25 million dollars over toxic metals in kids' products",
+    "zh": "亚马逊因儿童用品含有毒金属支付325万美元",
+    "ko": "아마존, 어린이 제품 유해 금속 문제로 325만 달러 지급"
+   },
+   "s": {
+    "vi": "Bang Washington phát hiện chì và cadmium vượt chuẩn trong đồ trẻ em do người bán bên thứ ba bày bán trên Amazon. Amazon không nhận sai nhưng sẽ buộc người bán dùng phòng thử nghiệm được duyệt.",
+    "en": "Washington state found lead and cadmium above legal limits in children's products from third-party sellers on Amazon. Amazon admits no wrongdoing but will require sellers to use approved testing labs.",
+    "zh": "华盛顿州发现亚马逊第三方卖家销售的儿童用品铅和镉超标。亚马逊未承认违规，但将要求卖家使用经审核的检测实验室。",
+    "ko": "워싱턴주는 아마존 제3자 판매자의 어린이 제품에서 기준을 넘는 납과 카드뮴을 찾아냈다. 아마존은 잘못을 인정하지 않았지만 판매자에게 승인된 시험소 이용을 의무화한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "08:28",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
+   "t": {
+    "vi": "Người Việt chi gấp đôi cho ứng dụng AI năm 2026",
+    "en": "Vietnamese users double spending on AI apps in 2026",
+    "zh": "2026年越南用户在AI应用上的支出翻倍",
+    "ko": "베트남 이용자, 2026년 AI 앱 지출 두 배로"
+   },
+   "s": {
+    "vi": "Theo ước tính của Sensor Tower, người Việt chi khoảng 36,2 triệu USD cho ứng dụng AI tạo sinh trong năm, gấp đôi năm 2025. ChatGPT chiếm gần một nửa, tiếp theo là Claude và Grok.",
+    "en": "Sensor Tower estimates Vietnamese users will spend about 36.2 million dollars on generative AI apps this year, double 2025. ChatGPT takes nearly half, followed by Claude and Grok.",
+    "zh": "据Sensor Tower估算，越南用户今年在生成式AI应用上的支出约3620万美元，是2025年的两倍。ChatGPT占近一半，其次是Claude和Grok。",
+    "ko": "센서타워는 베트남 이용자가 올해 생성형 AI 앱에 약 3620만 달러를 써 2025년의 두 배가 될 것으로 추정했습니다. 챗GPT가 절반 가까이를 차지했고 클로드와 그록이 뒤를 이었습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "06:37",
+   "source": "The Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+   "t": {
+    "vi": "Texas nhận 125,5 triệu USD dàn xếp với Roblox và GM về quyền riêng tư",
+    "en": "Texas gets 125.5 million dollars in privacy settlements with Roblox and GM",
+    "zh": "得州与Roblox和通用汽车就隐私诉讼和解，获1.255亿美元",
+    "ko": "텍사스, 로블록스·GM과 개인정보 소송 합의로 1억2550만 달러 확보"
+   },
+   "s": {
+    "vi": "Roblox trả 75 triệu USD, còn GM trả 52,5 triệu USD và phải xin phép tài xế trước khi thu thập hay chia sẻ dữ liệu lái xe. Một phần tiền dùng cho chiến dịch an toàn trực tuyến cho trẻ em.",
+    "en": "Roblox will pay 75 million dollars, while GM pays 52.5 million and must get drivers' permission before collecting or sharing driving data. Part of the money funds a child online safety campaign.",
+    "zh": "Roblox将支付7500万美元，通用汽车支付5250万美元，并须在收集或共享驾驶数据前征得司机同意。部分资金将用于儿童网络安全宣传。",
+    "ko": "로블록스는 7500만 달러, GM은 5250만 달러를 내며 GM은 운전 데이터 수집·공유 전 운전자 동의를 받아야 한다. 일부 금액은 아동 온라인 안전 캠페인에 쓰인다."
    }
   },
   {
@@ -94,82 +341,6 @@
     "en": "OpenAI's CEO wrote on X that the agency should only oversee AI systems capable of catastrophic harm. Those systems would follow common capability limits and have to show they are safe.",
     "zh": "OpenAI首席执行官在X上表示，该机构只应监管可能造成灾难性危害的AI系统。这些系统须遵守统一的能力上限，并证明自身安全。",
     "ko": "오픈AI CEO는 X에 이 기관이 재앙적 피해를 낼 수 있는 AI 시스템만 감독해야 한다고 썼다. 해당 시스템은 공통 능력 한도를 지키고 안전성을 입증해야 한다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "24/12/2026",
-   "h": "06:37",
-   "source": "The Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
-   "t": {
-    "vi": "Texas nhận 125,5 triệu USD dàn xếp với Roblox và GM về quyền riêng tư",
-    "en": "Texas gets 125.5 million dollars in privacy settlements with Roblox and GM",
-    "zh": "得州与Roblox和通用汽车就隐私诉讼和解，获1.255亿美元",
-    "ko": "텍사스, 로블록스·GM과 개인정보 소송 합의로 1억2550만 달러 확보"
-   },
-   "s": {
-    "vi": "Roblox trả 75 triệu USD, còn GM trả 52,5 triệu USD và phải xin phép tài xế trước khi thu thập hay chia sẻ dữ liệu lái xe. Một phần tiền dùng cho chiến dịch an toàn trực tuyến cho trẻ em.",
-    "en": "Roblox will pay 75 million dollars, while GM pays 52.5 million and must get drivers' permission before collecting or sharing driving data. Part of the money funds a child online safety campaign.",
-    "zh": "Roblox将支付7500万美元，通用汽车支付5250万美元，并须在收集或共享驾驶数据前征得司机同意。部分资金将用于儿童网络安全宣传。",
-    "ko": "로블록스는 7500만 달러, GM은 5250만 달러를 내며 GM은 운전 데이터 수집·공유 전 운전자 동의를 받아야 한다. 일부 금액은 아동 온라인 안전 캠페인에 쓰인다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "24/12/2026",
-   "h": "08:40",
-   "source": "GeekWire",
-   "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
-   "t": {
-    "vi": "Amazon trả 3,25 triệu USD vì đồ trẻ em chứa kim loại độc",
-    "en": "Amazon pays 3.25 million dollars over toxic metals in kids' products",
-    "zh": "亚马逊因儿童用品含有毒金属支付325万美元",
-    "ko": "아마존, 어린이 제품 유해 금속 문제로 325만 달러 지급"
-   },
-   "s": {
-    "vi": "Bang Washington phát hiện chì và cadmium vượt chuẩn trong đồ trẻ em do người bán bên thứ ba bày bán trên Amazon. Amazon không nhận sai nhưng sẽ buộc người bán dùng phòng thử nghiệm được duyệt.",
-    "en": "Washington state found lead and cadmium above legal limits in children's products from third-party sellers on Amazon. Amazon admits no wrongdoing but will require sellers to use approved testing labs.",
-    "zh": "华盛顿州发现亚马逊第三方卖家销售的儿童用品铅和镉超标。亚马逊未承认违规，但将要求卖家使用经审核的检测实验室。",
-    "ko": "워싱턴주는 아마존 제3자 판매자의 어린이 제품에서 기준을 넘는 납과 카드뮴을 찾아냈다. 아마존은 잘못을 인정하지 않았지만 판매자에게 승인된 시험소 이용을 의무화한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "24/12/2026",
-   "h": "11:30",
-   "source": "GenK",
-   "url": "https://genk.vn/nguoi-dung-cham-diem-giao-dien-he-dieu-hanh-dung-dau-la-cai-ten-la-hoac-xiaomi-chi-xep-thu-6-165261224001223462.chn",
-   "t": {
-    "vi": "Bảng chấm điểm giao diện điện thoại: ObricUI của ByteDance đứng đầu, HyperOS thứ 6",
-    "en": "Phone interface ratings: ByteDance's ObricUI tops, HyperOS sixth",
-    "zh": "手机系统界面评分：字节ObricUI居首，HyperOS第六",
-    "ko": "스마트폰 UI 평점: 바이트댄스 ObricUI 1위, 하이퍼OS 6위"
-   },
-   "s": {
-    "vi": "Trên Coolapk, giao diện ObricUI 2.0 của ByteDance đạt 10 điểm nhưng chỉ có 41 lượt đánh giá, tiếp theo là realme UI và NothingOS. Bài viết lưu ý số đánh giá ít có thể làm điểm số sai lệch.",
-    "en": "On Coolapk, ByteDance's ObricUI 2.0 scores 10 points from only 41 reviews, followed by realme UI and NothingOS. The article warns that small samples can skew the scores.",
-    "zh": "在酷安上，字节跳动的ObricUI 2.0获得10分，但仅有41条评价，其后是realme UI和NothingOS。文章提醒，样本少可能使评分失真。",
-    "ko": "쿨안에서 바이트댄스 ObricUI 2.0이 10점을 받았지만 평가는 41건뿐이고, 리얼미 UI와 낫싱OS가 뒤를 이었다. 기사는 표본이 적으면 점수가 왜곡될 수 있다고 지적했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "24/12/2026",
-   "h": "10:22",
-   "source": "GenK (theo Đời sống & Pháp luật)",
-   "url": "https://genk.vn/kenh-tiktok-123-trieu-nguoi-theo-doi-cua-apple-bong-mat-ten-chuyen-gi-da-xay-ra-165261224013421154.chn",
-   "t": {
-    "vi": "Kênh TikTok 12,3 triệu người theo dõi của Apple bất ngờ bị đổi tên",
-    "en": "Apple's 12.3-million-follower TikTok channel suddenly renamed",
-    "zh": "苹果1230万粉丝的TikTok账号突遭改名",
-    "ko": "팔로워 1230만 애플 틱톡 계정, 갑자기 이름 바뀌어"
-   },
-   "s": {
-    "vi": "Ngày 23/12 giờ Mỹ, kênh TikTok chính thức của Apple bị đổi thành một chuỗi ký tự lạ, còn tên @apple chuyển sang một tài khoản trống. Tên kênh sau đó được khôi phục, Apple và TikTok chưa giải thích nguyên nhân.",
-    "en": "On December 23 US time, Apple's official TikTok channel was renamed to a random string, and the @apple handle moved to an empty account. The name was later restored, and neither Apple nor TikTok has explained why.",
-    "zh": "美国时间12月23日，苹果官方TikTok账号被改成一串奇怪字符，@apple用户名则转到一个空账号。账号名称随后恢复，苹果和TikTok均未说明原因。",
-    "ko": "미국 시간 12월 23일 애플 공식 틱톡 계정 이름이 이상한 문자열로 바뀌고 @apple 핸들은 빈 계정으로 넘어갔다. 이후 이름은 복구됐지만 애플과 틱톡은 원인을 밝히지 않았다."
    }
   },
   {
@@ -778,177 +949,6 @@
     "en": "Konami confirmed an intrusion into Konami Style, its online store in Japan, which may affect 2.24 million customer records. The company says passwords and credit card data were not in the exposed data.",
     "zh": "科乐美确认其日本网店Konami Style遭到入侵，可能涉及224万条客户记录。公司表示密码和信用卡信息不在泄露数据之中。",
     "ko": "코나미는 일본 온라인 쇼핑몰 '코나미 스타일'이 침입당해 고객 기록 224만 건이 영향을 받을 수 있다고 확인했다. 회사는 비밀번호와 신용카드 정보는 노출 데이터에 없다고 밝혔다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "13:00",
-   "source": "RouteNote",
-   "url": "https://licensing.routenote.com/blog/tiktok-2026-recap-year-end-edit-creators/",
-   "t": {
-    "vi": "TikTok mở tính năng tổng kết năm 2026 Recap toàn cầu",
-    "en": "TikTok rolls out its 2026 Recap year-end video globally",
-    "zh": "TikTok全球推出2026年度回顾功能",
-    "ko": "틱톡, '2026 리캡' 연말 결산 영상 전 세계 공개"
-   },
-   "s": {
-    "vi": "Từ 22/12 đến 6/1, người dùng TikTok có thể tạo video tổng kết năm từ các bài đăng công khai của mình, chỉnh sửa được và có thể thêm ảnh từ thư viện máy. Mục 'Recap Your 2026' nằm ở camera, trang Dành cho bạn và ô tìm kiếm.",
-    "en": "From December 22 to January 6, TikTok users can build an editable year-end video from their public posts, optionally adding photos from their camera roll. The 'Recap Your 2026' entry sits in the camera, For You feed and search.",
-    "zh": "12月22日至1月6日，TikTok用户可根据自己的公开作品生成可编辑的年度回顾视频，也可加入相册照片。“Recap Your 2026”入口位于拍摄页、推荐页和搜索栏。",
-    "ko": "12월 22일부터 1월 6일까지 틱톡 사용자는 공개 게시물로 편집 가능한 연말 결산 영상을 만들 수 있으며, 갤러리 사진도 추가할 수 있다. '리캡 유어 2026' 진입점은 카메라, 추천 피드, 검색에 있다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "12:50",
-   "source": "The Korea Times",
-   "url": "https://koreatimes.co.kr/opinion/20261222/youtube-and-tiktok-should-get-on-board-with-teen-safety-restrictions",
-   "t": {
-    "vi": "Báo chí kêu gọi YouTube và TikTok áp giới hạn an toàn cho thiếu niên như Meta",
-    "en": "Editorial urges YouTube and TikTok to match Meta's teen safety limits",
-    "zh": "社论呼吁YouTube和TikTok跟进Meta的青少年保护限制",
-    "ko": "사설, 유튜브·틱톡에 메타 수준의 청소년 보호 제한 촉구"
-   },
-   "s": {
-    "vi": "Meta đã áp giới hạn hai giờ mỗi ngày và chặn truy cập từ nửa đêm đến 6 giờ sáng cho tài khoản thiếu niên. Theo thỏa thuận dàn xếp, 5,3 tỷ USD trong khoản chi trả của Meta phụ thuộc vào việc TikTok và YouTube làm theo.",
-    "en": "Meta now limits teen accounts to two hours a day and blocks access from midnight to 6 a.m. Under its settlement, $5.3 billion of Meta's payout depends on TikTok and YouTube adopting similar steps.",
-    "zh": "Meta已为青少年账户设定每日两小时上限，并在午夜至早上6点禁止访问。根据和解协议，Meta赔付中的53亿美元取决于TikTok和YouTube是否采取类似措施。",
-    "ko": "메타는 청소년 계정에 하루 2시간 제한과 자정~오전 6시 접속 차단을 적용했다. 합의에 따라 메타 지급액 중 53억 달러는 틱톡과 유튜브의 유사 조치 도입 여부에 달려 있다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "08:55",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nhung-dau-an-noi-bat-cua-bo-khoa-hoc-va-cong-nghe-trong-nam-2026-post1156040.vnp",
-   "t": {
-    "vi": "Bộ Khoa học và Công nghệ tổng kết năm 2026: phủ sóng 5G đạt 93,4% dân số",
-    "en": "Vietnam's science ministry reviews 2026: 5G reaches 93.4% of the population",
-    "zh": "越南科技部总结2026年：5G覆盖93.4%人口",
-    "ko": "베트남 과기부 2026년 결산: 5G 인구 커버리지 93.4%"
-   },
-   "s": {
-    "vi": "Tại hội nghị tổng kết sáng 22/12, Bộ cho biết Việt Nam xếp hạng 43 trên 139 về Chỉ số Đổi mới sáng tạo toàn cầu. Ngân sách khoa học công nghệ dự kiến năm 2027 khoảng 120.000 tỷ đồng.",
-    "en": "At its year-end conference on 22 December, the ministry said Vietnam ranks 43rd of 139 in the Global Innovation Index. The 2027 science and technology budget is estimated at about 120 trillion dong.",
-    "zh": "在12月22日上午的总结会议上，该部表示越南在全球创新指数中排名139个经济体中的第43位。2027年科技预算预计约120万亿越南盾。",
-    "ko": "12월 22일 오전 결산 회의에서 과기부는 베트남이 글로벌 혁신지수에서 139개국 중 43위라고 밝혔다. 2027년 과학기술 예산은 약 120조 동으로 예상된다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "04:55",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "t": {
-    "vi": "CEO Microsoft chỉ trích các phòng thí nghiệm AI về rủi ro an ninh mạng",
-    "en": "Microsoft CEO criticises AI labs over cybersecurity risks",
-    "zh": "微软CEO批评AI实验室加剧网络安全风险",
-    "ko": "마이크로소프트 CEO, AI 연구소의 사이버보안 위험 비판"
-   },
-   "s": {
-    "vi": "Trong bài viết trên blog cá nhân, Satya Nadella cho rằng các phòng thí nghiệm AI hàng đầu làm tăng rủi ro tấn công mạng rồi lại bán dịch vụ phòng thủ. Ông kêu gọi các nhà cung cấp đám mây chủ động phát hiện và chặn tấn công xuất phát từ hạ tầng của mình.",
-    "en": "In a personal blog essay, Satya Nadella argued that frontier AI labs raise cyberattack risks and then charge for defence. He urged cloud providers to actively detect and stop attacks launched from their own infrastructure.",
-    "zh": "萨蒂亚·纳德拉在个人博客中表示，前沿AI实验室在提高网络攻击风险的同时又出售防御服务。他呼吁云服务商主动发现并阻止来自自身基础设施的攻击。",
-    "ko": "사티아 나델라는 개인 블로그에서 최첨단 AI 연구소들이 사이버 공격 위험을 키운 뒤 방어 서비스를 판매한다고 지적했습니다. 그는 클라우드 업체들이 자사 인프라에서 시작된 공격을 적극적으로 탐지하고 차단해야 한다고 촉구했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "04:35",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-   "t": {
-    "vi": "OpenAI nới giới hạn mô hình AI cho chuyên gia an ninh mạng",
-    "en": "OpenAI loosens model limits for cybersecurity professionals",
-    "zh": "OpenAI为网络安全专业人士放宽模型限制",
-    "ko": "OpenAI, 보안 전문가 대상 AI 모델 제한 완화"
-   },
-   "s": {
-    "vi": "OpenAI ra mắt GPT-6.2 Cyber cho các đội kiểm thử bảo mật đã được xác minh, với rào chắn an toàn nới lỏng hơn. Công ty cho biết mô hình này đạt điểm cao hơn nhiều đối thủ trên bộ đánh giá khai thác lỗ hổng, nhưng chưa công bố giá.",
-    "en": "OpenAI released GPT-6.2 Cyber to vetted security red teams with relaxed guardrails. The company says it outscored several rival models on an exploit benchmark, but has not shared pricing.",
-    "zh": "OpenAI向经过审核的安全红队推出GPT-6.2 Cyber，并放宽了安全限制。公司称该模型在漏洞利用基准测试中超过多个竞争模型，但未公布价格。",
-    "ko": "OpenAI가 검증된 보안 레드팀에 안전장치를 완화한 GPT-6.2 Cyber를 공개했습니다. 회사는 이 모델이 취약점 공격 벤치마크에서 여러 경쟁 모델을 앞섰다고 밝혔지만 가격은 공개하지 않았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "04:31",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
-   "t": {
-    "vi": "Slate Auto bắt đầu sản xuất bán tải điện giá rẻ khoảng 25.000 USD",
-    "en": "Slate Auto starts building its budget EV pickup at about $25,000",
-    "zh": "Slate Auto开始量产约2.5万美元的平价电动皮卡",
-    "ko": "Slate Auto, 약 2만5천 달러 저가 전기 픽업트럭 생산 시작"
-   },
-   "s": {
-    "vi": "Slate Auto đã khởi động sản xuất mẫu bán tải điện tối giản tại bang Indiana, Mỹ, giá khởi điểm 24.950 USD. Nhà máy đặt mục tiêu 150.000 xe mỗi năm vào cuối năm 2027.",
-    "en": "Slate Auto has begun producing its stripped-down electric pickup in Indiana, starting at $24,950. The plant aims for 150,000 vehicles a year by the end of 2027.",
-    "zh": "Slate Auto已在美国印第安纳州开始生产简约电动皮卡，起售价24950美元。工厂目标是到2027年底年产15万辆。",
-    "ko": "Slate Auto가 미국 인디애나주에서 단순화한 전기 픽업트럭 생산을 시작했으며 시작가는 24,950달러입니다. 공장은 2027년 말까지 연 15만 대 생산을 목표로 합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "03:14",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-   "t": {
-    "vi": "Google xóa bài blog thừa nhận tìm kiếm AI làm giảm lượt truy cập web",
-    "en": "Google pulls blog post on AI search cutting traffic, cites 'editorial lapse'",
-    "zh": "谷歌删除涉及AI搜索导致流量下降的博文，称属编辑失误",
-    "ko": "구글, AI 검색의 트래픽 감소 언급한 블로그 글 삭제…'편집 실수'"
-   },
-   "s": {
-    "vi": "Google đã gỡ một bài trên blog Google Cloud nói rằng người dùng ít bấm vào trang nguồn hơn khi dùng tìm kiếm AI. Người phát ngôn xin lỗi và gọi đó là sơ suất biên tập.",
-    "en": "Google removed a Google Cloud blog post saying people click through to source sites far less with AI search. A spokesperson apologised, calling it an editorial lapse.",
-    "zh": "谷歌删除了一篇谷歌云博文，该文称用户在AI搜索中点击来源网站的次数大幅减少。发言人致歉并称这是编辑失误。",
-    "ko": "구글이 AI 검색 이용 시 원문 사이트 클릭이 크게 줄어든다는 구글 클라우드 블로그 글을 삭제했습니다. 대변인은 사과하며 편집상 실수라고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "01:44",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
-   "t": {
-    "vi": "Google đưa ứng dụng lập trình AI Antigravity lên điện thoại",
-    "en": "Google brings its Antigravity AI coding app to phones",
-    "zh": "谷歌将AI编程应用Antigravity推向手机",
-    "ko": "구글, AI 코딩 앱 안티그래비티 모바일 출시"
-   },
-   "s": {
-    "vi": "Ứng dụng Antigravity đã có trên Android và iOS ở hầu hết thị trường, trừ khu vực châu Âu, Anh và Thụy Sĩ. Trợ lý lập trình Jules của Google sẽ ngừng hoạt động vào ngày 31/12.",
-    "en": "The Antigravity app is now on Android and iOS in most markets, except the European Economic Area, the UK and Switzerland. Google's Jules coding agent shuts down on December 31.",
-    "zh": "Antigravity应用已在大多数市场上线安卓和iOS版，但欧洲经济区、英国和瑞士除外。谷歌的Jules编程助手将于12月31日停止服务。",
-    "ko": "안티그래비티 앱이 유럽경제지역, 영국, 스위스를 제외한 대부분 시장에서 안드로이드와 iOS로 출시됐습니다. 구글의 코딩 에이전트 Jules는 12월 31일 서비스를 종료합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "01:05",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "t": {
-    "vi": "OpenAI tìm đối tác dùng thử mô hình mạnh chưa phát hành GPT-Ada",
-    "en": "OpenAI seeks partners for unreleased GPT-Ada model",
-    "zh": "OpenAI为未发布的GPT-Ada模型寻找合作伙伴",
-    "ko": "OpenAI, 미공개 모델 GPT-Ada 협력사 모집"
-   },
-   "s": {
-    "vi": "Qua chương trình Voyager, OpenAI cho đối tác làm việc với GPT-Ada, mô hình chưa ra mắt công khai. AMD, Shopify và Epic Games là những đối tác đầu tiên.",
-    "en": "Through its Voyager programme, OpenAI is letting partners work with GPT-Ada, a model not yet publicly released. AMD, Shopify and Epic Games are among the first partners.",
-    "zh": "OpenAI通过Voyager计划让合作伙伴使用尚未公开发布的GPT-Ada模型。AMD、Shopify和Epic Games是首批合作伙伴。",
-    "ko": "OpenAI는 Voyager 프로그램을 통해 아직 공개되지 않은 GPT-Ada 모델을 협력사에 제공합니다. AMD, 쇼피파이, 에픽게임즈가 첫 협력사입니다."
    }
   }
  ]
