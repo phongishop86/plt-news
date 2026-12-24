@@ -2,6 +2,177 @@
  "updated": "24/12/2026",
  "items": [
   {
+   "cat": "tech",
+   "d": "24/12/2026",
+   "h": "14:57",
+   "source": "GenK (theo Reuters)",
+   "url": "https://genk.vn/trung-quoc-chuyen-huong-mua-hon-2-trieu-chip-ai-intel-sau-khi-nvidia-tam-ngung-giao-hang-165261224142630632.chn",
+   "t": {
+    "vi": "Tencent, Alibaba, ByteDance chuyển sang đặt hơn 2 triệu chip AI của Intel",
+    "en": "Tencent, Alibaba and ByteDance turn to Intel for over 2 million AI chips",
+    "zh": "腾讯、阿里、字节转向英特尔，拟采购逾200万颗AI芯片",
+    "ko": "텐센트·알리바바·바이트댄스, 인텔 AI 칩 200만 개 이상 구매 추진"
+   },
+   "s": {
+    "vi": "Sau khi Nvidia tạm dừng giao một số chip AI cho Trung Quốc, ba hãng lớn cam kết mua hơn 2 triệu chip Crescent Island của Intel, trị giá trên 20 tỷ USD. Đơn hàng chưa chốt, Intel dự kiến sản xuất hàng loạt từ quý 2 năm 2027.",
+    "en": "After Nvidia paused some AI chip shipments to China, the three giants committed to buy over 2 million Intel Crescent Island chips worth more than 20 billion dollars. Orders are not final, and Intel plans mass production from the second quarter of 2027.",
+    "zh": "在英伟达暂停向中国交付部分AI芯片后，三家巨头承诺采购逾200万颗英特尔Crescent Island芯片，价值超200亿美元。订单尚未敲定，英特尔预计2027年第二季度量产。",
+    "ko": "엔비디아가 일부 AI 칩의 중국 공급을 멈추자 세 기업이 200억 달러가 넘는 인텔 크레센트 아일랜드 칩 200만 개 이상 구매를 약속했다. 주문은 아직 확정되지 않았고 인텔은 2027년 2분기 양산을 계획한다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "24/12/2026",
+   "h": "12:29",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412208/google-meta-tiktok-age-checks-1-jan/",
+   "t": {
+    "vi": "Malaysia: YouTube, Facebook, Instagram, TikTok kiểm tra tuổi nhiều lớp từ 1/1/2027",
+    "en": "Malaysia: YouTube, Facebook, Instagram and TikTok start layered age checks on January 1, 2027",
+    "zh": "马来西亚：YouTube、Facebook、Instagram、TikTok将于2027年1月1日起分层核验年龄",
+    "ko": "말레이시아, 2027년 1월 1일부터 유튜브·페이스북·인스타그램·틱톡 다단계 연령 확인"
+   },
+   "s": {
+    "vi": "Google, Meta và TikTok sẽ dần áp dụng kiểm tra tuổi trong ba tháng, hoàn tất trước 31/3/2027. Người dưới 16 tuổi không được mở tài khoản mới, tài khoản xác nhận dưới 16 tuổi có thể bị khóa.",
+    "en": "Google, Meta and TikTok will phase in age checks over three months, finishing by March 31, 2027. Under-16s cannot open new accounts, and confirmed under-16 accounts may be disabled.",
+    "zh": "谷歌、Meta和TikTok将在三个月内逐步实施年龄核验，于2027年3月31日前完成。16岁以下用户不能开设新账号，确认未满16岁的账号可能被停用。",
+    "ko": "구글·메타·틱톡은 3개월에 걸쳐 연령 확인을 도입해 2027년 3월 31일까지 마친다. 16세 미만은 새 계정을 만들 수 없고, 16세 미만으로 확인된 계정은 정지될 수 있다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "13:30",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/buc-xuc-vi-ung-dung-ngan-hang-bao-tri-dot-xuat-keo-dai-5159496.html",
+   "t": {
+    "vi": "Ngân hàng số Timo gián đoạn gần một ngày, nghi do tấn công mạng",
+    "en": "Digital bank Timo down for nearly a day, cyberattack suspected",
+    "zh": "数字银行Timo中断近一天，疑遭网络攻击",
+    "ko": "디지털은행 티모, 사이버 공격 의심 속 하루 가까이 먹통"
+   },
+   "s": {
+    "vi": "Ứng dụng và Internet Banking của Timo ngừng từ ngày 23/12 đến chiều 24/12, người dùng không đăng nhập hay giao dịch được. Nguồn tin từ Timo cho biết sự cố do tấn công từ bên ngoài, tiền của khách vẫn an toàn và chức năng được khôi phục dần.",
+    "en": "Timo's app and internet banking were down from December 23 until the afternoon of December 24, leaving users unable to log in or transact. A Timo source blamed an outside attack, said customer money is safe, and services are being restored step by step.",
+    "zh": "Timo的应用和网上银行从12月23日中断到24日下午，用户无法登录或交易。Timo消息人士称事故源于外部攻击，客户资金安全，功能正逐步恢复。",
+    "ko": "티모 앱과 인터넷뱅킹이 12월 23일부터 24일 오후까지 멈춰 이용자들이 로그인이나 거래를 못 했다. 티모 측은 외부 공격 때문이며 고객 자금은 안전하고 기능을 차례로 복구 중이라고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "24/12/2026",
+   "h": "05:22",
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "t": {
+    "vi": "Microsoft: hacker dùng tác tử AI tấn công với chi phí chỉ vài chục USD",
+    "en": "Microsoft: hackers run AI agent attacks for just tens of dollars",
+    "zh": "微软：黑客用AI智能体发动攻击，成本仅几十美元",
+    "ko": "마이크로소프트 \"해커, 수십 달러로 AI 에이전트 공격\""
+   },
+   "s": {
+    "vi": "Phân tích máy chủ của kẻ tấn công cho thấy một hệ thống tự động gọi mô hình AI hơn 17.000 lần trong năm ngày, nhắm vào 25 tên miền của tổ chức tài chính, chi phí ước chỉ khoảng 30 USD. Microsoft đã chuyển một vụ cho cơ quan chức năng.",
+    "en": "An analysis of attacker servers found one automated setup made over 17,000 AI model calls in five days against 25 financial-sector hostnames, at an estimated cost of about 30 dollars. Microsoft referred one case to law enforcement.",
+    "zh": "对攻击者服务器的分析显示，一套自动化系统在五天内调用AI模型超过1.7万次，针对25个金融机构域名，成本估计仅约30美元。微软已将一起案件移交执法部门。",
+    "ko": "공격자 서버 분석 결과, 한 자동화 시스템이 5일간 금융기관 호스트 25곳을 노려 AI 모델을 1만7천 번 넘게 호출했고 비용은 약 30달러로 추정됐다. 마이크로소프트는 한 사건을 수사기관에 넘겼다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "05:19",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "t": {
+    "vi": "Sam Altman đề xuất Mỹ lập cơ quan liên bang về an toàn AI",
+    "en": "Sam Altman proposes a US federal agency for AI safety",
+    "zh": "萨姆·奥尔特曼提议美国设立联邦AI安全机构",
+    "ko": "샘 올트먼, 미국 연방 AI 안전 기관 신설 제안"
+   },
+   "s": {
+    "vi": "CEO OpenAI viết trên X rằng cơ quan này chỉ nên giám sát các hệ thống AI có khả năng gây hại thảm khốc. Những hệ thống đó sẽ phải theo giới hạn năng lực chung và chứng minh được độ an toàn.",
+    "en": "OpenAI's CEO wrote on X that the agency should only oversee AI systems capable of catastrophic harm. Those systems would follow common capability limits and have to show they are safe.",
+    "zh": "OpenAI首席执行官在X上表示，该机构只应监管可能造成灾难性危害的AI系统。这些系统须遵守统一的能力上限，并证明自身安全。",
+    "ko": "오픈AI CEO는 X에 이 기관이 재앙적 피해를 낼 수 있는 AI 시스템만 감독해야 한다고 썼다. 해당 시스템은 공통 능력 한도를 지키고 안전성을 입증해야 한다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "06:37",
+   "source": "The Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+   "t": {
+    "vi": "Texas nhận 125,5 triệu USD dàn xếp với Roblox và GM về quyền riêng tư",
+    "en": "Texas gets 125.5 million dollars in privacy settlements with Roblox and GM",
+    "zh": "得州与Roblox和通用汽车就隐私诉讼和解，获1.255亿美元",
+    "ko": "텍사스, 로블록스·GM과 개인정보 소송 합의로 1억2550만 달러 확보"
+   },
+   "s": {
+    "vi": "Roblox trả 75 triệu USD, còn GM trả 52,5 triệu USD và phải xin phép tài xế trước khi thu thập hay chia sẻ dữ liệu lái xe. Một phần tiền dùng cho chiến dịch an toàn trực tuyến cho trẻ em.",
+    "en": "Roblox will pay 75 million dollars, while GM pays 52.5 million and must get drivers' permission before collecting or sharing driving data. Part of the money funds a child online safety campaign.",
+    "zh": "Roblox将支付7500万美元，通用汽车支付5250万美元，并须在收集或共享驾驶数据前征得司机同意。部分资金将用于儿童网络安全宣传。",
+    "ko": "로블록스는 7500만 달러, GM은 5250만 달러를 내며 GM은 운전 데이터 수집·공유 전 운전자 동의를 받아야 한다. 일부 금액은 아동 온라인 안전 캠페인에 쓰인다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "24/12/2026",
+   "h": "08:40",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
+   "t": {
+    "vi": "Amazon trả 3,25 triệu USD vì đồ trẻ em chứa kim loại độc",
+    "en": "Amazon pays 3.25 million dollars over toxic metals in kids' products",
+    "zh": "亚马逊因儿童用品含有毒金属支付325万美元",
+    "ko": "아마존, 어린이 제품 유해 금속 문제로 325만 달러 지급"
+   },
+   "s": {
+    "vi": "Bang Washington phát hiện chì và cadmium vượt chuẩn trong đồ trẻ em do người bán bên thứ ba bày bán trên Amazon. Amazon không nhận sai nhưng sẽ buộc người bán dùng phòng thử nghiệm được duyệt.",
+    "en": "Washington state found lead and cadmium above legal limits in children's products from third-party sellers on Amazon. Amazon admits no wrongdoing but will require sellers to use approved testing labs.",
+    "zh": "华盛顿州发现亚马逊第三方卖家销售的儿童用品铅和镉超标。亚马逊未承认违规，但将要求卖家使用经审核的检测实验室。",
+    "ko": "워싱턴주는 아마존 제3자 판매자의 어린이 제품에서 기준을 넘는 납과 카드뮴을 찾아냈다. 아마존은 잘못을 인정하지 않았지만 판매자에게 승인된 시험소 이용을 의무화한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "11:30",
+   "source": "GenK",
+   "url": "https://genk.vn/nguoi-dung-cham-diem-giao-dien-he-dieu-hanh-dung-dau-la-cai-ten-la-hoac-xiaomi-chi-xep-thu-6-165261224001223462.chn",
+   "t": {
+    "vi": "Bảng chấm điểm giao diện điện thoại: ObricUI của ByteDance đứng đầu, HyperOS thứ 6",
+    "en": "Phone interface ratings: ByteDance's ObricUI tops, HyperOS sixth",
+    "zh": "手机系统界面评分：字节ObricUI居首，HyperOS第六",
+    "ko": "스마트폰 UI 평점: 바이트댄스 ObricUI 1위, 하이퍼OS 6위"
+   },
+   "s": {
+    "vi": "Trên Coolapk, giao diện ObricUI 2.0 của ByteDance đạt 10 điểm nhưng chỉ có 41 lượt đánh giá, tiếp theo là realme UI và NothingOS. Bài viết lưu ý số đánh giá ít có thể làm điểm số sai lệch.",
+    "en": "On Coolapk, ByteDance's ObricUI 2.0 scores 10 points from only 41 reviews, followed by realme UI and NothingOS. The article warns that small samples can skew the scores.",
+    "zh": "在酷安上，字节跳动的ObricUI 2.0获得10分，但仅有41条评价，其后是realme UI和NothingOS。文章提醒，样本少可能使评分失真。",
+    "ko": "쿨안에서 바이트댄스 ObricUI 2.0이 10점을 받았지만 평가는 41건뿐이고, 리얼미 UI와 낫싱OS가 뒤를 이었다. 기사는 표본이 적으면 점수가 왜곡될 수 있다고 지적했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "24/12/2026",
+   "h": "10:22",
+   "source": "GenK (theo Đời sống & Pháp luật)",
+   "url": "https://genk.vn/kenh-tiktok-123-trieu-nguoi-theo-doi-cua-apple-bong-mat-ten-chuyen-gi-da-xay-ra-165261224013421154.chn",
+   "t": {
+    "vi": "Kênh TikTok 12,3 triệu người theo dõi của Apple bất ngờ bị đổi tên",
+    "en": "Apple's 12.3-million-follower TikTok channel suddenly renamed",
+    "zh": "苹果1230万粉丝的TikTok账号突遭改名",
+    "ko": "팔로워 1230만 애플 틱톡 계정, 갑자기 이름 바뀌어"
+   },
+   "s": {
+    "vi": "Ngày 23/12 giờ Mỹ, kênh TikTok chính thức của Apple bị đổi thành một chuỗi ký tự lạ, còn tên @apple chuyển sang một tài khoản trống. Tên kênh sau đó được khôi phục, Apple và TikTok chưa giải thích nguyên nhân.",
+    "en": "On December 23 US time, Apple's official TikTok channel was renamed to a random string, and the @apple handle moved to an empty account. The name was later restored, and neither Apple nor TikTok has explained why.",
+    "zh": "美国时间12月23日，苹果官方TikTok账号被改成一串奇怪字符，@apple用户名则转到一个空账号。账号名称随后恢复，苹果和TikTok均未说明原因。",
+    "ko": "미국 시간 12월 23일 애플 공식 틱톡 계정 이름이 이상한 문자열로 바뀌고 @apple 핸들은 빈 계정으로 넘어갔다. 이후 이름은 복구됐지만 애플과 틱톡은 원인을 밝히지 않았다."
+   }
+  },
+  {
    "cat": "trend",
    "d": "24/12/2026",
    "h": "02:27",
@@ -778,174 +949,6 @@
     "en": "Through its Voyager programme, OpenAI is letting partners work with GPT-Ada, a model not yet publicly released. AMD, Shopify and Epic Games are among the first partners.",
     "zh": "OpenAI通过Voyager计划让合作伙伴使用尚未公开发布的GPT-Ada模型。AMD、Shopify和Epic Games是首批合作伙伴。",
     "ko": "OpenAI는 Voyager 프로그램을 통해 아직 공개되지 않은 GPT-Ada 모델을 협력사에 제공합니다. AMD, 쇼피파이, 에픽게임즈가 첫 협력사입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "00:43",
-   "source": "KSAT",
-   "url": "https://www.ksat.com/news/local/2026/12/21/instagram-facebook-rolling-out-new-safety-measures-for-teens-after-18-billion-settlement/",
-   "t": {
-    "vi": "Instagram, Facebook nhắc thiếu niên nghỉ lướt sau 15 phút",
-    "en": "Instagram and Facebook nudge teens to take breaks after 15 minutes",
-    "zh": "Instagram和Facebook提醒青少年刷15分钟后休息",
-    "ko": "인스타그램·페이스북, 10대에 15분마다 휴식 알림"
-   },
-   "s": {
-    "vi": "Meta bắt đầu áp dụng nhắc nghỉ sau 15 phút cho tài khoản thiếu niên tại Mỹ, theo thỏa thuận với liên minh 52 bang. Giới hạn mặc định hai giờ mỗi ngày dự kiến có từ tháng 2.",
-    "en": "Meta has started 15-minute break reminders for US teen accounts under a deal with a coalition of 52 states. A default two-hour daily limit is planned for February.",
-    "zh": "根据与52个州联盟达成的协议，Meta开始为美国青少年账户推出15分钟休息提醒。默认每日两小时上限计划于2月推出。",
-    "ko": "메타가 52개 주 연합과의 합의에 따라 미국 10대 계정에 15분 휴식 알림을 시작했습니다. 하루 2시간 기본 사용 제한은 2월 도입될 예정입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "00:42",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "t": {
-    "vi": "Proton ra mắt dịch vụ dịch thuật đề cao quyền riêng tư",
-    "en": "Proton launches a privacy-focused translation service",
-    "zh": "Proton推出注重隐私的翻译服务",
-    "ko": "프로톤, 개인정보 보호 중심 번역 서비스 출시"
-   },
-   "s": {
-    "vi": "Proton Translate hỗ trợ 75 ngôn ngữ cho văn bản, hình ảnh và tài liệu, chạy trên trợ lý AI Lumo. Proton cam kết không lưu nhật ký trên máy chủ và không dùng dữ liệu người dùng để huấn luyện AI.",
-    "en": "Proton Translate supports 75 languages for text, images and documents, powered by the Lumo AI assistant. Proton says it keeps no server logs and does not train AI on user data.",
-    "zh": "Proton Translate支持75种语言的文本、图片和文档翻译，由Lumo AI助手驱动。Proton表示不保存服务器日志，也不使用用户数据训练AI。",
-    "ko": "프로톤 번역은 루모 AI 비서를 기반으로 텍스트, 이미지, 문서를 75개 언어로 번역합니다. 프로톤은 서버 로그를 남기지 않고 사용자 데이터로 AI를 학습하지 않는다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "source": "Phemex News (theo PANews)",
-   "url": "https://phemex.com/news/article/moonshot-ai-launches-kimi-k32-flash-with-1mtoken-context-native-image-and-video-support-107293",
-   "t": {
-    "vi": "Moonshot AI ra mắt Kimi K3.2 Flash với ngữ cảnh 1 triệu token",
-    "en": "Moonshot AI launches Kimi K3.2 Flash with a 1M-token context",
-    "zh": "月之暗面发布Kimi K3.2 Flash，支持百万token上下文",
-    "ko": "문샷 AI, 100만 토큰 문맥의 Kimi K3.2 Flash 출시"
-   },
-   "s": {
-    "vi": "Mô hình Flash đầu tiên của Moonshot hỗ trợ ngữ cảnh 1 triệu token, hiểu cả ảnh và video, đang được đưa lên ứng dụng Kimi. API và trọng số mở sẽ có trong vài tuần tới, mô hình được tối ưu cho chip nội địa Trung Quốc như Huawei Ascend.",
-    "en": "Moonshot's first Flash model offers a 1M-token context with native image and video input and is rolling out in the Kimi apps. The API and open weights are due in the coming weeks, and it is tuned for Chinese chips such as Huawei Ascend.",
-    "zh": "月之暗面首款Flash模型支持百万token上下文，原生理解图像和视频，正在Kimi应用中上线。API和开放权重将在未来几周推出，并针对华为昇腾等国产芯片优化。",
-    "ko": "문샷의 첫 Flash 모델은 100만 토큰 문맥과 이미지·영상 입력을 지원하며 Kimi 앱에 배포되고 있다. API와 공개 가중치는 수주 내 나오며, 화웨이 어센드 등 중국산 칩에 최적화됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "source": "Al Jazeera (theo AFP, Reuters)",
-   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-   "t": {
-    "vi": "Anthropic cập nhật 'hiến pháp' của Claude để hạn chế lạm dụng AI",
-    "en": "Anthropic updates Claude's 'constitution' to curb AI misuse",
-    "zh": "Anthropic更新Claude“宪法”以遏制AI滥用",
-    "ko": "앤트로픽, AI 오용 막기 위해 Claude '헌법' 개정"
-   },
-   "s": {
-    "vi": "Bản sửa đổi đặt quy tắc khi Claude làm việc với các tác tử AI khác: gắn cờ chỉ dẫn đáng ngờ, báo cáo hành vi trái phép và xin con người duyệt trước các thao tác có thể gây hại.",
-    "en": "The revision sets rules for how Claude works with other AI agents: flag suspicious instructions, report unauthorised behaviour and seek human approval before potentially destructive actions.",
-    "zh": "修订版规定了Claude与其他AI代理协作时的规则：标记可疑指令、报告未经授权的行为，并在执行可能有破坏性的操作前征得人类批准。",
-    "ko": "개정안은 Claude가 다른 AI 에이전트와 협업할 때 의심스러운 지시를 표시하고, 무단 행위를 보고하며, 위험할 수 있는 작업 전에 사람의 승인을 받도록 규정했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "source": "Reuters (qua Investing.com)",
-   "url": "https://investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
-   "t": {
-    "vi": "Italy mở rộng truy thu thuế VAT sang Spotify, TikTok và Google",
-    "en": "Italy widens VAT crackdown to Spotify, TikTok and Google",
-    "zh": "意大利将增值税追缴扩大至Spotify、TikTok和谷歌",
-    "ko": "이탈리아, 부가세 단속을 스포티파이·틱톡·구글로 확대"
-   },
-   "s": {
-    "vi": "Theo các nguồn tin, Italy đang truy thu VAT với lập luận dữ liệu người dùng là một dạng thanh toán, sau khi đã nhắm tới Meta, X và LinkedIn. TikTok bị đề nghị khoảng 11,6 triệu euro, Spotify khoảng 93 triệu euro.",
-    "en": "Sources say Italy is pursuing unpaid VAT after already targeting Meta, X and LinkedIn. TikTok faces a preliminary claim of about €11.6 million and Spotify about €93 million.",
-    "zh": "知情人士称，意大利在已针对Meta、X和领英之后，继续追缴增值税。TikTok面临约1160万欧元的初步追缴，Spotify约9300万欧元。",
-    "ko": "소식통에 따르면 이탈리아는 메타, X, 링크드인에 이어 미납 부가세 추징에 나섰다. 틱톡은 약 1,160만 유로, 스포티파이는 약 9,300만 유로를 요구받고 있다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "00:00",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-   "t": {
-    "vi": "Earendil ra mắt Pi Roam, nền tảng mã nguồn mở chạy tác tử AI",
-    "en": "Earendil launches Pi Roam, an open-source platform for AI agents",
-    "zh": "Earendil发布开源AI智能体平台Pi Roam",
-    "ko": "Earendil, 오픈소스 AI 에이전트 플랫폼 Pi Roam 공개"
-   },
-   "s": {
-    "vi": "Công ty Earendil ở Vienna giới thiệu Pi Roam, nơi nhiều người cùng xây dựng, chia sẻ và chạy tác tử AI. Công ty cũng gọi được 25 triệu USD vốn hạt giống.",
-    "en": "Vienna-based Earendil introduced Pi Roam, where multiple users can build, share and run AI agents. The company also raised a $25 million seed round.",
-    "zh": "总部位于维也纳的Earendil推出Pi Roam，供多人构建、共享和运行AI智能体。公司还完成了2500万美元种子轮融资。",
-    "ko": "빈에 본사를 둔 Earendil이 여러 사용자가 AI 에이전트를 만들고 공유·실행할 수 있는 Pi Roam을 공개했습니다. 회사는 2,500만 달러의 시드 투자도 유치했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "00:00",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
-   "t": {
-    "vi": "Internet năm 2026: nội dung AI tràn lan, thật giả lẫn lộn",
-    "en": "Internet in 2026: AI content floods in, blurring real and fake",
-    "zh": "2026年的互联网：AI内容泛滥，真假难辨",
-    "ko": "2026년 인터넷: AI 콘텐츠 범람에 진짜·가짜 혼재"
-   },
-   "s": {
-    "vi": "Nội dung do AI tạo ra lan rộng trên mạng năm 2026, khiến người dùng khó phân biệt thật giả. Một khảo sát cho thấy khoảng một nửa người dùng Gen Z đã bỏ theo dõi thương hiệu vì nội dung AI kém chất lượng.",
-    "en": "AI-generated content spread widely online in 2026, making it harder to tell real from fake. One survey found about half of Gen Z users have unfollowed brands over low-quality AI content.",
-    "zh": "2026年AI生成内容在网络上大量传播，让人难以分辨真假。一项调查显示，约一半Z世代用户因低质量AI内容取消关注品牌。",
-    "ko": "2026년 AI 생성 콘텐츠가 온라인에 널리 퍼지며 진위 구분이 어려워졌습니다. 한 조사에서는 Z세대 사용자의 약 절반이 저품질 AI 콘텐츠 때문에 브랜드 팔로우를 끊은 것으로 나타났습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "21/12/2026",
-   "h": "17:12",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html",
-   "t": {
-    "vi": "Trung Quốc tuyên bố sẽ phản ứng khi Mỹ siết luật xuất khẩu chip",
-    "en": "China vows response as US tightens chip export rules",
-    "zh": "美国收紧芯片出口法规，中国表示将作出回应",
-    "ko": "미국 칩 수출 규제 강화에 중국 '대응하겠다' 밝혀"
-   },
-   "s": {
-    "vi": "Sau khi Thượng viện Mỹ thông qua ba dự luật kiểm soát chip, Hạ viện dự kiến bỏ phiếu trong ngày 21/12. Phía Trung Quốc cho biết sẽ có biện pháp cứng rắn để đáp trả.",
-    "en": "After the US Senate passed three chip-control bills, the House is expected to vote on December 21. China says it will take firm countermeasures.",
-    "zh": "美国参议院通过三项芯片管制法案后，众议院预计于12月21日表决。中方表示将采取坚决措施回应。",
-    "ko": "미국 상원이 칩 통제 법안 세 건을 통과시킨 데 이어 하원은 12월 21일 표결할 예정입니다. 중국은 강력한 대응 조치를 취하겠다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "21/12/2026",
-   "h": "17:01",
-   "source": "Beebom",
-   "url": "https://beebom.com/epic-games-wont-let-users-train-ai-on-fortnite",
-   "t": {
-    "vi": "Epic Games cấm dùng nội dung Fortnite để huấn luyện AI",
-    "en": "Epic Games bans using Fortnite content to train AI",
-    "zh": "Epic Games禁止用《堡垒之夜》内容训练AI",
-    "ko": "에픽게임즈, 포트나이트 콘텐츠로 AI 학습 금지"
-   },
-   "s": {
-    "vi": "Điều khoản mới của Epic cấm dùng nội dung từ Fortnite, Rocket League, Fall Guys để huấn luyện AI tạo sinh, áp dụng từ 21/1/2027. CEO Tim Sweeney cho biết mã nguồn engine và kho Fab vẫn mở cho việc huấn luyện AI.",
-    "en": "Epic's updated terms bar using content from Fortnite, Rocket League and Fall Guys to train generative AI, effective January 21, 2027. CEO Tim Sweeney said engine source code and Fab content remain open for AI training.",
-    "zh": "Epic更新条款，自2027年1月21日起禁止用《堡垒之夜》《火箭联盟》《糖豆人》的内容训练生成式AI。CEO蒂姆·斯威尼表示，引擎源代码和Fab内容仍可用于AI训练。",
-    "ko": "에픽은 2027년 1월 21일부터 포트나이트, 로켓 리그, 폴 가이즈 콘텐츠를 생성형 AI 학습에 쓰지 못하도록 약관을 바꿨습니다. 팀 스위니 CEO는 엔진 소스코드와 Fab 콘텐츠는 계속 AI 학습에 열려 있다고 밝혔습니다."
    }
   }
  ]
