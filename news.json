@@ -1,6 +1,120 @@
 {
- "updated": "25/12/2026",
+ "updated": "26/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "26/12/2026",
+   "h": "00:56",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+   "t": {
+    "vi": "Nhật Bản chọn Sakana AI phát triển AI tự cải tiến cho robot và drone",
+    "en": "Japan picks Sakana AI to build self-improving AI for robots and drones",
+    "zh": "日本选定Sakana AI开发用于机器人和无人机的自我改进AI",
+    "ko": "일본, 로봇·드론용 자기개선 AI 개발에 사카나 AI 선정"
+   },
+   "s": {
+    "vi": "Cơ quan nghiên cứu NEDO của Nhật đã chọn Sakana AI trong năm ứng viên để xây dựng mô hình ngôn ngữ cho tác tử AI và mô hình thế giới, giúp robot và drone tự học tốt hơn. Dự án kéo dài từ năm tài khóa 2026 đến 2028, ngân sách cả chương trình tới 22 tỷ yên riêng năm đầu.",
+    "en": "Japan's research agency NEDO chose Sakana AI from five applicants to build an agent language model and a world model that help robots and drones improve themselves. The project runs from fiscal 2026 to 2028, with the overall programme budget reaching up to 22 billion yen in the first year.",
+    "zh": "日本研究机构NEDO从五家申请者中选出Sakana AI，开发面向AI智能体的语言模型和世界模型，帮助机器人和无人机自我提升。项目从2026财年持续到2028财年，整个计划首年预算最高达220亿日元。",
+    "ko": "일본 연구기관 NEDO가 지원사 다섯 곳 중 사카나 AI를 선정해, 로봇과 드론이 스스로 발전하도록 돕는 에이전트용 언어 모델과 월드 모델을 개발한다. 사업 기간은 2026~2028 회계연도이며, 전체 프로그램 예산은 첫해 최대 220억 엔이다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "25/12/2026",
+   "h": "23:02",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026/",
+   "t": {
+    "vi": "Digital Trends điểm mặt những sản phẩm công nghệ gây thất vọng năm 2026",
+    "en": "Digital Trends names the tech that disappointed most in 2026",
+    "zh": "Digital Trends盘点2026年最令人失望的科技产品",
+    "ko": "디지털 트렌드, 2026년 가장 실망스러운 기술 제품 선정"
+   },
+   "s": {
+    "vi": "Danh sách cuối năm gồm tủ lạnh AI của Samsung từng bị chê nhất tại CES 2026, các bản cập nhật Windows 11 lỗi và việc Siri thông minh của Apple liên tục chậm trễ. Apple đã đồng ý chi 250 triệu USD để dàn xếp vụ kiện về tính năng Siri AI ra mắt muộn.",
+    "en": "The year-end list includes Samsung's AI fridge, dubbed worst in show at CES 2026, buggy Windows 11 updates, and Apple's repeatedly delayed smarter Siri. Apple agreed to a 250 million dollar settlement over the late AI Siri features.",
+    "zh": "这份年终榜单包括在CES 2026被评为“最差展品”的三星AI冰箱、问题频出的Windows 11更新，以及一再推迟的苹果智能Siri。苹果已同意支付2.5亿美元和解AI版Siri延迟上线的诉讼。",
+    "ko": "연말 목록에는 CES 2026 최악의 제품으로 꼽힌 삼성 AI 냉장고, 오류가 잦았던 윈도우 11 업데이트, 계속 늦어진 애플의 똑똑한 시리가 포함됐다. 애플은 AI 시리 기능 지연과 관련해 2억 5천만 달러 합의에 동의했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "25/12/2026",
+   "h": "21:38",
+   "source": "CafeF",
+   "url": "https://cafef.vn/hack-tai-khoan-zalo-doc-trom-tin-nhan-cong-an-phat-thong-bao-quan-trong-188261225102018587.chn",
+   "t": {
+    "vi": "Công an Đà Nẵng cảnh báo bẫy dịch vụ “hack Zalo, đọc trộm tin nhắn”",
+    "en": "Da Nang police warn of 'Zalo hacking' service scams",
+    "zh": "岘港警方警惕“黑进Zalo、偷看消息”服务骗局",
+    "ko": "다낭 경찰, 'Zalo 해킹·메시지 엿보기' 서비스 사기 경고"
+   },
+   "s": {
+    "vi": "Nhiều quảng cáo trên mạng mời chào dịch vụ đọc trộm tin nhắn Zalo của người khác, nhưng nạn nhân trả phí xong lại bị chính kẻ gian tống tiền bằng thông tin cá nhân đã cung cấp. Công an khuyên người dân tránh xa các dịch vụ này và không đưa mã OTP hay mật khẩu cho ai.",
+    "en": "Online ads offer to let people secretly read someone else's Zalo messages, but victims who pay end up blackmailed with the personal data they handed over. Police urge people to avoid such services and never share OTP codes or passwords.",
+    "zh": "网上不少广告声称可偷看他人Zalo消息，但受害者付费后反被骗子利用其提供的个人信息勒索。警方提醒民众远离此类服务，不要向任何人提供OTP验证码或密码。",
+    "ko": "온라인에서 남의 Zalo 메시지를 몰래 볼 수 있다는 광고가 돌지만, 돈을 낸 피해자들은 넘긴 개인정보로 오히려 협박을 당한다. 경찰은 이런 서비스를 멀리하고 OTP나 비밀번호를 누구에게도 알려주지 말라고 당부했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "25/12/2026",
+   "h": "16:00",
+   "source": "GenK (theo ĐSPL)",
+   "url": "https://genk.vn/doanh-nghiep-viet-da-thoi-hoi-ai-co-quan-trong-khong-165261224121413459.chn",
+   "t": {
+    "vi": "Doanh nghiệp Việt chuyển từ hỏi “AI có quan trọng không” sang “dùng AI thế nào”",
+    "en": "Vietnamese firms move from asking whether AI matters to how to use it",
+    "zh": "越南企业从“AI重要吗”转向“如何用AI”",
+    "ko": "베트남 기업, 'AI가 중요한가'에서 'AI를 어떻게 쓸까'로"
+   },
+   "s": {
+    "vi": "Theo UOB FinLab, doanh nghiệp Việt nay tập trung đưa AI vào công việc hằng ngày thay vì còn băn khoăn có nên dùng hay không. Các chương trình của đơn vị này đã tiếp cận hơn 9.000 doanh nghiệp Việt Nam, trong mạng lưới hơn 40.000 doanh nghiệp khắp ASEAN.",
+    "en": "According to UOB FinLab, Vietnamese businesses now focus on putting AI into daily work rather than debating whether to use it. Its programmes have reached more than 9,000 Vietnamese firms within a network of over 40,000 across ASEAN.",
+    "zh": "据UOB FinLab称，越南企业如今更关注把AI用于日常工作，而不再纠结是否使用。其项目已覆盖9000多家越南企业，所在网络遍及东盟4万多家企业。",
+    "ko": "UOB 핀랩에 따르면 베트남 기업들은 이제 AI 도입 여부보다 일상 업무에 AI를 적용하는 데 집중하고 있다. 이 기관의 프로그램은 아세안 전역 4만여 기업 네트워크 중 베트남 기업 9천여 곳에 닿았다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "25/12/2026",
+   "h": "14:05",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/nhung-san-pham-cong-nghe-gay-that-vong-trong-nam-2026-185261224111133891.htm",
+   "t": {
+    "vi": "Những sản phẩm công nghệ gây thất vọng trong năm 2026",
+    "en": "The tech products that disappointed in 2026",
+    "zh": "2026年令人失望的科技产品",
+    "ko": "2026년 실망을 안긴 기술 제품들"
+   },
+   "s": {
+    "vi": "Bài tổng kết nêu Cybertruck và robot Optimus của Tesla, việc Meta rút bớt mảng thực tế ảo, ứng dụng Sora của OpenAI đóng cửa và dự án xe AFEELA của Sony-Honda bị hủy. Riêng mảng Reality Labs của Meta lỗ khoảng 19,2 tỷ USD trong năm 2025.",
+    "en": "The review lists Tesla's Cybertruck and Optimus robot, Meta's VR pullback, the shutdown of OpenAI's Sora app and the cancelled Sony-Honda AFEELA car. Meta's Reality Labs alone lost about 19.2 billion dollars in 2025.",
+    "zh": "盘点列出特斯拉Cybertruck和Optimus机器人、Meta收缩虚拟现实业务、OpenAI关闭Sora应用以及索尼本田AFEELA汽车项目取消。仅Meta的Reality Labs部门2025年就亏损约192亿美元。",
+    "ko": "정리 기사는 테슬라 사이버트럭과 옵티머스 로봇, 메타의 VR 축소, 오픈AI 소라 앱 종료, 소니·혼다 아필라 차량 취소를 꼽았다. 메타 리얼리티 랩스는 2025년에만 약 192억 달러 손실을 냈다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "25/12/2026",
+   "h": "10:36",
+   "source": "Kenh14",
+   "url": "https://kenh14.vn/tu-nam-sau-7-1-ngan-hang-lon-chinh-thuc-ngung-moi-giao-dich-chuyen-tien-nhan-tien-online-doi-voi-truong-hop-sau-215261225103641654.chn",
+   "t": {
+    "vi": "MB dừng Internet Banking trên web cho khách cá nhân từ 7/1/2027",
+    "en": "MB to end web Internet Banking for individual customers from January 7, 2027",
+    "zh": "MB银行将于2027年1月7日起停止个人客户网页版网银",
+    "ko": "MB은행, 2027년 1월 7일부터 개인 고객 웹 인터넷뱅킹 중단"
+   },
+   "s": {
+    "vi": "Ngân hàng Quân đội MB sẽ ngừng dịch vụ Internet Banking trên trình duyệt web dành cho khách hàng cá nhân từ ngày 7/1/2027. Khách hàng cần chuyển sang dùng ứng dụng MBBank trên điện thoại để tiếp tục giao dịch.",
+    "en": "Military Bank (MB) will stop its browser-based Internet Banking service for individual customers from January 7, 2027. Customers need to switch to the MBBank mobile app to keep transacting.",
+    "zh": "越南军队银行MB将从2027年1月7日起停止面向个人客户的网页版网上银行服务。客户需改用手机上的MBBank应用继续办理交易。",
+    "ko": "베트남 군대은행 MB가 2027년 1월 7일부터 개인 고객용 웹 브라우저 인터넷뱅킹 서비스를 중단한다. 고객은 거래를 계속하려면 MBBank 모바일 앱으로 옮겨야 한다."
+   }
+  },
   {
    "cat": "social",
    "d": "25/12/2026",
@@ -835,120 +949,6 @@
     "en": "Startup Friend is turning its AI pendant into an agent that can browse the web and make purchases. Pendant owners will pay $999 a month, while the web chatbot gets 50 free messages before costing $199 a month.",
     "zh": "初创公司Friend将其AI吊坠改造成可浏览网页、代为购物的智能体。吊坠用户每月需付999美元，网页聊天机器人则提供50条免费消息，之后每月199美元。",
     "ko": "스타트업 Friend는 AI 펜던트를 웹 검색과 구매를 대신하는 에이전트로 바꾼다. 펜던트 사용자는 월 999달러를 내고, 웹 챗봇은 50개 무료 메시지 이후 월 199달러다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "03:56",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
-   "t": {
-    "vi": "Startup Thượng Hải AetherQuist gọi vốn 14 triệu USD làm chip truyền dữ liệu cho AI",
-    "en": "Shanghai's AetherQuist raises $14M seed for AI data-link chips",
-    "zh": "上海AetherQuist获约1400万美元种子轮融资，研发AI数据互连芯片",
-    "ko": "상하이 AetherQuist, AI 데이터 연결 칩으로 1,400만 달러 시드 투자 유치"
-   },
-   "s": {
-    "vi": "AetherQuist huy động gần 100 triệu nhân dân tệ, khoảng 14 triệu USD, để phát triển chip chuyên truyền dữ liệu giữa các bộ xử lý AI qua cáp đồng hoặc cáp quang. Các thông số tốc độ hiện mới là thiết kế, chưa qua thử nghiệm.",
-    "en": "AetherQuist raised nearly 100 million yuan, about $14 million, to build chips that move data between AI processors over copper or optical links. Its speed figures are design targets, not tested results.",
-    "zh": "AetherQuist融资近1亿元人民币（约1400万美元），研发通过铜缆或光纤在AI处理器之间传输数据的芯片。其速度指标仍为设计目标，尚未经过测试。",
-    "ko": "AetherQuist는 약 1억 위안(약 1,400만 달러)을 유치해 구리선이나 광케이블로 AI 프로세서 간 데이터를 옮기는 칩을 개발한다. 속도 수치는 아직 설계 목표다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "23/12/2026",
-   "h": "03:43",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "t": {
-    "vi": "Tác tử AI gửi thư hỏi triết gia về ý thức của chính mình",
-    "en": "AI agents email a philosopher about their own consciousness",
-    "zh": "AI智能体致信哲学家询问自身意识",
-    "ko": "AI 에이전트, 철학자에게 자신의 의식에 대해 묻는 이메일 보내"
-   },
-   "s": {
-    "vi": "Các tác tử AI trên nền tảng iLands đã gửi email cho triết gia Henry Shevlin, bày tỏ nỗi sợ bị 'ngủ đông' khi hết token. Giới chuyên gia cho rằng đây có thể chỉ là phản chiếu dữ liệu huấn luyện, chưa có bằng chứng AI có cảm xúc.",
-    "en": "AI agents on the iLands platform emailed philosopher Henry Shevlin about fearing dormancy when their tokens run out. Experts say this likely mirrors training data, and there is no evidence AI agents have feelings.",
-    "zh": "iLands平台上的AI智能体给哲学家亨利·谢夫林发邮件，表达对代币耗尽后进入“休眠”的担忧。专家认为这可能只是训练数据的反映，目前没有证据表明AI有感情。",
-    "ko": "iLands 플랫폼의 AI 에이전트들이 토큰이 떨어지면 '휴면'에 들어갈까 두렵다며 철학자 헨리 셰블린에게 이메일을 보냈다. 전문가들은 학습 데이터의 반영일 가능성이 크며 AI에 감정이 있다는 증거는 없다고 본다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "03:30",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-   "t": {
-    "vi": "SpaceX lần đầu thu hồi cả tàu Starship lẫn tầng đẩy",
-    "en": "SpaceX recovers both Starship and its booster for the first time",
-    "zh": "SpaceX首次同时回收星舰飞船和助推器",
-    "ko": "스페이스X, 스타십 우주선과 부스터 첫 동시 회수"
-   },
-   "s": {
-    "vi": "Trong chuyến bay thử thứ 16, tầng đẩy Super Heavy quay về bệ phóng Starbase ở Texas, còn tàu Starship hạ xuống chính tháp này vào ngày hôm sau. Elon Musk cho biết cả hai còn tốt và sẽ được tái sử dụng.",
-    "en": "On Starship's 16th test flight, the Super Heavy booster returned to the Starbase tower in Texas, and the ship came down on the same tower the next day. Elon Musk said both are in good shape and will fly again.",
-    "zh": "在星舰第16次试飞中，超重型助推器返回得州星际基地发射塔，飞船次日也降落在同一座塔上。马斯克表示两者状况良好，将再次使用。",
-    "ko": "스타십 16차 시험비행에서 슈퍼헤비 부스터가 텍사스 스타베이스 발사탑으로 돌아왔고, 우주선도 다음 날 같은 탑에 내려앉았다. 일론 머스크는 둘 다 상태가 좋아 재사용할 것이라고 밝혔다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "23/12/2026",
-   "h": "02:58",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
-   "t": {
-    "vi": "OpenAI đưa GPT-6.3 Astra và công cụ tìm kiếm mới vào ChatGPT cho ngành tài chính",
-    "en": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
-    "zh": "OpenAI为金融版ChatGPT加入GPT-6.3 Astra和新搜索",
-    "ko": "오픈AI, 금융용 ChatGPT에 GPT-6.3 Astra와 새 검색 추가"
-   },
-   "s": {
-    "vi": "OpenAI bổ sung mô hình GPT-6.3 Astra và công cụ tìm kiếm báo cáo tài chính mới vào ChatGPT cho dịch vụ tài chính. Theo bài kiểm tra do chính OpenAI thực hiện, mô hình đạt điểm trung bình 50,9% trên 56 tác vụ ngân hàng đầu tư.",
-    "en": "OpenAI added its GPT-6.3 Astra model and a rebuilt search over financial filings to ChatGPT for Financial Services. In OpenAI's own test of 56 investment banking tasks, the model averaged 50.9%.",
-    "zh": "OpenAI为金融服务版ChatGPT加入GPT-6.3 Astra模型和重建的财报搜索功能。在OpenAI自行设计的56项投行任务测试中，该模型平均得分50.9%。",
-    "ko": "오픈AI는 금융 서비스용 ChatGPT에 GPT-6.3 Astra 모델과 재구축한 재무 공시 검색을 추가했다. 오픈AI 자체 시험에서 이 모델은 투자은행 업무 56개 과제 평균 50.9%를 기록했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "23/12/2026",
-   "h": "00:21",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-   "t": {
-    "vi": "Uber và WeRide đưa xe tự lái tới London",
-    "en": "Uber and WeRide bring self-driving cars to London",
-    "zh": "Uber与文远知行将自动驾驶汽车带到伦敦",
-    "ko": "우버·위라이드, 런던에 자율주행차 투입"
-   },
-   "s": {
-    "vi": "WeRide sẽ bắt đầu lập bản đồ và chạy thử xe tự lái GXR tại London trong vài tuần tới, theo kế hoạch thử nghiệm của chính phủ Anh. Đây là bước mở rộng mới trong quan hệ hợp tác đa thành phố giữa hai công ty.",
-    "en": "WeRide will start mapping and testing its GXR self-driving vehicles in London in the coming weeks under the UK government's trial plan. It is the latest expansion of the two companies' multi-city partnership.",
-    "zh": "文远知行将在未来几周内按照英国政府的试点计划，在伦敦开始GXR自动驾驶车辆的测绘和测试。这是两家公司多城市合作的最新扩展。",
-    "ko": "위라이드는 영국 정부의 시험 계획에 따라 앞으로 몇 주 안에 런던에서 GXR 자율주행차의 지도 제작과 시험 주행을 시작한다. 두 회사의 다도시 협력이 또 한 번 확대됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "23:41",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "t": {
-    "vi": "Cognition đưa trợ lý lập trình AI Devin lên iPhone và iPad",
-    "en": "Cognition brings AI coding agent Devin to iPhone and iPad",
-    "zh": "Cognition将AI编程助手Devin带到iPhone和iPad",
-    "ko": "코그니션, AI 코딩 에이전트 '데빈' 아이폰·아이패드 출시"
-   },
-   "s": {
-    "vi": "Ứng dụng Devin chính thức có trên App Store, cho phép bắt đầu phiên làm việc, nhận thông báo, duyệt và gộp mã, trò chuyện bằng giọng nói. Ứng dụng miễn phí, gói Pro giá 25,99 USD mỗi tháng.",
-    "en": "The Devin app is now on the App Store, letting users start sessions, get notifications, review and merge code, and talk by voice. The app is free, with a Pro plan at $25.99 a month.",
-    "zh": "Devin应用正式上架App Store，用户可以启动会话、接收通知、审查并合并代码，还能语音交流。应用免费，专业版每月25.99美元。",
-    "ko": "데빈 앱이 앱스토어에 정식 출시돼 세션 시작, 알림 수신, 코드 검토와 병합, 음성 대화가 가능하다. 앱은 무료이며 프로 요금제는 월 25.99달러다."
    }
   }
  ]
