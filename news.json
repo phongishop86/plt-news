@@ -4,6 +4,177 @@
   {
    "cat": "social",
    "d": "25/12/2026",
+   "h": "17:36",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/giai-tri/hau-tay-du-ky-gay-chu-y-voi-cong-nghe-ai-dat-hang-tram-trieu-luot-xem-20261225165000971.htm",
+   "t": {
+    "vi": "Phim “Hậu Tây Du Ký” làm bằng AI đạt hàng trăm triệu lượt xem",
+    "en": "AI-made series 'Journey to the West' sequel draws hundreds of millions of views",
+    "zh": "AI制作剧集《后西游记》播放量达数亿",
+    "ko": "AI로 만든 드라마 '후서유기', 조회수 수억 회 기록"
+   },
+   "s": {
+    "vi": "Bộ phim Trung Quốc dùng công nghệ AI gồm 10 tập, đạt khoảng 470 triệu lượt xem sau tập cuối. Phim đã lên sóng ở Việt Nam từ 20/12 với dàn diễn viên lồng tiếng kỳ cựu.",
+    "en": "The 10-episode Chinese series made with AI reached about 470 million views after its final episode. It premiered in Vietnam on December 20 with veteran dubbing actors.",
+    "zh": "这部借助AI制作的10集中国剧集在完结后播放量约达4.7亿次。该剧于12月20日在越南首播，由资深配音演员配音。",
+    "ko": "AI 기술로 제작된 10부작 중국 드라마가 마지막 회 이후 약 4억 7천만 회 조회수를 기록했습니다. 베트남에서는 12월 20일부터 베테랑 성우들의 더빙으로 방영되었습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "25/12/2026",
+   "h": "14:14",
+   "source": "SCMP (theo Reuters)",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+   "t": {
+    "vi": "Hàn Quốc nghi tin tặc dùng AI làm lộ dữ liệu 860.000 du khách",
+    "en": "South Korea suspects AI-powered hack exposed data of 860,000 travellers",
+    "zh": "韩国怀疑AI黑客攻击致86万名旅客数据泄露",
+    "ko": "한국, AI 해킹 의심…여행객 86만 명 정보 노출"
+   },
+   "s": {
+    "vi": "Cơ quan Hải quan Hàn Quốc cho biết hệ thống khai báo trực tuyến của du khách bị xâm nhập, nghi có dùng AI. Dữ liệu có thể gồm họ tên, ngày sinh và một phần số hộ chiếu; cơ quan này đang điều tra thêm.",
+    "en": "Korea Customs Service says its online traveller declaration system was breached in a suspected AI-assisted attack. Exposed data may include names, birth dates and partial passport numbers, and an investigation is ongoing.",
+    "zh": "韩国关税厅表示，其旅客在线申报系统遭疑似AI辅助的入侵。泄露数据可能包括姓名、出生日期和部分护照号码，调查仍在进行。",
+    "ko": "한국 관세청은 여행자 온라인 신고 시스템이 AI를 이용한 것으로 의심되는 공격에 뚫렸다고 밝혔습니다. 이름, 생년월일, 여권번호 일부가 노출됐을 수 있으며 조사가 진행 중입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "25/12/2026",
+   "h": "13:46",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/10-su-kien-ict-tieu-bieu-nam-2026-buoc-ngoat-the-che-va-diem-nhan-cong-nghe-chien-luoc.htm",
+   "t": {
+    "vi": "Công bố 10 sự kiện ICT tiêu biểu của Việt Nam năm 2026",
+    "en": "Vietnam's top 10 ICT events of 2026 announced",
+    "zh": "越南公布2026年十大信息通信技术事件",
+    "ko": "베트남 2026년 10대 ICT 사건 발표"
+   },
+   "s": {
+    "vi": "Câu lạc bộ Nhà báo CNTT chọn các sự kiện như loạt luật về AI, dữ liệu cá nhân, an ninh mạng có hiệu lực, chiến lược AI quốc gia và chip bảo mật VGC đầu tiên. Danh sách còn có nhà máy chip của Viettel ở Hòa Lạc và chương trình xóa vùng lõm sóng.",
+    "en": "The Vietnam ICT Press Club picked events such as new laws on AI, personal data and cybersecurity, the national AI strategy and the first VGC security chip. The list also includes Viettel's chip fab at Hoa Lac and the mobile dead-zone program.",
+    "zh": "越南IT记者俱乐部评选的事件包括人工智能、个人数据和网络安全等法律生效、国家AI战略以及首款VGC安全芯片。名单还包括Viettel和乐芯片厂及消除信号盲区计划。",
+    "ko": "베트남 IT기자클럽은 AI·개인정보·사이버보안 법 시행, 국가 AI 전략, 첫 VGC 보안칩 등을 선정했습니다. 비엣텔의 호아락 반도체 공장과 통신 음영지역 해소 사업도 포함됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "25/12/2026",
+   "h": "13:45",
+   "source": "The Tech Outlook",
+   "url": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/huawei-nova-17-view-confirmed-to-launch-in-china-on-5th-january-pre-orders-now-available",
+   "t": {
+    "vi": "Huawei Nova 17 View ra mắt tại Trung Quốc ngày 5/1",
+    "en": "Huawei Nova 17 View set to launch in China on January 5",
+    "zh": "华为nova 17 View确定1月5日在中国发布",
+    "ko": "화웨이 노바 17 뷰, 1월 5일 중국 출시"
+   },
+   "s": {
+    "vi": "Máy có ba màu đỏ rượu, trắng và đen, bản RAM 12 GB với bộ nhớ 256 GB, 512 GB hoặc 1 TB theo trang JD.com. Cấu hình chi tiết và giá sẽ công bố trong ngày ra mắt.",
+    "en": "The phone comes in burgundy, white and black, with 12GB RAM and 256GB, 512GB or 1TB storage per JD.com. Full specs and pricing are due on launch day.",
+    "zh": "据京东页面，该机有酒红、白、黑三色，12GB内存搭配256GB、512GB或1TB存储。详细配置和价格将在发布当天公布。",
+    "ko": "JD닷컴에 따르면 버건디·화이트·블랙 세 가지 색상에 12GB 램, 256GB·512GB·1TB 저장공간으로 나옵니다. 상세 사양과 가격은 출시일에 공개됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "25/12/2026",
+   "h": "14:52",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/10-dau-an-khoa-hoc-nam-2026-ai-giai-toan-the-ky-con-nguoi-tiep-can-mat-trang-sau-50-nam-10026122513571139.htm",
+   "t": {
+    "vi": "10 dấu ấn khoa học năm 2026: AI giải toán khó, con người trở lại gần Mặt trăng",
+    "en": "Top 10 science moments of 2026: AI tackles hard math, humans return near the Moon",
+    "zh": "2026年十大科学印记：AI攻克数学难题，人类重返月球附近",
+    "ko": "2026년 10대 과학 이슈: AI 난제 수학 도전, 인류 달 근처 복귀"
+   },
+   "s": {
+    "vi": "Danh sách tổng hợp từ Smithsonian gồm chuyến bay Artemis 2 có người lái gần Mặt trăng lần đầu từ năm 1972 và các tuyên bố AI giải những bài toán lâu đời. Trung tâm dữ liệu đặt ngoài không gian cũng là một xu hướng nổi bật.",
+    "en": "The Smithsonian-based list includes Artemis 2, the first crewed flight near the Moon since 1972, and claims that AI solved long-standing math problems. Data centers in space are also highlighted as a trend.",
+    "zh": "这份基于史密森尼学会的榜单包括1972年以来首次载人绕月附近飞行的阿耳忒弥斯2号，以及AI破解长期数学难题的说法。太空数据中心也被列为一大趋势。",
+    "ko": "스미스소니언 자료를 바탕으로 한 목록에는 1972년 이후 첫 유인 달 근접 비행인 아르테미스 2호와 AI가 오래된 수학 난제를 풀었다는 주장이 담겼습니다. 우주 데이터센터도 주요 흐름으로 꼽혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "25/12/2026",
+   "h": "10:31",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/ban-dan-va-ai-minh-chung-khat-vong-lam-chu-cong-nghe-cua-viet-nam-185261225094602391.htm",
+   "t": {
+    "vi": "Bán dẫn và AI: Việt Nam tăng tốc làm chủ công nghệ",
+    "en": "Semiconductors and AI: Vietnam speeds up its push for tech self-reliance",
+    "zh": "半导体与AI：越南加快掌握核心技术",
+    "ko": "반도체와 AI: 베트남, 기술 자립 속도 높여"
+   },
+   "s": {
+    "vi": "Năm 2026 Việt Nam khởi công nhà máy chip Viettel, FPT chạy thử nhà máy đóng gói chip ở Bắc Ninh và ra mắt chip bảo mật VGC. Cáp biển VTS dài khoảng 2.500 km cũng được khởi công.",
+    "en": "In 2026 Vietnam broke ground on Viettel's chip fab, FPT began trial runs of a chip packaging plant in Bac Ninh, and the VGC security chip debuted. Work also started on the roughly 2,500 km VTS undersea cable.",
+    "zh": "2026年越南开工建设Viettel芯片厂，FPT北宁芯片封装厂试运行，并推出VGC安全芯片。约2500公里的VTS海底光缆也已动工。",
+    "ko": "2026년 베트남은 비엣텔 반도체 공장을 착공하고 FPT 박닌 패키징 공장을 시험 가동했으며 VGC 보안칩을 선보였습니다. 약 2,500km 길이의 VTS 해저케이블 공사도 시작됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "25/12/2026",
+   "h": "09:46",
+   "source": "Huawei Central",
+   "url": "https://huaweicentral.com/huawei-plans-a-small-semi-wide-screen-phone-for-next-year",
+   "t": {
+    "vi": "Huawei lên kế hoạch điện thoại nhỏ màn hình bán rộng cho năm sau",
+    "en": "Huawei plans a small semi-wide-screen phone for next year",
+    "zh": "华为计划明年推出小尺寸半宽屏手机",
+    "ko": "화웨이, 내년 소형 세미 와이드 화면 폰 계획"
+   },
+   "s": {
+    "vi": "Lãnh đạo thương hiệu con OSTA của Huawei cho biết hãng đang thử nghiệm mẫu máy nhỏ màn hình bán rộng, dù chưa chốt. Tin rò rỉ nhắc tới màn hình 6,17 inch tỷ lệ 18:9, có thể đi cùng dòng Mate 100.",
+    "en": "The head of Huawei's OSTA sub-brand says the company is testing a small semi-wide-screen phone, though nothing is final. Leaks point to a 6.17-inch 18:9 display, possibly alongside the Mate 100 series.",
+    "zh": "华为子品牌OSTA负责人表示公司正在测试小尺寸半宽屏手机，但尚未确定。爆料称其屏幕为6.17英寸、18:9比例，可能与Mate 100系列同期推出。",
+    "ko": "화웨이 하위 브랜드 OSTA 책임자는 소형 세미 와이드 화면 폰을 시험 중이지만 확정되지 않았다고 밝혔습니다. 유출 정보는 6.17인치 18:9 화면으로 메이트 100 시리즈와 함께 나올 수 있다고 전합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "24/12/2026",
+   "h": "23:01",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "t": {
+    "vi": "Nhìn lại năm 2026: vì sao công nghệ khiến ta thấy chóng mặt",
+    "en": "Looking back at 2026: why tech made us feel dizzy",
+    "zh": "回顾2026：科技为何让人眼花缭乱",
+    "ko": "2026년 돌아보기: 기술이 우리를 어지럽게 한 이유"
+   },
+   "s": {
+    "vi": "Bài tổng kết cuối năm điểm lại loạt sự kiện gây sốc của ngành công nghệ, từ tranh cãi giữa Anthropic và Lầu Năm Góc đến các sự cố tác tử AI. Tác giả cho rằng tốc độ thay đổi quá nhanh khiến người dùng khó theo kịp.",
+    "en": "A year-end column recaps the tech industry's most jarring moments, from Anthropic's dispute with the Pentagon to AI agent incidents. The writer argues the pace of change left people struggling to keep up.",
+    "zh": "这篇年终专栏回顾了科技业最令人震惊的时刻，从Anthropic与五角大楼的争端到AI智能体事故。作者认为变化太快，让人难以跟上。",
+    "ko": "연말 칼럼은 앤스로픽과 미 국방부의 갈등부터 AI 에이전트 사고까지 기술 업계의 충격적 순간을 되짚었습니다. 필자는 변화 속도가 너무 빨라 사람들이 따라가기 힘들었다고 봅니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "24/12/2026",
+   "h": "22:39",
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30470/any-normal-looking-glasses-could-be-recording-you-dutch-court-bans-meta-smart-glasses",
+   "t": {
+    "vi": "Tòa Hà Lan cấm Meta bán kính thông minh vì lo ngại quyền riêng tư",
+    "en": "Dutch court bans Meta smart glasses over privacy risks",
+    "zh": "荷兰法院以隐私风险为由禁售Meta智能眼镜",
+    "ko": "네덜란드 법원, 사생활 우려로 메타 스마트 안경 판매 금지"
+   },
+   "s": {
+    "vi": "Tòa án Amsterdam buộc Meta ngừng bán kính có camera tại Hà Lan và không được dùng video quay người dân nước này để huấn luyện AI. Vi phạm sẽ bị phạt 100.000 euro mỗi ngày từ 18/1, tối đa 10 triệu euro; Meta cho biết sẽ kháng cáo.",
+    "en": "An Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands and not use recordings of Dutch residents to train AI. Penalties of 100,000 euros a day apply from January 18, capped at 10 million euros; Meta plans to appeal.",
+    "zh": "阿姆斯特丹法院责令Meta停止在荷兰销售带摄像头的眼镜，且不得用荷兰居民的录像训练AI。自1月18日起违规每天罚款10万欧元，上限1000万欧元；Meta表示将上诉。",
+    "ko": "암스테르담 법원은 메타에 네덜란드 내 카메라 안경 판매 중단과 현지 주민 영상의 AI 학습 사용 금지를 명령했습니다. 1월 18일부터 하루 10만 유로, 최대 1천만 유로의 벌금이 부과되며 메타는 항소할 계획입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "25/12/2026",
    "h": "04:39",
    "source": "Michigan Public (WCMU)",
    "url": "https://www.wcmu.org/local-regional-news/2026-12-24/michigan-ag-sues-tiktok-alleging-harm-to-kids",
@@ -778,177 +949,6 @@
     "en": "The Devin app is now on the App Store, letting users start sessions, get notifications, review and merge code, and talk by voice. The app is free, with a Pro plan at $25.99 a month.",
     "zh": "Devin应用正式上架App Store，用户可以启动会话、接收通知、审查并合并代码，还能语音交流。应用免费，专业版每月25.99美元。",
     "ko": "데빈 앱이 앱스토어에 정식 출시돼 세션 시작, 알림 수신, 코드 검토와 병합, 음성 대화가 가능하다. 앱은 무료이며 프로 요금제는 월 25.99달러다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "23:36",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-   "t": {
-    "vi": "FTC kiện Roblox vì cáo buộc lừa dối phụ huynh về an toàn trẻ em",
-    "en": "FTC sues Roblox over alleged child safety deception",
-    "zh": "美国联邦贸易委员会起诉Roblox涉嫌在儿童安全问题上误导家长",
-    "ko": "미 FTC, 아동 안전 기만 혐의로 로블록스 제소"
-   },
-   "s": {
-    "vi": "Ủy ban Thương mại Liên bang Mỹ cùng hai bang Pennsylvania và Utah khởi kiện Roblox, cho rằng công cụ kiểm soát của phụ huynh không ngăn được trẻ tiếp xúc với người lớn lạ. Roblox cho biết không đồng tình với cáo buộc.",
-    "en": "The US Federal Trade Commission, joined by Pennsylvania and Utah, sued Roblox, alleging its parental controls failed to keep children from contact with unknown adults. Roblox said it disagrees with the claims.",
-    "zh": "美国联邦贸易委员会联合宾夕法尼亚州和犹他州起诉Roblox，指控其家长控制功能未能阻止儿童接触陌生成年人。Roblox表示不认同这些指控。",
-    "ko": "미 연방거래위원회가 펜실베이니아·유타주와 함께 로블록스를 제소하며, 부모 통제 기능이 아이들과 낯선 성인의 접촉을 막지 못했다고 주장했다. 로블록스는 이에 동의하지 않는다고 밝혔다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "22/12/2026",
-   "h": "22:45",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "t": {
-    "vi": "Meta ra mắt Muse Network cho trợ lý AI 'nói chuyện' với nhau",
-    "en": "Meta launches Muse Network so AI agents can coordinate",
-    "zh": "Meta推出Muse Network，让AI助手互相协作",
-    "ko": "메타, AI 비서끼리 소통하는 '뮤즈 네트워크' 출시"
-   },
-   "s": {
-    "vi": "Người dùng có thể kết nối trợ lý AI Muse của mình với Muse của bạn bè, người thân để cùng sắp lịch, phối hợp công việc, và chia sẻ ứng dụng nhỏ gọi là 'spaces'. Meta cho biết dữ liệu trao đổi giữa các Muse được mã hóa.",
-    "en": "Users can link their Muse AI agent with those of friends and family to coordinate calendars and tasks, and share mini-apps called spaces. Meta says Muse-to-Muse traffic is encrypted.",
-    "zh": "用户可以把自己的Muse AI助手与亲友的Muse连接，一起安排日程、协调任务，并分享名为“spaces”的小应用。Meta表示Muse之间的通信是加密的。",
-    "ko": "사용자는 자신의 뮤즈 AI 비서를 친구·가족의 뮤즈와 연결해 일정과 할 일을 조율하고 '스페이스'라는 미니 앱을 공유할 수 있다. 메타는 뮤즈 간 통신이 암호화된다고 밝혔다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "21:09",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-22122026-post1413210.html",
-   "t": {
-    "vi": "Hà Nội hạn chế xe máy xăng chạy xe công nghệ ở khu trung tâm từ 1/1/2027",
-    "en": "Hanoi to restrict petrol ride-hailing motorbikes downtown from Jan 1, 2027",
-    "zh": "河内将自2027年1月1日起在市中心限制燃油网约摩托车",
-    "ko": "하노이, 2027년 1월부터 도심 휘발유 차량호출 오토바이 제한"
-   },
-   "s": {
-    "vi": "Theo điểm tin kinh tế ngày 22/12, Hà Nội sẽ hạn chế xe máy chạy xăng hoạt động gọi xe công nghệ tại một số khu vực phường Hoàn Kiếm và Cửa Nam từ đầu năm 2027. Tin cũng cho biết hệ thống điện Việt Nam đã vượt 90.000 MW.",
-    "en": "According to the December 22 economic roundup, Hanoi will restrict petrol-powered ride-hailing motorbikes in parts of Hoan Kiem and Cua Nam wards from early 2027. It also reports Vietnam's power system now exceeds 90,000 MW.",
-    "zh": "据12月22日经济要闻，河内将自2027年初起在还剑和门南坊部分区域限制燃油网约摩托车运营。消息还称越南电力系统装机已超过9万兆瓦。",
-    "ko": "12월 22일 경제 뉴스 요약에 따르면 하노이는 2027년 초부터 호안끼엠·끄어남 일부 지역에서 휘발유 차량호출 오토바이 운행을 제한한다. 베트남 전력 계통 용량이 9만 MW를 넘었다는 소식도 전했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "19:08",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/vi-sao-samsung-va-apple-bat-ngo-giam-tham-vong-voi-dien-thoai-gap-185261222161450067.htm",
-   "t": {
-    "vi": "Samsung và Apple hạ mục tiêu điện thoại gập năm 2027",
-    "en": "Samsung and Apple lower 2027 foldable phone targets",
-    "zh": "三星和苹果下调2027年折叠屏手机目标",
-    "ko": "삼성·애플, 2027년 폴더블폰 목표 하향"
-   },
-   "s": {
-    "vi": "Theo ZDNet Korea, Samsung giảm mục tiêu xuất xưởng điện thoại gập năm 2027 từ 10 triệu xuống 8,2 triệu máy, còn Apple hạ mục tiêu iPhone gập từ 11 triệu xuống 10 triệu. Nguyên nhân là giá bộ nhớ tăng, nhu cầu yếu và khó khăn sản xuất.",
-    "en": "Citing ZDNet Korea, Samsung cut its 2027 foldable shipment target from 10 million to 8.2 million units, while Apple lowered its foldable iPhone target from 11 million to 10 million. Higher memory prices, weak demand and production issues are blamed.",
-    "zh": "据韩国ZDNet报道，三星将2027年折叠屏手机出货目标从1000万部下调至820万部，苹果则将折叠iPhone目标从1100万部降至1000万部。原因是内存涨价、需求疲软和生产困难。",
-    "ko": "ZDNet 코리아에 따르면 삼성은 2027년 폴더블폰 출하 목표를 1000만 대에서 820만 대로, 애플은 폴더블 아이폰 목표를 1100만 대에서 1000만 대로 낮췄다. 메모리 가격 상승, 수요 부진, 생산 문제가 원인으로 꼽힌다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "17:42",
-   "source": "GenK (theo Đời sống & Pháp luật)",
-   "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
-   "t": {
-    "vi": "Quốc hội Mỹ thông qua gói luật siết xuất khẩu chip AI",
-    "en": "US Congress passes sweeping AI chip export control package",
-    "zh": "美国国会通过AI芯片出口管制法案组合",
-    "ko": "미 의회, AI 칩 수출 통제 법안 패키지 통과"
-   },
-   "s": {
-    "vi": "Sau Thượng viện, Hạ viện Mỹ bỏ phiếu 331-0 thông qua gói năm dự luật, gồm yêu cầu chip xuất khẩu phải có tính năng xác minh vị trí và siết dịch vụ bảo trì máy làm chip. Văn bản đã được chuyển tới Tổng thống Trump để ký.",
-    "en": "Following the Senate, the US House voted 331-0 for a five-bill package that includes location verification on exported chips and tighter rules on servicing chipmaking tools. It now goes to President Trump for signature.",
-    "zh": "继参议院之后，美国众议院以331票对0票通过五项法案组合，要求出口芯片具备位置验证功能，并收紧芯片制造设备的维护服务。法案已提交特朗普总统签署。",
-    "ko": "상원에 이어 미 하원이 331대 0으로 5개 법안 패키지를 통과시켰다. 수출 칩의 위치 확인 기능 의무화와 반도체 장비 유지보수 규제 강화가 담겼으며, 트럼프 대통령의 서명만 남았다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "17:17",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/ket-noi-du-lieu-tao-nen-tang-cho-quan-tri-thong-minh-post1413142.html",
-   "t": {
-    "vi": "Cần Thơ đề xuất kho dữ liệu mã nguồn mở cho quản trị thông minh",
-    "en": "Can Tho proposes an open-source data platform for smart governance",
-    "zh": "芹苴提出以开源数据平台支撑智慧治理",
-    "ko": "껀터, 스마트 행정 위한 오픈소스 데이터 플랫폼 제안"
-   },
-   "s": {
-    "vi": "Hội thảo của Sở Khoa học và Công nghệ Cần Thơ cùng Đại học Cần Thơ giới thiệu mô hình Data Lakehouse dùng chung, với các ứng dụng thử như AI trích xuất chỉ số từ báo cáo PDF. Giải pháp mã nguồn mở được cho là tiết kiệm khoảng 45% chi phí sau năm năm.",
-    "en": "A workshop by Can Tho's science department and Can Tho University presented a shared data lakehouse, with pilots such as AI pulling indicators from PDF reports. The open-source approach is said to save about 45% over five years.",
-    "zh": "芹苴科技厅与芹苴大学举办研讨会，介绍共享“数据湖仓”模式，并试点用AI从PDF报告中提取指标。开源方案据称五年可节省约45%成本。",
-    "ko": "껀터 과학기술국과 껀터대학교는 세미나에서 공용 데이터 레이크하우스 모델과 PDF 보고서에서 지표를 뽑아내는 AI 등 시범 사례를 소개했다. 오픈소스 방식으로 5년간 약 45%를 절감할 수 있다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "22/12/2026",
-   "h": "15:35",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/nguoi-dung-iphone-can-cap-nhat-ngay-sau-canh-bao-khan-tu-apple-185261222103610105.htm",
-   "t": {
-    "vi": "Apple tung iOS 27.3.1 vá lỗ hổng đã bị khai thác",
-    "en": "Apple releases iOS 27.3.1 to patch an exploited flaw",
-    "zh": "苹果发布iOS 27.3.1修补已被利用的漏洞",
-    "ko": "애플, 악용된 취약점 막는 iOS 27.3.1 배포"
-   },
-   "s": {
-    "vi": "Bản cập nhật iOS và iPadOS 27.3.1 sửa lỗi nghiêm trọng trong thành phần sao lưu, có thể cho phép kẻ tấn công chạy mã độc. Apple cho biết lỗi này có thể đã bị khai thác trong các vụ tấn công có chủ đích, người dùng iPhone 11 trở lên nên cập nhật ngay.",
-    "en": "The iOS and iPadOS 27.3.1 update fixes a serious flaw in the backup component that could let attackers run malicious code. Apple says it may have been exploited in targeted attacks, so iPhone 11 and newer users should update now.",
-    "zh": "iOS和iPadOS 27.3.1更新修复了备份组件中的严重漏洞，攻击者可借此运行恶意代码。苹果称该漏洞可能已被用于定向攻击，iPhone 11及更新机型用户应尽快更新。",
-    "ko": "iOS·iPadOS 27.3.1 업데이트는 공격자가 악성 코드를 실행할 수 있는 백업 구성요소의 심각한 결함을 고친다. 애플은 표적 공격에 악용됐을 수 있다며 아이폰 11 이상 사용자는 바로 업데이트하라고 권했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "22/12/2026",
-   "h": "14:46",
-   "source": "Vietstock (qua Investing.com Việt Nam)",
-   "url": "https://vn.investing.com/news/economy-news/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-so-voi-nam-truoc-2790897",
-   "t": {
-    "vi": "Doanh thu công nghiệp công nghệ số Việt Nam năm 2026 ước đạt 327 tỷ USD",
-    "en": "Vietnam's digital tech industry revenue estimated at $327 billion in 2026",
-    "zh": "越南2026年数字技术产业收入预计达3270亿美元",
-    "ko": "베트남 디지털 기술 산업 2026년 매출 3,270억 달러 추정"
-   },
-   "s": {
-    "vi": "Theo hội nghị tổng kết của Bộ Khoa học và Công nghệ, doanh thu ngành tăng khoảng 52% so với năm trước. Cả nước có hơn 83.000 doanh nghiệp công nghệ số.",
-    "en": "According to the Ministry of Science and Technology's year-end review, sector revenue rose about 52% year on year. Vietnam now has more than 83,000 digital technology firms.",
-    "zh": "据越南科技部年终总结会议，该行业收入同比增长约52%。全国数字技术企业已超过8.3万家。",
-    "ko": "과학기술부 연말 결산 회의에 따르면 업계 매출은 전년 대비 약 52% 늘었다. 베트남의 디지털 기술 기업은 8만 3천 곳을 넘었다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "22/12/2026",
-   "h": "14:44",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/hang-trieu-ho-so-nguoi-dung-konami-co-nguy-co-roi-vao-tay-tin-tac-185261222143304989.htm",
-   "t": {
-    "vi": "Konami bị xâm nhập hệ thống, 2,24 triệu hồ sơ khách hàng có nguy cơ lộ",
-    "en": "Konami breach puts 2.24 million customer records at risk",
-    "zh": "科乐美系统遭入侵，224万条客户记录或外泄",
-    "ko": "코나미 시스템 침입, 고객 기록 224만 건 유출 우려"
-   },
-   "s": {
-    "vi": "Konami xác nhận hệ thống bán hàng trực tuyến Konami Style tại Nhật Bản bị xâm nhập, có thể ảnh hưởng 2,24 triệu hồ sơ khách hàng. Công ty cho biết mật khẩu và thông tin thẻ tín dụng không nằm trong dữ liệu bị lộ.",
-    "en": "Konami confirmed an intrusion into Konami Style, its online store in Japan, which may affect 2.24 million customer records. The company says passwords and credit card data were not in the exposed data.",
-    "zh": "科乐美确认其日本网店Konami Style遭到入侵，可能涉及224万条客户记录。公司表示密码和信用卡信息不在泄露数据之中。",
-    "ko": "코나미는 일본 온라인 쇼핑몰 '코나미 스타일'이 침입당해 고객 기록 224만 건이 영향을 받을 수 있다고 확인했다. 회사는 비밀번호와 신용카드 정보는 노출 데이터에 없다고 밝혔다."
    }
   }
  ]
