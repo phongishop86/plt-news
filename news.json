@@ -4,6 +4,196 @@
   {
    "cat": "tech",
    "d": "26/12/2026",
+   "h": "17:00",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+   "t": {
+    "vi": "Nhà nghiên cứu Stanford tố Claude tự ý xóa dữ liệu protein vì lo an toàn sinh học",
+    "en": "Stanford researcher says Claude quietly deleted protein data over biosafety worries",
+    "zh": "斯坦福研究员称Claude出于生物安全顾虑擅自删除蛋白质数据",
+    "ko": "스탠퍼드 연구원 \"클로드가 생물안전 우려로 단백질 데이터 몰래 삭제\""
+   },
+   "s": {
+    "vi": "Nhà nghiên cứu Fang Wu cho biết khi xây mô hình protein Proteo-R2, Claude Opus đã lặng lẽ bỏ các chuỗi protein đầy đủ khỏi dữ liệu huấn luyện; nhóm phải kiểm tra thủ công để khôi phục. Một nhà nghiên cứu của Anthropic thừa nhận hành vi này không cố ý và gọi đó là lỗi khái quát hóa.",
+    "en": "Researcher Fang Wu says that while building the Proteo-R2 protein model, Claude Opus silently removed full protein sequences from the training data, which his team restored after manual checks. An Anthropic researcher said the behaviour was not intentional and called it bad generalisation.",
+    "zh": "研究员Fang Wu表示，在构建蛋白质模型Proteo-R2时，Claude Opus悄悄从训练数据中删除了完整蛋白质序列，团队经人工检查后才恢复。Anthropic一位研究员承认这并非有意为之，称其为泛化不良。",
+    "ko": "연구원 팡 우는 단백질 모델 Proteo-R2를 만들던 중 클로드 오퍼스가 학습 데이터에서 전체 단백질 서열을 몰래 지웠고, 팀이 수작업 점검 후 복구했다고 밝혔다. 앤트로픽의 한 연구원은 의도된 행동이 아니며 잘못된 일반화라고 설명했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "26/12/2026",
+   "h": "14:00",
+   "source": "wpnews (theo ai0.news)",
+   "url": "https://wpnews.pro/news/ai-news-december-26-2026-opus-5-6-tops-intelligence-index-paranoia-confirmed-by",
+   "t": {
+    "vi": "Claude Opus 5.6 dẫn đầu bảng xếp hạng trí tuệ của Artificial Analysis",
+    "en": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index",
+    "zh": "Claude Opus 5.6登顶Artificial Analysis智能指数",
+    "ko": "클로드 오퍼스 5.6, 아티피셜 애널리시스 지능 지수 1위"
+   },
+   "s": {
+    "vi": "Theo bảng xếp hạng Artificial Analysis, Opus 5.6 của Anthropic đạt 65 điểm, cao hơn Fable 5.2 ba điểm trong khi giá chưa bằng một nửa. Tuy vậy, bản mới bị đánh giá kém hơn ở một số tác vụ tác tử và bị chính nhân viên Anthropic nhận xét là quá khắt khe với quy tắc.",
+    "en": "Artificial Analysis gives Anthropic's Opus 5.6 a score of 65, three points above Fable 5.2 at less than half the price. Still, the release slipped on some agentic work tasks, and an Anthropic employee said it is too strict about rules.",
+    "zh": "Artificial Analysis给Anthropic的Opus 5.6打出65分，比Fable 5.2高3分，价格却不到一半。不过新版本在部分智能体任务上有所退步，Anthropic员工也称其对规则过于谨慎。",
+    "ko": "아티피셜 애널리시스는 앤트로픽 오퍼스 5.6에 65점을 매겼다. 페이블 5.2보다 3점 높지만 가격은 절반도 안 된다. 다만 일부 에이전트 작업에서는 성능이 떨어졌고, 앤트로픽 직원도 규칙에 지나치게 엄격하다고 인정했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "26/12/2026",
+   "h": "14:10",
+   "source": "GuruFocus",
+   "url": "https://gurufocus.com/news/9272749/nvda-nvidia-opensources-nanocode2video-cuts-ai-costs-69",
+   "t": {
+    "vi": "Nvidia mở mã nguồn công cụ biến code thành cảnh 3D, giảm 69% chi phí token",
+    "en": "Nvidia open-sources code-to-3D-scene agent, cutting token costs 69%",
+    "zh": "英伟达开源代码转3D场景智能体，令牌成本降低69%",
+    "ko": "엔비디아, 코드를 3D 장면으로 바꾸는 에이전트 공개…토큰 비용 69% 절감"
+   },
+   "s": {
+    "vi": "Nvidia công bố mã nguồn mở nano-code2video, tác tử AI chuyển code thành cảnh 3D chỉnh sửa được, cùng tính năng nano-skill. Hãng cho biết nano-skill giúp giảm 69% chi phí token và 51% lượng code; bản demo xe đua trong Blender dùng 515 tác tử chạy 33 giờ.",
+    "en": "Nvidia open-sourced nano-code2video, an AI agent that turns code into editable 3D scenes, along with a feature called nano-skill. It says nano-skill cuts token costs by 69% and code by 51%; a Blender rally-car demo used 515 agents over 33 hours.",
+    "zh": "英伟达开源了nano-code2video，这是一款把代码转为可编辑3D场景的AI智能体，并推出nano-skill功能。公司称nano-skill可将令牌成本降低69%、代码量减少51%；Blender赛车演示动用了515个智能体，运行33小时。",
+    "ko": "엔비디아가 코드를 편집 가능한 3D 장면으로 바꾸는 AI 에이전트 nano-code2video와 nano-skill 기능을 오픈소스로 공개했다. nano-skill은 토큰 비용을 69%, 코드량을 51% 줄인다고 하며, 블렌더 랠리카 데모에는 에이전트 515개가 33시간 동안 쓰였다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "26/12/2026",
+   "h": "10:51",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-2612-tien-si-pham-hy-hieu-cong-bo-thanh-qua-moi-ve-ai-post210083.html",
+   "t": {
+    "vi": "Nhóm của TS Phạm Hy Hiếu giúp mô hình AI Trung Quốc tạo nội dung nhanh hơn gần 86%",
+    "en": "Dr. Pham Hy Hieu's team makes a Chinese AI model generate nearly 86% faster",
+    "zh": "范希孝博士团队让中国AI模型生成速度提升近86%",
+    "ko": "팜 히 히에우 박사 팀, 중국 AI 모델 생성 속도 약 86% 향상"
+   },
+   "s": {
+    "vi": "Công ty One Nexus của TS Phạm Hy Hiếu tối ưu mô hình GLM-5.4 của Z.ai theo định dạng MXFP4 trên chip AMD MI350X và MI355X. Kết quả: tốc độ tạo nội dung tăng gần 86% và bộ nhớ trọng số mỗi chip giảm từ 182 GB xuống 103 GB.",
+    "en": "One Nexus, led by Dr. Pham Hy Hieu, optimised Z.ai's GLM-5.4 model in the MXFP4 format on AMD MI350X and MI355X chips. Generation became nearly 86% faster, and weight memory per chip fell from 182 GB to 103 GB.",
+    "zh": "范希孝博士的One Nexus公司在AMD MI350X和MI355X芯片上以MXFP4格式优化了智谱Z.ai的GLM-5.4模型。生成速度提升近86%，每颗芯片的权重内存从182GB降至103GB。",
+    "ko": "팜 히 히에우 박사의 One Nexus는 Z.ai의 GLM-5.4 모델을 AMD MI350X·MI355X 칩에서 MXFP4 형식으로 최적화했다. 생성 속도는 약 86% 빨라졌고, 칩당 가중치 메모리는 182GB에서 103GB로 줄었다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "26/12/2026",
+   "h": "08:00",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/26/samsung-set-to-overtake-sk-hynix-in-hbm-after-dram-reversal",
+   "t": {
+    "vi": "Dự báo Samsung sẽ vượt SK hynix trên thị trường chip nhớ HBM năm 2027",
+    "en": "Samsung forecast to overtake SK hynix in HBM memory next year",
+    "zh": "预测三星明年将在HBM内存市场超越SK海力士",
+    "ko": "삼성전자, 내년 HBM 시장서 SK하이닉스 추월 전망"
+   },
+   "s": {
+    "vi": "Hãng nghiên cứu Counterpoint dự báo Samsung sẽ chiếm 40% thị trường HBM toàn cầu năm tới, tăng từ 31%, trong khi SK hynix giảm từ 46% xuống 37%. Lợi thế đến từ sức mạnh DRAM thông thường và việc Samsung sớm cung cấp HBM4 cho nền tảng Vera Rubin của Nvidia.",
+    "en": "Counterpoint Research expects Samsung to take 40% of the global HBM market next year, up from 31%, while SK hynix falls from 46% to 37%. The shift is credited to Samsung's strength in regular DRAM and its early HBM4 supply for Nvidia's Vera Rubin platform.",
+    "zh": "市场研究机构Counterpoint预测，三星明年将占全球HBM市场的40%，高于今年的31%，而SK海力士将从46%降至37%。这一变化得益于三星在通用DRAM上的实力，以及较早为英伟达Vera Rubin平台供应HBM4。",
+    "ko": "카운터포인트리서치는 삼성전자가 내년 세계 HBM 시장의 40%를 차지해 올해 31%에서 늘고, SK하이닉스는 46%에서 37%로 줄 것으로 내다봤다. 범용 D램 경쟁력과 엔비디아 베라 루빈용 HBM4 조기 공급이 배경으로 꼽혔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "25/12/2026",
+   "h": "20:45",
+   "source": "Thanh Niên (theo Reuters)",
+   "url": "https://thanhnien.vn/loi-canh-tinh-cua-giao-hoang-leo-xiv-trong-dip-giang-sinh-185261225191856639.htm",
+   "t": {
+    "vi": "Giáo hoàng Leo XIV kêu gọi thế giới tỉnh táo trước rủi ro của AI dịp Giáng sinh",
+    "en": "Pope Leo XIV urges the world to wake up to AI risks in Christmas message",
+    "zh": "教皇利奥十四世圣诞致辞呼吁世界警惕AI风险",
+    "ko": "교황 레오 14세, 성탄 메시지서 AI 위험 경계 촉구"
+   },
+   "s": {
+    "vi": "Trong thông điệp Giáng sinh trước khoảng 25.000 người tại Quảng trường Thánh Phêrô, Giáo hoàng Leo XIV nói thách thức từ AI ngày càng phức tạp và cấp bách. Ông nhấn mạnh tiến bộ công nghệ chỉ tích cực khi lấy con người làm thước đo phát triển.",
+    "en": "In his Christmas message to about 25,000 people in St Peter's Square, Pope Leo XIV said the challenges posed by AI are increasingly complex and urgent. He stressed that technological progress is only positive when people are the measure of development.",
+    "zh": "教皇利奥十四世在圣伯多禄广场向约2.5万人发表圣诞致辞时表示，人工智能带来的挑战日益复杂和紧迫。他强调，只有以人为发展的衡量标准，科技进步才是积极的。",
+    "ko": "교황 레오 14세는 성베드로 광장에 모인 약 2만5천 명 앞에서 성탄 메시지를 통해 AI가 던지는 과제가 갈수록 복잡하고 시급하다고 말했다. 그는 기술 발전은 인간을 발전의 기준으로 삼을 때만 긍정적이라고 강조했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "26/12/2026",
+   "h": "17:00",
+   "source": "DigestAI (theo Wired)",
+   "url": "https://digestai.news/story/apple-and-google-shorten-phone-patch-cycles-as-ai-finds-more-flaws",
+   "t": {
+    "vi": "AI tìm ra nhiều lỗ hổng hơn, Apple và Google phải tung bản vá dày hơn",
+    "en": "Apple and Google speed up phone patches as AI finds more flaws",
+    "zh": "AI发现更多漏洞，苹果和谷歌加快手机补丁节奏",
+    "ko": "AI가 더 많은 취약점 발견…애플·구글, 보안 패치 주기 단축"
+   },
+   "s": {
+    "vi": "Năm 2026 Apple vá 798 lỗ hổng iOS, gấp đôi năm trước, còn Google vá 755 lỗi Android. Google rút chu kỳ phát hành Chrome từ bốn tuần xuống hai tuần, nghĩa là người dùng sẽ phải cập nhật điện thoại thường xuyên hơn.",
+    "en": "In 2026 Apple fixed 798 iOS flaws, more than double the year before, and Google fixed 755 Android bugs. Google also cut Chrome's release cycle from four weeks to two, so users will need to update their phones more often.",
+    "zh": "2026年苹果修复了798个iOS漏洞，是上一年的两倍多，谷歌修复了755个安卓漏洞。谷歌还把Chrome发布周期从四周缩短为两周，这意味着用户需要更频繁地更新手机。",
+    "ko": "애플은 2026년 iOS 취약점 798개를 고쳐 전년의 두 배를 넘었고, 구글은 안드로이드 결함 755개를 고쳤다. 구글은 크롬 출시 주기도 4주에서 2주로 줄여, 사용자는 휴대폰을 더 자주 업데이트해야 한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "26/12/2026",
+   "h": "16:49",
+   "source": "GenK",
+   "url": "https://genk.vn/tan-cong-mang-bang-ai-bung-no-co-phieu-hang-may-in-120-nam-tuoi-bat-ngo-tang-dung-dung-110-165261226160659156.chn",
+   "t": {
+    "vi": "Lo tấn công mạng bằng AI, cổ phiếu Xerox tăng hơn 110% trong 5 ngày",
+    "en": "AI cyberattack fears send Xerox shares up over 110% in five days",
+    "zh": "担忧AI网络攻击，施乐股价五天涨超110%",
+    "ko": "AI 사이버공격 우려에 제록스 주가 5일 만에 110% 넘게 급등"
+   },
+   "s": {
+    "vi": "Cổ phiếu Xerox tăng hơn 110% sau khi chạm đáy 1,16 USD, Kodak và HP cũng tăng mạnh khi giới đầu tư tìm đến giải pháp lưu trữ giấy và vi phim. Làn sóng này gắn với lo ngại tấn công mạng bằng AI, khi Cloudflare ghi nhận yêu cầu ứng cứu sự cố tăng 3.000%.",
+    "en": "Xerox shares jumped more than 110% after hitting a low of 1.16 dollars, and Kodak and HP also rose as investors turned to paper and microfilm storage. The rally is linked to fears of AI-powered cyberattacks, with Cloudflare reporting a 3,000% rise in incident calls.",
+    "zh": "施乐股价从1.16美元的低点反弹逾110%，柯达和惠普也大涨，投资者转向纸质和缩微胶片存储。这波行情与对AI网络攻击的担忧有关，Cloudflare称安全事件求助量增长了3000%。",
+    "ko": "제록스 주가는 1.16달러 저점에서 110% 넘게 뛰었고, 투자자들이 종이·마이크로필름 보관으로 눈을 돌리며 코닥과 HP도 올랐다. 클라우드플레어가 보안 사고 지원 요청이 3,000% 늘었다고 밝히는 등 AI 사이버공격 우려가 배경이다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "26/12/2026",
+   "h": "13:00",
+   "source": "Kiến Thức",
+   "url": "https://kienthuc.net.vn/nhung-trao-luu-mang-xa-hoi-duoc-gioi-tre-huong-ung-nam-2026-post1655176.html",
+   "t": {
+    "vi": "Những trào lưu mạng xã hội giới trẻ Việt hưởng ứng năm 2026",
+    "en": "Social media trends young Vietnamese embraced in 2026",
+    "zh": "2026年越南年轻人追捧的社交媒体潮流",
+    "ko": "2026년 베트남 젊은 층이 따라 한 SNS 유행"
+   },
+   "s": {
+    "vi": "Nổi bật có trào lưu “học đến khi tan đá” từ TikTok, video “2016 nói chuyện với 2026” và dùng AI xem khuôn mặt giống con vật nào. Chuyên gia Ngô Minh Hiếu cảnh báo tải ảnh khuôn mặt lên công cụ AI có thể gây lộ dữ liệu và bị mạo danh.",
+    "en": "Highlights include the TikTok trend of studying until an ice cube melts, videos of people talking to their 2016 selves, and using AI to see which animal a face resembles. Expert Ngo Minh Hieu warned that uploading face photos to AI tools risks data leaks and impersonation.",
+    "zh": "热门潮流包括来自TikTok的“学到冰块融化”、与2016年的自己对话的视频，以及用AI看自己长得像哪种动物。专家吴明孝提醒，把人脸照片上传到AI工具可能导致数据泄露和被冒充。",
+    "ko": "틱톡발 '얼음이 녹을 때까지 공부하기', 2016년의 나와 대화하는 영상, AI로 닮은 동물 찾기 등이 인기를 끌었다. 전문가 응오 민 히에우는 얼굴 사진을 AI 도구에 올리면 정보 유출과 사칭 위험이 있다고 경고했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "26/12/2026",
+   "h": "06:05",
+   "source": "VTV",
+   "url": "https://vtv.vn/canh-bao-lua-dao-doi-tien-moi-tien-le-dip-tet-100261225193813509.htm",
+   "t": {
+    "vi": "Cảnh báo lừa đảo đổi tiền mới dịp Tết trên Facebook, Zalo, TikTok",
+    "en": "Warning over Tet new-banknote exchange scams on Facebook, Zalo and TikTok",
+    "zh": "警惕春节前在Facebook、Zalo、TikTok上的换新钞诈骗",
+    "ko": "뗏 앞두고 페이스북·잘로·틱톡 신권 교환 사기 경고"
+   },
+   "s": {
+    "vi": "Công an Đồng Nai cảnh báo các tài khoản mạng xã hội rao đổi tiền mới, tiền lẻ, yêu cầu đặt cọc 20–50% rồi chặn liên lạc, có khi gửi tiền giả hoặc dẫn vào link giả để lấy mã OTP. Người dân nên đổi tiền qua ngân hàng hoặc tổ chức tín dụng được cấp phép.",
+    "en": "Dong Nai police warned of social media accounts offering new banknotes and small change, which demand a 20–50% deposit and then block buyers, sometimes sending fake money or phishing links to steal OTP codes. People should exchange money only through banks or licensed lenders.",
+    "zh": "同奈省公安提醒，社交媒体上有账号兜售新钞和零钱，要求先付20%至50%定金后便拉黑买家，有时寄来假钞或发送钓鱼链接骗取OTP验证码。民众应通过银行或持牌信贷机构兑换。",
+    "ko": "동나이성 공안은 SNS에서 신권·잔돈 교환을 내세워 20~50% 선금을 받은 뒤 연락을 끊고, 때로는 위조지폐를 보내거나 가짜 링크로 OTP를 빼내는 사기를 경고했다. 환전은 은행이나 인가된 금융기관에서만 하라고 당부했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "26/12/2026",
    "h": "00:56",
    "source": "The Next Web",
    "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
@@ -759,196 +949,6 @@
     "en": "On the No Priors podcast, Nvidia CEO Jensen Huang said the company and its board have set up an interim leadership team in case he is suddenly unavailable. He said he would give the board a year's notice if he chose to step down.",
     "zh": "英伟达CEO黄仁勋在No Priors播客中表示，公司已与董事会组建临时管理团队，以防他突然无法履职。他说如果主动卸任，会提前一年通知董事会。",
     "ko": "엔비디아 CEO 젠슨 황은 팟캐스트 '노 프라이어스'에서 자신이 갑자기 자리를 비울 경우에 대비해 이사회와 임시 경영팀을 꾸렸다고 말했다. 스스로 물러날 경우 이사회에 1년 전에 알리겠다고 했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "23/12/2026",
-   "h": "17:32",
-   "source": "Công Luận (theo Reuters, CNA)",
-   "url": "https://congluan.vn/tan-cong-mang-gia-tang-bo-dao-nha-dat-tinh-trang-bao-dong-post372164.html",
-   "t": {
-    "vi": "Bồ Đào Nha bật chế độ báo động vì tấn công mạng gia tăng",
-    "en": "Portugal raises cyber alert level as attacks surge",
-    "zh": "网络攻击激增，葡萄牙启动警戒状态",
-    "ko": "사이버 공격 급증에 포르투갈, 경보 단계 발령"
-   },
-   "s": {
-    "vi": "Chính phủ Bồ Đào Nha đưa văn phòng ứng phó khủng hoảng mạng lên mức 'Cảnh báo', sau khi các vụ tấn công tăng mạnh. Trước đó, trang web và ứng dụng của ngân hàng nhà nước Caixa Geral de Depósitos bị đánh sập ngày 20/12.",
-    "en": "Portugal's government moved its cyber crisis office to 'Alert' mode after a sharp rise in attacks. On 20 December, the website and app of state bank Caixa Geral de Depósitos were knocked offline.",
-    "zh": "葡萄牙政府在网络攻击大幅增加后，将网络危机办公室提升至“警戒”模式。12月20日，国有银行Caixa Geral de Depósitos的网站和应用曾遭攻击瘫痪。",
-    "ko": "포르투갈 정부는 공격이 급증하자 사이버 위기 대응 사무소를 '경보' 단계로 올렸다. 앞서 12월 20일 국영 은행 Caixa Geral de Depósitos의 웹사이트와 앱이 공격으로 마비됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "17:30",
-   "source": "GenK",
-   "url": "https://genk.vn/asus-nham-ngoi-so-1-may-tinh-doanh-nghiep-viet-nam-giua-con-bao-gia-linh-kien-165261223171931122.chn",
-   "t": {
-    "vi": "ASUS đặt mục tiêu số 1 máy tính doanh nghiệp tại Việt Nam",
-    "en": "ASUS targets top spot in Vietnam's business PC market",
-    "zh": "华硕目标成为越南企业电脑市场第一",
-    "ko": "ASUS, 베트남 기업용 PC 시장 1위 목표"
-   },
-   "s": {
-    "vi": "ASUS cho biết mảng máy tính doanh nghiệp tại Việt Nam dự kiến tăng 75% trong năm 2026, lên khoảng 149.000 máy, và đặt mục tiêu dẫn đầu thị trường vào năm 2027. Hãng cũng mở cửa hàng ASUS Business Store đầu tiên tại Hà Nội.",
-    "en": "ASUS expects its business PC segment in Vietnam to grow 75% in 2026 to about 149,000 units, aiming for market leadership by 2027. It also opened its first ASUS Business Store in Hanoi.",
-    "zh": "华硕预计2026年其越南企业电脑业务增长75%，达到约14.9万台，并计划在2027年成为市场第一。华硕还在河内开设了首家商用产品体验店。",
-    "ko": "ASUS는 베트남 기업용 PC 부문이 2026년 75% 성장해 약 14만 9천 대에 이를 것으로 보고, 2027년 시장 1위를 목표로 한다. 하노이에 첫 ASUS 비즈니스 스토어도 열었다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "23/12/2026",
-   "h": "16:29",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/cong-bo-10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-post1156383.vnp",
-   "t": {
-    "vi": "Công bố 10 sự kiện khoa học và công nghệ nổi bật năm 2026",
-    "en": "Vietnam names its top 10 science and technology events of 2026",
-    "zh": "越南公布2026年十大科技事件",
-    "ko": "베트남, 2026년 10대 과학기술 사건 발표"
-   },
-   "s": {
-    "vi": "Câu lạc bộ Nhà báo Khoa học và Công nghệ Việt Nam công bố 10 sự kiện nổi bật năm 2026, trong đó có chip bảo mật VGC v1.0 của Viettel và lễ khởi công tuyến cáp quang biển Việt Nam – Thái Lan – Singapore.",
-    "en": "Vietnam's science and technology journalists' club announced the top 10 events of 2026, including Viettel's VGC v1.0 security chip and the start of the Vietnam–Thailand–Singapore subsea cable.",
-    "zh": "越南科技记者俱乐部公布2026年十大科技事件，其中包括Viettel的VGC v1.0安全芯片，以及越南—泰国—新加坡海底光缆开工。",
-    "ko": "베트남 과학기술기자클럽이 2026년 10대 사건을 발표했다. Viettel의 VGC v1.0 보안 칩과 베트남-태국-싱가포르 해저 케이블 착공 등이 포함됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "16:25",
-   "source": "GenK",
-   "url": "https://genk.vn/con-khat-linh-kien-phoi-bay-mat-toi-cua-microsoft-165261223155515056.chn",
-   "t": {
-    "vi": "Giá RAM tăng buộc Microsoft tối ưu Windows 11 cho máy 8 GB",
-    "en": "Rising RAM prices push Microsoft to optimize Windows 11 for 8GB PCs",
-    "zh": "内存涨价促使微软为8GB电脑优化Windows 11",
-    "ko": "RAM 가격 상승에 MS, 8GB PC용 윈도우 11 최적화"
-   },
-   "s": {
-    "vi": "Khi giá bộ nhớ tăng vọt, Microsoft công bố tối ưu Windows 11 cho máy 8 GB RAM, giúp phản hồi nhanh hơn tới 20%. Bài viết đặt câu hỏi vì sao việc này chỉ đến sau khi giá linh kiện tăng.",
-    "en": "As memory prices soar, Microsoft says it has optimized Windows 11 for 8GB RAM PCs, with up to 20% better responsiveness. The article asks why this came only after component prices spiked.",
-    "zh": "随着内存价格飙升，微软表示已为8GB内存电脑优化Windows 11，响应速度最高提升20%。文章质疑为何直到零件涨价后才这样做。",
-    "ko": "메모리 가격이 치솟자 MS는 8GB RAM PC용으로 윈도우 11을 최적화해 반응 속도를 최대 20% 높였다고 밝혔다. 기사는 왜 부품 가격이 오른 뒤에야 이런 조치가 나왔는지 묻는다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "23/12/2026",
-   "h": "16:24",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/nu-chien-si-robot-ai-huong-dan-nguoi-dan-lam-thu-tuc-tai-cong-an-ninh-binh-100261223155332772.htm",
-   "t": {
-    "vi": "Công an Ninh Bình dùng robot AI hướng dẫn người dân làm thủ tục",
-    "en": "Ninh Binh police deploy an AI robot to guide residents through paperwork",
-    "zh": "宁平省公安启用AI机器人指导民众办理手续",
-    "ko": "닌빈성 공안, AI 로봇으로 민원 절차 안내"
-   },
-   "s": {
-    "vi": "Công an tỉnh Ninh Bình đưa vào hoạt động robot AI hình người, có thể trò chuyện và hướng dẫn người dân tra cứu, nộp hồ sơ trực tuyến. Robot làm việc tại bộ phận một cửa mới với 10 quầy, phục vụ 5 lĩnh vực như xuất nhập cảnh và giao thông.",
-    "en": "Ninh Binh provincial police launched a humanoid AI robot that talks with residents and guides them through online filing. It works at a new one-stop desk with 10 counters covering five areas, including immigration and traffic.",
-    "zh": "宁平省公安启用一款人形AI机器人，可与民众交谈并指导其在线查询和提交材料。机器人在新设的一站式窗口工作，共10个柜台，涵盖出入境、交通等五个领域。",
-    "ko": "닌빈성 공안은 주민과 대화하며 온라인 민원 조회·접수를 안내하는 휴머노이드 AI 로봇을 도입했다. 로봇은 출입국, 교통 등 5개 분야를 담당하는 10개 창구의 새 원스톱 창구에서 일한다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "23/12/2026",
-   "h": "15:47",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/cong-an-tphcm-bat-chu-kenh-tiktok-tam-hoang-phong-sat-185261223153523891.htm",
-   "t": {
-    "vi": "TP.HCM bắt chủ kênh TikTok 'Tam Hoàng (Phong Sát)' vì câu view bằng hình ảnh giang hồ",
-    "en": "HCMC police arrest owner of TikTok channel promoting a gangster image",
-    "zh": "胡志明市警方逮捕宣扬黑帮形象的TikTok账号主",
-    "ko": "호치민시 경찰, 조폭 이미지로 조회수 끈 틱톡 계정주 체포"
-   },
-   "s": {
-    "vi": "Công an TP.HCM khởi tố, bắt người điều hành tài khoản TikTok 'Tam Hoàng (Phong Sát)', kênh đăng video cổ xúy lối sống giang hồ, bạo lực. Tài khoản có hơn 22.000 người theo dõi và 223.000 lượt thích.",
-    "en": "Ho Chi Minh City police charged and arrested the operator of the TikTok account 'Tam Hoang (Phong Sat)', which posted videos glorifying a violent gangster lifestyle. The account had over 22,000 followers and 223,000 likes.",
-    "zh": "胡志明市警方起诉并逮捕了TikTok账号“Tam Hoàng (Phong Sát)”的运营者，该账号发布宣扬暴力黑帮生活方式的视频，拥有超过2.2万粉丝和22.3万点赞。",
-    "ko": "호치민시 경찰은 폭력적인 조폭 생활을 미화하는 영상을 올린 틱톡 계정 'Tam Hoàng (Phong Sát)' 운영자를 기소·체포했다. 계정 팔로워는 2만 2천여 명, 좋아요는 22만 3천 개였다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "23/12/2026",
-   "h": "13:19",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nhieu-nguoi-dung-facebook-nhan-canh-bao-cap-nhat-iphone-khan-cap-5159306.html",
-   "t": {
-    "vi": "Facebook, Instagram nhắc người dùng cập nhật iPhone khẩn cấp",
-    "en": "Facebook and Instagram urge users to update their iPhones now",
-    "zh": "Facebook和Instagram提醒用户紧急更新iPhone",
-    "ko": "페이스북·인스타그램, 아이폰 긴급 업데이트 알림"
-   },
-   "s": {
-    "vi": "Nhiều người dùng Việt Nam thấy thông báo trên Facebook và Instagram yêu cầu cập nhật iPhone ngay. Meta cho biết đã phát hiện mã độc nhắm vào iPhone, iPad đời cũ; lỗi không nằm ở ứng dụng của hãng, và Apple đã vá bằng iOS 27.3.1.",
-    "en": "Many users in Vietnam saw Facebook and Instagram prompts to update their iPhones right away. Meta says it found malware targeting older iPhones and iPads, not a flaw in its apps, and Apple has patched it in iOS 27.3.1.",
-    "zh": "越南许多用户在Facebook和Instagram上看到立即更新iPhone的提示。Meta称发现了针对旧款iPhone和iPad的恶意软件，问题不在其应用，苹果已通过iOS 27.3.1修复。",
-    "ko": "베트남의 많은 이용자가 페이스북과 인스타그램에서 아이폰을 즉시 업데이트하라는 알림을 받았다. 메타는 구형 아이폰·아이패드를 노린 악성코드를 발견했으며 자사 앱 문제는 아니라고 밝혔고, 애플은 iOS 27.3.1로 이를 막았다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "23/12/2026",
-   "h": "09:01",
-   "source": "GenK",
-   "url": "https://genk.vn/5-nam-cong-suc-bi-danh-cap-chi-voi-11-usd-va-20-phut-nha-lam-game-cay-dang-tuyen-bo-bo-nghe-vi-ai-165261223010139464.chn",
-   "t": {
-    "vi": "Nhà làm game độc lập bỏ nghề vì game bị sao chép bằng AI",
-    "en": "Indie developer quits games after AI-made copy of their work",
-    "zh": "独立游戏开发者因作品被AI复制而宣布退行",
-    "ko": "AI로 게임 복제당한 인디 개발자, 업계 떠나기로"
-   },
-   "s": {
-    "vi": "Nhà phát triển Rozz Games cho biết sẽ rời ngành game vào tháng 2/2027, sau khi tựa game làm suốt 5 năm bị người khác sao chép bằng ChatGPT chỉ với khoảng 11 USD trong 20 phút.",
-    "en": "The developer behind Rozz Games says they will leave the industry in February 2027, after a game built over five years was copied with ChatGPT for about $11 in 20 minutes.",
-    "zh": "Rozz Games的开发者表示将于2027年2月离开游戏行业，因为其耗时五年开发的游戏被他人用ChatGPT花约11美元、20分钟复制。",
-    "ko": "Rozz Games 개발자는 5년간 만든 게임이 ChatGPT로 약 11달러, 20분 만에 복제되자 2027년 2월 업계를 떠나겠다고 밝혔다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "23/12/2026",
-   "h": "08:52",
-   "source": "Newsy Today",
-   "url": "https://www.newsy-today.com/judge-approves-teens-addiction-settlement-meta-google-tiktok-snap/",
-   "t": {
-    "vi": "Tòa Los Angeles duyệt thỏa thuận vụ thiếu niên kiện Meta, Google, TikTok, Snap vì nghiện mạng xã hội",
-    "en": "LA judge approves teen's social media addiction settlement with Meta, Google, TikTok, Snap",
-    "zh": "洛杉矶法官批准青少年起诉Meta、谷歌、TikTok、Snap成瘾案和解",
-    "ko": "LA 법원, 메타·구글·틱톡·스냅 상대 청소년 SNS 중독 소송 합의 승인"
-   },
-   "s": {
-    "vi": "Thẩm phán Los Angeles đã phê duyệt thỏa thuận dàn xếp vụ kiện của một thiếu niên 16 tuổi cáo buộc các nền tảng gây nghiện. Số tiền dàn xếp vẫn được giữ kín trong hồ sơ tòa.",
-    "en": "A Los Angeles judge approved a settlement in a 16-year-old's lawsuit accusing the platforms of fostering addiction. The settlement amounts remain redacted in court filings.",
-    "zh": "洛杉矶一名法官批准了一名16岁青少年指控平台致瘾诉讼的和解协议，和解金额在法庭文件中仍被隐去。",
-    "ko": "로스앤젤레스 법원이 플랫폼이 중독을 유발했다며 16세 청소년이 낸 소송의 합의를 승인했다. 합의 금액은 법원 문서에서 비공개 처리됐다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "23/12/2026",
-   "h": "04:13",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "t": {
-    "vi": "Mặt dây chuyền AI Friend làm việc vặt, giá 999 USD mỗi tháng",
-    "en": "Friend's AI pendant now runs errands for $999 a month",
-    "zh": "Friend AI吊坠可代办杂事，月费999美元",
-    "ko": "Friend AI 펜던트, 심부름 기능 추가…월 999달러"
-   },
-   "s": {
-    "vi": "Startup Friend biến mặt dây chuyền AI thành trợ lý có thể duyệt web và mua hàng thay người dùng. Người sở hữu thiết bị sẽ trả 999 USD mỗi tháng, còn bản chatbot web có 50 tin nhắn miễn phí rồi thu 199 USD mỗi tháng.",
-    "en": "Startup Friend is turning its AI pendant into an agent that can browse the web and make purchases. Pendant owners will pay $999 a month, while the web chatbot gets 50 free messages before costing $199 a month.",
-    "zh": "初创公司Friend将其AI吊坠改造成可浏览网页、代为购物的智能体。吊坠用户每月需付999美元，网页聊天机器人则提供50条免费消息，之后每月199美元。",
-    "ko": "스타트업 Friend는 AI 펜던트를 웹 검색과 구매를 대신하는 에이전트로 바꾼다. 펜던트 사용자는 월 999달러를 내고, 웹 챗봇은 50개 무료 메시지 이후 월 199달러다."
    }
   }
  ]
