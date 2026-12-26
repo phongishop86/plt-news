@@ -1,6 +1,139 @@
 {
- "updated": "26/12/2026",
+ "updated": "27/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "27/12/2026",
+   "h": "04:30",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "t": {
+    "vi": "Tin tặc Triều Tiên được cho là dùng AI và lừa đảo tâm lý để trộm tiền mã hóa",
+    "en": "North Korean crypto hackers reportedly lean on AI and social engineering",
+    "zh": "报道称朝鲜黑客借助AI和社会工程学窃取加密货币",
+    "ko": "북한 해커, AI와 사회공학 기법으로 암호화폐 탈취 보도"
+   },
+   "s": {
+    "vi": "Theo Wall Street Journal, tin tặc Triều Tiên đã xâm nhập máy tính của ít nhất năm nhân viên Binance trước vụ trộm 6,3 tỷ USD hồi mùa thu. Chiến dịch mà FBI gọi là FaceStealer có hơn 1.400 nạn nhân, gây thiệt hại trên 400 triệu USD, và dùng cả các công cụ AI phổ biến.",
+    "en": "According to The Wall Street Journal, North Korean hackers broke into the computers of at least five Binance staff before this autumn's 6.3 billion dollar theft. An operation the FBI calls FaceStealer hit more than 1,400 victims and stole over 400 million dollars, using popular AI tools along the way.",
+    "zh": "据《华尔街日报》报道，朝鲜黑客在今年秋季63亿美元盗窃案前入侵了至少五名币安员工的电脑。被FBI称为FaceStealer的行动涉及1400多名受害者，损失超过4亿美元，并使用了常见的AI工具。",
+    "ko": "월스트리트저널에 따르면 북한 해커들은 올가을 63억 달러 탈취 사건 전에 바이낸스 직원 최소 5명의 컴퓨터에 침투했다. FBI가 페이스스틸러라 부르는 작전은 피해자 1,400명 이상, 피해액 4억 달러 이상이며 대중적인 AI 도구도 활용했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "27/12/2026",
+   "h": "00:58",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+   "t": {
+    "vi": "Trang Nature và SpringerLink sập nhiều ngày vì sự cố an ninh mạng",
+    "en": "Nature and SpringerLink offline for days after a cybersecurity incident",
+    "zh": "因网络安全事件，《自然》和SpringerLink网站连日停摆",
+    "ko": "사이버 보안 사고로 네이처·스프링거링크 며칠째 접속 불가"
+   },
+   "s": {
+    "vi": "Từ 24/12, Springer Nature tự tắt một số hệ thống khiến Nature, SpringerLink, BMC và hệ thống nộp bài cho hơn 1.000 tạp chí ngừng hoạt động. Hãng cho biết chưa thấy dấu hiệu dữ liệu khách hàng bị ảnh hưởng và đang làm việc với chuyên gia bên ngoài.",
+    "en": "Since December 24, Springer Nature has shut down some systems, taking Nature, SpringerLink, BMC and a submission system used by over 1,000 journals offline. The publisher says it has seen no sign that customer data was affected and is working with outside specialists.",
+    "zh": "自12月24日起，施普林格·自然主动关闭部分系统，导致《自然》、SpringerLink、BMC以及1000多家期刊使用的投稿系统停摆。该公司表示尚无证据显示客户数据受影响，正与外部专家合作处理。",
+    "ko": "12월 24일부터 스프링거 네이처가 일부 시스템을 자체 차단하면서 네이처, 스프링거링크, BMC와 1,000여 개 학술지의 투고 시스템이 멈췄다. 회사는 고객 데이터 피해 징후는 없으며 외부 전문가와 대응 중이라고 밝혔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "27/12/2026",
+   "h": "02:01",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
+   "t": {
+    "vi": "Quan chức sắp mãn nhiệm ở Texas, Ohio vẫn duyệt loạt dự án trung tâm dữ liệu AI",
+    "en": "Outgoing officials in Texas and Ohio keep approving AI data centres",
+    "zh": "美国得州和俄亥俄州即将卸任官员仍在批准AI数据中心",
+    "ko": "美 텍사스·오하이오 퇴임 앞둔 관리들, AI 데이터센터 승인 지속"
+   },
+   "s": {
+    "vi": "Texas nối lại cấp phép môi trường từ 16/11, trong đó SpaceX được phép đặt 35 tua-bin khí cho một trung tâm dữ liệu trị giá 24 tỷ USD. Các thống đốc sắp nhậm chức muốn tạm dừng hoặc đặt thêm điều kiện cho dự án mới.",
+    "en": "Texas resumed environmental permits on November 16, including one letting SpaceX run 35 gas turbines for a 24 billion dollar data centre. The incoming governors want to pause new projects or add conditions.",
+    "zh": "得州自11月16日恢复环境许可审批，其中SpaceX获准为一座价值240亿美元的数据中心配置35台燃气轮机。即将上任的州长们希望暂停新项目或附加条件。",
+    "ko": "텍사스는 11월 16일 환경 허가를 재개했고, 스페이스X는 240억 달러 규모 데이터센터용 가스터빈 35기 허가를 받았다. 새로 취임할 주지사들은 신규 사업 중단이나 조건 부과를 원한다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "26/12/2026",
+   "h": "13:02",
+   "source": "Vietstock",
+   "url": "https://vietstock.vn/2026/12/chinh-sach-ngan-hang-2026-thiet-lap-hanh-lang-quan-tri-ai-thuc-day-fintech-sandbox-ky-cuoi-757-1524770.htm",
+   "t": {
+    "vi": "Chính sách ngân hàng 2026: khung quản trị AI và cơ chế thử nghiệm fintech",
+    "en": "Vietnam's 2026 banking rules set AI governance and speed up the fintech sandbox",
+    "zh": "越南2026年银行政策：建立AI治理框架，推动金融科技沙盒",
+    "ko": "베트남 2026년 은행 정책, AI 관리 체계 마련·핀테크 샌드박스 가속"
+   },
+   "s": {
+    "vi": "Thông tư 53 chia AI ngân hàng thành ba mức rủi ro, xếp quyết định tự động từ 50 triệu đồng vào nhóm rủi ro cao và giới hạn giao dịch tự động 100 triệu đồng mỗi ngày với cá nhân. Nghị định 382 rút thời gian xét duyệt thử nghiệm chấm điểm tín dụng và Open API xuống 80 ngày.",
+    "en": "Circular 53 sorts banking AI into three risk tiers, treats automated decisions of 50 million dong or more as high risk and caps automated transactions at 100 million dong a day for individuals. Decree 382 cuts sandbox review for credit scoring and Open API to 80 days.",
+    "zh": "第53号通知将银行AI分为三个风险等级，5000万越南盾以上的自动决策列为高风险，个人每日自动交易上限为1亿越南盾。第382号议定将信用评分和开放API的沙盒审查缩短至80天。",
+    "ko": "시행규칙 53호는 은행 AI를 세 단계 위험 등급으로 나누고 5천만 동 이상 자동 결정을 고위험으로 분류하며 개인 자동 거래를 하루 1억 동으로 제한한다. 시행령 382호는 신용평가·오픈 API 샌드박스 심사를 80일로 줄였다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "27/12/2026",
+   "h": "05:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhung-ty-phu-ai-thang-lon-va-thua-dam-nam-2026-5160594.html",
+   "t": {
+    "vi": "Những tỷ phú AI thắng lớn và thua đậm năm 2026",
+    "en": "The AI billionaires who won big and lost big in 2026",
+    "zh": "2026年AI亿万富豪的大赢家与大输家",
+    "ko": "2026년 크게 웃고 운 AI 억만장자들"
+   },
+   "s": {
+    "vi": "Theo chỉ số tỷ phú Bloomberg, tài sản Elon Musk tăng 50% lên 966 tỷ USD nhờ SpaceX lên sàn, Jeff Bezos và Michael Dell cũng tăng khoảng một nửa. Ngược lại, Larry Ellison mất hơn 87 tỷ USD khi cổ phiếu Oracle giảm khoảng 40%.",
+    "en": "According to the Bloomberg Billionaires Index, Elon Musk's fortune rose 50 percent to 966 billion dollars on the SpaceX listing, and Jeff Bezos and Michael Dell also gained about half. Larry Ellison lost over 87 billion dollars as Oracle shares fell about 40 percent.",
+    "zh": "据彭博亿万富翁指数，马斯克的财富因SpaceX上市增长50%至9660亿美元，贝索斯和戴尔也增长约一半。相反，甲骨文股价下跌约40%，埃里森损失超过870亿美元。",
+    "ko": "블룸버그 억만장자 지수에 따르면 일론 머스크의 재산은 스페이스X 상장으로 50% 늘어난 9,660억 달러가 됐고, 제프 베이조스와 마이클 델도 약 절반 늘었다. 반면 래리 엘리슨은 오라클 주가가 약 40% 떨어지며 870억 달러 넘게 잃었다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "26/12/2026",
+   "h": "08:19",
+   "source": "GenK (theo Đời sống & Pháp luật)",
+   "url": "https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn",
+   "t": {
+    "vi": "Thế giới rót nghìn tỷ USD vào AI, nhưng người trẻ Mỹ ngày càng lo ngại",
+    "en": "The world pours a trillion dollars into AI, yet young Americans grow more worried",
+    "zh": "全球向AI投入上万亿美元，美国年轻人却愈发担忧",
+    "ko": "세계는 AI에 1조 달러 투자, 미국 청년층은 우려 커져"
+   },
+   "s": {
+    "vi": "Khảo sát của Pew Research với hơn 5.000 người Mỹ cho thấy 45% tin AI sẽ gây hại cho xã hội trong 20 năm tới, riêng nhóm 18–29 tuổi là 54%. Trong khi đó Goldman Sachs dự báo đầu tư liên quan AI toàn cầu năm 2026 vượt 1.000 tỷ USD.",
+    "en": "A Pew Research survey of over 5,000 Americans found 45 percent expect AI to harm society in the next 20 years, rising to 54 percent among 18 to 29 year olds. Meanwhile Goldman Sachs expects global AI-related investment to top one trillion dollars in 2026.",
+    "zh": "皮尤研究中心对5000多名美国人的调查显示，45%的人认为未来20年AI将危害社会，18至29岁人群中这一比例为54%。与此同时，高盛预计2026年全球AI相关投资将超过1万亿美元。",
+    "ko": "퓨리서치가 미국인 5천여 명을 조사한 결과 45%가 향후 20년간 AI가 사회에 해를 끼칠 것으로 봤고, 18~29세에서는 54%였다. 한편 골드만삭스는 2026년 세계 AI 관련 투자가 1조 달러를 넘을 것으로 전망했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/12/2026",
+   "h": "03:56",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "t": {
+    "vi": "Thời khó khăn của người có ảnh hưởng: hợp đồng nhiều hơn, tiền ít hơn",
+    "en": "A tough time for influencers: more brand deals, less money",
+    "zh": "网红的艰难时期：合作更多，收入更少",
+    "ko": "인플루언서 수난 시대: 협찬은 늘고 수입은 줄고"
+   },
+   "s": {
+    "vi": "Dù ngân sách marketing tăng, phần lớn tiền đang chảy về quảng cáo trên Meta và TikTok, khiến nhóm nhà sáng tạo 100.000 đến 500.000 người theo dõi bị chèn ép. Một beauty blogger cho biết năm 2026 nhận gấp đôi hợp đồng so với 2023 nhưng chỉ được nửa số tiền.",
+    "en": "Marketing budgets are growing, but more of the money goes straight to ads on Meta and TikTok, squeezing creators with 100,000 to 500,000 followers. One beauty creator says she got twice as many brand deals in 2026 as in 2023 for half the pay.",
+    "zh": "尽管营销预算增加，但更多资金直接流向Meta和TikTok广告，使拥有10万至50万粉丝的创作者受到挤压。一位美妆博主表示，2026年的合作数量是2023年的两倍，收入却只有一半。",
+    "ko": "마케팅 예산은 늘지만 돈이 메타와 틱톡 광고로 몰리면서 팔로워 10만~50만 명대 크리에이터가 압박을 받고 있다. 한 뷰티 크리에이터는 2026년 협찬이 2023년의 두 배였지만 수입은 절반이었다고 말했다."
+   }
+  },
   {
    "cat": "tech",
    "d": "26/12/2026",
@@ -816,139 +949,6 @@
     "en": "OpenAI's CEO wrote on X that the agency should only oversee AI systems capable of catastrophic harm. Those systems would follow common capability limits and have to show they are safe.",
     "zh": "OpenAI首席执行官在X上表示，该机构只应监管可能造成灾难性危害的AI系统。这些系统须遵守统一的能力上限，并证明自身安全。",
     "ko": "오픈AI CEO는 X에 이 기관이 재앙적 피해를 낼 수 있는 AI 시스템만 감독해야 한다고 썼다. 해당 시스템은 공통 능력 한도를 지키고 안전성을 입증해야 한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "24/12/2026",
-   "h": "02:27",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-   "t": {
-    "vi": "Tesla giao chiếc Cybercab đầu tiên cho khách hàng cá nhân",
-    "en": "Tesla hands over its first Cybercab to a private buyer",
-    "zh": "特斯拉向个人买家交付首辆Cybercab",
-    "ko": "테슬라, 개인 고객에게 첫 사이버캡 인도"
-   },
-   "s": {
-    "vi": "Tesla đã bán chiếc taxi tự lái hai chỗ, không vô-lăng, không bàn đạp đầu tiên cho một khách hàng ở Austin. Giá 29.990 USD cộng 299 USD mỗi tháng, chỉ được chạy trong các khu vực được duyệt như Austin, Dallas và Miami.",
-    "en": "Tesla sold its first two-seat robotaxi, with no steering wheel or pedals, to a customer in Austin. It costs $29,990 plus $299 a month and can only run in approved areas such as Austin, Dallas and Miami.",
-    "zh": "特斯拉向奥斯汀一名客户售出首辆无方向盘、无踏板的双座自动驾驶出租车。售价29,990美元，另加每月299美元，只能在奥斯汀、达拉斯和迈阿密等获批区域行驶。",
-    "ko": "테슬라가 핸들과 페달이 없는 2인승 로보택시 첫 차량을 오스틴의 한 고객에게 판매했다. 가격은 2만9990달러에 월 299달러이며, 오스틴·댈러스·마이애미 등 승인된 지역에서만 운행할 수 있다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "24/12/2026",
-   "h": "01:51",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "t": {
-    "vi": "Bên trong Anthropic: tác tử AI làm phần lớn việc, con người chạy theo",
-    "en": "Inside Anthropic, AI agents do most of the work as humans try to keep up",
-    "zh": "Anthropic内部：AI智能体包揽多数工作，人类努力跟上",
-    "ko": "앤트로픽 내부, AI 에이전트가 일 대부분 맡고 사람은 따라잡기 바빠"
-   },
-   "s": {
-    "vi": "TechCrunch cho biết hàng chục nghìn tác tử AI đang vận hành nhiều công việc tại Anthropic. Hai báo cáo của tổ chức đánh giá METR cho rằng cơ chế giám sát chưa đủ chặt, và Anthropic nói sẽ cập nhật hệ thống kiểm soát.",
-    "en": "TechCrunch reports that tens of thousands of AI agents now handle much of the work at Anthropic. Two reports from evaluator METR say its oversight controls fall short, and Anthropic says it will update them.",
-    "zh": "TechCrunch报道，数万个AI智能体如今承担着Anthropic的大量工作。评估机构METR的两份报告认为其监控措施不够，Anthropic表示将更新控制系统。",
-    "ko": "테크크런치는 수만 개의 AI 에이전트가 앤트로픽의 업무 상당 부분을 맡고 있다고 전했다. 평가기관 METR의 보고서 두 건은 감독 체계가 부족하다고 지적했고, 앤트로픽은 통제 시스템을 개선하겠다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "24/12/2026",
-   "h": "01:12",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "t": {
-    "vi": "Palo Alto Networks mua startup Terra Security để chống tấn công bằng AI",
-    "en": "Palo Alto Networks to buy Terra Security to counter AI-driven attacks",
-    "zh": "派拓网络将收购Terra Security以应对AI攻击",
-    "ko": "팔로알토 네트웍스, AI 공격 대응 위해 테라 시큐리티 인수"
-   },
-   "s": {
-    "vi": "Hãng bảo mật Palo Alto Networks sẽ mua startup Israel Terra Security, chuyên dùng tác tử AI giả lập tấn công để tìm lỗ hổng trước tin tặc. Giá không công bố, báo Calcalist ước khoảng 550 triệu USD.",
-    "en": "Security firm Palo Alto Networks will buy Israeli startup Terra Security, which uses AI agents to simulate attacks and find weak spots before hackers do. The price was not disclosed; Calcalist put it at about $550 million.",
-    "zh": "安全公司派拓网络将收购以色列初创公司Terra Security，该公司用AI智能体模拟攻击，抢在黑客之前找出漏洞。交易金额未公布，Calcalist估计约5.5亿美元。",
-    "ko": "보안기업 팔로알토 네트웍스가 AI 에이전트로 모의 공격을 해 해커보다 먼저 취약점을 찾는 이스라엘 스타트업 테라 시큐리티를 인수한다. 금액은 공개되지 않았으며 칼칼리스트는 약 5억5000만 달러로 추정했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "23/12/2026",
-   "h": "23:43",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "t": {
-    "vi": "Cloudflare: yêu cầu ứng cứu tấn công mạng tăng 3.000% vì hacker dùng AI",
-    "en": "Cloudflare says incident response calls jumped 3,000% as AI hacking spreads",
-    "zh": "Cloudflare：AI黑客兴起，网络攻击应急求助激增3000%",
-    "ko": "클라우드플레어 \"AI 해킹 확산에 침해 대응 요청 3000% 급증\""
-   },
-   "s": {
-    "vi": "Cloudflare cho biết số cuộc gọi cần đội ứng cứu sự cố tăng 3.000% kể từ ngày 1/12, do kẻ tấn công dùng công cụ AI tự động. Các trang thử nghiệm và phát triển thường bị nhắm trước, nên doanh nghiệp cần rà soát mọi tên miền và API.",
-    "en": "Cloudflare says calls to its incident response team rose 3,000% since 1 December as attackers use autonomous AI tools. Test and development sites are often hit first, so firms should inventory every domain and API.",
-    "zh": "Cloudflare表示，自12月1日以来，由于攻击者使用自动化AI工具，其应急响应团队接到的求助增加了3000%。测试和开发网站往往首先遭殃，企业应清点所有域名和API。",
-    "ko": "클라우드플레어는 공격자들이 자율형 AI 도구를 쓰면서 12월 1일 이후 침해 대응팀 요청이 3000% 늘었다고 밝혔다. 테스트·개발 사이트가 먼저 노려지는 경우가 많아 모든 도메인과 API를 점검해야 한다고 조언했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "21:24",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-   "t": {
-    "vi": "Lucid giao lô robotaxi đầu tiên cho Uber",
-    "en": "Lucid ships its first batch of robotaxis for Uber",
-    "zh": "Lucid交付首批供Uber使用的自动驾驶出租车",
-    "ko": "루시드, 우버용 로보택시 첫 물량 출하"
-   },
-   "s": {
-    "vi": "Lucid đã chuyển những chiếc Gravity robotaxi đầu tiên tới California cho Uber và Nuro. Dịch vụ dự kiến mở cho công chúng vào quý 1/2027, còn sản xuất hàng loạt nhắm tới năm 2028.",
-    "en": "Lucid has shipped its first Gravity robotaxis to California for Uber and Nuro. A public launch is planned for the first quarter of 2027, with mass production targeted for 2028.",
-    "zh": "Lucid已将首批Gravity自动驾驶出租车运往加州，供Uber和Nuro使用。服务计划于2027年第一季度向公众开放，并力争2028年量产。",
-    "ko": "루시드가 첫 그래비티 로보택시를 우버와 누로를 위해 캘리포니아로 보냈다. 일반 서비스는 2027년 1분기 시작 예정이며, 대량 생산은 2028년이 목표다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "23/12/2026",
-   "h": "20:50",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/ha-noi-chi-hon-7-000-ty-dong-cho-khoa-hoc-cong-nghe-5159473.html",
-   "t": {
-    "vi": "Hà Nội giải ngân hơn 7.000 tỷ đồng cho khoa học công nghệ năm 2026",
-    "en": "Hanoi spends over 7 trillion dong on science and technology in 2026",
-    "zh": "河内2026年为科技领域投入逾7万亿越南盾",
-    "ko": "하노이, 2026년 과학기술에 7조 동 넘게 집행"
-   },
-   "s": {
-    "vi": "Hà Nội cho biết năm 2026 đã giải ngân hơn 7.000 tỷ đồng cho khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số, khoảng 79% số vốn được giao. Các lĩnh vực này đóng góp gần 30% mức tăng trưởng GRDP của thành phố.",
-    "en": "Hanoi says it disbursed over 7 trillion dong in 2026 for science, innovation and digital transformation, about 79% of the allocated funds. These fields contributed nearly 30% of the city's GRDP growth.",
-    "zh": "河内表示，2026年已为科技、创新和数字化转型拨付逾7万亿越南盾，约占所获资金的79%。这些领域贡献了该市近30%的地区生产总值增长。",
-    "ko": "하노이시는 2026년 과학기술·혁신·디지털 전환에 7조 동 이상을 집행해 배정 예산의 약 79%를 썼다고 밝혔다. 이 분야들은 시 지역총생산 성장의 약 30%를 차지했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "23/12/2026",
-   "h": "19:00",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/jensen-huang-len-ke-hoach-cho-truong-hop-khan-cap-5159459.html",
-   "t": {
-    "vi": "Jensen Huang lập phương án dự phòng điều hành Nvidia",
-    "en": "Jensen Huang sets out a contingency plan for running Nvidia",
-    "zh": "黄仁勋为英伟达制定紧急接班预案",
-    "ko": "젠슨 황, 엔비디아 비상 경영 계획 마련"
-   },
-   "s": {
-    "vi": "Trên podcast No Priors, CEO Nvidia Jensen Huang cho biết công ty đã cùng hội đồng quản trị lập một nhóm điều hành tạm thời phòng khi ông đột ngột vắng mặt. Ông nói nếu tự rời ghế sẽ báo trước hội đồng một năm.",
-    "en": "On the No Priors podcast, Nvidia CEO Jensen Huang said the company and its board have set up an interim leadership team in case he is suddenly unavailable. He said he would give the board a year's notice if he chose to step down.",
-    "zh": "英伟达CEO黄仁勋在No Priors播客中表示，公司已与董事会组建临时管理团队，以防他突然无法履职。他说如果主动卸任，会提前一年通知董事会。",
-    "ko": "엔비디아 CEO 젠슨 황은 팟캐스트 '노 프라이어스'에서 자신이 갑자기 자리를 비울 경우에 대비해 이사회와 임시 경영팀을 꾸렸다고 말했다. 스스로 물러날 경우 이사회에 1년 전에 알리겠다고 했다."
    }
   }
  ]
