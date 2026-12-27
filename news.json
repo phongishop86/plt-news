@@ -1,6 +1,196 @@
 {
- "updated": "27/12/2026",
+ "updated": "28/12/2026",
  "items": [
+  {
+   "cat": "news",
+   "d": "28/12/2026",
+   "h": "05:15",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "t": {
+    "vi": "Ông Trump cảnh báo dự luật siết xuất khẩu chip AI có thể dẫn tới xung đột lớn",
+    "en": "Trump warns Republicans the AI chip export bill could trigger a major conflict",
+    "zh": "特朗普警告共和党人：AI芯片出口法案可能引发重大冲突",
+    "ko": "트럼프, AI 칩 수출 규제법이 큰 충돌을 부를 수 있다고 공화당에 경고"
+   },
+   "s": {
+    "vi": "Theo Axios, một thông điệp gửi thay ông Trump cảnh báo các nghị sĩ Cộng hòa rằng luật kiểm soát xuất khẩu chip mới có thể khiến một cuộc tấn công vào Đài Loan là khó tránh. Dự luật đã được hai viện thông qua nhất trí và sẽ thành luật nếu không bị phủ quyết trước cuối năm.",
+    "en": "According to Axios, a message sent on Trump's behalf warned Republican lawmakers that the new chip export controls could make an attack on Taiwan inevitable. Both chambers passed the bill unanimously, and it becomes law unless vetoed before year end.",
+    "zh": "据Axios报道，一份代表特朗普发出的信息警告共和党议员，新的芯片出口管制可能使台湾遭受攻击变得不可避免。该法案已获参众两院一致通过，若年底前未被否决将成为法律。",
+    "ko": "악시오스에 따르면 트럼프를 대신해 전달된 메시지는 새 칩 수출 통제가 대만 공격을 피할 수 없게 만들 수 있다고 공화당 의원들에게 경고했다. 법안은 상하원을 만장일치로 통과했으며 연말 전 거부권이 행사되지 않으면 법이 된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "27/12/2026",
+   "h": "20:32",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
+   "t": {
+    "vi": "iOS 27.3: Siri AI giúp sắp xếp ảnh và dọn tới 1.000 email cùng lúc",
+    "en": "iOS 27.3: Siri AI can sort photos and move up to 1,000 emails at once",
+    "zh": "iOS 27.3：Siri AI可整理照片并一次处理多达1000封邮件",
+    "ko": "iOS 27.3: 시리 AI, 사진 정리와 이메일 최대 1,000통 한 번에 이동"
+   },
+   "s": {
+    "vi": "Bản cập nhật iOS 27.3 cho phép Siri sắp xếp ảnh du lịch, chuyển tối đa 1.000 email một lần, dời lịch họp và xem dữ liệu sức khỏe như giấc ngủ. Tính năng vẫn ở dạng thử nghiệm, có giới hạn mỗi ngày và chỉ chạy trên iPhone 15 Pro trở lên.",
+    "en": "The iOS 27.3 update lets Siri organize vacation photos, move up to 1,000 emails at once, reschedule meetings and check health data such as sleep. The features are still in beta, have daily limits and run only on iPhone 15 Pro and newer.",
+    "zh": "iOS 27.3更新让Siri可以整理旅行照片、一次移动多达1000封邮件、重新安排会议并查看睡眠等健康数据。这些功能仍处于测试阶段，有每日使用上限，仅支持iPhone 15 Pro及更新机型。",
+    "ko": "iOS 27.3 업데이트로 시리는 여행 사진 정리, 이메일 최대 1,000통 일괄 이동, 회의 일정 변경, 수면 등 건강 데이터 확인이 가능해졌다. 기능은 아직 베타이고 하루 사용 한도가 있으며 아이폰 15 프로 이상에서만 작동한다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "27/12/2026",
+   "h": "20:00",
+   "source": "Andro-News",
+   "url": "https://andro-news.com/en/weekly-news-end-of-cheap-phones-galaxy-a38-xiaomi-27-12-2026/",
+   "t": {
+    "vi": "Giá chip được dự báo tăng 20–30% đầu năm 2027, điện thoại giá rẻ khó giữ giá",
+    "en": "Chip prices tipped to rise 20–30% in early 2027, squeezing cheap phones",
+    "zh": "芯片价格预计2027年初上涨20%至30%，低价手机承压",
+    "ko": "2027년 초 칩 가격 20~30% 인상 전망, 저가폰 부담 커져"
+   },
+   "s": {
+    "vi": "Theo nguồn tin chuỗi cung ứng, giá chip có thể tăng 20–30% trong quý 1/2027, gây áp lực lên điện thoại phổ thông. Bản tin cũng nhắc Galaxy A38, A58 dự kiến pin 6.000 mAh và giá Pixel 11 tại Ấn Độ tăng khoảng 110–165 USD.",
+    "en": "A supply-chain tipster says chip prices may rise 20–30% in the first quarter of 2027, putting pressure on budget phones. The roundup also notes the Galaxy A38 and A58 are tipped for 6,000 mAh batteries and Pixel 11 prices in India rising by about $110–165.",
+    "zh": "据供应链消息，2027年第一季度芯片价格可能上涨20%至30%，给平价手机带来压力。报道还提到Galaxy A38和A58预计配备6000mAh电池，Pixel 11在印度涨价约110至165美元。",
+    "ko": "공급망 소식통에 따르면 2027년 1분기 칩 가격이 20~30% 오를 수 있어 보급형 폰에 부담이 될 전망이다. 갤럭시 A38·A58은 6,000mAh 배터리가 예상되며 인도에서 픽셀 11 가격은 약 110~165달러 올랐다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "04:14",
+   "source": "PPC Land",
+   "url": "https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/",
+   "t": {
+    "vi": "Salesforce: AI ảnh hưởng tới 77,5 tỷ USD doanh số mua sắm Cyber Week",
+    "en": "Salesforce: AI influenced $77.5 billion of Cyber Week online sales",
+    "zh": "Salesforce：AI影响了网购周775亿美元销售额",
+    "ko": "세일즈포스 \"AI가 사이버위크 매출 775억 달러에 영향\""
+   },
+   "s": {
+    "vi": "Salesforce cho biết AI và trợ lý ảo đã tác động tới 77,5 tỷ USD trong tổng 352,4 tỷ USD mua sắm trực tuyến toàn cầu dịp Cyber Week 2026, khoảng 22%. Tuy vậy, báo cáo không định nghĩa rõ thế nào là “có ảnh hưởng”.",
+    "en": "Salesforce says AI and agents influenced $77.5 billion of the $352.4 billion spent online worldwide during Cyber Week 2026, about 22%. However, the report does not clearly define what counts as influenced.",
+    "zh": "Salesforce称，AI和智能体影响了2026年网购周全球3524亿美元线上消费中的775亿美元，约占22%。不过报告并未明确界定何为受影响。",
+    "ko": "세일즈포스는 2026년 사이버위크 전 세계 온라인 지출 3,524억 달러 중 775억 달러, 약 22%가 AI와 에이전트의 영향을 받았다고 밝혔다. 다만 '영향'의 정의는 명확히 제시하지 않았다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "27/12/2026",
+   "h": "23:54",
+   "source": "Business Insider (qua Yahoo)",
+   "url": "https://yahoo.com/news/science/articles/godfather-ai-says-industry-could-165440444.html",
+   "t": {
+    "vi": "“Cha đẻ AI” Geoffrey Hinton: năm 2027 có thể xảy ra sự cố AI cỡ Chernobyl",
+    "en": "'Godfather of AI' Geoffrey Hinton says 2027 could bring an AI Chernobyl moment",
+    "zh": "“AI教父”辛顿：2027年可能出现AI版“切尔诺贝利”事件",
+    "ko": "'AI 대부' 힌턴 \"2027년 AI판 체르노빌 사태 올 수도\""
+   },
+   "s": {
+    "vi": "Trên chương trình This Week của ABC, ông Hinton nói năm 2027 có thể xảy ra một sự cố AI nghiêm trọng, dù chưa chắc chắn. Ông dẫn ví dụ các vụ tấn công mạng dùng AI gia tăng mạnh trong năm qua.",
+    "en": "On ABC's This Week, Hinton said a serious AI incident could happen in 2027, though it is not certain. He pointed to the sharp rise in AI-powered cyberattacks over the past year.",
+    "zh": "辛顿在ABC节目《本周》中表示，2027年可能发生严重的AI事故，但并不确定。他以过去一年AI网络攻击大幅增加为例。",
+    "ko": "힌턴은 ABC '디스 위크'에서 2027년 심각한 AI 사고가 일어날 수 있지만 확실하지는 않다고 말했다. 그는 지난 1년간 급증한 AI 기반 사이버 공격을 예로 들었다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "27/12/2026",
+   "h": "20:47",
+   "source": "Creative Bloq",
+   "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+   "t": {
+    "vi": "Năm 2026: quảng cáo làm bằng AI thành rủi ro truyền thông cho thương hiệu",
+    "en": "2026: the year AI-made ads became a PR risk for brands",
+    "zh": "2026年：AI广告成为品牌的公关风险",
+    "ko": "2026년, AI 광고가 브랜드의 홍보 리스크가 된 해"
+   },
+   "s": {
+    "vi": "Nhiều thương hiệu từng tự hào dùng AI làm quảng cáo nhưng năm nay lại gặp phản ứng trái chiều, như quảng cáo AI của Samsung hồi tháng 2. Từ điển Oxford chọn “Slopaganda” là từ của năm, còn Cambridge chọn chữ “human”.",
+    "en": "Brands that once boasted about AI-made ads faced backlash this year, such as Samsung's AI ads in February. Oxford chose 'Slopaganda' as its word of the year, while Cambridge picked 'human'.",
+    "zh": "许多曾以AI广告为荣的品牌今年遭遇反弹，例如三星2月的AI广告。牛津词典将“Slopaganda”选为年度词汇，剑桥词典则选了“human”。",
+    "ko": "AI 광고를 자랑하던 브랜드들이 올해는 반발에 부딪혔다. 2월 삼성의 AI 광고가 대표적이다. 옥스퍼드는 'Slopaganda'를, 케임브리지는 'human'을 올해의 단어로 선정했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/12/2026",
+   "h": "12:39",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/douyin-will-cap-uploads-for-accounts-flooding-it-with-copycat-ai-short-dramas/",
+   "t": {
+    "vi": "Douyin giới hạn số phim ngắn AI được đăng với tài khoản làm nội dung na ná nhau",
+    "en": "Douyin to cap uploads for accounts posting copycat AI short dramas",
+    "zh": "抖音将限制同质化AI短剧账号的上传数量",
+    "ko": "더우인, 비슷비슷한 AI 숏드라마 계정 업로드 제한"
+   },
+   "s": {
+    "vi": "Douyin của ByteDance sẽ giới hạn số phim ngắn làm bằng AI được đăng mỗi tháng với tài khoản có nội dung trùng lặp, thông báo đầu tiên gửi từ ngày 28/12. Hạn mức bằng số phim mới tháng trước trừ đi số phim bị đánh giá là sao chép nặng.",
+    "en": "ByteDance's Douyin will cap monthly uploads of AI short dramas for accounts with repetitive content, with first notices going out on December 28. The quota equals last month's new dramas minus those judged heavily copied.",
+    "zh": "字节跳动旗下抖音将对内容同质化账号的AI短剧每月上传量设限，首批通知于12月28日发出。额度为上月新剧数量减去被判定为严重同质化的数量。",
+    "ko": "바이트댄스의 더우인은 내용이 반복되는 계정의 AI 숏드라마 월 업로드 수를 제한하며, 첫 통지는 12월 28일 발송된다. 한도는 전월 신작 수에서 심각한 표절로 판정된 작품 수를 뺀 값이다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/12/2026",
+   "h": "15:34",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/nhung-tu-ngu-nao-gay-sot-mang-xa-hoi-nam-2026-post1905964.tpo",
+   "t": {
+    "vi": "Những từ ngữ gây sốt mạng xã hội Việt năm 2026",
+    "en": "The words that went viral on Vietnamese social media in 2026",
+    "zh": "2026年越南社交媒体爆红词汇",
+    "ko": "2026년 베트남 SNS를 달군 유행어"
+   },
+   "s": {
+    "vi": "Bài viết điểm lại các từ lóng Gen Z và cụm từ bóng đá lan rộng trên mạng năm 2026. Danh sách tìm kiếm của Google gồm các từ như “lốp”, “peak”, “manifest”, “FOMO” hay “move on”.",
+    "en": "The article reviews Gen Z slang and football phrases that spread online in 2026. Google's search list includes words like 'lốp', 'peak', 'manifest', 'FOMO' and 'move on'.",
+    "zh": "文章盘点了2026年在网络上流行的Z世代俚语和足球用语。谷歌搜索榜单包括“lốp”、“peak”、“manifest”、“FOMO”和“move on”等词。",
+    "ko": "기사는 2026년 온라인에서 퍼진 Z세대 은어와 축구 용어를 정리했다. 구글 검색 목록에는 'lốp', 'peak', 'manifest', 'FOMO', 'move on' 등이 포함됐다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "27/12/2026",
+   "h": "16:35",
+   "source": "Hacked.com",
+   "url": "https://hacked.com/news/blackboard-lms-global-outage-security-incident",
+   "t": {
+    "vi": "Nền tảng học trực tuyến Blackboard sập toàn cầu sau sự cố bảo mật",
+    "en": "Blackboard learning platform suffers global outage after security incident",
+    "zh": "在线学习平台Blackboard因安全事件全球宕机",
+    "ko": "온라인 학습 플랫폼 블랙보드, 보안 사고로 전 세계 장애"
+   },
+   "s": {
+    "vi": "Hệ thống quản lý học tập Blackboard ngừng hoạt động trên toàn cầu từ ngày 26/12 và vẫn chưa khôi phục sang ngày 27/12. Công ty cho biết sự cố có thể ảnh hưởng một nhóm nhỏ khách hàng, chưa xác nhận dữ liệu học viên bị truy cập.",
+    "en": "The Blackboard learning management system went down worldwide on December 26 and was still not restored on December 27. The company says the issue may affect a small subset of customers and has not confirmed any access to student data.",
+    "zh": "Blackboard学习管理系统自12月26日起全球停摆，至27日仍未恢复。公司表示事件可能影响一小部分客户，尚未证实学生数据被访问。",
+    "ko": "블랙보드 학습관리시스템이 12월 26일부터 전 세계적으로 중단됐고 27일에도 복구되지 않았다. 회사는 일부 고객만 영향을 받을 수 있으며 학생 데이터 접근은 확인되지 않았다고 밝혔다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "27/12/2026",
+   "h": "16:40",
+   "source": "CafeF (theo Thời báo Ngân hàng)",
+   "url": "https://cafef.vn/nhnn-sua-doi-12-thong-tu-ve-hoat-dong-ngan-hang-188261227193252849.chn",
+   "t": {
+    "vi": "Ngân hàng Nhà nước sửa đổi cùng lúc 12 thông tư về hoạt động ngân hàng",
+    "en": "State Bank of Vietnam amends 12 banking circulars at once",
+    "zh": "越南国家银行一次性修订12项银行业务通知",
+    "ko": "베트남 중앙은행, 은행 업무 관련 통지 12건 일괄 개정"
+   },
+   "s": {
+    "vi": "Thông tư 61/2026/TT-NHNN sửa 12 thông tư về thành lập và hoạt động ngân hàng sau khi NHNN sắp xếp lại bộ máy, có hiệu lực từ 4/2/2027. Nội dung gồm tên đơn vị, tỷ lệ an toàn vốn, phân loại tài sản và việc nhà đầu tư nước ngoài mua cổ phần.",
+    "en": "Circular 61/2026 amends 12 circulars on bank establishment and operations following the central bank's restructuring, effective February 4, 2027. Changes cover unit names, capital adequacy, asset classification and foreign share purchases.",
+    "zh": "第61/2026号通知修订了12项关于银行设立和运营的通知，以配合央行机构重组，自2027年2月4日起生效。内容涉及单位名称、资本充足率、资产分类及外国投资者购股。",
+    "ko": "61/2026 통지는 중앙은행 조직 개편에 맞춰 은행 설립·운영 관련 통지 12건을 개정하며 2027년 2월 4일 시행된다. 기관 명칭, 자본적정성, 자산 분류, 외국인 지분 매입 등이 포함됐다."
+   }
+  },
   {
    "cat": "news",
    "d": "27/12/2026",
@@ -759,196 +949,6 @@
     "en": "The Smithsonian-based list includes Artemis 2, the first crewed flight near the Moon since 1972, and claims that AI solved long-standing math problems. Data centers in space are also highlighted as a trend.",
     "zh": "这份基于史密森尼学会的榜单包括1972年以来首次载人绕月附近飞行的阿耳忒弥斯2号，以及AI破解长期数学难题的说法。太空数据中心也被列为一大趋势。",
     "ko": "스미스소니언 자료를 바탕으로 한 목록에는 1972년 이후 첫 유인 달 근접 비행인 아르테미스 2호와 AI가 오래된 수학 난제를 풀었다는 주장이 담겼습니다. 우주 데이터센터도 주요 흐름으로 꼽혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "25/12/2026",
-   "h": "10:31",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/ban-dan-va-ai-minh-chung-khat-vong-lam-chu-cong-nghe-cua-viet-nam-185261225094602391.htm",
-   "t": {
-    "vi": "Bán dẫn và AI: Việt Nam tăng tốc làm chủ công nghệ",
-    "en": "Semiconductors and AI: Vietnam speeds up its push for tech self-reliance",
-    "zh": "半导体与AI：越南加快掌握核心技术",
-    "ko": "반도체와 AI: 베트남, 기술 자립 속도 높여"
-   },
-   "s": {
-    "vi": "Năm 2026 Việt Nam khởi công nhà máy chip Viettel, FPT chạy thử nhà máy đóng gói chip ở Bắc Ninh và ra mắt chip bảo mật VGC. Cáp biển VTS dài khoảng 2.500 km cũng được khởi công.",
-    "en": "In 2026 Vietnam broke ground on Viettel's chip fab, FPT began trial runs of a chip packaging plant in Bac Ninh, and the VGC security chip debuted. Work also started on the roughly 2,500 km VTS undersea cable.",
-    "zh": "2026年越南开工建设Viettel芯片厂，FPT北宁芯片封装厂试运行，并推出VGC安全芯片。约2500公里的VTS海底光缆也已动工。",
-    "ko": "2026년 베트남은 비엣텔 반도체 공장을 착공하고 FPT 박닌 패키징 공장을 시험 가동했으며 VGC 보안칩을 선보였습니다. 약 2,500km 길이의 VTS 해저케이블 공사도 시작됐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "25/12/2026",
-   "h": "09:46",
-   "source": "Huawei Central",
-   "url": "https://huaweicentral.com/huawei-plans-a-small-semi-wide-screen-phone-for-next-year",
-   "t": {
-    "vi": "Huawei lên kế hoạch điện thoại nhỏ màn hình bán rộng cho năm sau",
-    "en": "Huawei plans a small semi-wide-screen phone for next year",
-    "zh": "华为计划明年推出小尺寸半宽屏手机",
-    "ko": "화웨이, 내년 소형 세미 와이드 화면 폰 계획"
-   },
-   "s": {
-    "vi": "Lãnh đạo thương hiệu con OSTA của Huawei cho biết hãng đang thử nghiệm mẫu máy nhỏ màn hình bán rộng, dù chưa chốt. Tin rò rỉ nhắc tới màn hình 6,17 inch tỷ lệ 18:9, có thể đi cùng dòng Mate 100.",
-    "en": "The head of Huawei's OSTA sub-brand says the company is testing a small semi-wide-screen phone, though nothing is final. Leaks point to a 6.17-inch 18:9 display, possibly alongside the Mate 100 series.",
-    "zh": "华为子品牌OSTA负责人表示公司正在测试小尺寸半宽屏手机，但尚未确定。爆料称其屏幕为6.17英寸、18:9比例，可能与Mate 100系列同期推出。",
-    "ko": "화웨이 하위 브랜드 OSTA 책임자는 소형 세미 와이드 화면 폰을 시험 중이지만 확정되지 않았다고 밝혔습니다. 유출 정보는 6.17인치 18:9 화면으로 메이트 100 시리즈와 함께 나올 수 있다고 전합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "24/12/2026",
-   "h": "23:01",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "t": {
-    "vi": "Nhìn lại năm 2026: vì sao công nghệ khiến ta thấy chóng mặt",
-    "en": "Looking back at 2026: why tech made us feel dizzy",
-    "zh": "回顾2026：科技为何让人眼花缭乱",
-    "ko": "2026년 돌아보기: 기술이 우리를 어지럽게 한 이유"
-   },
-   "s": {
-    "vi": "Bài tổng kết cuối năm điểm lại loạt sự kiện gây sốc của ngành công nghệ, từ tranh cãi giữa Anthropic và Lầu Năm Góc đến các sự cố tác tử AI. Tác giả cho rằng tốc độ thay đổi quá nhanh khiến người dùng khó theo kịp.",
-    "en": "A year-end column recaps the tech industry's most jarring moments, from Anthropic's dispute with the Pentagon to AI agent incidents. The writer argues the pace of change left people struggling to keep up.",
-    "zh": "这篇年终专栏回顾了科技业最令人震惊的时刻，从Anthropic与五角大楼的争端到AI智能体事故。作者认为变化太快，让人难以跟上。",
-    "ko": "연말 칼럼은 앤스로픽과 미 국방부의 갈등부터 AI 에이전트 사고까지 기술 업계의 충격적 순간을 되짚었습니다. 필자는 변화 속도가 너무 빨라 사람들이 따라가기 힘들었다고 봅니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "24/12/2026",
-   "h": "22:39",
-   "source": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30470/any-normal-looking-glasses-could-be-recording-you-dutch-court-bans-meta-smart-glasses",
-   "t": {
-    "vi": "Tòa Hà Lan cấm Meta bán kính thông minh vì lo ngại quyền riêng tư",
-    "en": "Dutch court bans Meta smart glasses over privacy risks",
-    "zh": "荷兰法院以隐私风险为由禁售Meta智能眼镜",
-    "ko": "네덜란드 법원, 사생활 우려로 메타 스마트 안경 판매 금지"
-   },
-   "s": {
-    "vi": "Tòa án Amsterdam buộc Meta ngừng bán kính có camera tại Hà Lan và không được dùng video quay người dân nước này để huấn luyện AI. Vi phạm sẽ bị phạt 100.000 euro mỗi ngày từ 18/1, tối đa 10 triệu euro; Meta cho biết sẽ kháng cáo.",
-    "en": "An Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands and not use recordings of Dutch residents to train AI. Penalties of 100,000 euros a day apply from January 18, capped at 10 million euros; Meta plans to appeal.",
-    "zh": "阿姆斯特丹法院责令Meta停止在荷兰销售带摄像头的眼镜，且不得用荷兰居民的录像训练AI。自1月18日起违规每天罚款10万欧元，上限1000万欧元；Meta表示将上诉。",
-    "ko": "암스테르담 법원은 메타에 네덜란드 내 카메라 안경 판매 중단과 현지 주민 영상의 AI 학습 사용 금지를 명령했습니다. 1월 18일부터 하루 10만 유로, 최대 1천만 유로의 벌금이 부과되며 메타는 항소할 계획입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "25/12/2026",
-   "h": "04:39",
-   "source": "Michigan Public (WCMU)",
-   "url": "https://www.wcmu.org/local-regional-news/2026-12-24/michigan-ag-sues-tiktok-alleging-harm-to-kids",
-   "t": {
-    "vi": "Bang Michigan kiện TikTok vì cáo buộc gây hại cho trẻ em",
-    "en": "Michigan sues TikTok over alleged harm to children",
-    "zh": "美国密歇根州起诉TikTok，指其危害儿童",
-    "ko": "미국 미시간주, 아동 피해 이유로 틱톡 제소"
-   },
-   "s": {
-    "vi": "Tổng chưởng lý Michigan cáo buộc TikTok dùng bảng tin gây nghiện, kiếm tiền thiếu minh bạch và phóng đại tính năng an toàn. Đơn kiện dài 101 trang cho rằng bước kiểm tra tuổi của ứng dụng rất dễ bị vượt qua.",
-    "en": "Michigan's attorney general accuses TikTok of an addictive feed, deceptive monetization and overstated safety features. The 101-page complaint says the app's age checks are easy to bypass.",
-    "zh": "密歇根州总检察长指控TikTok采用令人上瘾的信息流、不透明的变现方式并夸大安全功能。长达101页的诉状称该应用的年龄验证很容易被绕过。",
-    "ko": "미시간주 법무장관은 틱톡이 중독성 피드와 기만적 수익화, 과장된 안전 기능을 썼다고 주장했습니다. 101쪽 분량의 소장은 앱의 연령 확인을 쉽게 우회할 수 있다고 지적했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/12/2026",
-   "h": "01:33",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-   "t": {
-    "vi": "Ông Trump cho biết sẽ ký luật siết xuất khẩu chip AI",
-    "en": "Trump says he will sign sweeping AI chip export bill",
-    "zh": "特朗普表示将签署全面的AI芯片出口法案",
-    "ko": "트럼프, AI 칩 수출 통제 법안 서명 예정 밝혀"
-   },
-   "s": {
-    "vi": "Tổng thống Mỹ nói với NBC News rằng ông sẽ ký Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu thay vì phủ quyết. Đây được xem là dự luật kiểm soát xuất khẩu lớn nhất kể từ năm 2018, cổ phiếu Nvidia giảm nhẹ sau tin này.",
-    "en": "The US president told NBC News he will sign the Export Controls Modernization Act rather than veto it. It is seen as the broadest export-control law since 2018, and Nvidia shares dipped slightly after the news.",
-    "zh": "美国总统对NBC新闻表示，他将签署《出口管制现代化法案》而不会否决。该法案被视为2018年以来范围最广的出口管制立法，英伟达股价随后小幅下跌。",
-    "ko": "미국 대통령은 NBC 뉴스에 수출통제현대화법에 거부권을 행사하지 않고 서명하겠다고 말했습니다. 2018년 이후 가장 광범위한 수출 통제 법안으로 평가되며, 엔비디아 주가는 소폭 하락했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "24/12/2026",
-   "h": "20:50",
-   "source": "Business Today",
-   "url": "https://www.businesstoday.in/technology/story/86-of-indian-firms-are-scaling-ai-but-only-13-have-achieved-advanced-maturity-pwc-575625-2026-12-24",
-   "t": {
-    "vi": "PwC: 86% doanh nghiệp Ấn Độ mở rộng AI nhưng chỉ 13% thật sự trưởng thành",
-    "en": "PwC: 86% of Indian firms scale AI, but only 13% reach advanced maturity",
-    "zh": "普华永道：86%的印度企业扩大AI应用，仅13%达到高成熟度",
-    "ko": "PwC \"인도 기업 86% AI 확대, 고도 성숙 단계는 13%뿐\""
-   },
-   "s": {
-    "vi": "Khảo sát 230 doanh nghiệp cho thấy 76% đã bắt đầu thu lợi từ AI, nhưng chỉ 40% đưa được hơn một nửa dự án thử nghiệm vào vận hành. Gần như tất cả đã thử tác tử AI, song chỉ 23% dùng thật trong sản xuất.",
-    "en": "A survey of 230 firms found 76% already see returns from AI, yet only 40% move more than half their pilots into production. Nearly all are experimenting with AI agents, but just 23% run them in production.",
-    "zh": "对230家企业的调查显示，76%已开始从AI获得回报，但只有40%能将一半以上试点项目投入生产。几乎所有企业都在尝试AI智能体，但仅23%真正投入使用。",
-    "ko": "230개 기업 조사에서 76%가 이미 AI 성과를 보고 있지만, 시범 사업의 절반 이상을 실제 운영에 옮긴 곳은 40%에 그쳤습니다. 거의 모두 AI 에이전트를 시험 중이나 실제 운영 중인 곳은 23%입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "24/12/2026",
-   "h": "17:54",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Oppo-launches-5G-phone-with-huge-12-000-mAh-battery-dual-50-MP-cameras-and-up-to-512-GB-storage.1487755.0.html",
-   "t": {
-    "vi": "Oppo ra mắt A7 Ultra pin 12.000 mAh, lớn nhất từ trước tới nay của hãng",
-    "en": "Oppo launches A7 Ultra with a 12,000 mAh battery, its biggest yet",
-    "zh": "OPPO发布A7 Ultra，搭载12000毫安时电池创品牌纪录",
-    "ko": "오포, 역대 최대 1만2000mAh 배터리 탑재 A7 울트라 출시"
-   },
-   "s": {
-    "vi": "Máy dùng chip Dimensity 7400 Max, màn AMOLED 6,78 inch 120 Hz và sạc nhanh 80 W. Giá tại Trung Quốc từ 3.099 nhân dân tệ, khoảng 462 USD, mở bán ngày 26/12.",
-    "en": "The phone uses a Dimensity 7400 Max chip, a 6.78-inch 120 Hz AMOLED screen and 80 W fast charging. It starts at 3,099 yuan, about 462 US dollars, in China, with sales from December 26.",
-    "zh": "该机搭载天玑7400 Max芯片、6.78英寸120Hz AMOLED屏幕和80W快充。中国售价3099元起，约合462美元，12月26日开售。",
-    "ko": "디멘시티 7400 맥스 칩, 6.78인치 120Hz AMOLED 화면, 80W 고속 충전을 갖췄습니다. 중국 가격은 3099위안(약 462달러)부터이며 12월 26일 판매를 시작합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "24/12/2026",
-   "h": "17:53",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-beats-AMD-Zen-6-CPU-by-8-4-in-single-core-test.1486989.0.html",
-   "t": {
-    "vi": "Lộ điểm chip Intel Core Ultra 9 4950K Nova Lake, đơn nhân vượt chip Zen 6 của AMD",
-    "en": "Leaked Intel Core Ultra 9 4950K Nova Lake score beats an AMD Zen 6 chip in single-core",
-    "zh": "英特尔酷睿Ultra 9 4950K Nova Lake跑分曝光，单核超越AMD Zen 6芯片",
-    "ko": "인텔 코어 울트라 9 4950K 노바레이크 점수 유출, 싱글코어서 AMD 젠6 앞서"
-   },
-   "s": {
-    "vi": "Bản thử nghiệm 28 nhân đạt 3.695 điểm đơn nhân trên Geekbench, cao hơn khoảng 8% so với một chip laptop Zen 6. Đây mới là kết quả rò rỉ của mẫu chưa bán ra, dự kiến ra mắt năm 2027.",
-    "en": "A 28-core test sample scored 3,695 in Geekbench single-core, about 8 percent above a Zen 6 laptop chip. It is only a leak from a pre-release sample, with launch expected in 2027.",
-    "zh": "一款28核测试样品在Geekbench单核测试中获得3695分，比一款Zen 6笔记本芯片高约8%。这只是未上市样品的泄露成绩，预计2027年发布。",
-    "ko": "28코어 시험 샘플이 긱벤치 싱글코어 3695점을 기록해 젠6 노트북 칩보다 약 8% 높았습니다. 출시 전 샘플의 유출 결과이며 출시는 2027년으로 예상됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "24/12/2026",
-   "h": "14:57",
-   "source": "GenK (theo Reuters)",
-   "url": "https://genk.vn/trung-quoc-chuyen-huong-mua-hon-2-trieu-chip-ai-intel-sau-khi-nvidia-tam-ngung-giao-hang-165261224142630632.chn",
-   "t": {
-    "vi": "Tencent, Alibaba, ByteDance chuyển sang đặt hơn 2 triệu chip AI của Intel",
-    "en": "Tencent, Alibaba and ByteDance turn to Intel for over 2 million AI chips",
-    "zh": "腾讯、阿里、字节转向英特尔，拟采购逾200万颗AI芯片",
-    "ko": "텐센트·알리바바·바이트댄스, 인텔 AI 칩 200만 개 이상 구매 추진"
-   },
-   "s": {
-    "vi": "Sau khi Nvidia tạm dừng giao một số chip AI cho Trung Quốc, ba hãng lớn cam kết mua hơn 2 triệu chip Crescent Island của Intel, trị giá trên 20 tỷ USD. Đơn hàng chưa chốt, Intel dự kiến sản xuất hàng loạt từ quý 2 năm 2027.",
-    "en": "After Nvidia paused some AI chip shipments to China, the three giants committed to buy over 2 million Intel Crescent Island chips worth more than 20 billion dollars. Orders are not final, and Intel plans mass production from the second quarter of 2027.",
-    "zh": "在英伟达暂停向中国交付部分AI芯片后，三家巨头承诺采购逾200万颗英特尔Crescent Island芯片，价值超200亿美元。订单尚未敲定，英特尔预计2027年第二季度量产。",
-    "ko": "엔비디아가 일부 AI 칩의 중국 공급을 멈추자 세 기업이 200억 달러가 넘는 인텔 크레센트 아일랜드 칩 200만 개 이상 구매를 약속했다. 주문은 아직 확정되지 않았고 인텔은 2027년 2분기 양산을 계획한다."
    }
   }
  ]
