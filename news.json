@@ -1,6 +1,196 @@
 {
- "updated": "28/12/2026",
+ "updated": "29/12/2026",
  "items": [
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "02:07",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan",
+   "t": {
+    "vi": "Trung Quốc phản đối các luật Mỹ siết xuất khẩu chip và AI",
+    "en": "China objects to new US laws tightening chip and AI exports",
+    "zh": "中国反对美国收紧芯片和人工智能出口的新法律",
+    "ko": "중국, 미국의 반도체·AI 수출 통제 강화법에 반발"
+   },
+   "s": {
+    "vi": "Ông Trump cho biết sẽ không ký nhưng cũng không phủ quyết ba dự luật về kiểm soát chip và AI, nên các luật này vẫn có hiệu lực. Bộ Ngoại giao Trung Quốc cảnh báo sẽ có biện pháp đáp trả nếu luật được thực thi.",
+    "en": "Mr Trump said he would neither sign nor veto three bills on chip and AI export controls, so they will still take effect. China's Foreign Ministry warned of countermeasures if the laws are enforced.",
+    "zh": "特朗普表示既不签署也不否决三项芯片和人工智能出口管制法案，因此这些法律仍将生效。中国外交部警告，如果法律付诸实施，将采取反制措施。",
+    "ko": "트럼프 대통령은 반도체·AI 수출 통제 법안 3건에 서명도 거부권도 행사하지 않겠다고 밝혀 법안은 그대로 발효됩니다. 중국 외교부는 법이 시행되면 대응 조치를 하겠다고 경고했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/12/2026",
+   "h": "00:26",
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions",
+   "t": {
+    "vi": "TIME chấm điểm 5 dự đoán về AI năm 2026",
+    "en": "TIME grades its five AI predictions for 2026",
+    "zh": "《时代》周刊为2026年五项人工智能预测打分",
+    "ko": "타임지, 2026년 AI 예측 5가지 성적 매겨"
+   },
+   "s": {
+    "vi": "Dự đoán AI giúp tấn công mạng đạt điểm cao nhất, còn mua sắm bằng trợ lý AI chỉ được điểm trung bình vì lượng đơn đặt qua trợ lý vẫn nhỏ. Bạn đồng hành AI bị chấm điểm thấp nhất.",
+    "en": "The prediction that AI would power cyberattacks scored highest, while AI shopping assistants got only a middling grade because few orders went through them. AI companions received the lowest mark.",
+    "zh": "“人工智能助长网络攻击”的预测得分最高，而AI购物助手因实际下单量仍小只获得中等分数。AI陪伴应用得分最低。",
+    "ko": "AI가 사이버 공격을 키울 것이란 예측이 최고점을 받았고, AI 쇼핑 비서는 실제 주문이 적어 중간 점수에 그쳤습니다. AI 동반자 앱은 가장 낮은 점수를 받았습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "22:00",
+   "source": "Social Media Strategies Summit",
+   "url": "https://blog.socialmediastrategiessummit.com/december-2026-social-media-roundup/",
+   "t": {
+    "vi": "Tháng 12: TikTok công bố thương hiệu tăng trưởng nhanh, X bỏ lượt xem trên bảng tin",
+    "en": "December roundup: TikTok names fast-growing brands, X hides view counts",
+    "zh": "12月盘点：TikTok公布高增长品牌，X隐藏浏览量",
+    "ko": "12월 정리: 틱톡 고성장 브랜드 발표, X는 조회수 숨겨"
+   },
+   "s": {
+    "vi": "TikTok ra danh sách 30 thương hiệu tăng trưởng nhanh và thử cho tìm kiếm bình luận nổi bật, YouTube thêm hiệu ứng AI cho Shorts. X bỏ hiển thị lượt xem trên bảng tin chính, còn LinkedIn ra gói trả phí cho trang doanh nghiệp.",
+    "en": "TikTok released a list of 30 fast-growing brands and is testing searchable top comments, while YouTube added AI effects to Shorts. X removed view counts from the main feed, and LinkedIn launched paid plans for company pages.",
+    "zh": "TikTok发布30个高增长品牌名单并测试可搜索热门评论，YouTube为Shorts增加AI特效。X在主信息流中取消浏览量显示，领英推出企业主页付费套餐。",
+    "ko": "틱톡은 고성장 브랜드 30곳 명단을 내고 인기 댓글 검색을 시험 중이며, 유튜브는 쇼츠에 AI 효과를 추가했습니다. X는 메인 피드에서 조회수를 없앴고 링크드인은 기업 페이지 유료 요금제를 내놓았습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "21:04",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+   "t": {
+    "vi": "Lưu trữ năng lượng bùng nổ năm 2026, năm 2027 còn tăng mạnh hơn",
+    "en": "Energy storage boomed in 2026, with more growth ahead in 2027",
+    "zh": "储能2026年迎来爆发，2027年有望继续增长",
+    "ko": "에너지 저장장치 2026년 급성장, 2027년 더 커질 전망"
+   },
+   "s": {
+    "vi": "Lượng pin lưu trữ lắp đặt năm 2026 ước khoảng 500 GWh và có thể lên gần 640 GWh năm 2027. Pin lithium-ion vẫn chiếm hơn 90%, nhưng pin natri và pin sắt-không khí đang thu hút vốn lớn.",
+    "en": "About 500 GWh of storage was installed in 2026, and the figure could reach nearly 640 GWh in 2027. Lithium-ion still holds over 90% of capacity, but sodium-ion and iron-air batteries are drawing big investments.",
+    "zh": "2026年储能装机量约500吉瓦时，2027年可能接近640吉瓦时。锂离子电池仍占九成以上，但钠离子和铁空气电池正吸引大量投资。",
+    "ko": "2026년 설치된 에너지 저장 용량은 약 500GWh이며 2027년에는 640GWh에 육박할 전망입니다. 리튬이온이 여전히 90% 이상이지만 나트륨이온과 철-공기 배터리에 큰 투자가 몰리고 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "20:21",
+   "source": "GenK",
+   "url": "https://genk.vn/4-cu-sac-nho-xiu-nhung-cong-suat-toi-75w-can-tu-laptop-den-smartphone-di-dau-cung-nhan-165261228163250818.chn",
+   "t": {
+    "vi": "4 củ sạc nhỏ gọn tới 75W, sạc được cả laptop lẫn điện thoại",
+    "en": "Four compact chargers up to 75W for both laptops and phones",
+    "zh": "四款小巧充电器最高75W，笔记本和手机都能充",
+    "ko": "노트북·스마트폰 모두 충전하는 최대 75W 소형 충전기 4종"
+   },
+   "s": {
+    "vi": "Bài điểm qua các mẫu sạc GaN của Belkin, Anker, Ugreen và Baseus, giá khoảng 530.000 đến 810.000 đồng. Lưu ý khi cắm nhiều thiết bị cùng lúc, công suất sẽ được chia giữa các cổng.",
+    "en": "The article reviews GaN chargers from Belkin, Anker, Ugreen and Baseus priced at about 530,000 to 810,000 dong. When several devices are plugged in, power is shared between the ports.",
+    "zh": "文章介绍了贝尔金、安克、绿联和倍思的氮化镓充电器，价格约53万至81万越南盾。同时连接多台设备时，功率会在各端口之间分配。",
+    "ko": "벨킨, 앤커, 유그린, 베이스어스의 GaN 충전기를 소개하며 가격은 약 53만~81만 동입니다. 여러 기기를 동시에 연결하면 출력이 포트별로 나뉜다는 점에 유의해야 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "20:00",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+   "t": {
+    "vi": "Năm 2026: các mạng xã hội bắt đầu thua kiện thật sự",
+    "en": "2026: the year social media companies started losing in court",
+    "zh": "2026年：社交媒体公司开始真正在法庭上败诉",
+    "ko": "2026년, 소셜미디어 기업들 법정에서 본격 패소"
+   },
+   "s": {
+    "vi": "Meta, YouTube, TikTok và Snap đối mặt hàng nghìn vụ kiện về tác hại với người dùng trẻ. Một bồi thẩm đoàn ở Los Angeles buộc Meta và YouTube bồi thường 6 triệu USD, còn tòa ở New Mexico phạt Meta 375 triệu USD; Meta đã kháng cáo.",
+    "en": "Meta, YouTube, TikTok and Snap face thousands of lawsuits over harm to young users. A Los Angeles jury ordered Meta and YouTube to pay 6 million dollars, and a New Mexico court fined Meta 375 million dollars; Meta has appealed.",
+    "zh": "Meta、YouTube、TikTok和Snap因对年轻用户造成伤害面临数千起诉讼。洛杉矶陪审团判Meta和YouTube赔偿600万美元，新墨西哥州法院对Meta罚款3.75亿美元，Meta已提出上诉。",
+    "ko": "메타, 유튜브, 틱톡, 스냅은 청소년 피해 관련 소송 수천 건에 직면해 있습니다. LA 배심원단은 메타와 유튜브에 600만 달러 배상을, 뉴멕시코 법원은 메타에 3억 7,500만 달러 벌금을 명령했고 메타는 항소했습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "18:38",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/dau-tu-ai-tai-viet-nam-nam-2026-dat-1575-trieu-usd-qua-4-thuong-vu.htm",
+   "t": {
+    "vi": "Đầu tư vào AI tại Việt Nam năm 2026 đạt 15,75 triệu USD qua 4 thương vụ",
+    "en": "AI investment in Vietnam reached 15.75 million dollars across four deals in 2026",
+    "zh": "2026年越南人工智能投资通过4笔交易达1575万美元",
+    "ko": "2026년 베트남 AI 투자, 4건에 1,575만 달러"
+   },
+   "s": {
+    "vi": "Theo báo cáo của VinVentures, lĩnh vực AI ở Việt Nam có 4 thương vụ năm 2026, lớn nhất là AI Hay, NamiTech và Drylab AI. Các quỹ đầu tư mạo hiểm góp khoảng 70% tổng vốn.",
+    "en": "According to a VinVentures report, Vietnam's AI sector saw four deals in 2026, led by AI Hay, NamiTech and Drylab AI. Venture capital funds supplied about 70% of the total.",
+    "zh": "据VinVentures报告，2026年越南人工智能领域共有4笔交易，规模最大的是AI Hay、NamiTech和Drylab AI。风险投资基金提供了约70%的资金。",
+    "ko": "빈벤처스 보고서에 따르면 2026년 베트남 AI 분야 투자는 4건으로, AI Hay, NamiTech, Drylab AI가 가장 컸습니다. 벤처캐피털이 전체의 약 70%를 차지했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/12/2026",
+   "h": "12:48",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/khai-mac-dien-dan-kinh-te-so-viet-nam-2026-post1157100.vnp",
+   "t": {
+    "vi": "Khai mạc Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng",
+    "en": "Vietnam Digital Economy Forum 2026 opens in Da Nang",
+    "zh": "2026年越南数字经济论坛在岘港开幕",
+    "ko": "2026 베트남 디지털경제 포럼, 다낭서 개막"
+   },
+   "s": {
+    "vi": "Diễn đàn do Bộ Khoa học và Công nghệ tổ chức, giải Make in Viet Nam 2026 nhận 194 sản phẩm, trong đó 37 sản phẩm về AI. Kinh tế số đang đóng góp 26,6% tăng trưởng và đặt mục tiêu chiếm 30% GDP.",
+    "en": "The forum, hosted by the Ministry of Science and Technology, saw 194 entries for the Make in Viet Nam 2026 award, 37 of them in AI. The digital economy now contributes 26.6% of growth and aims for 30% of GDP.",
+    "zh": "论坛由越南科技部主办，“越南制造2026”奖收到194件作品，其中37件为人工智能产品。数字经济目前贡献26.6%的增长，目标是占GDP的30%。",
+    "ko": "과학기술부가 주최한 이 포럼에서 'Make in Viet Nam 2026' 상에 194개 제품이 출품됐고 그중 37개가 AI 제품입니다. 디지털 경제는 성장의 26.6%를 차지하며 GDP 30%를 목표로 합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "12:41",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "t": {
+    "vi": "Nhà mạng Rogers của Canada báo lộ dữ liệu khách hàng lần thứ hai trong năm",
+    "en": "Canadian telecom Rogers reports its second data breach of 2026",
+    "zh": "加拿大电信巨头Rogers披露2026年第二起数据泄露",
+    "ko": "캐나다 통신사 로저스, 올해 두 번째 데이터 유출 공개"
+   },
+   "s": {
+    "vi": "Rogers phát hiện xâm nhập ngày 20/12 vào hệ thống phục vụ khách hàng internet và truyền hình, có thể lộ tên, email, địa chỉ, số điện thoại và số tài khoản. Công ty cho biết mật khẩu và thông tin tài chính không bị ảnh hưởng.",
+    "en": "Rogers detected an intrusion on December 20 into a system serving internet and TV customers, which may have exposed names, emails, addresses, phone numbers and account numbers. The company said passwords and financial data were not affected.",
+    "zh": "Rogers于12月20日发现服务互联网和电视客户的系统遭入侵，姓名、邮箱、地址、电话和账户号码可能外泄。公司表示密码和财务信息未受影响。",
+    "ko": "로저스는 12월 20일 인터넷·TV 고객용 시스템 침입을 발견했으며 이름, 이메일, 주소, 전화번호, 계정 번호가 노출됐을 수 있습니다. 회사는 비밀번호와 금융 정보는 영향을 받지 않았다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "10:51",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/facebook-thuong-em-gay-sot-cong-an-phat-canh-bao-post1906927.tpo",
+   "t": {
+    "vi": "Câu chuyện “Thương em” gây sốt, công an cảnh báo Facebook giả mạo kêu gọi ủng hộ",
+    "en": "Viral \"Thuong em\" story prompts police warning about fake Facebook donation pages",
+    "zh": "“疼爱弟弟”故事走红，警方提醒警惕冒名脸书募捐",
+    "ko": "'동생 사랑' 사연 화제…경찰, 가짜 페이스북 모금 경고"
+   },
+   "s": {
+    "vi": "Công an xã Đak Pơ, Gia Lai cảnh báo các tài khoản Facebook mạo danh nhân vật trong câu chuyện anh nuôi em ăn học đang kêu gọi quyên góp. Người dân nên kiểm tra kỹ danh tính trước khi chuyển tiền hoặc chia sẻ.",
+    "en": "Police in Dak Po commune, Gia Lai, warned that Facebook accounts impersonating people in a viral story about a brother raising his sibling are asking for donations. People should verify identities before sending money or sharing.",
+    "zh": "嘉莱省德坡乡警方提醒，有脸书账号冒充“哥哥抚养弟弟”走红故事中的人物募捐。民众在转账或分享前应仔细核实身份。",
+    "ko": "자라이성 닥포사 경찰은 형이 동생을 키운 화제의 사연 속 인물을 사칭한 페이스북 계정이 기부를 요청하고 있다고 경고했습니다. 송금이나 공유 전에 신원을 꼭 확인해야 합니다."
+   }
+  },
   {
    "cat": "tech",
    "d": "28/12/2026",
@@ -667,25 +857,6 @@
    }
   },
   {
-   "cat": "news",
-   "d": "26/12/2026",
-   "h": "13:02",
-   "source": "Vietstock",
-   "url": "https://vietstock.vn/2026/12/chinh-sach-ngan-hang-2026-thiet-lap-hanh-lang-quan-tri-ai-thuc-day-fintech-sandbox-ky-cuoi-757-1524770.htm",
-   "t": {
-    "vi": "Chính sách ngân hàng 2026: khung quản trị AI và cơ chế thử nghiệm fintech",
-    "en": "Vietnam's 2026 banking rules set AI governance and speed up the fintech sandbox",
-    "zh": "越南2026年银行政策：建立AI治理框架，推动金融科技沙盒",
-    "ko": "베트남 2026년 은행 정책, AI 관리 체계 마련·핀테크 샌드박스 가속"
-   },
-   "s": {
-    "vi": "Thông tư 53 chia AI ngân hàng thành ba mức rủi ro, xếp quyết định tự động từ 50 triệu đồng vào nhóm rủi ro cao và giới hạn giao dịch tự động 100 triệu đồng mỗi ngày với cá nhân. Nghị định 382 rút thời gian xét duyệt thử nghiệm chấm điểm tín dụng và Open API xuống 80 ngày.",
-    "en": "Circular 53 sorts banking AI into three risk tiers, treats automated decisions of 50 million dong or more as high risk and caps automated transactions at 100 million dong a day for individuals. Decree 382 cuts sandbox review for credit scoring and Open API to 80 days.",
-    "zh": "第53号通知将银行AI分为三个风险等级，5000万越南盾以上的自动决策列为高风险，个人每日自动交易上限为1亿越南盾。第382号议定将信用评分和开放API的沙盒审查缩短至80天。",
-    "ko": "시행규칙 53호는 은행 AI를 세 단계 위험 등급으로 나누고 5천만 동 이상 자동 결정을 고위험으로 분류하며 개인 자동 거래를 하루 1억 동으로 제한한다. 시행령 382호는 신용평가·오픈 API 샌드박스 심사를 80일로 줄였다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "27/12/2026",
    "h": "05:00",
@@ -702,25 +873,6 @@
     "en": "According to the Bloomberg Billionaires Index, Elon Musk's fortune rose 50 percent to 966 billion dollars on the SpaceX listing, and Jeff Bezos and Michael Dell also gained about half. Larry Ellison lost over 87 billion dollars as Oracle shares fell about 40 percent.",
     "zh": "据彭博亿万富翁指数，马斯克的财富因SpaceX上市增长50%至9660亿美元，贝索斯和戴尔也增长约一半。相反，甲骨文股价下跌约40%，埃里森损失超过870亿美元。",
     "ko": "블룸버그 억만장자 지수에 따르면 일론 머스크의 재산은 스페이스X 상장으로 50% 늘어난 9,660억 달러가 됐고, 제프 베이조스와 마이클 델도 약 절반 늘었다. 반면 래리 엘리슨은 오라클 주가가 약 40% 떨어지며 870억 달러 넘게 잃었다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "26/12/2026",
-   "h": "08:19",
-   "source": "GenK (theo Đời sống & Pháp luật)",
-   "url": "https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn",
-   "t": {
-    "vi": "Thế giới rót nghìn tỷ USD vào AI, nhưng người trẻ Mỹ ngày càng lo ngại",
-    "en": "The world pours a trillion dollars into AI, yet young Americans grow more worried",
-    "zh": "全球向AI投入上万亿美元，美国年轻人却愈发担忧",
-    "ko": "세계는 AI에 1조 달러 투자, 미국 청년층은 우려 커져"
-   },
-   "s": {
-    "vi": "Khảo sát của Pew Research với hơn 5.000 người Mỹ cho thấy 45% tin AI sẽ gây hại cho xã hội trong 20 năm tới, riêng nhóm 18–29 tuổi là 54%. Trong khi đó Goldman Sachs dự báo đầu tư liên quan AI toàn cầu năm 2026 vượt 1.000 tỷ USD.",
-    "en": "A Pew Research survey of over 5,000 Americans found 45 percent expect AI to harm society in the next 20 years, rising to 54 percent among 18 to 29 year olds. Meanwhile Goldman Sachs expects global AI-related investment to top one trillion dollars in 2026.",
-    "zh": "皮尤研究中心对5000多名美国人的调查显示，45%的人认为未来20年AI将危害社会，18至29岁人群中这一比例为54%。与此同时，高盛预计2026年全球AI相关投资将超过1万亿美元。",
-    "ko": "퓨리서치가 미국인 5천여 명을 조사한 결과 45%가 향후 20년간 AI가 사회에 해를 끼칠 것으로 봤고, 18~29세에서는 54%였다. 한편 골드만삭스는 2026년 세계 AI 관련 투자가 1조 달러를 넘을 것으로 전망했다."
    }
   },
   {
@@ -762,101 +914,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "26/12/2026",
-   "h": "14:00",
-   "source": "wpnews (theo ai0.news)",
-   "url": "https://wpnews.pro/news/ai-news-december-26-2026-opus-5-6-tops-intelligence-index-paranoia-confirmed-by",
-   "t": {
-    "vi": "Claude Opus 5.6 dẫn đầu bảng xếp hạng trí tuệ của Artificial Analysis",
-    "en": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index",
-    "zh": "Claude Opus 5.6登顶Artificial Analysis智能指数",
-    "ko": "클로드 오퍼스 5.6, 아티피셜 애널리시스 지능 지수 1위"
-   },
-   "s": {
-    "vi": "Theo bảng xếp hạng Artificial Analysis, Opus 5.6 của Anthropic đạt 65 điểm, cao hơn Fable 5.2 ba điểm trong khi giá chưa bằng một nửa. Tuy vậy, bản mới bị đánh giá kém hơn ở một số tác vụ tác tử và bị chính nhân viên Anthropic nhận xét là quá khắt khe với quy tắc.",
-    "en": "Artificial Analysis gives Anthropic's Opus 5.6 a score of 65, three points above Fable 5.2 at less than half the price. Still, the release slipped on some agentic work tasks, and an Anthropic employee said it is too strict about rules.",
-    "zh": "Artificial Analysis给Anthropic的Opus 5.6打出65分，比Fable 5.2高3分，价格却不到一半。不过新版本在部分智能体任务上有所退步，Anthropic员工也称其对规则过于谨慎。",
-    "ko": "아티피셜 애널리시스는 앤트로픽 오퍼스 5.6에 65점을 매겼다. 페이블 5.2보다 3점 높지만 가격은 절반도 안 된다. 다만 일부 에이전트 작업에서는 성능이 떨어졌고, 앤트로픽 직원도 규칙에 지나치게 엄격하다고 인정했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "26/12/2026",
-   "h": "14:10",
-   "source": "GuruFocus",
-   "url": "https://gurufocus.com/news/9272749/nvda-nvidia-opensources-nanocode2video-cuts-ai-costs-69",
-   "t": {
-    "vi": "Nvidia mở mã nguồn công cụ biến code thành cảnh 3D, giảm 69% chi phí token",
-    "en": "Nvidia open-sources code-to-3D-scene agent, cutting token costs 69%",
-    "zh": "英伟达开源代码转3D场景智能体，令牌成本降低69%",
-    "ko": "엔비디아, 코드를 3D 장면으로 바꾸는 에이전트 공개…토큰 비용 69% 절감"
-   },
-   "s": {
-    "vi": "Nvidia công bố mã nguồn mở nano-code2video, tác tử AI chuyển code thành cảnh 3D chỉnh sửa được, cùng tính năng nano-skill. Hãng cho biết nano-skill giúp giảm 69% chi phí token và 51% lượng code; bản demo xe đua trong Blender dùng 515 tác tử chạy 33 giờ.",
-    "en": "Nvidia open-sourced nano-code2video, an AI agent that turns code into editable 3D scenes, along with a feature called nano-skill. It says nano-skill cuts token costs by 69% and code by 51%; a Blender rally-car demo used 515 agents over 33 hours.",
-    "zh": "英伟达开源了nano-code2video，这是一款把代码转为可编辑3D场景的AI智能体，并推出nano-skill功能。公司称nano-skill可将令牌成本降低69%、代码量减少51%；Blender赛车演示动用了515个智能体，运行33小时。",
-    "ko": "엔비디아가 코드를 편집 가능한 3D 장면으로 바꾸는 AI 에이전트 nano-code2video와 nano-skill 기능을 오픈소스로 공개했다. nano-skill은 토큰 비용을 69%, 코드량을 51% 줄인다고 하며, 블렌더 랠리카 데모에는 에이전트 515개가 33시간 동안 쓰였다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "26/12/2026",
-   "h": "10:51",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-2612-tien-si-pham-hy-hieu-cong-bo-thanh-qua-moi-ve-ai-post210083.html",
-   "t": {
-    "vi": "Nhóm của TS Phạm Hy Hiếu giúp mô hình AI Trung Quốc tạo nội dung nhanh hơn gần 86%",
-    "en": "Dr. Pham Hy Hieu's team makes a Chinese AI model generate nearly 86% faster",
-    "zh": "范希孝博士团队让中国AI模型生成速度提升近86%",
-    "ko": "팜 히 히에우 박사 팀, 중국 AI 모델 생성 속도 약 86% 향상"
-   },
-   "s": {
-    "vi": "Công ty One Nexus của TS Phạm Hy Hiếu tối ưu mô hình GLM-5.4 của Z.ai theo định dạng MXFP4 trên chip AMD MI350X và MI355X. Kết quả: tốc độ tạo nội dung tăng gần 86% và bộ nhớ trọng số mỗi chip giảm từ 182 GB xuống 103 GB.",
-    "en": "One Nexus, led by Dr. Pham Hy Hieu, optimised Z.ai's GLM-5.4 model in the MXFP4 format on AMD MI350X and MI355X chips. Generation became nearly 86% faster, and weight memory per chip fell from 182 GB to 103 GB.",
-    "zh": "范希孝博士的One Nexus公司在AMD MI350X和MI355X芯片上以MXFP4格式优化了智谱Z.ai的GLM-5.4模型。生成速度提升近86%，每颗芯片的权重内存从182GB降至103GB。",
-    "ko": "팜 히 히에우 박사의 One Nexus는 Z.ai의 GLM-5.4 모델을 AMD MI350X·MI355X 칩에서 MXFP4 형식으로 최적화했다. 생성 속도는 약 86% 빨라졌고, 칩당 가중치 메모리는 182GB에서 103GB로 줄었다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "26/12/2026",
-   "h": "08:00",
-   "source": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/business/2026/12/26/samsung-set-to-overtake-sk-hynix-in-hbm-after-dram-reversal",
-   "t": {
-    "vi": "Dự báo Samsung sẽ vượt SK hynix trên thị trường chip nhớ HBM năm 2027",
-    "en": "Samsung forecast to overtake SK hynix in HBM memory next year",
-    "zh": "预测三星明年将在HBM内存市场超越SK海力士",
-    "ko": "삼성전자, 내년 HBM 시장서 SK하이닉스 추월 전망"
-   },
-   "s": {
-    "vi": "Hãng nghiên cứu Counterpoint dự báo Samsung sẽ chiếm 40% thị trường HBM toàn cầu năm tới, tăng từ 31%, trong khi SK hynix giảm từ 46% xuống 37%. Lợi thế đến từ sức mạnh DRAM thông thường và việc Samsung sớm cung cấp HBM4 cho nền tảng Vera Rubin của Nvidia.",
-    "en": "Counterpoint Research expects Samsung to take 40% of the global HBM market next year, up from 31%, while SK hynix falls from 46% to 37%. The shift is credited to Samsung's strength in regular DRAM and its early HBM4 supply for Nvidia's Vera Rubin platform.",
-    "zh": "市场研究机构Counterpoint预测，三星明年将占全球HBM市场的40%，高于今年的31%，而SK海力士将从46%降至37%。这一变化得益于三星在通用DRAM上的实力，以及较早为英伟达Vera Rubin平台供应HBM4。",
-    "ko": "카운터포인트리서치는 삼성전자가 내년 세계 HBM 시장의 40%를 차지해 올해 31%에서 늘고, SK하이닉스는 46%에서 37%로 줄 것으로 내다봤다. 범용 D램 경쟁력과 엔비디아 베라 루빈용 HBM4 조기 공급이 배경으로 꼽혔다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/12/2026",
-   "h": "20:45",
-   "source": "Thanh Niên (theo Reuters)",
-   "url": "https://thanhnien.vn/loi-canh-tinh-cua-giao-hoang-leo-xiv-trong-dip-giang-sinh-185261225191856639.htm",
-   "t": {
-    "vi": "Giáo hoàng Leo XIV kêu gọi thế giới tỉnh táo trước rủi ro của AI dịp Giáng sinh",
-    "en": "Pope Leo XIV urges the world to wake up to AI risks in Christmas message",
-    "zh": "教皇利奥十四世圣诞致辞呼吁世界警惕AI风险",
-    "ko": "교황 레오 14세, 성탄 메시지서 AI 위험 경계 촉구"
-   },
-   "s": {
-    "vi": "Trong thông điệp Giáng sinh trước khoảng 25.000 người tại Quảng trường Thánh Phêrô, Giáo hoàng Leo XIV nói thách thức từ AI ngày càng phức tạp và cấp bách. Ông nhấn mạnh tiến bộ công nghệ chỉ tích cực khi lấy con người làm thước đo phát triển.",
-    "en": "In his Christmas message to about 25,000 people in St Peter's Square, Pope Leo XIV said the challenges posed by AI are increasingly complex and urgent. He stressed that technological progress is only positive when people are the measure of development.",
-    "zh": "教皇利奥十四世在圣伯多禄广场向约2.5万人发表圣诞致辞时表示，人工智能带来的挑战日益复杂和紧迫。他强调，只有以人为发展的衡量标准，科技进步才是积极的。",
-    "ko": "교황 레오 14세는 성베드로 광장에 모인 약 2만5천 명 앞에서 성탄 메시지를 통해 AI가 던지는 과제가 갈수록 복잡하고 시급하다고 말했다. 그는 기술 발전은 인간을 발전의 기준으로 삼을 때만 긍정적이라고 강조했다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "26/12/2026",
    "h": "17:00",
@@ -892,63 +949,6 @@
     "en": "Xerox shares jumped more than 110% after hitting a low of 1.16 dollars, and Kodak and HP also rose as investors turned to paper and microfilm storage. The rally is linked to fears of AI-powered cyberattacks, with Cloudflare reporting a 3,000% rise in incident calls.",
     "zh": "施乐股价从1.16美元的低点反弹逾110%，柯达和惠普也大涨，投资者转向纸质和缩微胶片存储。这波行情与对AI网络攻击的担忧有关，Cloudflare称安全事件求助量增长了3000%。",
     "ko": "제록스 주가는 1.16달러 저점에서 110% 넘게 뛰었고, 투자자들이 종이·마이크로필름 보관으로 눈을 돌리며 코닥과 HP도 올랐다. 클라우드플레어가 보안 사고 지원 요청이 3,000% 늘었다고 밝히는 등 AI 사이버공격 우려가 배경이다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "26/12/2026",
-   "h": "13:00",
-   "source": "Kiến Thức",
-   "url": "https://kienthuc.net.vn/nhung-trao-luu-mang-xa-hoi-duoc-gioi-tre-huong-ung-nam-2026-post1655176.html",
-   "t": {
-    "vi": "Những trào lưu mạng xã hội giới trẻ Việt hưởng ứng năm 2026",
-    "en": "Social media trends young Vietnamese embraced in 2026",
-    "zh": "2026年越南年轻人追捧的社交媒体潮流",
-    "ko": "2026년 베트남 젊은 층이 따라 한 SNS 유행"
-   },
-   "s": {
-    "vi": "Nổi bật có trào lưu “học đến khi tan đá” từ TikTok, video “2016 nói chuyện với 2026” và dùng AI xem khuôn mặt giống con vật nào. Chuyên gia Ngô Minh Hiếu cảnh báo tải ảnh khuôn mặt lên công cụ AI có thể gây lộ dữ liệu và bị mạo danh.",
-    "en": "Highlights include the TikTok trend of studying until an ice cube melts, videos of people talking to their 2016 selves, and using AI to see which animal a face resembles. Expert Ngo Minh Hieu warned that uploading face photos to AI tools risks data leaks and impersonation.",
-    "zh": "热门潮流包括来自TikTok的“学到冰块融化”、与2016年的自己对话的视频，以及用AI看自己长得像哪种动物。专家吴明孝提醒，把人脸照片上传到AI工具可能导致数据泄露和被冒充。",
-    "ko": "틱톡발 '얼음이 녹을 때까지 공부하기', 2016년의 나와 대화하는 영상, AI로 닮은 동물 찾기 등이 인기를 끌었다. 전문가 응오 민 히에우는 얼굴 사진을 AI 도구에 올리면 정보 유출과 사칭 위험이 있다고 경고했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "26/12/2026",
-   "h": "06:05",
-   "source": "VTV",
-   "url": "https://vtv.vn/canh-bao-lua-dao-doi-tien-moi-tien-le-dip-tet-100261225193813509.htm",
-   "t": {
-    "vi": "Cảnh báo lừa đảo đổi tiền mới dịp Tết trên Facebook, Zalo, TikTok",
-    "en": "Warning over Tet new-banknote exchange scams on Facebook, Zalo and TikTok",
-    "zh": "警惕春节前在Facebook、Zalo、TikTok上的换新钞诈骗",
-    "ko": "뗏 앞두고 페이스북·잘로·틱톡 신권 교환 사기 경고"
-   },
-   "s": {
-    "vi": "Công an Đồng Nai cảnh báo các tài khoản mạng xã hội rao đổi tiền mới, tiền lẻ, yêu cầu đặt cọc 20–50% rồi chặn liên lạc, có khi gửi tiền giả hoặc dẫn vào link giả để lấy mã OTP. Người dân nên đổi tiền qua ngân hàng hoặc tổ chức tín dụng được cấp phép.",
-    "en": "Dong Nai police warned of social media accounts offering new banknotes and small change, which demand a 20–50% deposit and then block buyers, sometimes sending fake money or phishing links to steal OTP codes. People should exchange money only through banks or licensed lenders.",
-    "zh": "同奈省公安提醒，社交媒体上有账号兜售新钞和零钱，要求先付20%至50%定金后便拉黑买家，有时寄来假钞或发送钓鱼链接骗取OTP验证码。民众应通过银行或持牌信贷机构兑换。",
-    "ko": "동나이성 공안은 SNS에서 신권·잔돈 교환을 내세워 20~50% 선금을 받은 뒤 연락을 끊고, 때로는 위조지폐를 보내거나 가짜 링크로 OTP를 빼내는 사기를 경고했다. 환전은 은행이나 인가된 금융기관에서만 하라고 당부했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "26/12/2026",
-   "h": "00:56",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
-   "t": {
-    "vi": "Nhật Bản chọn Sakana AI phát triển AI tự cải tiến cho robot và drone",
-    "en": "Japan picks Sakana AI to build self-improving AI for robots and drones",
-    "zh": "日本选定Sakana AI开发用于机器人和无人机的自我改进AI",
-    "ko": "일본, 로봇·드론용 자기개선 AI 개발에 사카나 AI 선정"
-   },
-   "s": {
-    "vi": "Cơ quan nghiên cứu NEDO của Nhật đã chọn Sakana AI trong năm ứng viên để xây dựng mô hình ngôn ngữ cho tác tử AI và mô hình thế giới, giúp robot và drone tự học tốt hơn. Dự án kéo dài từ năm tài khóa 2026 đến 2028, ngân sách cả chương trình tới 22 tỷ yên riêng năm đầu.",
-    "en": "Japan's research agency NEDO chose Sakana AI from five applicants to build an agent language model and a world model that help robots and drones improve themselves. The project runs from fiscal 2026 to 2028, with the overall programme budget reaching up to 22 billion yen in the first year.",
-    "zh": "日本研究机构NEDO从五家申请者中选出Sakana AI，开发面向AI智能体的语言模型和世界模型，帮助机器人和无人机自我提升。项目从2026财年持续到2028财年，整个计划首年预算最高达220亿日元。",
-    "ko": "일본 연구기관 NEDO가 지원사 다섯 곳 중 사카나 AI를 선정해, 로봇과 드론이 스스로 발전하도록 돕는 에이전트용 언어 모델과 월드 모델을 개발한다. 사업 기간은 2026~2028 회계연도이며, 전체 프로그램 예산은 첫해 최대 220억 엔이다."
    }
   }
  ]
