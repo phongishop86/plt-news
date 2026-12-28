@@ -2,6 +2,196 @@
  "updated": "28/12/2026",
  "items": [
   {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "16:24",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "t": {
+    "vi": "Anthropic tắt tính năng kiểm tra máy tính ẩn trong ứng dụng Claude Desktop",
+    "en": "Anthropic switches off a hidden device check in Claude Desktop",
+    "zh": "Anthropic关闭Claude桌面版中隐藏的设备检查功能",
+    "ko": "Anthropic, Claude 데스크톱 앱의 숨겨진 기기 점검 기능 중단"
+   },
+   "s": {
+    "vi": "Một báo cáo độc lập phát hiện mô-đun có tên Umber Finch thu thập hơn 130 thông tin về máy Windows như mã máy, phần mềm diệt virus và cổng mạng đang mở. Anthropic cho biết đây là thử nghiệm trên một số tài khoản để chặn trang trại tài khoản và người bán lại, không đọc nội dung trò chuyện, và nay đã tắt.",
+    "en": "An independent report found a module called Umber Finch collecting over 130 details about Windows machines, such as machine ID, antivirus status and open network ports. Anthropic said it was a test on some accounts to catch account farms and resellers, did not read chats, and has now been turned off.",
+    "zh": "一份独立报告发现，名为Umber Finch的模块会收集Windows电脑的130多项信息，如机器ID、杀毒软件状态和开放的网络端口。Anthropic表示这是针对部分账号的测试，用于打击批量账号和转售者，不读取聊天内容，目前已关闭。",
+    "ko": "독립 보고서에 따르면 Umber Finch라는 모듈이 기기 ID, 백신 상태, 열린 네트워크 포트 등 윈도우 PC 정보 130여 개를 수집했다. Anthropic은 계정 농장과 재판매업자를 막기 위한 일부 계정 대상 시험이었고 대화 내용은 읽지 않았으며 지금은 껐다고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "02:32",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "t": {
+    "vi": "Google thêm rào chắn để Gemini không bị dùng phá vỡ mã hóa",
+    "en": "Google adds guardrails so Gemini can't be used to break encryption",
+    "zh": "谷歌为Gemini增加防护，防止其被用于破解加密",
+    "ko": "구글, 제미나이가 암호 해독에 악용되지 않도록 안전장치 추가"
+   },
+   "s": {
+    "vi": "Google cho biết sẽ ngăn các mẫu Gemini mới nhất hỗ trợ bẻ khóa các chuẩn mã hóa phổ biến, bắt đầu từ hai mẫu Carbon và Neon, đồng thời cập nhật chính sách AI cho rõ điều cấm này. Hãng thừa nhận có thể có trường hợp từ chối nhầm nhưng nói chỉ ảnh hưởng một số ít yêu cầu rất đặc thù.",
+    "en": "Google says it will stop its newest Gemini models from helping break widely used encryption schemes, starting with the Carbon and Neon models, and has updated its AI policy to make the ban explicit. It admits some requests may be refused by mistake but says only a small number of very specific requests are affected.",
+    "zh": "谷歌表示将阻止最新的Gemini模型协助破解常用加密方案，首先从Carbon和Neon两款模型开始，并更新了AI政策明确这一禁令。谷歌承认可能出现误拒，但称只会影响少量非常特定的请求。",
+    "ko": "구글은 최신 제미나이 모델이 널리 쓰이는 암호 체계를 깨는 데 쓰이지 않도록 카본과 네온 모델부터 막고, AI 정책에도 이 금지를 명시했다고 밝혔다. 일부 요청이 잘못 거절될 수 있지만 영향은 매우 특정한 소수 요청에 그친다고 설명했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "16:00",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/tech/microsoft-wins-blue-screen-of-death-award-for-worst-tech-outage-of-2026-as-experts-reveal-how-to-prepare-for-an-even-rockier-2027",
+   "t": {
+    "vi": "Microsoft bị xếp có nhiều sự cố gián đoạn dịch vụ nhất năm 2026",
+    "en": "Microsoft tops the list for tech outages in 2026",
+    "zh": "微软被评为2026年服务中断最多的科技公司",
+    "ko": "마이크로소프트, 2026년 서비스 장애 최다 기업으로 꼽혀"
+   },
+   "s": {
+    "vi": "Theo dữ liệu Downdetector do Ookla tổng hợp, các sản phẩm của Microsoft nhận gần 4 triệu báo cáo sự cố trong 12 tháng. Chuyên gia bảo mật dự báo năm 2027 còn nhiều sự cố hơn do AI làm tăng tải điện cho trung tâm dữ liệu, và khuyên người dùng lưu mã khôi phục ngoại tuyến, có phương án dự phòng cho tiền và liên lạc.",
+    "en": "According to Downdetector data compiled by Ookla, Microsoft products drew nearly 4 million outage reports over 12 months. Security experts expect even more outages in 2027 as AI strains data center power, and advise keeping recovery codes offline and backup plans for money and communication.",
+    "zh": "根据Ookla汇总的Downdetector数据，微软产品在12个月内收到近400万份故障报告。安全专家预计，由于AI加重数据中心用电压力，2027年故障会更多，建议离线保存恢复码，并为资金和通讯准备备用方案。",
+    "ko": "우클라가 집계한 다운디텍터 자료에 따르면 마이크로소프트 제품은 12개월간 약 400만 건의 장애 신고를 받았다. 보안 전문가들은 AI로 데이터센터 전력 부담이 커져 2027년 장애가 더 늘 것으로 보고, 복구 코드를 오프라인에 보관하고 자금과 연락 수단의 대비책을 마련하라고 조언했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "10:47",
+   "source": "GenK",
+   "url": "https://genk.vn/mau-iphone-sap-bien-mat-tai-viet-nam-16526122810333424.chn",
+   "t": {
+    "vi": "iPhone 16 Plus dần biến mất khỏi các cửa hàng tại Việt Nam",
+    "en": "iPhone 16 Plus is disappearing from stores in Vietnam",
+    "zh": "iPhone 16 Plus在越南门店逐渐消失",
+    "ko": "아이폰 16 플러스, 베트남 매장에서 사라지는 중"
+   },
+   "s": {
+    "vi": "Sau khi Apple ngừng bán iPhone 16 Plus từ tháng 9, nhiều đại lý ủy quyền như Di Động Việt, Hoàng Hà Mobile, CellphoneS đã hết hàng và không nhập thêm. Các cửa hàng gợi ý khách chuyển sang iPhone 17 hoặc iPhone Air.",
+    "en": "After Apple stopped selling the iPhone 16 Plus in September, authorized resellers such as Di Dong Viet, Hoang Ha Mobile and CellphoneS have run out and will not restock. Stores suggest the iPhone 17 or iPhone Air instead.",
+    "zh": "苹果自9月停售iPhone 16 Plus后，Di Dong Viet、Hoang Ha Mobile、CellphoneS等授权经销商已售罄且不再补货。门店建议顾客改选iPhone 17或iPhone Air。",
+    "ko": "애플이 9월 아이폰 16 플러스 판매를 중단한 뒤 디동비엣, 호앙하 모바일, 셀폰S 등 공인 판매점은 재고가 바닥나 더 들여오지 않는다. 매장들은 아이폰 17이나 아이폰 에어를 권하고 있다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/12/2026",
+   "h": "17:14",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
+   "t": {
+    "vi": "Châu Á – Thái Bình Dương hứng làn sóng tấn công mạng, từ ngân hàng tới y tế",
+    "en": "Asia-Pacific faces rising cyberattacks, from banks to hospitals",
+    "zh": "亚太地区网络攻击上升，从银行到医疗无一幸免",
+    "ko": "아시아·태평양, 은행부터 병원까지 사이버 공격 급증"
+   },
+   "s": {
+    "vi": "Theo Check Point, tháng 11 mỗi tổ chức ở khu vực trung bình chịu hơn 3.100 lượt tấn công mạng mỗi tuần, tăng 6% so với cùng kỳ và cao hơn mức trung bình thế giới. Hàng loạt vụ rò rỉ dữ liệu xảy ra ở Singapore, Nhật Bản, Hàn Quốc, còn một số ngân hàng Ấn Độ phải tạm dừng dịch vụ số.",
+    "en": "According to Check Point, each organization in the region faced over 3,100 cyberattacks per week on average in November, up 6% from a year earlier and above the global average. Data breaches hit Singapore, Japan and South Korea, while some Indian banks temporarily paused digital services.",
+    "zh": "据Check Point统计，11月该地区每个机构平均每周遭受3100多次网络攻击，同比增长6%，高于全球平均水平。新加坡、日本、韩国接连发生数据泄露，印度部分银行一度暂停数字服务。",
+    "ko": "체크포인트에 따르면 11월 이 지역 기관당 주간 평균 사이버 공격은 3,100건을 넘어 전년보다 6% 늘었고 세계 평균보다 높았다. 싱가포르, 일본, 한국에서 개인정보 유출이 잇따랐고 인도 일부 은행은 디지털 서비스를 일시 중단했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/12/2026",
+   "h": "08:30",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-khoa-hoc-cong-nghe-5159008.html",
+   "t": {
+    "vi": "Năm 2026: nhiều thay đổi lớn về chính sách khoa học công nghệ tại Việt Nam",
+    "en": "2026: a year of major changes in Vietnam's science and tech policy",
+    "zh": "2026年：越南科技政策迎来多项重大变化",
+    "ko": "2026년, 베트남 과학기술 정책 큰 변화의 해"
+   },
+   "s": {
+    "vi": "Luật Trí tuệ nhân tạo có hiệu lực từ 1/3, phân loại hệ thống AI theo mức rủi ro, cùng Luật Công nghệ cao sửa đổi và Luật Chuyển đổi số. Việc xác thực thuê bao di động giúp xác minh 102 triệu số và cắt 13 triệu số, cả nước có hơn 68.000 trạm 5G.",
+    "en": "The AI Law took effect on March 1, classifying AI systems by risk level, alongside the amended High-Tech Law and the Digital Transformation Law. Mobile subscriber checks verified 102 million numbers and cut off 13 million, and the country now has over 68,000 5G base stations.",
+    "zh": "《人工智能法》自3月1日起生效，按风险等级对AI系统分类，同时还有修订后的《高新技术法》和《数字化转型法》。移动用户核验确认了1.02亿个号码并停用1300万个，全国5G基站超过6.8万个。",
+    "ko": "3월 1일 시행된 인공지능법은 AI 시스템을 위험 수준별로 분류하며, 개정 첨단기술법과 디지털전환법도 함께 시행됐다. 휴대전화 가입자 인증으로 1억 200만 개 번호가 확인되고 1,300만 개가 정지됐으며, 전국 5G 기지국은 6만 8천 개를 넘었다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "12:09",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/advertising/ascis-ai-ad-labelling-rules-take-effect-tomorrow-what-brands-need-to-know-12955726",
+   "t": {
+    "vi": "Ấn Độ bắt buộc gắn nhãn quảng cáo làm bằng AI từ 29/12",
+    "en": "India's AI ad labelling rules take effect on December 29",
+    "zh": "印度AI广告标识规定12月29日起生效",
+    "ko": "인도, 12월 29일부터 AI 광고 표시 의무화"
+   },
+   "s": {
+    "vi": "Hội đồng Tiêu chuẩn Quảng cáo Ấn Độ áp dụng quy định theo mức rủi ro: nội dung AI rủi ro cao bị cấm, rủi ro vừa phải gắn nhãn, kể cả chiến dịch đang chạy. Lời chứng thực giả, bác sĩ giả hay deepfake không có sự đồng ý vẫn bị cấm dù có gắn nhãn.",
+    "en": "The Advertising Standards Council of India applies risk-based rules: high-risk AI content is banned and medium-risk content must be labelled, including campaigns already running. Fake testimonials, fake doctors and deepfakes without consent stay banned even with a label.",
+    "zh": "印度广告标准委员会实行按风险分级的规定：高风险AI内容被禁止，中等风险内容必须标注，正在投放的广告也不例外。虚假推荐、假医生以及未经同意的深度伪造即使标注也仍被禁止。",
+    "ko": "인도 광고표준위원회는 위험도별 규정을 적용해 고위험 AI 콘텐츠는 금지하고 중위험 콘텐츠는 이미 집행 중인 캠페인도 표시해야 한다. 가짜 후기, 가짜 의사, 동의 없는 딥페이크는 표시를 해도 계속 금지된다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "13:43",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/insights/ai-driven-content-production-could-be-a-major-turning-point-pwcs-rajesh-sethi-on-ott-gaming-and-publishing-in-2027-12956054",
+   "t": {
+    "vi": "PwC: sản xuất nội dung bằng AI có thể là bước ngoặt của truyền thông năm 2027",
+    "en": "PwC: AI content production could be a turning point for media in 2027",
+    "zh": "普华永道：AI内容生产或成2027年传媒业转折点",
+    "ko": "PwC \"AI 콘텐츠 제작, 2027년 미디어의 전환점 될 수도\""
+   },
+   "s": {
+    "vi": "Ông Rajesh Sethi của PwC Ấn Độ cho rằng AI sẽ giúp giảm chi phí, lồng tiếng và bản địa hóa nội dung nhanh hơn cho truyền hình trực tuyến, game và báo chí. Ông lưu ý cần kiểm soát chất lượng và bản quyền, đồng thời các tòa soạn phải bảo vệ bài viết gốc trước bản tóm tắt của AI.",
+    "en": "Rajesh Sethi of PwC India says AI will cut costs and speed up dubbing and localization for streaming, gaming and publishing. He stresses quality and copyright safeguards, and says newsrooms must protect original journalism from AI summaries.",
+    "zh": "普华永道印度的Rajesh Sethi认为，AI将降低成本，加快流媒体、游戏和出版内容的配音与本地化。他强调需把控质量和版权，并指出新闻机构必须保护原创报道免受AI摘要冲击。",
+    "ko": "PwC 인도의 라제시 세티는 AI가 스트리밍, 게임, 출판 분야에서 비용을 낮추고 더빙과 현지화를 빠르게 할 것이라고 말했다. 그는 품질과 저작권 보호가 필요하며 언론사는 AI 요약으로부터 원본 기사를 지켜야 한다고 강조했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "12:27",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/meta-to-stop-whatsapp-messages-from-indian-business-accounts-not-billed-in-rupees-from-jan-1-12955773",
+   "t": {
+    "vi": "WhatsApp chặn tin nhắn từ tài khoản doanh nghiệp Ấn Độ chưa chuyển sang thanh toán bằng rupee",
+    "en": "WhatsApp to block messages from Indian business accounts not billed in rupees",
+    "zh": "WhatsApp将屏蔽未改用卢比结算的印度企业账号消息",
+    "ko": "왓츠앱, 루피 결제로 전환 안 한 인도 기업 계정 메시지 차단"
+   },
+   "s": {
+    "vi": "Meta đặt hạn 31/12 để các tài khoản WhatsApp Business đủ điều kiện ở Ấn Độ chuyển sang thanh toán bằng rupee; từ 1/1/2027, tin nhắn từ tài khoản chưa chuyển sẽ không được gửi đi. Một số doanh nghiệp đang vướng do chưa xác minh hoặc thiếu quyền quản trị.",
+    "en": "Meta set December 31 as the deadline for eligible WhatsApp Business accounts in India to switch to rupee billing; from January 1, 2027, messages from accounts that haven't switched will not be delivered. Some businesses are stuck due to pending verification or missing admin rights.",
+    "zh": "Meta规定印度符合条件的WhatsApp企业账号须在12月31日前改用卢比结算；自2027年1月1日起，未完成转换的账号消息将无法送达。一些企业因验证未完成或缺少管理员权限而卡住。",
+    "ko": "메타는 인도의 해당 왓츠앱 비즈니스 계정이 12월 31일까지 루피 결제로 바꾸도록 했으며, 2027년 1월 1일부터 전환하지 않은 계정의 메시지는 전달되지 않는다. 일부 기업은 인증 미완료나 관리자 권한 문제로 막혀 있다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "10:53",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/54-lakh-content-restrictions-meity-to-question-meta-over-automated-takedowns-today-12955497",
+   "t": {
+    "vi": "Ấn Độ chất vấn Meta vì gỡ hơn 5 triệu nội dung bằng hệ thống tự động",
+    "en": "India questions Meta over automated removal of over 5 million posts",
+    "zh": "印度就自动删除逾500万条内容约谈Meta",
+    "ko": "인도, 500만 건 넘는 자동 삭제 두고 메타 조사"
+   },
+   "s": {
+    "vi": "Bộ Điện tử và CNTT Ấn Độ làm việc với Meta về hệ thống kiểm duyệt tự động trên Facebook và Instagram, sau khi số nội dung bị hạn chế nửa đầu năm 2026 tăng gấp hơn 130 lần. Nhà chức trách lo ngại hệ thống gắn cờ nhầm cả nội dung chỉnh sửa bằng AI được phép.",
+    "en": "India's IT ministry met Meta over automated moderation on Facebook and Instagram after content restrictions in the first half of 2026 rose more than 130-fold. Officials worry the systems wrongly flag permitted AI-edited content.",
+    "zh": "印度电子和信息技术部就Facebook和Instagram的自动审核约谈Meta，此前2026年上半年受限内容数量激增130多倍。官员担心系统误标了合规的AI编辑内容。",
+    "ko": "인도 전자정보기술부는 2026년 상반기 제한 콘텐츠가 130배 넘게 늘자 페이스북과 인스타그램의 자동 검열을 두고 메타와 면담했다. 당국은 시스템이 허용된 AI 편집 콘텐츠까지 잘못 걸러낸다고 우려한다."
+   }
+  },
+  {
    "cat": "news",
    "d": "28/12/2026",
    "h": "05:15",
@@ -759,196 +949,6 @@
     "en": "Japan's research agency NEDO chose Sakana AI from five applicants to build an agent language model and a world model that help robots and drones improve themselves. The project runs from fiscal 2026 to 2028, with the overall programme budget reaching up to 22 billion yen in the first year.",
     "zh": "日本研究机构NEDO从五家申请者中选出Sakana AI，开发面向AI智能体的语言模型和世界模型，帮助机器人和无人机自我提升。项目从2026财年持续到2028财年，整个计划首年预算最高达220亿日元。",
     "ko": "일본 연구기관 NEDO가 지원사 다섯 곳 중 사카나 AI를 선정해, 로봇과 드론이 스스로 발전하도록 돕는 에이전트용 언어 모델과 월드 모델을 개발한다. 사업 기간은 2026~2028 회계연도이며, 전체 프로그램 예산은 첫해 최대 220억 엔이다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "25/12/2026",
-   "h": "23:02",
-   "source": "Digital Trends",
-   "url": "https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026/",
-   "t": {
-    "vi": "Digital Trends điểm mặt những sản phẩm công nghệ gây thất vọng năm 2026",
-    "en": "Digital Trends names the tech that disappointed most in 2026",
-    "zh": "Digital Trends盘点2026年最令人失望的科技产品",
-    "ko": "디지털 트렌드, 2026년 가장 실망스러운 기술 제품 선정"
-   },
-   "s": {
-    "vi": "Danh sách cuối năm gồm tủ lạnh AI của Samsung từng bị chê nhất tại CES 2026, các bản cập nhật Windows 11 lỗi và việc Siri thông minh của Apple liên tục chậm trễ. Apple đã đồng ý chi 250 triệu USD để dàn xếp vụ kiện về tính năng Siri AI ra mắt muộn.",
-    "en": "The year-end list includes Samsung's AI fridge, dubbed worst in show at CES 2026, buggy Windows 11 updates, and Apple's repeatedly delayed smarter Siri. Apple agreed to a 250 million dollar settlement over the late AI Siri features.",
-    "zh": "这份年终榜单包括在CES 2026被评为“最差展品”的三星AI冰箱、问题频出的Windows 11更新，以及一再推迟的苹果智能Siri。苹果已同意支付2.5亿美元和解AI版Siri延迟上线的诉讼。",
-    "ko": "연말 목록에는 CES 2026 최악의 제품으로 꼽힌 삼성 AI 냉장고, 오류가 잦았던 윈도우 11 업데이트, 계속 늦어진 애플의 똑똑한 시리가 포함됐다. 애플은 AI 시리 기능 지연과 관련해 2억 5천만 달러 합의에 동의했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "25/12/2026",
-   "h": "21:38",
-   "source": "CafeF",
-   "url": "https://cafef.vn/hack-tai-khoan-zalo-doc-trom-tin-nhan-cong-an-phat-thong-bao-quan-trong-188261225102018587.chn",
-   "t": {
-    "vi": "Công an Đà Nẵng cảnh báo bẫy dịch vụ “hack Zalo, đọc trộm tin nhắn”",
-    "en": "Da Nang police warn of 'Zalo hacking' service scams",
-    "zh": "岘港警方警惕“黑进Zalo、偷看消息”服务骗局",
-    "ko": "다낭 경찰, 'Zalo 해킹·메시지 엿보기' 서비스 사기 경고"
-   },
-   "s": {
-    "vi": "Nhiều quảng cáo trên mạng mời chào dịch vụ đọc trộm tin nhắn Zalo của người khác, nhưng nạn nhân trả phí xong lại bị chính kẻ gian tống tiền bằng thông tin cá nhân đã cung cấp. Công an khuyên người dân tránh xa các dịch vụ này và không đưa mã OTP hay mật khẩu cho ai.",
-    "en": "Online ads offer to let people secretly read someone else's Zalo messages, but victims who pay end up blackmailed with the personal data they handed over. Police urge people to avoid such services and never share OTP codes or passwords.",
-    "zh": "网上不少广告声称可偷看他人Zalo消息，但受害者付费后反被骗子利用其提供的个人信息勒索。警方提醒民众远离此类服务，不要向任何人提供OTP验证码或密码。",
-    "ko": "온라인에서 남의 Zalo 메시지를 몰래 볼 수 있다는 광고가 돌지만, 돈을 낸 피해자들은 넘긴 개인정보로 오히려 협박을 당한다. 경찰은 이런 서비스를 멀리하고 OTP나 비밀번호를 누구에게도 알려주지 말라고 당부했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "25/12/2026",
-   "h": "16:00",
-   "source": "GenK (theo ĐSPL)",
-   "url": "https://genk.vn/doanh-nghiep-viet-da-thoi-hoi-ai-co-quan-trong-khong-165261224121413459.chn",
-   "t": {
-    "vi": "Doanh nghiệp Việt chuyển từ hỏi “AI có quan trọng không” sang “dùng AI thế nào”",
-    "en": "Vietnamese firms move from asking whether AI matters to how to use it",
-    "zh": "越南企业从“AI重要吗”转向“如何用AI”",
-    "ko": "베트남 기업, 'AI가 중요한가'에서 'AI를 어떻게 쓸까'로"
-   },
-   "s": {
-    "vi": "Theo UOB FinLab, doanh nghiệp Việt nay tập trung đưa AI vào công việc hằng ngày thay vì còn băn khoăn có nên dùng hay không. Các chương trình của đơn vị này đã tiếp cận hơn 9.000 doanh nghiệp Việt Nam, trong mạng lưới hơn 40.000 doanh nghiệp khắp ASEAN.",
-    "en": "According to UOB FinLab, Vietnamese businesses now focus on putting AI into daily work rather than debating whether to use it. Its programmes have reached more than 9,000 Vietnamese firms within a network of over 40,000 across ASEAN.",
-    "zh": "据UOB FinLab称，越南企业如今更关注把AI用于日常工作，而不再纠结是否使用。其项目已覆盖9000多家越南企业，所在网络遍及东盟4万多家企业。",
-    "ko": "UOB 핀랩에 따르면 베트남 기업들은 이제 AI 도입 여부보다 일상 업무에 AI를 적용하는 데 집중하고 있다. 이 기관의 프로그램은 아세안 전역 4만여 기업 네트워크 중 베트남 기업 9천여 곳에 닿았다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "25/12/2026",
-   "h": "14:05",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/nhung-san-pham-cong-nghe-gay-that-vong-trong-nam-2026-185261224111133891.htm",
-   "t": {
-    "vi": "Những sản phẩm công nghệ gây thất vọng trong năm 2026",
-    "en": "The tech products that disappointed in 2026",
-    "zh": "2026年令人失望的科技产品",
-    "ko": "2026년 실망을 안긴 기술 제품들"
-   },
-   "s": {
-    "vi": "Bài tổng kết nêu Cybertruck và robot Optimus của Tesla, việc Meta rút bớt mảng thực tế ảo, ứng dụng Sora của OpenAI đóng cửa và dự án xe AFEELA của Sony-Honda bị hủy. Riêng mảng Reality Labs của Meta lỗ khoảng 19,2 tỷ USD trong năm 2025.",
-    "en": "The review lists Tesla's Cybertruck and Optimus robot, Meta's VR pullback, the shutdown of OpenAI's Sora app and the cancelled Sony-Honda AFEELA car. Meta's Reality Labs alone lost about 19.2 billion dollars in 2025.",
-    "zh": "盘点列出特斯拉Cybertruck和Optimus机器人、Meta收缩虚拟现实业务、OpenAI关闭Sora应用以及索尼本田AFEELA汽车项目取消。仅Meta的Reality Labs部门2025年就亏损约192亿美元。",
-    "ko": "정리 기사는 테슬라 사이버트럭과 옵티머스 로봇, 메타의 VR 축소, 오픈AI 소라 앱 종료, 소니·혼다 아필라 차량 취소를 꼽았다. 메타 리얼리티 랩스는 2025년에만 약 192억 달러 손실을 냈다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/12/2026",
-   "h": "10:36",
-   "source": "Kenh14",
-   "url": "https://kenh14.vn/tu-nam-sau-7-1-ngan-hang-lon-chinh-thuc-ngung-moi-giao-dich-chuyen-tien-nhan-tien-online-doi-voi-truong-hop-sau-215261225103641654.chn",
-   "t": {
-    "vi": "MB dừng Internet Banking trên web cho khách cá nhân từ 7/1/2027",
-    "en": "MB to end web Internet Banking for individual customers from January 7, 2027",
-    "zh": "MB银行将于2027年1月7日起停止个人客户网页版网银",
-    "ko": "MB은행, 2027년 1월 7일부터 개인 고객 웹 인터넷뱅킹 중단"
-   },
-   "s": {
-    "vi": "Ngân hàng Quân đội MB sẽ ngừng dịch vụ Internet Banking trên trình duyệt web dành cho khách hàng cá nhân từ ngày 7/1/2027. Khách hàng cần chuyển sang dùng ứng dụng MBBank trên điện thoại để tiếp tục giao dịch.",
-    "en": "Military Bank (MB) will stop its browser-based Internet Banking service for individual customers from January 7, 2027. Customers need to switch to the MBBank mobile app to keep transacting.",
-    "zh": "越南军队银行MB将从2027年1月7日起停止面向个人客户的网页版网上银行服务。客户需改用手机上的MBBank应用继续办理交易。",
-    "ko": "베트남 군대은행 MB가 2027년 1월 7일부터 개인 고객용 웹 브라우저 인터넷뱅킹 서비스를 중단한다. 고객은 거래를 계속하려면 MBBank 모바일 앱으로 옮겨야 한다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "25/12/2026",
-   "h": "17:36",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/giai-tri/hau-tay-du-ky-gay-chu-y-voi-cong-nghe-ai-dat-hang-tram-trieu-luot-xem-20261225165000971.htm",
-   "t": {
-    "vi": "Phim “Hậu Tây Du Ký” làm bằng AI đạt hàng trăm triệu lượt xem",
-    "en": "AI-made series 'Journey to the West' sequel draws hundreds of millions of views",
-    "zh": "AI制作剧集《后西游记》播放量达数亿",
-    "ko": "AI로 만든 드라마 '후서유기', 조회수 수억 회 기록"
-   },
-   "s": {
-    "vi": "Bộ phim Trung Quốc dùng công nghệ AI gồm 10 tập, đạt khoảng 470 triệu lượt xem sau tập cuối. Phim đã lên sóng ở Việt Nam từ 20/12 với dàn diễn viên lồng tiếng kỳ cựu.",
-    "en": "The 10-episode Chinese series made with AI reached about 470 million views after its final episode. It premiered in Vietnam on December 20 with veteran dubbing actors.",
-    "zh": "这部借助AI制作的10集中国剧集在完结后播放量约达4.7亿次。该剧于12月20日在越南首播，由资深配音演员配音。",
-    "ko": "AI 기술로 제작된 10부작 중국 드라마가 마지막 회 이후 약 4억 7천만 회 조회수를 기록했습니다. 베트남에서는 12월 20일부터 베테랑 성우들의 더빙으로 방영되었습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/12/2026",
-   "h": "14:14",
-   "source": "SCMP (theo Reuters)",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-   "t": {
-    "vi": "Hàn Quốc nghi tin tặc dùng AI làm lộ dữ liệu 860.000 du khách",
-    "en": "South Korea suspects AI-powered hack exposed data of 860,000 travellers",
-    "zh": "韩国怀疑AI黑客攻击致86万名旅客数据泄露",
-    "ko": "한국, AI 해킹 의심…여행객 86만 명 정보 노출"
-   },
-   "s": {
-    "vi": "Cơ quan Hải quan Hàn Quốc cho biết hệ thống khai báo trực tuyến của du khách bị xâm nhập, nghi có dùng AI. Dữ liệu có thể gồm họ tên, ngày sinh và một phần số hộ chiếu; cơ quan này đang điều tra thêm.",
-    "en": "Korea Customs Service says its online traveller declaration system was breached in a suspected AI-assisted attack. Exposed data may include names, birth dates and partial passport numbers, and an investigation is ongoing.",
-    "zh": "韩国关税厅表示，其旅客在线申报系统遭疑似AI辅助的入侵。泄露数据可能包括姓名、出生日期和部分护照号码，调查仍在进行。",
-    "ko": "한국 관세청은 여행자 온라인 신고 시스템이 AI를 이용한 것으로 의심되는 공격에 뚫렸다고 밝혔습니다. 이름, 생년월일, 여권번호 일부가 노출됐을 수 있으며 조사가 진행 중입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "25/12/2026",
-   "h": "13:46",
-   "source": "VnEconomy",
-   "url": "https://vneconomy.vn/10-su-kien-ict-tieu-bieu-nam-2026-buoc-ngoat-the-che-va-diem-nhan-cong-nghe-chien-luoc.htm",
-   "t": {
-    "vi": "Công bố 10 sự kiện ICT tiêu biểu của Việt Nam năm 2026",
-    "en": "Vietnam's top 10 ICT events of 2026 announced",
-    "zh": "越南公布2026年十大信息通信技术事件",
-    "ko": "베트남 2026년 10대 ICT 사건 발표"
-   },
-   "s": {
-    "vi": "Câu lạc bộ Nhà báo CNTT chọn các sự kiện như loạt luật về AI, dữ liệu cá nhân, an ninh mạng có hiệu lực, chiến lược AI quốc gia và chip bảo mật VGC đầu tiên. Danh sách còn có nhà máy chip của Viettel ở Hòa Lạc và chương trình xóa vùng lõm sóng.",
-    "en": "The Vietnam ICT Press Club picked events such as new laws on AI, personal data and cybersecurity, the national AI strategy and the first VGC security chip. The list also includes Viettel's chip fab at Hoa Lac and the mobile dead-zone program.",
-    "zh": "越南IT记者俱乐部评选的事件包括人工智能、个人数据和网络安全等法律生效、国家AI战略以及首款VGC安全芯片。名单还包括Viettel和乐芯片厂及消除信号盲区计划。",
-    "ko": "베트남 IT기자클럽은 AI·개인정보·사이버보안 법 시행, 국가 AI 전략, 첫 VGC 보안칩 등을 선정했습니다. 비엣텔의 호아락 반도체 공장과 통신 음영지역 해소 사업도 포함됐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "25/12/2026",
-   "h": "13:45",
-   "source": "The Tech Outlook",
-   "url": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/huawei-nova-17-view-confirmed-to-launch-in-china-on-5th-january-pre-orders-now-available",
-   "t": {
-    "vi": "Huawei Nova 17 View ra mắt tại Trung Quốc ngày 5/1",
-    "en": "Huawei Nova 17 View set to launch in China on January 5",
-    "zh": "华为nova 17 View确定1月5日在中国发布",
-    "ko": "화웨이 노바 17 뷰, 1월 5일 중국 출시"
-   },
-   "s": {
-    "vi": "Máy có ba màu đỏ rượu, trắng và đen, bản RAM 12 GB với bộ nhớ 256 GB, 512 GB hoặc 1 TB theo trang JD.com. Cấu hình chi tiết và giá sẽ công bố trong ngày ra mắt.",
-    "en": "The phone comes in burgundy, white and black, with 12GB RAM and 256GB, 512GB or 1TB storage per JD.com. Full specs and pricing are due on launch day.",
-    "zh": "据京东页面，该机有酒红、白、黑三色，12GB内存搭配256GB、512GB或1TB存储。详细配置和价格将在发布当天公布。",
-    "ko": "JD닷컴에 따르면 버건디·화이트·블랙 세 가지 색상에 12GB 램, 256GB·512GB·1TB 저장공간으로 나옵니다. 상세 사양과 가격은 출시일에 공개됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "25/12/2026",
-   "h": "14:52",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/10-dau-an-khoa-hoc-nam-2026-ai-giai-toan-the-ky-con-nguoi-tiep-can-mat-trang-sau-50-nam-10026122513571139.htm",
-   "t": {
-    "vi": "10 dấu ấn khoa học năm 2026: AI giải toán khó, con người trở lại gần Mặt trăng",
-    "en": "Top 10 science moments of 2026: AI tackles hard math, humans return near the Moon",
-    "zh": "2026年十大科学印记：AI攻克数学难题，人类重返月球附近",
-    "ko": "2026년 10대 과학 이슈: AI 난제 수학 도전, 인류 달 근처 복귀"
-   },
-   "s": {
-    "vi": "Danh sách tổng hợp từ Smithsonian gồm chuyến bay Artemis 2 có người lái gần Mặt trăng lần đầu từ năm 1972 và các tuyên bố AI giải những bài toán lâu đời. Trung tâm dữ liệu đặt ngoài không gian cũng là một xu hướng nổi bật.",
-    "en": "The Smithsonian-based list includes Artemis 2, the first crewed flight near the Moon since 1972, and claims that AI solved long-standing math problems. Data centers in space are also highlighted as a trend.",
-    "zh": "这份基于史密森尼学会的榜单包括1972年以来首次载人绕月附近飞行的阿耳忒弥斯2号，以及AI破解长期数学难题的说法。太空数据中心也被列为一大趋势。",
-    "ko": "스미스소니언 자료를 바탕으로 한 목록에는 1972년 이후 첫 유인 달 근접 비행인 아르테미스 2호와 AI가 오래된 수학 난제를 풀었다는 주장이 담겼습니다. 우주 데이터센터도 주요 흐름으로 꼽혔습니다."
    }
   }
  ]
