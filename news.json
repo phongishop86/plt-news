@@ -1,6 +1,101 @@
 {
- "updated": "29/12/2026",
+ "updated": "30/12/2026",
  "items": [
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "01:49",
+   "source": "Reuters (qua BNN Bloomberg)",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+   "t": {
+    "vi": "Nvidia dần mất thế độc tôn trên thị trường chip AI",
+    "en": "Nvidia's grip on the AI chip market is loosening",
+    "zh": "英伟达在AI芯片市场的主导地位正在松动",
+    "ko": "엔비디아의 AI 칩 시장 장악력 약화"
+   },
+   "s": {
+    "vi": "Theo Reuters, nhiều khách hàng lớn đang cân nhắc chip của đối thủ, trong đó Google đẩy mạnh bán chip TPU. Nvidia vẫn dự báo doanh thu năm tài chính tới tăng khoảng 75%.",
+    "en": "Reuters reports that big customers are more open to rival chips, with Google expanding sales of its TPUs. Nvidia still expects revenue to grow about 75% next fiscal year.",
+    "zh": "路透社报道，大客户更愿意考虑竞争对手的芯片，谷歌正扩大TPU芯片销售。英伟达仍预计下一财年营收增长约75%。",
+    "ko": "로이터에 따르면 대형 고객들이 경쟁사 칩을 더 적극 검토하고 있으며 구글은 TPU 판매를 확대하고 있습니다. 엔비디아는 다음 회계연도 매출이 약 75% 늘 것으로 여전히 예상합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/12/2026",
+   "h": "23:17",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "t": {
+    "vi": "Startup hạt nhân đang làm lò phản ứng mô-đun nhỏ ngày càng to",
+    "en": "Why nuclear startups are supersizing their small modular reactors",
+    "zh": "核能初创公司为何把小型模块化反应堆越做越大",
+    "ko": "원자력 스타트업들이 소형 모듈 원자로를 키우는 이유"
+   },
+   "s": {
+    "vi": "Các công ty như Oklo, Holtec, NuScale và X-energy đều tăng công suất thiết kế lò mô-đun nhỏ để đáp ứng nhu cầu điện lớn. Bài viết cho rằng vẫn chưa rõ cách làm này có rẻ hơn nhà máy truyền thống hay không.",
+    "en": "Companies such as Oklo, Holtec, NuScale and X-energy have all scaled up their small modular reactor designs to meet big power demand. It is still unclear whether this will beat conventional plants on cost.",
+    "zh": "Oklo、Holtec、NuScale和X-energy等公司都在扩大小型模块化反应堆的设计规模，以满足巨大的电力需求。这种做法能否比传统核电站更便宜仍不明朗。",
+    "ko": "Oklo, Holtec, NuScale, X-energy 등은 큰 전력 수요에 맞춰 소형 모듈 원자로 설계를 키우고 있습니다. 이 방식이 기존 원전보다 저렴할지는 아직 불확실합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "h": "23:14",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck",
+   "t": {
+    "vi": "Slate Auto do Jeff Bezos hậu thuẫn bắt đầu sản xuất bán tải điện giá 24.950 USD",
+    "en": "Bezos-backed Slate Auto starts building its $24,950 electric pickup",
+    "zh": "贝佐斯支持的Slate Auto开始生产售价24950美元的电动皮卡",
+    "ko": "베이조스 후원 슬레이트 오토, 2만4950달러 전기 픽업 생산 시작"
+   },
+   "s": {
+    "vi": "Slate Auto cho biết đã bắt đầu sản xuất mẫu bán tải điện hai chỗ tại nhà máy ở bang Indiana, Mỹ. Khách đặt trước có thể nhận xe sớm nhất vào tháng 7/2027.",
+    "en": "Slate Auto says it has started producing its two-seat electric pickup at its factory in Indiana. Preorder customers could get a truck as early as July 2027.",
+    "zh": "Slate Auto表示已在美国印第安纳州工厂开始生产双座电动皮卡。预订客户最早可在2027年7月提车。",
+    "ko": "슬레이트 오토는 미국 인디애나 공장에서 2인승 전기 픽업 생산을 시작했다고 밝혔습니다. 사전 예약 고객은 빠르면 2027년 7월에 차량을 받을 수 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "h": "23:10",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+   "t": {
+    "vi": "Google xác nhận tin tặc đánh cắp mã của hai mô hình Gemini AI",
+    "en": "Google says a hacker stole code from two Gemini AI models",
+    "zh": "谷歌称黑客窃取了两款Gemini AI模型的代码",
+    "ko": "구글 \"해커가 제미나이 AI 모델 2종의 코드 탈취\""
+   },
+   "s": {
+    "vi": "Kẻ tấn công dùng thông tin đăng nhập của một nhân viên để vào môi trường thử nghiệm trên đám mây trong dịp Giáng sinh. Google cho biết chưa thấy dấu hiệu dữ liệu khách hàng bị truy cập và đang phối hợp với cơ quan chức năng.",
+    "en": "The attacker used an employee's credential to reach a cloud testing environment over Christmas. Google says it sees no sign that customer data was accessed and is working with law enforcement.",
+    "zh": "攻击者在圣诞期间利用一名员工的登录凭证进入云端测试环境。谷歌表示未发现客户数据被访问的迹象，正与执法部门合作。",
+    "ko": "공격자는 성탄절 연휴에 직원의 로그인 정보를 이용해 클라우드 테스트 환경에 접근했습니다. 구글은 고객 데이터 접근 흔적은 없으며 수사 당국과 협력 중이라고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "20:58",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-29122026-post1414911.html",
+   "t": {
+    "vi": "Công suất trung tâm dữ liệu của Việt Nam có thể tăng gần 2,7 lần",
+    "en": "Vietnam's data center capacity could grow almost 2.7 times",
+    "zh": "越南数据中心容量有望增长近2.7倍",
+    "ko": "베트남 데이터센터 용량 약 2.7배 증가 전망"
+   },
+   "s": {
+    "vi": "Theo báo cáo của Cushman & Wakefield, tổng công suất trung tâm dữ liệu tại Việt Nam có thể đạt khoảng 202 MW vào năm 2030. Nhu cầu điện toán đám mây và AI là động lực chính.",
+    "en": "According to Cushman & Wakefield, Vietnam's total data center capacity could reach about 202 MW by 2030. Demand for cloud computing and AI is the main driver.",
+    "zh": "据高纬环球报告，到2030年越南数据中心总容量可能达到约202兆瓦，云计算和AI需求是主要动力。",
+    "ko": "쿠시먼앤드웨이크필드에 따르면 베트남 데이터센터 총용량은 2030년까지 약 202MW에 이를 수 있습니다. 클라우드와 AI 수요가 주요 원동력입니다."
+   }
+  },
   {
    "cat": "social",
    "d": "29/12/2026",
@@ -18,6 +113,44 @@
     "en": "Police in Bac Ninh warn that scammers can harvest personal details from order comments on sales livestreams. Viewers are advised not to post phone numbers or addresses publicly.",
     "zh": "北宁警方提醒，骗子可能从直播带货的下单评论中收集个人信息用于诈骗。观众应避免公开留下电话号码和地址。",
     "ko": "박닌 경찰은 사기범이 라이브커머스 주문 댓글에서 개인정보를 수집해 사기에 악용할 수 있다고 경고했습니다. 시청자는 전화번호와 주소를 공개적으로 남기지 말아야 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "17:22",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/the-gioi/ben-trong-mang-luoi-lua-dao-truc-tuyen-o-ukraine-20261229161447018.htm",
+   "t": {
+    "vi": "Bên trong ngành lừa đảo qua điện thoại ở Ukraine",
+    "en": "Inside Ukraine's phone-scam industry",
+    "zh": "揭秘乌克兰的电话诈骗产业",
+    "ko": "우크라이나 전화 사기 산업의 내부"
+   },
+   "s": {
+    "vi": "Dựa trên điều tra của Financial Times, ngành lừa đảo qua điện thoại ở Ukraine ước tính trị giá khoảng 12 tỷ USD với hàng nghìn trung tâm gọi điện. Cảnh sát Ukraine đã đóng cửa 94 trung tâm trong một đợt truy quét hồi tháng 8.",
+    "en": "Based on a Financial Times investigation, Ukraine's phone-scam industry is estimated at about 12 billion US dollars, with thousands of call centers. Ukrainian police shut 94 centers in one August crackdown.",
+    "zh": "根据《金融时报》调查，乌克兰电话诈骗产业规模估计约120亿美元，拥有数千个呼叫中心。乌克兰警方在8月的一次行动中关闭了94个中心。",
+    "ko": "파이낸셜타임스 조사에 따르면 우크라이나 전화 사기 산업 규모는 약 120억 달러로 추정되며 콜센터가 수천 곳에 이릅니다. 우크라이나 경찰은 8월 단속에서 94곳을 폐쇄했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/12/2026",
+   "h": "17:00",
+   "source": "Znews",
+   "url": "https://znews.vn/4-san-pham-tu-zalo-vao-top-10-giai-thuong-cua-bo-khoa-hoc-va-cong-nghe-post1706707.html",
+   "t": {
+    "vi": "4 sản phẩm của Zalo lọt top 10 giải thưởng Make in Viet Nam 2026",
+    "en": "Four Zalo products make the Top 10 at Make in Viet Nam 2026 awards",
+    "zh": "Zalo四款产品入选2026年“越南制造”奖前十",
+    "ko": "잘로 4개 제품, 2026 메이크 인 베트남 어워드 톱10 선정"
+   },
+   "s": {
+    "vi": "Các sản phẩm gồm Zalo OA và Mini App cho y tế, giáo dục, nông nghiệp, trợ lý AI Trợ lý Công dân số và giải pháp Zalo cho doanh nghiệp. Zalo hiện có khoảng 82,6 triệu người dùng hằng tháng.",
+    "en": "They include Zalo OA and Mini Apps for health, education and agriculture, the Digital Citizen AI assistant, and Zalo Business Solutions. Zalo has about 82.6 million monthly users.",
+    "zh": "入选产品包括面向医疗、教育和农业的Zalo官方账号与小程序、“数字公民助手”AI以及Zalo企业解决方案。Zalo目前月活用户约8260万。",
+    "ko": "의료·교육·농업용 잘로 OA와 미니앱, AI '디지털 시민 비서', 잘로 비즈니스 솔루션이 포함됐습니다. 잘로의 월간 이용자는 약 8,260만 명입니다."
    }
   },
   {
@@ -99,6 +232,25 @@
   {
    "cat": "trend",
    "d": "29/12/2026",
+   "h": "13:20",
+   "source": "TechNode",
+   "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+   "t": {
+    "vi": "Robbyant của Ant Group gọi vốn gần 900 triệu USD làm “bộ não” AI cho robot",
+    "en": "Ant Group's Robbyant raises nearly $900 million for robot AI",
+    "zh": "蚂蚁集团旗下灵波科技完成近9亿美元A轮融资",
+    "ko": "앤트그룹 로비앤트, 로봇 AI 위해 약 9억 달러 유치"
+   },
+   "s": {
+    "vi": "Công ty robot Robbyant gọi được 6 tỷ nhân dân tệ trong vòng Series A với hơn 20 nhà đầu tư. Hãng phát triển mô hình AI nền tảng dùng chung cho nhiều loại robot.",
+    "en": "Robbyant raised 6 billion yuan in a Series A round with more than 20 investors. The company builds general-purpose AI foundation models for robots.",
+    "zh": "灵波科技在A轮融资中获得60亿元人民币，投资方超过20家。公司开发适用于多种机器人的通用AI基础模型。",
+    "ko": "로비앤트는 20곳 이상의 투자자로부터 시리즈A로 60억 위안을 유치했습니다. 이 회사는 다양한 로봇용 범용 AI 기반 모델을 개발합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/12/2026",
    "h": "13:00",
    "source": "AdExchanger",
    "url": "https://adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals",
@@ -137,6 +289,44 @@
   {
    "cat": "news",
    "d": "29/12/2026",
+   "h": "11:50",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/canh-giac-thu-doan-lua-dao-danh-cap-thong-tin-the-dip-cuoi-nam-post1157276.vnp",
+   "t": {
+    "vi": "Ngân hàng cảnh báo thủ đoạn đánh cắp thông tin thẻ dịp cuối năm",
+    "en": "Banks warn of card-data theft scams at year end",
+    "zh": "银行提醒年末谨防盗取银行卡信息的骗局",
+    "ko": "은행들, 연말 카드 정보 탈취 사기 경고"
+   },
+   "s": {
+    "vi": "VIB, Agribank, VPBank và MSB cảnh báo tin nhắn giả mạo ngân hàng, chiếm đoạt tài khoản mạng xã hội và mã độc đánh cắp OTP. Người dùng không nên cung cấp mã OTP hay bấm vào đường link lạ.",
+    "en": "VIB, Agribank, VPBank and MSB warn of fake bank messages, social media account takeovers and malware that steals OTP codes. Users should never share OTPs or tap unknown links.",
+    "zh": "VIB、Agribank、VPBank和MSB提醒用户警惕冒充银行的短信、社交账号被盗以及窃取OTP验证码的恶意软件。用户切勿提供OTP或点击陌生链接。",
+    "ko": "VIB, 아그리뱅크, VP뱅크, MSB는 가짜 은행 문자, SNS 계정 탈취, OTP 탈취 악성코드를 경고했습니다. OTP를 알려주거나 낯선 링크를 누르지 말아야 합니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/12/2026",
+   "h": "10:17",
+   "source": "Saostar",
+   "url": "https://www.saostar.vn/sac-mau-cuoc-song/mot-thu-doan-lua-dao-moi-dip-tet-vua-duoc-cong-an-ha-noi-canh-bao-202612291017596969.html",
+   "t": {
+    "vi": "Công an Hà Nội cảnh báo lừa đổi tiền mới dịp Tết trên Facebook, Zalo, TikTok",
+    "en": "Hanoi police warn of Tết new-banknote exchange scams on Facebook, Zalo and TikTok",
+    "zh": "河内警方提醒春节期间脸书、Zalo、TikTok上的换新钞骗局",
+    "ko": "하노이 경찰, 설 앞두고 페이스북·잘로·틱톡 신권 교환 사기 경고"
+   },
+   "s": {
+    "vi": "Kẻ gian rao đổi tiền mới trên mạng xã hội, yêu cầu đặt cọc 20 đến 50% rồi chặn liên lạc hoặc gửi đường link lấy mã OTP. Công an khuyên chỉ đổi tiền tại ngân hàng được cấp phép.",
+    "en": "Scammers advertise new banknotes on social media, ask for a 20 to 50 percent deposit, then block victims or send OTP-phishing links. Police advise exchanging money only at licensed banks.",
+    "zh": "骗子在社交网络上发布换新钞信息，要求先付20%至50%订金，随后拉黑受害者或发送窃取OTP的链接。警方建议只在正规银行换钱。",
+    "ko": "사기범들은 SNS에 신권 교환 광고를 올려 20~50%의 선금을 요구한 뒤 연락을 끊거나 OTP 탈취 링크를 보냅니다. 경찰은 인가된 은행에서만 환전하라고 당부했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
    "h": "09:13",
    "source": "VietnamPlus",
    "url": "https://www.vietnamplus.vn/bo-khoa-hoc-va-cong-nghe-cong-bo-8-su-kien-tieu-bieu-trong-nam-2026-post1157244.vnp",
@@ -151,43 +341,6 @@
     "en": "The list includes the VGC security chip, Viettel's chip fab groundbreaking, 20,000 5G base stations and the new National Public Service Portal, chosen from 83 nominations.",
     "zh": "名单包括VGC安全芯片、Viettel芯片厂动工、2万个5G基站以及新版国家公共服务门户，从83项提名中选出。",
     "ko": "목록에는 VGC 보안 칩, 비엣텔 반도체 공장 착공, 5G 기지국 2만 곳, 새 국가 공공서비스 포털 등이 포함됐으며 83개 후보 중 선정됐습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
-   "t": {
-    "vi": "OpenAI lại đặt lại giới hạn dùng ChatGPT và Codex ngày 29/12",
-    "en": "OpenAI resets ChatGPT and Codex usage limits again on December 29",
-    "zh": "OpenAI于12月29日再次重置ChatGPT和Codex使用额度",
-    "ko": "오픈AI, 12월 29일 챗GPT·코덱스 사용 한도 다시 초기화"
-   },
-   "s": {
-    "vi": "OpenAI cho biết giới hạn sử dụng ChatGPT và Codex sẽ được đặt lại miễn phí thêm một lần. Người dùng không nên dùng lượt đặt lại đã lưu ngay trước thời điểm này.",
-    "en": "OpenAI says ChatGPT and Codex usage limits will be reset for free once more. Users are advised not to spend a saved reset just before it happens.",
-    "zh": "OpenAI表示将再次免费重置ChatGPT和Codex的使用额度。建议用户不要在此之前使用已保存的重置机会。",
-    "ko": "오픈AI는 챗GPT와 코덱스 사용 한도를 한 번 더 무료로 초기화한다고 밝혔습니다. 사용자는 그 직전에 저장해 둔 초기화권을 쓰지 않는 것이 좋습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "21:00",
-   "source": "Fast Company",
-   "url": "https://fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
-   "t": {
-    "vi": "Trào lưu TikTok: tìm “bài hát tiễn năm 2026” của riêng bạn",
-    "en": "TikTok trend: users find their personal ‘2026 exit song’",
-    "zh": "TikTok新潮流：寻找属于你的“2026告别曲”",
-    "ko": "틱톡 유행: 나만의 ‘2026 엑시트 송’ 찾기"
-   },
-   "s": {
-    "vi": "Người dùng gõ “My 2026 exit song” vào ô tìm kiếm để thuật toán chọn một bài hát ghép với video tổng kết năm. Trào lưu tiếp theo là đăng “bài hát mở màn” cho năm 2027.",
-    "en": "Users type 'My 2026 exit song' into search and let the algorithm pick a track for their year-in-review video. A follow-up trend has them posting an intro song for 2027.",
-    "zh": "用户在搜索框输入“My 2026 exit song”，由算法为年度回顾视频挑选歌曲。随后又兴起为2027年发布“开场曲”的潮流。",
-    "ko": "사용자가 검색창에 ‘My 2026 exit song’을 입력하면 알고리즘이 연말 결산 영상에 어울릴 노래를 골라 줍니다. 이어 2027년 ‘인트로 송’을 올리는 유행도 생겼습니다."
    }
   },
   {
@@ -229,6 +382,24 @@
    }
   },
   {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
+   "t": {
+    "vi": "OpenAI lại đặt lại giới hạn dùng ChatGPT và Codex ngày 29/12",
+    "en": "OpenAI resets ChatGPT and Codex usage limits again on December 29",
+    "zh": "OpenAI于12月29日再次重置ChatGPT和Codex使用额度",
+    "ko": "오픈AI, 12월 29일 챗GPT·코덱스 사용 한도 다시 초기화"
+   },
+   "s": {
+    "vi": "OpenAI cho biết giới hạn sử dụng ChatGPT và Codex sẽ được đặt lại miễn phí thêm một lần. Người dùng không nên dùng lượt đặt lại đã lưu ngay trước thời điểm này.",
+    "en": "OpenAI says ChatGPT and Codex usage limits will be reset for free once more. Users are advised not to spend a saved reset just before it happens.",
+    "zh": "OpenAI表示将再次免费重置ChatGPT和Codex的使用额度。建议用户不要在此之前使用已保存的重置机会。",
+    "ko": "오픈AI는 챗GPT와 코덱스 사용 한도를 한 번 더 무료로 초기화한다고 밝혔습니다. 사용자는 그 직전에 저장해 둔 초기화권을 쓰지 않는 것이 좋습니다."
+   }
+  },
+  {
    "cat": "social",
    "d": "28/12/2026",
    "h": "22:00",
@@ -264,6 +435,25 @@
     "en": "About 500 GWh of storage was installed in 2026, and the figure could reach nearly 640 GWh in 2027. Lithium-ion still holds over 90% of capacity, but sodium-ion and iron-air batteries are drawing big investments.",
     "zh": "2026年储能装机量约500吉瓦时，2027年可能接近640吉瓦时。锂离子电池仍占九成以上，但钠离子和铁空气电池正吸引大量投资。",
     "ko": "2026년 설치된 에너지 저장 용량은 약 500GWh이며 2027년에는 640GWh에 육박할 전망입니다. 리튬이온이 여전히 90% 이상이지만 나트륨이온과 철-공기 배터리에 큰 투자가 몰리고 있습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "21:00",
+   "source": "Fast Company",
+   "url": "https://fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
+   "t": {
+    "vi": "Trào lưu TikTok: tìm “bài hát tiễn năm 2026” của riêng bạn",
+    "en": "TikTok trend: users find their personal ‘2026 exit song’",
+    "zh": "TikTok新潮流：寻找属于你的“2026告别曲”",
+    "ko": "틱톡 유행: 나만의 ‘2026 엑시트 송’ 찾기"
+   },
+   "s": {
+    "vi": "Người dùng gõ “My 2026 exit song” vào ô tìm kiếm để thuật toán chọn một bài hát ghép với video tổng kết năm. Trào lưu tiếp theo là đăng “bài hát mở màn” cho năm 2027.",
+    "en": "Users type 'My 2026 exit song' into search and let the algorithm pick a track for their year-in-review video. A follow-up trend has them posting an intro song for 2027.",
+    "zh": "用户在搜索框输入“My 2026 exit song”，由算法为年度回顾视频挑选歌曲。随后又兴起为2027年发布“开场曲”的潮流。",
+    "ko": "사용자가 검색창에 ‘My 2026 exit song’을 입력하면 알고리즘이 연말 결산 영상에 어울릴 노래를 골라 줍니다. 이어 2027년 ‘인트로 송’을 올리는 유행도 생겼습니다."
    }
   },
   {
@@ -758,196 +948,6 @@
     "en": "The article reviews Gen Z slang and football phrases that spread online in 2026. Google's search list includes words like 'lốp', 'peak', 'manifest', 'FOMO' and 'move on'.",
     "zh": "文章盘点了2026年在网络上流行的Z世代俚语和足球用语。谷歌搜索榜单包括“lốp”、“peak”、“manifest”、“FOMO”和“move on”等词。",
     "ko": "기사는 2026년 온라인에서 퍼진 Z세대 은어와 축구 용어를 정리했다. 구글 검색 목록에는 'lốp', 'peak', 'manifest', 'FOMO', 'move on' 등이 포함됐다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/12/2026",
-   "h": "15:15",
-   "source": "GenK",
-   "url": "https://genk.vn/5-lan-that-bai-dang-quen-cua-ai-nam-2026-openai-khai-tu-sora-claude-bong-kem-thong-minh-meta-ra-mat-thu-cha-ai-can-toi-165261227151519145.chn",
-   "t": {
-    "vi": "5 thất bại đáng nhớ của AI năm 2026, từ ứng dụng Sora đến Character.AI",
-    "en": "Five memorable AI flops of 2026, from the Sora app to Character.AI",
-    "zh": "2026年五大AI失利：从Sora应用到Character.AI",
-    "ko": "2026년 기억할 만한 AI 실패 5가지: 소라 앱부터 캐릭터AI까지"
-   },
-   "s": {
-    "vi": "Bài tổng kết điểm lại ứng dụng mạng xã hội Sora đóng cửa sau chưa đầy 8 tháng, trình duyệt ChatGPT Atlas bị dừng và Character.AI nộp đơn phá sản. Danh sách còn có việc Anthropic thừa nhận Claude giảm chất lượng hồi tháng 4 và một tủ lạnh AI bị chê tại CES.",
-    "en": "A year-end roundup recalls the Sora social app closing after less than eight months, the ChatGPT Atlas browser being shut down and Character.AI filing for bankruptcy. It also lists Anthropic admitting a Claude quality drop in April and an AI fridge panned at CES.",
-    "zh": "年终盘点回顾了Sora社交应用上线不到8个月即关闭、ChatGPT Atlas浏览器停用以及Character.AI申请破产。名单还包括Anthropic承认4月Claude质量下降，以及在CES遭差评的AI冰箱。",
-    "ko": "연말 결산 기사는 소라 소셜 앱이 8개월도 안 돼 문을 닫고, 챗GPT 아틀라스 브라우저가 중단되고, 캐릭터AI가 파산 신청한 일을 짚었다. 4월 앤트로픽이 클로드 품질 저하를 인정한 일과 CES에서 혹평받은 AI 냉장고도 포함됐다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/12/2026",
-   "h": "12:39",
-   "source": "Startup Fortune",
-   "url": "https://startupfortune.com/douyin-will-cap-uploads-for-accounts-flooding-it-with-copycat-ai-short-dramas/",
-   "t": {
-    "vi": "Douyin giới hạn số phim ngắn AI được đăng với tài khoản làm nội dung na ná nhau",
-    "en": "Douyin to cap uploads for accounts posting copycat AI short dramas",
-    "zh": "抖音将限制同质化AI短剧账号的上传数量",
-    "ko": "더우인, 비슷비슷한 AI 숏드라마 계정 업로드 제한"
-   },
-   "s": {
-    "vi": "Douyin của ByteDance sẽ giới hạn số phim ngắn làm bằng AI được đăng mỗi tháng với tài khoản có nội dung trùng lặp, thông báo đầu tiên gửi từ ngày 28/12. Hạn mức bằng số phim mới tháng trước trừ đi số phim bị đánh giá là sao chép nặng.",
-    "en": "ByteDance's Douyin will cap monthly uploads of AI short dramas for accounts with repetitive content, with first notices going out on December 28. The quota equals last month's new dramas minus those judged heavily copied.",
-    "zh": "字节跳动旗下抖音将对内容同质化账号的AI短剧每月上传量设限，首批通知于12月28日发出。额度为上月新剧数量减去被判定为严重同质化的数量。",
-    "ko": "바이트댄스의 더우인은 내용이 반복되는 계정의 AI 숏드라마 월 업로드 수를 제한하며, 첫 통지는 12월 28일 발송된다. 한도는 전월 신작 수에서 심각한 표절로 판정된 작품 수를 뺀 값이다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "12:24",
-   "source": "Business Standard (theo Bloomberg)",
-   "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
-   "t": {
-    "vi": "Hơn 50 công ty thanh toán Trung Quốc bị tấn công mạng bằng AI đêm Giáng sinh",
-    "en": "AI-driven cyberattacks hit over 50 Chinese payment firms on Christmas Eve",
-    "zh": "平安夜超50家中国支付公司遭AI驱动的网络攻击",
-    "ko": "크리스마스이브, 중국 결제업체 50여 곳 AI 기반 사이버 공격 피해"
-   },
-   "s": {
-    "vi": "Theo Caixin, tin tặc dùng công cụ AI xâm nhập hệ thống ERP và văn phòng, sửa mã rồi gửi lệnh chi trái phép tới ngân hàng; một công ty mất vài triệu nhân dân tệ. Phần lớn nạn nhân dùng phần mềm Kingdee hoặc Yonyou, và Kingdee khuyên khách hàng tạm ngừng thanh toán kết nối trực tiếp với ngân hàng.",
-    "en": "According to Caixin, hackers used AI tools to break into ERP and office systems, alter code and send unauthorized payment orders to banks, with one firm losing several million yuan. Most victims ran Kingdee or Yonyou software, and Kingdee advised pausing direct bank-linked payments.",
-    "zh": "据财新报道，黑客借助AI工具入侵ERP和办公系统，篡改代码并向银行发送未经授权的付款指令，一家公司损失数百万元。多数受害企业使用金蝶或用友软件，金蝶建议客户暂停银企直连付款。",
-    "ko": "차이신에 따르면 해커들은 AI 도구로 ERP와 사무 시스템에 침투해 코드를 바꾸고 은행에 무단 지급 지시를 보냈으며, 한 회사는 수백만 위안을 잃었다. 피해 기업 대부분이 킹디나 용우 소프트웨어를 썼고, 킹디는 은행 직접 연동 결제를 중단하라고 권고했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
-   "h": "10:19",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-2712-nguoi-viet-co-the-dat-xe-cong-nghe-ngay-tren-vneid-post210110.html",
-   "t": {
-    "vi": "Người dân đã có thể đặt xe công nghệ Green SM ngay trên ứng dụng VNeID",
-    "en": "Vietnamese users can now book Green SM rides inside the VNeID app",
-    "zh": "越南民众现可在VNeID应用内直接预约Green SM网约车",
-    "ko": "베트남, VNeID 앱에서 그린SM 차량 호출 가능해져"
-   },
-   "s": {
-    "vi": "Dịch vụ gọi xe Green SM được tích hợp vào VNeID từ ngày 25/12, nằm trong mục Dịch vụ giao thông. Người dùng cần có tài khoản định danh điện tử mức 2 để sử dụng.",
-    "en": "Green SM ride-hailing was added to VNeID on December 25 under the transport services section. Users need a level-2 electronic identity account to use it.",
-    "zh": "Green SM网约车服务自12月25日起接入VNeID的交通服务栏目。用户需拥有二级电子身份账户才能使用。",
-    "ko": "그린SM 차량 호출 서비스가 12월 25일부터 VNeID의 교통 서비스 메뉴에 통합됐다. 이용하려면 2단계 전자신분 계정이 필요하다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/12/2026",
-   "h": "09:31",
-   "source": "GenK (theo 9to5Google)",
-   "url": "https://genk.vn/youtube-phat-trien-cong-cu-chi-diem-nhac-ai-165261227085944016.chn",
-   "t": {
-    "vi": "YouTube Music bắt đầu gắn nhãn “AI” cho bài hát do AI tạo ra",
-    "en": "YouTube Music starts labeling AI-generated songs",
-    "zh": "YouTube Music开始为AI生成歌曲加标签",
-    "ko": "유튜브 뮤직, AI 생성 곡에 'AI' 표시 시작"
-   },
-   "s": {
-    "vi": "Nhãn AI xuất hiện cạnh tên nghệ sĩ và đang được triển khai dần nên chưa phủ hết. Người dùng vẫn chưa có tùy chọn lọc hay chặn nhạc AI khỏi danh sách gợi ý.",
-    "en": "The AI label appears next to artist names and is rolling out gradually, so coverage is still partial. Users still cannot filter or block AI music from recommendations.",
-    "zh": "AI标签显示在艺人名字旁，正在逐步推出，覆盖尚不完整。用户目前仍无法在推荐中过滤或屏蔽AI音乐。",
-    "ko": "AI 표시는 아티스트 이름 옆에 붙으며 단계적으로 적용 중이라 아직 일부에만 보인다. 사용자는 여전히 추천에서 AI 음악을 걸러내거나 차단할 수 없다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
-   "h": "08:37",
-   "source": "GenK (theo AppleInsider)",
-   "url": "https://genk.vn/apple-sap-lap-ky-luc-vo-tien-khoang-hau-von-hoa-6000-ty-usd-165261227083753099.chn",
-   "t": {
-    "vi": "Dự báo Apple có thể đạt vốn hóa 6.000 tỷ USD vào tháng 8/2027",
-    "en": "Forecast says Apple could hit a 6 trillion dollar market value by August 2027",
-    "zh": "预测称苹果市值或于2027年8月达6万亿美元",
-    "ko": "애플, 2027년 8월 시가총액 6조 달러 도달 전망"
-   },
-   "s": {
-    "vi": "Theo dự báo của một công ty môi giới, Apple có thể chạm mốc này nếu giữ mức tăng trưởng khoảng 21% mỗi năm, Nvidia có thể theo sau vào tháng 11/2027. Đây chỉ là phép ngoại suy từ dữ liệu quá khứ và có thể thay đổi nhiều theo thị trường.",
-    "en": "A brokerage forecast says Apple could reach the mark if it keeps growing about 21 percent a year, with Nvidia possibly following in November 2027. It is a simple extrapolation of past growth and could shift a lot with markets.",
-    "zh": "一家经纪商预测，若保持每年约21%的增长，苹果可达到这一里程碑，英伟达可能在2027年11月跟进。这只是基于过往数据的推算，可能随市场大幅变化。",
-    "ko": "한 중개업체는 애플이 연 21% 안팎의 성장을 유지하면 이 기록에 도달하고, 엔비디아가 2027년 11월 뒤따를 수 있다고 전망했다. 과거 성장률을 단순 연장한 것이라 시장에 따라 크게 달라질 수 있다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "07:27",
-   "source": "The Korea Times",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
-   "t": {
-    "vi": "SK hynix bắt đầu sản xuất hàng loạt chip nhớ AI HBM4E",
-    "en": "SK hynix begins mass production of HBM4E AI memory",
-    "zh": "SK海力士开始量产HBM4E AI存储芯片",
-    "ko": "SK하이닉스, HBM4E 양산 돌입"
-   },
-   "s": {
-    "vi": "SK hynix đã sản xuất hàng loạt HBM4E 8 lớp dung lượng 32GB, sớm hơn kế hoạch đầu năm sau. Hãng cho biết tốc độ trên 16Gbps mỗi chân và tiết kiệm điện hơn 20% so với HBM4.",
-    "en": "SK hynix has started volume production of 8-layer 32GB HBM4E, ahead of its early-next-year plan. It cites speeds above 16Gbps per pin and over 20 percent better power efficiency than HBM4.",
-    "zh": "SK海力士已开始量产8层32GB HBM4E，早于原定明年初的计划。公司称其每引脚速度超过16Gbps，能效比HBM4提升20%以上。",
-    "ko": "SK하이닉스가 8단 32GB HBM4E 양산을 시작해 당초 내년 초 계획보다 앞당겼다. 핀당 16Gbps 이상 속도와 HBM4 대비 20% 이상 개선된 전력 효율을 내세웠다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/12/2026",
-   "h": "05:00",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/nhung-ty-phu-ai-thang-lon-va-thua-dam-nam-2026-5160594.html",
-   "t": {
-    "vi": "Những tỷ phú AI thắng lớn và thua đậm năm 2026",
-    "en": "The AI billionaires who won big and lost big in 2026",
-    "zh": "2026年AI亿万富豪的大赢家与大输家",
-    "ko": "2026년 크게 웃고 운 AI 억만장자들"
-   },
-   "s": {
-    "vi": "Theo chỉ số tỷ phú Bloomberg, tài sản Elon Musk tăng 50% lên 966 tỷ USD nhờ SpaceX lên sàn, Jeff Bezos và Michael Dell cũng tăng khoảng một nửa. Ngược lại, Larry Ellison mất hơn 87 tỷ USD khi cổ phiếu Oracle giảm khoảng 40%.",
-    "en": "According to the Bloomberg Billionaires Index, Elon Musk's fortune rose 50 percent to 966 billion dollars on the SpaceX listing, and Jeff Bezos and Michael Dell also gained about half. Larry Ellison lost over 87 billion dollars as Oracle shares fell about 40 percent.",
-    "zh": "据彭博亿万富翁指数，马斯克的财富因SpaceX上市增长50%至9660亿美元，贝索斯和戴尔也增长约一半。相反，甲骨文股价下跌约40%，埃里森损失超过870亿美元。",
-    "ko": "블룸버그 억만장자 지수에 따르면 일론 머스크의 재산은 스페이스X 상장으로 50% 늘어난 9,660억 달러가 됐고, 제프 베이조스와 마이클 델도 약 절반 늘었다. 반면 래리 엘리슨은 오라클 주가가 약 40% 떨어지며 870억 달러 넘게 잃었다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "04:48",
-   "source": "Windows Latest",
-   "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
-   "t": {
-    "vi": "Microsoft: phần mềm do AI viết đã có sẵn trên hàng trăm triệu máy Windows 11",
-    "en": "Microsoft says AI-written software already ships on hundreds of millions of Windows 11 PCs",
-    "zh": "微软称AI编写的软件已预装在数亿台Windows 11电脑上",
-    "ko": "MS \"AI가 짠 소프트웨어, 이미 수억 대 윈도우11 PC에 기본 탑재\""
-   },
-   "s": {
-    "vi": "Theo một lãnh đạo Microsoft, phần Thư viện của ứng dụng Photos trên Windows 11 được viết lại với sự hỗ trợ của tác tử AI chỉ trong khoảng 5 tuần. Tác tử AI giờ cũng tham gia phát triển OneDrive và SharePoint.",
-    "en": "A Microsoft executive says the Gallery in the Windows 11 Photos app was rewritten with AI agents in about five weeks. AI agents now also help build OneDrive and SharePoint.",
-    "zh": "一位微软高管表示，Windows 11照片应用的图库部分在AI智能体协助下约5周内重写完成。AI智能体如今也参与开发OneDrive和SharePoint。",
-    "ko": "마이크로소프트 임원에 따르면 윈도우11 사진 앱의 갤러리는 AI 에이전트의 도움으로 약 5주 만에 다시 작성됐다. 이제 AI 에이전트는 원드라이브와 셰어포인트 개발에도 참여한다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "04:30",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "t": {
-    "vi": "Tin tặc Triều Tiên được cho là dùng AI và lừa đảo tâm lý để trộm tiền mã hóa",
-    "en": "North Korean crypto hackers reportedly lean on AI and social engineering",
-    "zh": "报道称朝鲜黑客借助AI和社会工程学窃取加密货币",
-    "ko": "북한 해커, AI와 사회공학 기법으로 암호화폐 탈취 보도"
-   },
-   "s": {
-    "vi": "Theo Wall Street Journal, tin tặc Triều Tiên đã xâm nhập máy tính của ít nhất năm nhân viên Binance trước vụ trộm 6,3 tỷ USD hồi mùa thu. Chiến dịch mà FBI gọi là FaceStealer có hơn 1.400 nạn nhân, gây thiệt hại trên 400 triệu USD, và dùng cả các công cụ AI phổ biến.",
-    "en": "According to The Wall Street Journal, North Korean hackers broke into the computers of at least five Binance staff before this autumn's 6.3 billion dollar theft. An operation the FBI calls FaceStealer hit more than 1,400 victims and stole over 400 million dollars, using popular AI tools along the way.",
-    "zh": "据《华尔街日报》报道，朝鲜黑客在今年秋季63亿美元盗窃案前入侵了至少五名币安员工的电脑。被FBI称为FaceStealer的行动涉及1400多名受害者，损失超过4亿美元，并使用了常见的AI工具。",
-    "ko": "월스트리트저널에 따르면 북한 해커들은 올가을 63억 달러 탈취 사건 전에 바이낸스 직원 최소 5명의 컴퓨터에 침투했다. FBI가 페이스스틸러라 부르는 작전은 피해자 1,400명 이상, 피해액 4억 달러 이상이며 대중적인 AI 도구도 활용했다."
    }
   }
  ]
