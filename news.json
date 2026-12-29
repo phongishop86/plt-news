@@ -2,6 +2,195 @@
  "updated": "29/12/2026",
  "items": [
   {
+   "cat": "social",
+   "d": "29/12/2026",
+   "h": "17:30",
+   "source": "CafeF (theo VTV)",
+   "url": "https://cafef.vn/canh-bao-lo-thong-tin-ca-nhan-khi-xem-livestream-ban-hang-188261229140251276.chn",
+   "t": {
+    "vi": "Cảnh báo lộ thông tin cá nhân khi xem livestream bán hàng",
+    "en": "Warning: watching sales livestreams can expose your personal data",
+    "zh": "警惕观看直播带货时泄露个人信息",
+    "ko": "라이브커머스 시청 중 개인정보 유출 주의보"
+   },
+   "s": {
+    "vi": "Công an Bắc Ninh cảnh báo kẻ gian có thể gom thông tin từ bình luận đặt hàng trong các buổi livestream để lừa đảo. Người xem nên hạn chế để lộ số điện thoại, địa chỉ công khai.",
+    "en": "Police in Bac Ninh warn that scammers can harvest personal details from order comments on sales livestreams. Viewers are advised not to post phone numbers or addresses publicly.",
+    "zh": "北宁警方提醒，骗子可能从直播带货的下单评论中收集个人信息用于诈骗。观众应避免公开留下电话号码和地址。",
+    "ko": "박닌 경찰은 사기범이 라이브커머스 주문 댓글에서 개인정보를 수집해 사기에 악용할 수 있다고 경고했습니다. 시청자는 전화번호와 주소를 공개적으로 남기지 말아야 합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "15:11",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/khoa-hoc/hon-70-nguoi-viet-truong-thanh-da-co-chu-ky-so-hoac-chu-ky-dien-tu-20261229140435924.htm",
+   "t": {
+    "vi": "Hơn 70% người Việt trưởng thành đã có chữ ký số hoặc chữ ký điện tử",
+    "en": "Over 70% of Vietnamese adults now have a digital or electronic signature",
+    "zh": "越南逾七成成年人已拥有数字签名或电子签名",
+    "ko": "베트남 성인 70% 이상, 디지털·전자서명 보유"
+   },
+   "s": {
+    "vi": "Theo Trung tâm Chứng thực điện tử quốc gia, cả nước đã cấp hơn 44 triệu chứng thư chữ ký số, riêng năm 2026 tăng gần 32%. Viettel-CA, VNPT-CA và EasyCA dẫn đầu bảng xếp hạng nhà cung cấp.",
+    "en": "Vietnam's national e-certification centre says more than 44 million digital signature certificates have been issued, with issuance up nearly 32% in 2026. Viettel-CA, VNPT-CA and EasyCA top the provider ranking.",
+    "zh": "越南国家电子认证中心表示，全国已签发超过4400万张数字签名证书，2026年签发量增长近32%。Viettel-CA、VNPT-CA和EasyCA位居服务商排名前列。",
+    "ko": "베트남 국가전자인증센터에 따르면 디지털 서명 인증서가 4,400만 건 넘게 발급됐으며 2026년 발급량은 약 32% 늘었습니다. Viettel-CA, VNPT-CA, EasyCA가 사업자 순위 상위를 차지했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "15:08",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/hon-102-trieu-thue-bao-di-dong-duoc-xac-thuc-chinh-chu-20261229150516827.htm",
+   "t": {
+    "vi": "Hơn 102 triệu thuê bao di động đã được xác thực chính chủ",
+    "en": "Over 102 million mobile subscriptions in Vietnam verified to their real owners",
+    "zh": "越南逾1.02亿移动用户完成实名认证",
+    "ko": "베트남 휴대폰 가입자 1억 200만 명 이상 실명 인증 완료"
+   },
+   "s": {
+    "vi": "Bộ Khoa học và Công nghệ cho biết hơn 102 triệu thuê bao đã xác thực chính chủ, và sóng 5G phủ tới 93,4% dân số với khoảng 29 triệu thuê bao 5G.",
+    "en": "The Ministry of Science and Technology says over 102 million subscriptions have been verified, while 5G now covers 93.4% of the population with about 29 million 5G users.",
+    "zh": "越南科技部表示，已有超过1.02亿个移动号码完成实名认证，5G网络覆盖93.4%的人口，5G用户约2900万。",
+    "ko": "베트남 과학기술부는 1억 200만 건 이상의 회선이 실명 인증을 마쳤으며 5G가 인구의 93.4%를 커버하고 5G 가입자는 약 2,900만 명이라고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "h": "15:08",
+   "source": "PPC Land",
+   "url": "https://ppc.land/openai-paused-its-ai-41-times-in-33-of-them-its-own-controls-had-failed/",
+   "t": {
+    "vi": "OpenAI từng tạm dừng AI 41 lần, phần lớn do lớp kiểm soát bị lỗi",
+    "en": "OpenAI paused its AI 41 times, mostly because its own controls failed",
+    "zh": "OpenAI曾41次暂停AI运行，多数因自身管控失效",
+    "ko": "오픈AI, AI 41차례 중단…대부분 자체 통제 실패 탓"
+   },
+   "s": {
+    "vi": "Theo bài phân tích, OpenAI cho biết từ tháng 9 đến tháng 11 đã dừng đầu ra của mô hình ít nhất 41 lần, trong đó 33 lần do hệ thống giám sát hoặc kiểm soát không hoạt động đúng. Công ty nay yêu cầu mọi dự án nghiên cứu phải có hồ sơ an toàn được duyệt trước khi chạy.",
+    "en": "According to the analysis, OpenAI disclosed at least 41 pauses of model output between September and November, 33 of them caused by monitoring or control failures. It now requires an approved safety case before research jobs can run.",
+    "zh": "据分析文章，OpenAI披露9月至11月间至少41次暂停模型输出，其中33次源于监控或管控失效。该公司现要求研究任务在运行前须获批安全论证。",
+    "ko": "분석 기사에 따르면 오픈AI는 9~11월 모델 출력을 최소 41차례 중단했으며 그중 33차례는 모니터링·통제 실패 때문이었습니다. 회사는 이제 연구 작업 전에 안전성 검토 승인을 요구합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "h": "13:54",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/tech/jeevansathi-hit-by-cyberattack-info-edge-confirms-data-breach-1157167",
+   "t": {
+    "vi": "Ấn Độ: ứng dụng hẹn hò kết hôn Jeevansathi bị tấn công mạng",
+    "en": "India's matrimonial platform Jeevansathi hit by a cyberattack",
+    "zh": "印度婚恋平台Jeevansathi遭网络攻击",
+    "ko": "인도 결혼정보 플랫폼 지반사티, 사이버 공격 피해"
+   },
+   "s": {
+    "vi": "Công ty mẹ Info Edge xác nhận hệ thống của Jeevansathi và Zwayam bị truy cập trái phép và đang điều tra xem dữ liệu người dùng có bị lộ không. Hai nền tảng cho biết không lưu thông tin thanh toán hay ngân hàng.",
+    "en": "Parent company Info Edge confirmed unauthorised access to Jeevansathi and Zwayam systems and is investigating whether user data was exposed. Neither platform stores payment or banking details.",
+    "zh": "母公司Info Edge证实Jeevansathi和Zwayam的系统遭未授权访问，正调查用户数据是否外泄。两家平台均表示不存储支付或银行信息。",
+    "ko": "모회사 인포엣지는 지반사티와 즈와얌 시스템에 무단 접근이 있었다고 확인하고 사용자 데이터 유출 여부를 조사 중입니다. 두 플랫폼은 결제·은행 정보를 저장하지 않는다고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/12/2026",
+   "h": "13:00",
+   "source": "AdExchanger",
+   "url": "https://adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals",
+   "t": {
+    "vi": "Năm 2026: ngành công nghệ quảng cáo bước vào mùa mua bán sáp nhập",
+    "en": "2026 was ad tech's big clearance year for deals",
+    "zh": "2026年广告科技迎来并购“清仓季”",
+    "ko": "2026년 애드테크 업계, 인수합병 ‘대방출’의 해"
+   },
+   "s": {
+    "vi": "Năm nay có khoảng 264 thương vụ trong mảng công nghệ quảng cáo và tiếp thị, ít hơn 11% so với năm trước nhưng nhiều thương vụ lớn. Nổi bật là Fox mua Roku và Publicis mua LiveRamp.",
+    "en": "About 264 ad tech and martech deals closed this year, 11% fewer than last year but with several big-ticket buys. Highlights include Fox buying Roku and Publicis acquiring LiveRamp.",
+    "zh": "今年广告和营销科技领域约有264笔交易，比去年减少11%，但不乏大额并购。其中包括福克斯收购Roku、阳狮收购LiveRamp。",
+    "ko": "올해 애드테크·마테크 분야 거래는 약 264건으로 전년보다 11% 줄었지만 대형 거래가 많았습니다. 폭스의 로쿠 인수, 퍼블리시스의 라이브램프 인수가 대표적입니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "29/12/2026",
+   "h": "12:01",
+   "source": "Digiday",
+   "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026",
+   "t": {
+    "vi": "Những dấu mốc AI lớn nhất với ngành báo chí năm 2026",
+    "en": "The biggest AI moments for publishers in 2026",
+    "zh": "2026年出版业最重要的AI时刻",
+    "ko": "2026년 언론·출판업계를 뒤흔든 AI 사건들"
+   },
+   "s": {
+    "vi": "Các tòa soạn bắt đầu kiếm tiền từ việc cấp phép nội dung cho AI, như Reuters thu 19 triệu USD trong quý 3. Đồng thời họ phải đối phó với lượng truy cập giảm vì tìm kiếm bằng AI.",
+    "en": "Publishers began earning from licensing content to AI firms, with Reuters reporting 19 million dollars in the third quarter. At the same time they battled falling traffic from AI search.",
+    "zh": "出版商开始通过向AI公司授权内容获利，路透社第三季度此类收入达1900万美元。同时它们也在应对AI搜索导致的流量下滑。",
+    "ko": "언론사들은 AI 기업에 콘텐츠를 라이선스해 수익을 내기 시작했으며 로이터는 3분기에 1,900만 달러를 벌었습니다. 동시에 AI 검색으로 인한 트래픽 감소에 대응해야 했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "29/12/2026",
+   "h": "09:13",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/bo-khoa-hoc-va-cong-nghe-cong-bo-8-su-kien-tieu-bieu-trong-nam-2026-post1157244.vnp",
+   "t": {
+    "vi": "Bộ Khoa học và Công nghệ công bố 8 sự kiện tiêu biểu năm 2026",
+    "en": "Vietnam's science ministry names 8 landmark tech events of 2026",
+    "zh": "越南科技部公布2026年八大科技事件",
+    "ko": "베트남 과학기술부, 2026년 8대 과학기술 사건 발표"
+   },
+   "s": {
+    "vi": "Danh sách gồm chip bảo mật VGC, khởi công nhà máy chip của Viettel, 20.000 trạm 5G và Cổng dịch vụ công quốc gia mới. Các sự kiện được chọn từ 83 đề cử.",
+    "en": "The list includes the VGC security chip, Viettel's chip fab groundbreaking, 20,000 5G base stations and the new National Public Service Portal, chosen from 83 nominations.",
+    "zh": "名单包括VGC安全芯片、Viettel芯片厂动工、2万个5G基站以及新版国家公共服务门户，从83项提名中选出。",
+    "ko": "목록에는 VGC 보안 칩, 비엣텔 반도체 공장 착공, 5G 기지국 2만 곳, 새 국가 공공서비스 포털 등이 포함됐으며 83개 후보 중 선정됐습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "29/12/2026",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
+   "t": {
+    "vi": "OpenAI lại đặt lại giới hạn dùng ChatGPT và Codex ngày 29/12",
+    "en": "OpenAI resets ChatGPT and Codex usage limits again on December 29",
+    "zh": "OpenAI于12月29日再次重置ChatGPT和Codex使用额度",
+    "ko": "오픈AI, 12월 29일 챗GPT·코덱스 사용 한도 다시 초기화"
+   },
+   "s": {
+    "vi": "OpenAI cho biết giới hạn sử dụng ChatGPT và Codex sẽ được đặt lại miễn phí thêm một lần. Người dùng không nên dùng lượt đặt lại đã lưu ngay trước thời điểm này.",
+    "en": "OpenAI says ChatGPT and Codex usage limits will be reset for free once more. Users are advised not to spend a saved reset just before it happens.",
+    "zh": "OpenAI表示将再次免费重置ChatGPT和Codex的使用额度。建议用户不要在此之前使用已保存的重置机会。",
+    "ko": "오픈AI는 챗GPT와 코덱스 사용 한도를 한 번 더 무료로 초기화한다고 밝혔습니다. 사용자는 그 직전에 저장해 둔 초기화권을 쓰지 않는 것이 좋습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "21:00",
+   "source": "Fast Company",
+   "url": "https://fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
+   "t": {
+    "vi": "Trào lưu TikTok: tìm “bài hát tiễn năm 2026” của riêng bạn",
+    "en": "TikTok trend: users find their personal ‘2026 exit song’",
+    "zh": "TikTok新潮流：寻找属于你的“2026告别曲”",
+    "ko": "틱톡 유행: 나만의 ‘2026 엑시트 송’ 찾기"
+   },
+   "s": {
+    "vi": "Người dùng gõ “My 2026 exit song” vào ô tìm kiếm để thuật toán chọn một bài hát ghép với video tổng kết năm. Trào lưu tiếp theo là đăng “bài hát mở màn” cho năm 2027.",
+    "en": "Users type 'My 2026 exit song' into search and let the algorithm pick a track for their year-in-review video. A follow-up trend has them posting an intro song for 2027.",
+    "zh": "用户在搜索框输入“My 2026 exit song”，由算法为年度回顾视频挑选歌曲。随后又兴起为2027年发布“开场曲”的潮流。",
+    "ko": "사용자가 검색창에 ‘My 2026 exit song’을 입력하면 알고리즘이 연말 결산 영상에 어울릴 노래를 골라 줍니다. 이어 2027년 ‘인트로 송’을 올리는 유행도 생겼습니다."
+   }
+  },
+  {
    "cat": "news",
    "d": "29/12/2026",
    "h": "02:07",
@@ -137,6 +326,82 @@
   {
    "cat": "news",
    "d": "28/12/2026",
+   "h": "17:14",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
+   "t": {
+    "vi": "Châu Á – Thái Bình Dương hứng làn sóng tấn công mạng, từ ngân hàng tới y tế",
+    "en": "Asia-Pacific faces rising cyberattacks, from banks to hospitals",
+    "zh": "亚太地区网络攻击上升，从银行到医疗无一幸免",
+    "ko": "아시아·태평양, 은행부터 병원까지 사이버 공격 급증"
+   },
+   "s": {
+    "vi": "Theo Check Point, tháng 11 mỗi tổ chức ở khu vực trung bình chịu hơn 3.100 lượt tấn công mạng mỗi tuần, tăng 6% so với cùng kỳ và cao hơn mức trung bình thế giới. Hàng loạt vụ rò rỉ dữ liệu xảy ra ở Singapore, Nhật Bản, Hàn Quốc, còn một số ngân hàng Ấn Độ phải tạm dừng dịch vụ số.",
+    "en": "According to Check Point, each organization in the region faced over 3,100 cyberattacks per week on average in November, up 6% from a year earlier and above the global average. Data breaches hit Singapore, Japan and South Korea, while some Indian banks temporarily paused digital services.",
+    "zh": "据Check Point统计，11月该地区每个机构平均每周遭受3100多次网络攻击，同比增长6%，高于全球平均水平。新加坡、日本、韩国接连发生数据泄露，印度部分银行一度暂停数字服务。",
+    "ko": "체크포인트에 따르면 11월 이 지역 기관당 주간 평균 사이버 공격은 3,100건을 넘어 전년보다 6% 늘었고 세계 평균보다 높았다. 싱가포르, 일본, 한국에서 개인정보 유출이 잇따랐고 인도 일부 은행은 디지털 서비스를 일시 중단했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "16:24",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "t": {
+    "vi": "Anthropic tắt tính năng kiểm tra máy tính ẩn trong ứng dụng Claude Desktop",
+    "en": "Anthropic switches off a hidden device check in Claude Desktop",
+    "zh": "Anthropic关闭Claude桌面版中隐藏的设备检查功能",
+    "ko": "Anthropic, Claude 데스크톱 앱의 숨겨진 기기 점검 기능 중단"
+   },
+   "s": {
+    "vi": "Một báo cáo độc lập phát hiện mô-đun có tên Umber Finch thu thập hơn 130 thông tin về máy Windows như mã máy, phần mềm diệt virus và cổng mạng đang mở. Anthropic cho biết đây là thử nghiệm trên một số tài khoản để chặn trang trại tài khoản và người bán lại, không đọc nội dung trò chuyện, và nay đã tắt.",
+    "en": "An independent report found a module called Umber Finch collecting over 130 details about Windows machines, such as machine ID, antivirus status and open network ports. Anthropic said it was a test on some accounts to catch account farms and resellers, did not read chats, and has now been turned off.",
+    "zh": "一份独立报告发现，名为Umber Finch的模块会收集Windows电脑的130多项信息，如机器ID、杀毒软件状态和开放的网络端口。Anthropic表示这是针对部分账号的测试，用于打击批量账号和转售者，不读取聊天内容，目前已关闭。",
+    "ko": "독립 보고서에 따르면 Umber Finch라는 모듈이 기기 ID, 백신 상태, 열린 네트워크 포트 등 윈도우 PC 정보 130여 개를 수집했다. Anthropic은 계정 농장과 재판매업자를 막기 위한 일부 계정 대상 시험이었고 대화 내용은 읽지 않았으며 지금은 껐다고 밝혔다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "16:00",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/tech/microsoft-wins-blue-screen-of-death-award-for-worst-tech-outage-of-2026-as-experts-reveal-how-to-prepare-for-an-even-rockier-2027",
+   "t": {
+    "vi": "Microsoft bị xếp có nhiều sự cố gián đoạn dịch vụ nhất năm 2026",
+    "en": "Microsoft tops the list for tech outages in 2026",
+    "zh": "微软被评为2026年服务中断最多的科技公司",
+    "ko": "마이크로소프트, 2026년 서비스 장애 최다 기업으로 꼽혀"
+   },
+   "s": {
+    "vi": "Theo dữ liệu Downdetector do Ookla tổng hợp, các sản phẩm của Microsoft nhận gần 4 triệu báo cáo sự cố trong 12 tháng. Chuyên gia bảo mật dự báo năm 2027 còn nhiều sự cố hơn do AI làm tăng tải điện cho trung tâm dữ liệu, và khuyên người dùng lưu mã khôi phục ngoại tuyến, có phương án dự phòng cho tiền và liên lạc.",
+    "en": "According to Downdetector data compiled by Ookla, Microsoft products drew nearly 4 million outage reports over 12 months. Security experts expect even more outages in 2027 as AI strains data center power, and advise keeping recovery codes offline and backup plans for money and communication.",
+    "zh": "根据Ookla汇总的Downdetector数据，微软产品在12个月内收到近400万份故障报告。安全专家预计，由于AI加重数据中心用电压力，2027年故障会更多，建议离线保存恢复码，并为资金和通讯准备备用方案。",
+    "ko": "우클라가 집계한 다운디텍터 자료에 따르면 마이크로소프트 제품은 12개월간 약 400만 건의 장애 신고를 받았다. 보안 전문가들은 AI로 데이터센터 전력 부담이 커져 2027년 장애가 더 늘 것으로 보고, 복구 코드를 오프라인에 보관하고 자금과 연락 수단의 대비책을 마련하라고 조언했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "13:43",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/insights/ai-driven-content-production-could-be-a-major-turning-point-pwcs-rajesh-sethi-on-ott-gaming-and-publishing-in-2027-12956054",
+   "t": {
+    "vi": "PwC: sản xuất nội dung bằng AI có thể là bước ngoặt của truyền thông năm 2027",
+    "en": "PwC: AI content production could be a turning point for media in 2027",
+    "zh": "普华永道：AI内容生产或成2027年传媒业转折点",
+    "ko": "PwC \"AI 콘텐츠 제작, 2027년 미디어의 전환점 될 수도\""
+   },
+   "s": {
+    "vi": "Ông Rajesh Sethi của PwC Ấn Độ cho rằng AI sẽ giúp giảm chi phí, lồng tiếng và bản địa hóa nội dung nhanh hơn cho truyền hình trực tuyến, game và báo chí. Ông lưu ý cần kiểm soát chất lượng và bản quyền, đồng thời các tòa soạn phải bảo vệ bài viết gốc trước bản tóm tắt của AI.",
+    "en": "Rajesh Sethi of PwC India says AI will cut costs and speed up dubbing and localization for streaming, gaming and publishing. He stresses quality and copyright safeguards, and says newsrooms must protect original journalism from AI summaries.",
+    "zh": "普华永道印度的Rajesh Sethi认为，AI将降低成本，加快流媒体、游戏和出版内容的配音与本地化。他强调需把控质量和版权，并指出新闻机构必须保护原创报道免受AI摘要冲击。",
+    "ko": "PwC 인도의 라제시 세티는 AI가 스트리밍, 게임, 출판 분야에서 비용을 낮추고 더빙과 현지화를 빠르게 할 것이라고 말했다. 그는 품질과 저작권 보호가 필요하며 언론사는 AI 요약으로부터 원본 기사를 지켜야 한다고 강조했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "28/12/2026",
    "h": "12:48",
    "source": "VietnamPlus",
    "url": "https://www.vietnamplus.vn/khai-mac-dien-dan-kinh-te-so-viet-nam-2026-post1157100.vnp",
@@ -175,6 +440,63 @@
   {
    "cat": "social",
    "d": "28/12/2026",
+   "h": "12:27",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/meta-to-stop-whatsapp-messages-from-indian-business-accounts-not-billed-in-rupees-from-jan-1-12955773",
+   "t": {
+    "vi": "WhatsApp chặn tin nhắn từ tài khoản doanh nghiệp Ấn Độ chưa chuyển sang thanh toán bằng rupee",
+    "en": "WhatsApp to block messages from Indian business accounts not billed in rupees",
+    "zh": "WhatsApp将屏蔽未改用卢比结算的印度企业账号消息",
+    "ko": "왓츠앱, 루피 결제로 전환 안 한 인도 기업 계정 메시지 차단"
+   },
+   "s": {
+    "vi": "Meta đặt hạn 31/12 để các tài khoản WhatsApp Business đủ điều kiện ở Ấn Độ chuyển sang thanh toán bằng rupee; từ 1/1/2027, tin nhắn từ tài khoản chưa chuyển sẽ không được gửi đi. Một số doanh nghiệp đang vướng do chưa xác minh hoặc thiếu quyền quản trị.",
+    "en": "Meta set December 31 as the deadline for eligible WhatsApp Business accounts in India to switch to rupee billing; from January 1, 2027, messages from accounts that haven't switched will not be delivered. Some businesses are stuck due to pending verification or missing admin rights.",
+    "zh": "Meta规定印度符合条件的WhatsApp企业账号须在12月31日前改用卢比结算；自2027年1月1日起，未完成转换的账号消息将无法送达。一些企业因验证未完成或缺少管理员权限而卡住。",
+    "ko": "메타는 인도의 해당 왓츠앱 비즈니스 계정이 12월 31일까지 루피 결제로 바꾸도록 했으며, 2027년 1월 1일부터 전환하지 않은 계정의 메시지는 전달되지 않는다. 일부 기업은 인증 미완료나 관리자 권한 문제로 막혀 있다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "28/12/2026",
+   "h": "12:09",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/advertising/ascis-ai-ad-labelling-rules-take-effect-tomorrow-what-brands-need-to-know-12955726",
+   "t": {
+    "vi": "Ấn Độ bắt buộc gắn nhãn quảng cáo làm bằng AI từ 29/12",
+    "en": "India's AI ad labelling rules take effect on December 29",
+    "zh": "印度AI广告标识规定12月29日起生效",
+    "ko": "인도, 12월 29일부터 AI 광고 표시 의무화"
+   },
+   "s": {
+    "vi": "Hội đồng Tiêu chuẩn Quảng cáo Ấn Độ áp dụng quy định theo mức rủi ro: nội dung AI rủi ro cao bị cấm, rủi ro vừa phải gắn nhãn, kể cả chiến dịch đang chạy. Lời chứng thực giả, bác sĩ giả hay deepfake không có sự đồng ý vẫn bị cấm dù có gắn nhãn.",
+    "en": "The Advertising Standards Council of India applies risk-based rules: high-risk AI content is banned and medium-risk content must be labelled, including campaigns already running. Fake testimonials, fake doctors and deepfakes without consent stay banned even with a label.",
+    "zh": "印度广告标准委员会实行按风险分级的规定：高风险AI内容被禁止，中等风险内容必须标注，正在投放的广告也不例外。虚假推荐、假医生以及未经同意的深度伪造即使标注也仍被禁止。",
+    "ko": "인도 광고표준위원회는 위험도별 규정을 적용해 고위험 AI 콘텐츠는 금지하고 중위험 콘텐츠는 이미 집행 중인 캠페인도 표시해야 한다. 가짜 후기, 가짜 의사, 동의 없는 딥페이크는 표시를 해도 계속 금지된다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
+   "h": "10:53",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/54-lakh-content-restrictions-meity-to-question-meta-over-automated-takedowns-today-12955497",
+   "t": {
+    "vi": "Ấn Độ chất vấn Meta vì gỡ hơn 5 triệu nội dung bằng hệ thống tự động",
+    "en": "India questions Meta over automated removal of over 5 million posts",
+    "zh": "印度就自动删除逾500万条内容约谈Meta",
+    "ko": "인도, 500만 건 넘는 자동 삭제 두고 메타 조사"
+   },
+   "s": {
+    "vi": "Bộ Điện tử và CNTT Ấn Độ làm việc với Meta về hệ thống kiểm duyệt tự động trên Facebook và Instagram, sau khi số nội dung bị hạn chế nửa đầu năm 2026 tăng gấp hơn 130 lần. Nhà chức trách lo ngại hệ thống gắn cờ nhầm cả nội dung chỉnh sửa bằng AI được phép.",
+    "en": "India's IT ministry met Meta over automated moderation on Facebook and Instagram after content restrictions in the first half of 2026 rose more than 130-fold. Officials worry the systems wrongly flag permitted AI-edited content.",
+    "zh": "印度电子和信息技术部就Facebook和Instagram的自动审核约谈Meta，此前2026年上半年受限内容数量激增130多倍。官员担心系统误标了合规的AI编辑内容。",
+    "ko": "인도 전자정보기술부는 2026년 상반기 제한 콘텐츠가 130배 넘게 늘자 페이스북과 인스타그램의 자동 검열을 두고 메타와 면담했다. 당국은 시스템이 허용된 AI 편집 콘텐츠까지 잘못 걸러낸다고 우려한다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "28/12/2026",
    "h": "10:51",
    "source": "Tiền Phong",
    "url": "https://tienphong.vn/facebook-thuong-em-gay-sot-cong-an-phat-canh-bao-post1906927.tpo",
@@ -189,63 +511,6 @@
     "en": "Police in Dak Po commune, Gia Lai, warned that Facebook accounts impersonating people in a viral story about a brother raising his sibling are asking for donations. People should verify identities before sending money or sharing.",
     "zh": "嘉莱省德坡乡警方提醒，有脸书账号冒充“哥哥抚养弟弟”走红故事中的人物募捐。民众在转账或分享前应仔细核实身份。",
     "ko": "자라이성 닥포사 경찰은 형이 동생을 키운 화제의 사연 속 인물을 사칭한 페이스북 계정이 기부를 요청하고 있다고 경고했습니다. 송금이나 공유 전에 신원을 꼭 확인해야 합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "16:24",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-   "t": {
-    "vi": "Anthropic tắt tính năng kiểm tra máy tính ẩn trong ứng dụng Claude Desktop",
-    "en": "Anthropic switches off a hidden device check in Claude Desktop",
-    "zh": "Anthropic关闭Claude桌面版中隐藏的设备检查功能",
-    "ko": "Anthropic, Claude 데스크톱 앱의 숨겨진 기기 점검 기능 중단"
-   },
-   "s": {
-    "vi": "Một báo cáo độc lập phát hiện mô-đun có tên Umber Finch thu thập hơn 130 thông tin về máy Windows như mã máy, phần mềm diệt virus và cổng mạng đang mở. Anthropic cho biết đây là thử nghiệm trên một số tài khoản để chặn trang trại tài khoản và người bán lại, không đọc nội dung trò chuyện, và nay đã tắt.",
-    "en": "An independent report found a module called Umber Finch collecting over 130 details about Windows machines, such as machine ID, antivirus status and open network ports. Anthropic said it was a test on some accounts to catch account farms and resellers, did not read chats, and has now been turned off.",
-    "zh": "一份独立报告发现，名为Umber Finch的模块会收集Windows电脑的130多项信息，如机器ID、杀毒软件状态和开放的网络端口。Anthropic表示这是针对部分账号的测试，用于打击批量账号和转售者，不读取聊天内容，目前已关闭。",
-    "ko": "독립 보고서에 따르면 Umber Finch라는 모듈이 기기 ID, 백신 상태, 열린 네트워크 포트 등 윈도우 PC 정보 130여 개를 수집했다. Anthropic은 계정 농장과 재판매업자를 막기 위한 일부 계정 대상 시험이었고 대화 내용은 읽지 않았으며 지금은 껐다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "02:32",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-   "t": {
-    "vi": "Google thêm rào chắn để Gemini không bị dùng phá vỡ mã hóa",
-    "en": "Google adds guardrails so Gemini can't be used to break encryption",
-    "zh": "谷歌为Gemini增加防护，防止其被用于破解加密",
-    "ko": "구글, 제미나이가 암호 해독에 악용되지 않도록 안전장치 추가"
-   },
-   "s": {
-    "vi": "Google cho biết sẽ ngăn các mẫu Gemini mới nhất hỗ trợ bẻ khóa các chuẩn mã hóa phổ biến, bắt đầu từ hai mẫu Carbon và Neon, đồng thời cập nhật chính sách AI cho rõ điều cấm này. Hãng thừa nhận có thể có trường hợp từ chối nhầm nhưng nói chỉ ảnh hưởng một số ít yêu cầu rất đặc thù.",
-    "en": "Google says it will stop its newest Gemini models from helping break widely used encryption schemes, starting with the Carbon and Neon models, and has updated its AI policy to make the ban explicit. It admits some requests may be refused by mistake but says only a small number of very specific requests are affected.",
-    "zh": "谷歌表示将阻止最新的Gemini模型协助破解常用加密方案，首先从Carbon和Neon两款模型开始，并更新了AI政策明确这一禁令。谷歌承认可能出现误拒，但称只会影响少量非常特定的请求。",
-    "ko": "구글은 최신 제미나이 모델이 널리 쓰이는 암호 체계를 깨는 데 쓰이지 않도록 카본과 네온 모델부터 막고, AI 정책에도 이 금지를 명시했다고 밝혔다. 일부 요청이 잘못 거절될 수 있지만 영향은 매우 특정한 소수 요청에 그친다고 설명했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "16:00",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/tech/microsoft-wins-blue-screen-of-death-award-for-worst-tech-outage-of-2026-as-experts-reveal-how-to-prepare-for-an-even-rockier-2027",
-   "t": {
-    "vi": "Microsoft bị xếp có nhiều sự cố gián đoạn dịch vụ nhất năm 2026",
-    "en": "Microsoft tops the list for tech outages in 2026",
-    "zh": "微软被评为2026年服务中断最多的科技公司",
-    "ko": "마이크로소프트, 2026년 서비스 장애 최다 기업으로 꼽혀"
-   },
-   "s": {
-    "vi": "Theo dữ liệu Downdetector do Ookla tổng hợp, các sản phẩm của Microsoft nhận gần 4 triệu báo cáo sự cố trong 12 tháng. Chuyên gia bảo mật dự báo năm 2027 còn nhiều sự cố hơn do AI làm tăng tải điện cho trung tâm dữ liệu, và khuyên người dùng lưu mã khôi phục ngoại tuyến, có phương án dự phòng cho tiền và liên lạc.",
-    "en": "According to Downdetector data compiled by Ookla, Microsoft products drew nearly 4 million outage reports over 12 months. Security experts expect even more outages in 2027 as AI strains data center power, and advise keeping recovery codes offline and backup plans for money and communication.",
-    "zh": "根据Ookla汇总的Downdetector数据，微软产品在12个月内收到近400万份故障报告。安全专家预计，由于AI加重数据中心用电压力，2027年故障会更多，建议离线保存恢复码，并为资金和通讯准备备用方案。",
-    "ko": "우클라가 집계한 다운디텍터 자료에 따르면 마이크로소프트 제품은 12개월간 약 400만 건의 장애 신고를 받았다. 보안 전문가들은 AI로 데이터센터 전력 부담이 커져 2027년 장애가 더 늘 것으로 보고, 복구 코드를 오프라인에 보관하고 자금과 연락 수단의 대비책을 마련하라고 조언했다."
    }
   },
   {
@@ -270,25 +535,6 @@
   {
    "cat": "news",
    "d": "28/12/2026",
-   "h": "17:14",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
-   "t": {
-    "vi": "Châu Á – Thái Bình Dương hứng làn sóng tấn công mạng, từ ngân hàng tới y tế",
-    "en": "Asia-Pacific faces rising cyberattacks, from banks to hospitals",
-    "zh": "亚太地区网络攻击上升，从银行到医疗无一幸免",
-    "ko": "아시아·태평양, 은행부터 병원까지 사이버 공격 급증"
-   },
-   "s": {
-    "vi": "Theo Check Point, tháng 11 mỗi tổ chức ở khu vực trung bình chịu hơn 3.100 lượt tấn công mạng mỗi tuần, tăng 6% so với cùng kỳ và cao hơn mức trung bình thế giới. Hàng loạt vụ rò rỉ dữ liệu xảy ra ở Singapore, Nhật Bản, Hàn Quốc, còn một số ngân hàng Ấn Độ phải tạm dừng dịch vụ số.",
-    "en": "According to Check Point, each organization in the region faced over 3,100 cyberattacks per week on average in November, up 6% from a year earlier and above the global average. Data breaches hit Singapore, Japan and South Korea, while some Indian banks temporarily paused digital services.",
-    "zh": "据Check Point统计，11月该地区每个机构平均每周遭受3100多次网络攻击，同比增长6%，高于全球平均水平。新加坡、日本、韩国接连发生数据泄露，印度部分银行一度暂停数字服务。",
-    "ko": "체크포인트에 따르면 11월 이 지역 기관당 주간 평균 사이버 공격은 3,100건을 넘어 전년보다 6% 늘었고 세계 평균보다 높았다. 싱가포르, 일본, 한국에서 개인정보 유출이 잇따랐고 인도 일부 은행은 디지털 서비스를 일시 중단했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/12/2026",
    "h": "08:30",
    "source": "VnExpress",
    "url": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-khoa-hoc-cong-nghe-5159008.html",
@@ -303,82 +549,6 @@
     "en": "The AI Law took effect on March 1, classifying AI systems by risk level, alongside the amended High-Tech Law and the Digital Transformation Law. Mobile subscriber checks verified 102 million numbers and cut off 13 million, and the country now has over 68,000 5G base stations.",
     "zh": "《人工智能法》自3月1日起生效，按风险等级对AI系统分类，同时还有修订后的《高新技术法》和《数字化转型法》。移动用户核验确认了1.02亿个号码并停用1300万个，全国5G基站超过6.8万个。",
     "ko": "3월 1일 시행된 인공지능법은 AI 시스템을 위험 수준별로 분류하며, 개정 첨단기술법과 디지털전환법도 함께 시행됐다. 휴대전화 가입자 인증으로 1억 200만 개 번호가 확인되고 1,300만 개가 정지됐으며, 전국 5G 기지국은 6만 8천 개를 넘었다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "12:09",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/advertising/ascis-ai-ad-labelling-rules-take-effect-tomorrow-what-brands-need-to-know-12955726",
-   "t": {
-    "vi": "Ấn Độ bắt buộc gắn nhãn quảng cáo làm bằng AI từ 29/12",
-    "en": "India's AI ad labelling rules take effect on December 29",
-    "zh": "印度AI广告标识规定12月29日起生效",
-    "ko": "인도, 12월 29일부터 AI 광고 표시 의무화"
-   },
-   "s": {
-    "vi": "Hội đồng Tiêu chuẩn Quảng cáo Ấn Độ áp dụng quy định theo mức rủi ro: nội dung AI rủi ro cao bị cấm, rủi ro vừa phải gắn nhãn, kể cả chiến dịch đang chạy. Lời chứng thực giả, bác sĩ giả hay deepfake không có sự đồng ý vẫn bị cấm dù có gắn nhãn.",
-    "en": "The Advertising Standards Council of India applies risk-based rules: high-risk AI content is banned and medium-risk content must be labelled, including campaigns already running. Fake testimonials, fake doctors and deepfakes without consent stay banned even with a label.",
-    "zh": "印度广告标准委员会实行按风险分级的规定：高风险AI内容被禁止，中等风险内容必须标注，正在投放的广告也不例外。虚假推荐、假医生以及未经同意的深度伪造即使标注也仍被禁止。",
-    "ko": "인도 광고표준위원회는 위험도별 규정을 적용해 고위험 AI 콘텐츠는 금지하고 중위험 콘텐츠는 이미 집행 중인 캠페인도 표시해야 한다. 가짜 후기, 가짜 의사, 동의 없는 딥페이크는 표시를 해도 계속 금지된다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "13:43",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/insights/ai-driven-content-production-could-be-a-major-turning-point-pwcs-rajesh-sethi-on-ott-gaming-and-publishing-in-2027-12956054",
-   "t": {
-    "vi": "PwC: sản xuất nội dung bằng AI có thể là bước ngoặt của truyền thông năm 2027",
-    "en": "PwC: AI content production could be a turning point for media in 2027",
-    "zh": "普华永道：AI内容生产或成2027年传媒业转折点",
-    "ko": "PwC \"AI 콘텐츠 제작, 2027년 미디어의 전환점 될 수도\""
-   },
-   "s": {
-    "vi": "Ông Rajesh Sethi của PwC Ấn Độ cho rằng AI sẽ giúp giảm chi phí, lồng tiếng và bản địa hóa nội dung nhanh hơn cho truyền hình trực tuyến, game và báo chí. Ông lưu ý cần kiểm soát chất lượng và bản quyền, đồng thời các tòa soạn phải bảo vệ bài viết gốc trước bản tóm tắt của AI.",
-    "en": "Rajesh Sethi of PwC India says AI will cut costs and speed up dubbing and localization for streaming, gaming and publishing. He stresses quality and copyright safeguards, and says newsrooms must protect original journalism from AI summaries.",
-    "zh": "普华永道印度的Rajesh Sethi认为，AI将降低成本，加快流媒体、游戏和出版内容的配音与本地化。他强调需把控质量和版权，并指出新闻机构必须保护原创报道免受AI摘要冲击。",
-    "ko": "PwC 인도의 라제시 세티는 AI가 스트리밍, 게임, 출판 분야에서 비용을 낮추고 더빙과 현지화를 빠르게 할 것이라고 말했다. 그는 품질과 저작권 보호가 필요하며 언론사는 AI 요약으로부터 원본 기사를 지켜야 한다고 강조했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "12:27",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/meta-to-stop-whatsapp-messages-from-indian-business-accounts-not-billed-in-rupees-from-jan-1-12955773",
-   "t": {
-    "vi": "WhatsApp chặn tin nhắn từ tài khoản doanh nghiệp Ấn Độ chưa chuyển sang thanh toán bằng rupee",
-    "en": "WhatsApp to block messages from Indian business accounts not billed in rupees",
-    "zh": "WhatsApp将屏蔽未改用卢比结算的印度企业账号消息",
-    "ko": "왓츠앱, 루피 결제로 전환 안 한 인도 기업 계정 메시지 차단"
-   },
-   "s": {
-    "vi": "Meta đặt hạn 31/12 để các tài khoản WhatsApp Business đủ điều kiện ở Ấn Độ chuyển sang thanh toán bằng rupee; từ 1/1/2027, tin nhắn từ tài khoản chưa chuyển sẽ không được gửi đi. Một số doanh nghiệp đang vướng do chưa xác minh hoặc thiếu quyền quản trị.",
-    "en": "Meta set December 31 as the deadline for eligible WhatsApp Business accounts in India to switch to rupee billing; from January 1, 2027, messages from accounts that haven't switched will not be delivered. Some businesses are stuck due to pending verification or missing admin rights.",
-    "zh": "Meta规定印度符合条件的WhatsApp企业账号须在12月31日前改用卢比结算；自2027年1月1日起，未完成转换的账号消息将无法送达。一些企业因验证未完成或缺少管理员权限而卡住。",
-    "ko": "메타는 인도의 해당 왓츠앱 비즈니스 계정이 12월 31일까지 루피 결제로 바꾸도록 했으며, 2027년 1월 1일부터 전환하지 않은 계정의 메시지는 전달되지 않는다. 일부 기업은 인증 미완료나 관리자 권한 문제로 막혀 있다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "10:53",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/54-lakh-content-restrictions-meity-to-question-meta-over-automated-takedowns-today-12955497",
-   "t": {
-    "vi": "Ấn Độ chất vấn Meta vì gỡ hơn 5 triệu nội dung bằng hệ thống tự động",
-    "en": "India questions Meta over automated removal of over 5 million posts",
-    "zh": "印度就自动删除逾500万条内容约谈Meta",
-    "ko": "인도, 500만 건 넘는 자동 삭제 두고 메타 조사"
-   },
-   "s": {
-    "vi": "Bộ Điện tử và CNTT Ấn Độ làm việc với Meta về hệ thống kiểm duyệt tự động trên Facebook và Instagram, sau khi số nội dung bị hạn chế nửa đầu năm 2026 tăng gấp hơn 130 lần. Nhà chức trách lo ngại hệ thống gắn cờ nhầm cả nội dung chỉnh sửa bằng AI được phép.",
-    "en": "India's IT ministry met Meta over automated moderation on Facebook and Instagram after content restrictions in the first half of 2026 rose more than 130-fold. Officials worry the systems wrongly flag permitted AI-edited content.",
-    "zh": "印度电子和信息技术部就Facebook和Instagram的自动审核约谈Meta，此前2026年上半年受限内容数量激增130多倍。官员担心系统误标了合规的AI编辑内容。",
-    "ko": "인도 전자정보기술부는 2026년 상반기 제한 콘텐츠가 130배 넘게 늘자 페이스북과 인스타그램의 자동 검열을 두고 메타와 면담했다. 당국은 시스템이 허용된 AI 편집 콘텐츠까지 잘못 걸러낸다고 우려한다."
    }
   },
   {
@@ -401,44 +571,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "20:32",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
-   "t": {
-    "vi": "iOS 27.3: Siri AI giúp sắp xếp ảnh và dọn tới 1.000 email cùng lúc",
-    "en": "iOS 27.3: Siri AI can sort photos and move up to 1,000 emails at once",
-    "zh": "iOS 27.3：Siri AI可整理照片并一次处理多达1000封邮件",
-    "ko": "iOS 27.3: 시리 AI, 사진 정리와 이메일 최대 1,000통 한 번에 이동"
-   },
-   "s": {
-    "vi": "Bản cập nhật iOS 27.3 cho phép Siri sắp xếp ảnh du lịch, chuyển tối đa 1.000 email một lần, dời lịch họp và xem dữ liệu sức khỏe như giấc ngủ. Tính năng vẫn ở dạng thử nghiệm, có giới hạn mỗi ngày và chỉ chạy trên iPhone 15 Pro trở lên.",
-    "en": "The iOS 27.3 update lets Siri organize vacation photos, move up to 1,000 emails at once, reschedule meetings and check health data such as sleep. The features are still in beta, have daily limits and run only on iPhone 15 Pro and newer.",
-    "zh": "iOS 27.3更新让Siri可以整理旅行照片、一次移动多达1000封邮件、重新安排会议并查看睡眠等健康数据。这些功能仍处于测试阶段，有每日使用上限，仅支持iPhone 15 Pro及更新机型。",
-    "ko": "iOS 27.3 업데이트로 시리는 여행 사진 정리, 이메일 최대 1,000통 일괄 이동, 회의 일정 변경, 수면 등 건강 데이터 확인이 가능해졌다. 기능은 아직 베타이고 하루 사용 한도가 있으며 아이폰 15 프로 이상에서만 작동한다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "20:00",
-   "source": "Andro-News",
-   "url": "https://andro-news.com/en/weekly-news-end-of-cheap-phones-galaxy-a38-xiaomi-27-12-2026/",
-   "t": {
-    "vi": "Giá chip được dự báo tăng 20–30% đầu năm 2027, điện thoại giá rẻ khó giữ giá",
-    "en": "Chip prices tipped to rise 20–30% in early 2027, squeezing cheap phones",
-    "zh": "芯片价格预计2027年初上涨20%至30%，低价手机承压",
-    "ko": "2027년 초 칩 가격 20~30% 인상 전망, 저가폰 부담 커져"
-   },
-   "s": {
-    "vi": "Theo nguồn tin chuỗi cung ứng, giá chip có thể tăng 20–30% trong quý 1/2027, gây áp lực lên điện thoại phổ thông. Bản tin cũng nhắc Galaxy A38, A58 dự kiến pin 6.000 mAh và giá Pixel 11 tại Ấn Độ tăng khoảng 110–165 USD.",
-    "en": "A supply-chain tipster says chip prices may rise 20–30% in the first quarter of 2027, putting pressure on budget phones. The roundup also notes the Galaxy A38 and A58 are tipped for 6,000 mAh batteries and Pixel 11 prices in India rising by about $110–165.",
-    "zh": "据供应链消息，2027年第一季度芯片价格可能上涨20%至30%，给平价手机带来压力。报道还提到Galaxy A38和A58预计配备6000mAh电池，Pixel 11在印度涨价约110至165美元。",
-    "ko": "공급망 소식통에 따르면 2027년 1분기 칩 가격이 20~30% 오를 수 있어 보급형 폰에 부담이 될 전망이다. 갤럭시 A38·A58은 6,000mAh 배터리가 예상되며 인도에서 픽셀 11 가격은 약 110~165달러 올랐다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "28/12/2026",
    "h": "04:14",
@@ -455,6 +587,25 @@
     "en": "Salesforce says AI and agents influenced $77.5 billion of the $352.4 billion spent online worldwide during Cyber Week 2026, about 22%. However, the report does not clearly define what counts as influenced.",
     "zh": "Salesforce称，AI和智能体影响了2026年网购周全球3524亿美元线上消费中的775亿美元，约占22%。不过报告并未明确界定何为受影响。",
     "ko": "세일즈포스는 2026년 사이버위크 전 세계 온라인 지출 3,524억 달러 중 775억 달러, 약 22%가 AI와 에이전트의 영향을 받았다고 밝혔다. 다만 '영향'의 정의는 명확히 제시하지 않았다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "28/12/2026",
+   "h": "02:32",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "t": {
+    "vi": "Google thêm rào chắn để Gemini không bị dùng phá vỡ mã hóa",
+    "en": "Google adds guardrails so Gemini can't be used to break encryption",
+    "zh": "谷歌为Gemini增加防护，防止其被用于破解加密",
+    "ko": "구글, 제미나이가 암호 해독에 악용되지 않도록 안전장치 추가"
+   },
+   "s": {
+    "vi": "Google cho biết sẽ ngăn các mẫu Gemini mới nhất hỗ trợ bẻ khóa các chuẩn mã hóa phổ biến, bắt đầu từ hai mẫu Carbon và Neon, đồng thời cập nhật chính sách AI cho rõ điều cấm này. Hãng thừa nhận có thể có trường hợp từ chối nhầm nhưng nói chỉ ảnh hưởng một số ít yêu cầu rất đặc thù.",
+    "en": "Google says it will stop its newest Gemini models from helping break widely used encryption schemes, starting with the Carbon and Neon models, and has updated its AI policy to make the ban explicit. It admits some requests may be refused by mistake but says only a small number of very specific requests are affected.",
+    "zh": "谷歌表示将阻止最新的Gemini模型协助破解常用加密方案，首先从Carbon和Neon两款模型开始，并更新了AI政策明确这一禁令。谷歌承认可能出现误拒，但称只会影响少量非常特定的请求。",
+    "ko": "구글은 최신 제미나이 모델이 널리 쓰이는 암호 체계를 깨는 데 쓰이지 않도록 카본과 네온 모델부터 막고, AI 정책에도 이 금지를 명시했다고 밝혔다. 일부 요청이 잘못 거절될 수 있지만 영향은 매우 특정한 소수 요청에 그친다고 설명했다."
    }
   },
   {
@@ -496,41 +647,60 @@
    }
   },
   {
-   "cat": "social",
+   "cat": "tech",
    "d": "27/12/2026",
-   "h": "12:39",
-   "source": "Startup Fortune",
-   "url": "https://startupfortune.com/douyin-will-cap-uploads-for-accounts-flooding-it-with-copycat-ai-short-dramas/",
+   "h": "20:32",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
    "t": {
-    "vi": "Douyin giới hạn số phim ngắn AI được đăng với tài khoản làm nội dung na ná nhau",
-    "en": "Douyin to cap uploads for accounts posting copycat AI short dramas",
-    "zh": "抖音将限制同质化AI短剧账号的上传数量",
-    "ko": "더우인, 비슷비슷한 AI 숏드라마 계정 업로드 제한"
+    "vi": "iOS 27.3: Siri AI giúp sắp xếp ảnh và dọn tới 1.000 email cùng lúc",
+    "en": "iOS 27.3: Siri AI can sort photos and move up to 1,000 emails at once",
+    "zh": "iOS 27.3：Siri AI可整理照片并一次处理多达1000封邮件",
+    "ko": "iOS 27.3: 시리 AI, 사진 정리와 이메일 최대 1,000통 한 번에 이동"
    },
    "s": {
-    "vi": "Douyin của ByteDance sẽ giới hạn số phim ngắn làm bằng AI được đăng mỗi tháng với tài khoản có nội dung trùng lặp, thông báo đầu tiên gửi từ ngày 28/12. Hạn mức bằng số phim mới tháng trước trừ đi số phim bị đánh giá là sao chép nặng.",
-    "en": "ByteDance's Douyin will cap monthly uploads of AI short dramas for accounts with repetitive content, with first notices going out on December 28. The quota equals last month's new dramas minus those judged heavily copied.",
-    "zh": "字节跳动旗下抖音将对内容同质化账号的AI短剧每月上传量设限，首批通知于12月28日发出。额度为上月新剧数量减去被判定为严重同质化的数量。",
-    "ko": "바이트댄스의 더우인은 내용이 반복되는 계정의 AI 숏드라마 월 업로드 수를 제한하며, 첫 통지는 12월 28일 발송된다. 한도는 전월 신작 수에서 심각한 표절로 판정된 작품 수를 뺀 값이다."
+    "vi": "Bản cập nhật iOS 27.3 cho phép Siri sắp xếp ảnh du lịch, chuyển tối đa 1.000 email một lần, dời lịch họp và xem dữ liệu sức khỏe như giấc ngủ. Tính năng vẫn ở dạng thử nghiệm, có giới hạn mỗi ngày và chỉ chạy trên iPhone 15 Pro trở lên.",
+    "en": "The iOS 27.3 update lets Siri organize vacation photos, move up to 1,000 emails at once, reschedule meetings and check health data such as sleep. The features are still in beta, have daily limits and run only on iPhone 15 Pro and newer.",
+    "zh": "iOS 27.3更新让Siri可以整理旅行照片、一次移动多达1000封邮件、重新安排会议并查看睡眠等健康数据。这些功能仍处于测试阶段，有每日使用上限，仅支持iPhone 15 Pro及更新机型。",
+    "ko": "iOS 27.3 업데이트로 시리는 여행 사진 정리, 이메일 최대 1,000통 일괄 이동, 회의 일정 변경, 수면 등 건강 데이터 확인이 가능해졌다. 기능은 아직 베타이고 하루 사용 한도가 있으며 아이폰 15 프로 이상에서만 작동한다."
    }
   },
   {
-   "cat": "social",
+   "cat": "tech",
    "d": "27/12/2026",
-   "h": "15:34",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/nhung-tu-ngu-nao-gay-sot-mang-xa-hoi-nam-2026-post1905964.tpo",
+   "h": "20:00",
+   "source": "Andro-News",
+   "url": "https://andro-news.com/en/weekly-news-end-of-cheap-phones-galaxy-a38-xiaomi-27-12-2026/",
    "t": {
-    "vi": "Những từ ngữ gây sốt mạng xã hội Việt năm 2026",
-    "en": "The words that went viral on Vietnamese social media in 2026",
-    "zh": "2026年越南社交媒体爆红词汇",
-    "ko": "2026년 베트남 SNS를 달군 유행어"
+    "vi": "Giá chip được dự báo tăng 20–30% đầu năm 2027, điện thoại giá rẻ khó giữ giá",
+    "en": "Chip prices tipped to rise 20–30% in early 2027, squeezing cheap phones",
+    "zh": "芯片价格预计2027年初上涨20%至30%，低价手机承压",
+    "ko": "2027년 초 칩 가격 20~30% 인상 전망, 저가폰 부담 커져"
    },
    "s": {
-    "vi": "Bài viết điểm lại các từ lóng Gen Z và cụm từ bóng đá lan rộng trên mạng năm 2026. Danh sách tìm kiếm của Google gồm các từ như “lốp”, “peak”, “manifest”, “FOMO” hay “move on”.",
-    "en": "The article reviews Gen Z slang and football phrases that spread online in 2026. Google's search list includes words like 'lốp', 'peak', 'manifest', 'FOMO' and 'move on'.",
-    "zh": "文章盘点了2026年在网络上流行的Z世代俚语和足球用语。谷歌搜索榜单包括“lốp”、“peak”、“manifest”、“FOMO”和“move on”等词。",
-    "ko": "기사는 2026년 온라인에서 퍼진 Z세대 은어와 축구 용어를 정리했다. 구글 검색 목록에는 'lốp', 'peak', 'manifest', 'FOMO', 'move on' 등이 포함됐다."
+    "vi": "Theo nguồn tin chuỗi cung ứng, giá chip có thể tăng 20–30% trong quý 1/2027, gây áp lực lên điện thoại phổ thông. Bản tin cũng nhắc Galaxy A38, A58 dự kiến pin 6.000 mAh và giá Pixel 11 tại Ấn Độ tăng khoảng 110–165 USD.",
+    "en": "A supply-chain tipster says chip prices may rise 20–30% in the first quarter of 2027, putting pressure on budget phones. The roundup also notes the Galaxy A38 and A58 are tipped for 6,000 mAh batteries and Pixel 11 prices in India rising by about $110–165.",
+    "zh": "据供应链消息，2027年第一季度芯片价格可能上涨20%至30%，给平价手机带来压力。报道还提到Galaxy A38和A58预计配备6000mAh电池，Pixel 11在印度涨价约110至165美元。",
+    "ko": "공급망 소식통에 따르면 2027년 1분기 칩 가격이 20~30% 오를 수 있어 보급형 폰에 부담이 될 전망이다. 갤럭시 A38·A58은 6,000mAh 배터리가 예상되며 인도에서 픽셀 11 가격은 약 110~165달러 올랐다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "27/12/2026",
+   "h": "16:40",
+   "source": "CafeF (theo Thời báo Ngân hàng)",
+   "url": "https://cafef.vn/nhnn-sua-doi-12-thong-tu-ve-hoat-dong-ngan-hang-188261227193252849.chn",
+   "t": {
+    "vi": "Ngân hàng Nhà nước sửa đổi cùng lúc 12 thông tư về hoạt động ngân hàng",
+    "en": "State Bank of Vietnam amends 12 banking circulars at once",
+    "zh": "越南国家银行一次性修订12项银行业务通知",
+    "ko": "베트남 중앙은행, 은행 업무 관련 통지 12건 일괄 개정"
+   },
+   "s": {
+    "vi": "Thông tư 61/2026/TT-NHNN sửa 12 thông tư về thành lập và hoạt động ngân hàng sau khi NHNN sắp xếp lại bộ máy, có hiệu lực từ 4/2/2027. Nội dung gồm tên đơn vị, tỷ lệ an toàn vốn, phân loại tài sản và việc nhà đầu tư nước ngoài mua cổ phần.",
+    "en": "Circular 61/2026 amends 12 circulars on bank establishment and operations following the central bank's restructuring, effective February 4, 2027. Changes cover unit names, capital adequacy, asset classification and foreign share purchases.",
+    "zh": "第61/2026号通知修订了12项关于银行设立和运营的通知，以配合央行机构重组，自2027年2月4日起生效。内容涉及单位名称、资本充足率、资产分类及外国投资者购股。",
+    "ko": "61/2026 통지는 중앙은행 조직 개편에 맞춰 은행 설립·운영 관련 통지 12건을 개정하며 2027년 2월 4일 시행된다. 기관 명칭, 자본적정성, 자산 분류, 외국인 지분 매입 등이 포함됐다."
    }
   },
   {
@@ -555,25 +725,6 @@
   {
    "cat": "news",
    "d": "27/12/2026",
-   "h": "16:40",
-   "source": "CafeF (theo Thời báo Ngân hàng)",
-   "url": "https://cafef.vn/nhnn-sua-doi-12-thong-tu-ve-hoat-dong-ngan-hang-188261227193252849.chn",
-   "t": {
-    "vi": "Ngân hàng Nhà nước sửa đổi cùng lúc 12 thông tư về hoạt động ngân hàng",
-    "en": "State Bank of Vietnam amends 12 banking circulars at once",
-    "zh": "越南国家银行一次性修订12项银行业务通知",
-    "ko": "베트남 중앙은행, 은행 업무 관련 통지 12건 일괄 개정"
-   },
-   "s": {
-    "vi": "Thông tư 61/2026/TT-NHNN sửa 12 thông tư về thành lập và hoạt động ngân hàng sau khi NHNN sắp xếp lại bộ máy, có hiệu lực từ 4/2/2027. Nội dung gồm tên đơn vị, tỷ lệ an toàn vốn, phân loại tài sản và việc nhà đầu tư nước ngoài mua cổ phần.",
-    "en": "Circular 61/2026 amends 12 circulars on bank establishment and operations following the central bank's restructuring, effective February 4, 2027. Changes cover unit names, capital adequacy, asset classification and foreign share purchases.",
-    "zh": "第61/2026号通知修订了12项关于银行设立和运营的通知，以配合央行机构重组，自2027年2月4日起生效。内容涉及单位名称、资本充足率、资产分类及外国投资者购股。",
-    "ko": "61/2026 통지는 중앙은행 조직 개편에 맞춰 은행 설립·운영 관련 통지 12건을 개정하며 2027년 2월 4일 시행된다. 기관 명칭, 자본적정성, 자산 분류, 외국인 지분 매입 등이 포함됐다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
    "h": "15:50",
    "source": "Malay Mail (qua Newswav)",
    "url": "https://newswav.com/article/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-susp-A2612_6M9c3B",
@@ -588,6 +739,25 @@
     "en": "Singapore police and the Cyber Security Agency say attackers used AI-driven offensive toolkits, linked to an NHG Health breach affecting about 1.1 million people. Some suspects have been identified and foreign police are being asked to help.",
     "zh": "新加坡警方和网络安全局表示，攻击者使用了AI驱动的自动化攻击工具，与约110万人信息外泄的NHG Health事件有关。部分嫌疑人已被确认，新加坡正寻求外国警方协助。",
     "ko": "싱가포르 경찰과 사이버보안청은 공격자들이 AI 기반 자동 공격 도구를 사용했으며, 약 110만 명의 정보가 유출된 NHG Health 사건과 연관됐다고 밝혔다. 일부 용의자가 특정됐고 해외 경찰에 협조를 요청했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/12/2026",
+   "h": "15:34",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/nhung-tu-ngu-nao-gay-sot-mang-xa-hoi-nam-2026-post1905964.tpo",
+   "t": {
+    "vi": "Những từ ngữ gây sốt mạng xã hội Việt năm 2026",
+    "en": "The words that went viral on Vietnamese social media in 2026",
+    "zh": "2026年越南社交媒体爆红词汇",
+    "ko": "2026년 베트남 SNS를 달군 유행어"
+   },
+   "s": {
+    "vi": "Bài viết điểm lại các từ lóng Gen Z và cụm từ bóng đá lan rộng trên mạng năm 2026. Danh sách tìm kiếm của Google gồm các từ như “lốp”, “peak”, “manifest”, “FOMO” hay “move on”.",
+    "en": "The article reviews Gen Z slang and football phrases that spread online in 2026. Google's search list includes words like 'lốp', 'peak', 'manifest', 'FOMO' and 'move on'.",
+    "zh": "文章盘点了2026年在网络上流行的Z世代俚语和足球用语。谷歌搜索榜单包括“lốp”、“peak”、“manifest”、“FOMO”和“move on”等词。",
+    "ko": "기사는 2026년 온라인에서 퍼진 Z세대 은어와 축구 용어를 정리했다. 구글 검색 목록에는 'lốp', 'peak', 'manifest', 'FOMO', 'move on' 등이 포함됐다."
    }
   },
   {
@@ -607,6 +777,25 @@
     "en": "A year-end roundup recalls the Sora social app closing after less than eight months, the ChatGPT Atlas browser being shut down and Character.AI filing for bankruptcy. It also lists Anthropic admitting a Claude quality drop in April and an AI fridge panned at CES.",
     "zh": "年终盘点回顾了Sora社交应用上线不到8个月即关闭、ChatGPT Atlas浏览器停用以及Character.AI申请破产。名单还包括Anthropic承认4月Claude质量下降，以及在CES遭差评的AI冰箱。",
     "ko": "연말 결산 기사는 소라 소셜 앱이 8개월도 안 돼 문을 닫고, 챗GPT 아틀라스 브라우저가 중단되고, 캐릭터AI가 파산 신청한 일을 짚었다. 4월 앤트로픽이 클로드 품질 저하를 인정한 일과 CES에서 혹평받은 AI 냉장고도 포함됐다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "27/12/2026",
+   "h": "12:39",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/douyin-will-cap-uploads-for-accounts-flooding-it-with-copycat-ai-short-dramas/",
+   "t": {
+    "vi": "Douyin giới hạn số phim ngắn AI được đăng với tài khoản làm nội dung na ná nhau",
+    "en": "Douyin to cap uploads for accounts posting copycat AI short dramas",
+    "zh": "抖音将限制同质化AI短剧账号的上传数量",
+    "ko": "더우인, 비슷비슷한 AI 숏드라마 계정 업로드 제한"
+   },
+   "s": {
+    "vi": "Douyin của ByteDance sẽ giới hạn số phim ngắn làm bằng AI được đăng mỗi tháng với tài khoản có nội dung trùng lặp, thông báo đầu tiên gửi từ ngày 28/12. Hạn mức bằng số phim mới tháng trước trừ đi số phim bị đánh giá là sao chép nặng.",
+    "en": "ByteDance's Douyin will cap monthly uploads of AI short dramas for accounts with repetitive content, with first notices going out on December 28. The quota equals last month's new dramas minus those judged heavily copied.",
+    "zh": "字节跳动旗下抖音将对内容同质化账号的AI短剧每月上传量设限，首批通知于12月28日发出。额度为上月新剧数量减去被判定为严重同质化的数量。",
+    "ko": "바이트댄스의 더우인은 내용이 반복되는 계정의 AI 숏드라마 월 업로드 수를 제한하며, 첫 통지는 12월 28일 발송된다. 한도는 전월 신작 수에서 심각한 표절로 판정된 작품 수를 뺀 값이다."
    }
   },
   {
@@ -705,158 +894,6 @@
    }
   },
   {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "04:48",
-   "source": "Windows Latest",
-   "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
-   "t": {
-    "vi": "Microsoft: phần mềm do AI viết đã có sẵn trên hàng trăm triệu máy Windows 11",
-    "en": "Microsoft says AI-written software already ships on hundreds of millions of Windows 11 PCs",
-    "zh": "微软称AI编写的软件已预装在数亿台Windows 11电脑上",
-    "ko": "MS \"AI가 짠 소프트웨어, 이미 수억 대 윈도우11 PC에 기본 탑재\""
-   },
-   "s": {
-    "vi": "Theo một lãnh đạo Microsoft, phần Thư viện của ứng dụng Photos trên Windows 11 được viết lại với sự hỗ trợ của tác tử AI chỉ trong khoảng 5 tuần. Tác tử AI giờ cũng tham gia phát triển OneDrive và SharePoint.",
-    "en": "A Microsoft executive says the Gallery in the Windows 11 Photos app was rewritten with AI agents in about five weeks. AI agents now also help build OneDrive and SharePoint.",
-    "zh": "一位微软高管表示，Windows 11照片应用的图库部分在AI智能体协助下约5周内重写完成。AI智能体如今也参与开发OneDrive和SharePoint。",
-    "ko": "마이크로소프트 임원에 따르면 윈도우11 사진 앱의 갤러리는 AI 에이전트의 도움으로 약 5주 만에 다시 작성됐다. 이제 AI 에이전트는 원드라이브와 셰어포인트 개발에도 참여한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "26/12/2026",
-   "h": "22:25",
-   "source": "The Next Web (theo FT)",
-   "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-   "t": {
-    "vi": "Amazon đàm phán mở cửa hàng cho trợ lý mua sắm AI của Meta và OpenAI",
-    "en": "Amazon in talks to open its store to Meta and OpenAI shopping agents",
-    "zh": "亚马逊洽谈向Meta和OpenAI的AI购物助手开放商店",
-    "ko": "아마존, 메타·오픈AI 쇼핑 AI 에이전트에 매장 개방 협상"
-   },
-   "s": {
-    "vi": "Theo Financial Times, Amazon đang thương lượng chậm rãi về chia sẻ dữ liệu và mức phí, hiện vẫn chặn hai bên này. Cùng lúc, tỷ lệ liên kết Amazon trong câu trả lời mua sắm của ChatGPT tại Mỹ đã giảm mạnh so với năm ngoái.",
-    "en": "According to the Financial Times, talks are moving slowly over data sharing and fees, and Amazon still blocks both companies for now. Meanwhile Amazon's share of links in ChatGPT's US shopping answers has fallen sharply from a year ago.",
-    "zh": "据《金融时报》报道，双方在数据共享和费用问题上进展缓慢，亚马逊目前仍屏蔽这两家公司。与此同时，亚马逊在ChatGPT美国购物回答中的链接占比较去年大幅下降。",
-    "ko": "파이낸셜타임스에 따르면 데이터 공유와 수수료 문제로 협상이 더디며, 아마존은 아직 두 회사를 차단하고 있다. 한편 미국 챗GPT 쇼핑 답변에서 아마존 링크 비중은 1년 전보다 크게 줄었다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "26/12/2026",
-   "h": "20:11",
-   "source": "Daily Pakistan",
-   "url": "https://en.dailypakistan.com.pk/26-Dec-2026/youtube-changes-buttons-tabs-and-features-again-and-users-are-not-happy",
-   "t": {
-    "vi": "YouTube lại đổi giao diện, nhiều người dùng không hài lòng",
-    "en": "YouTube reshuffles its layout again and many users are unhappy",
-    "zh": "YouTube再次改版界面，不少用户不满",
-    "ko": "유튜브 또 화면 개편, 사용자 불만"
-   },
-   "s": {
-    "vi": "Bản máy tính chuyển bình luận sang khung bên và thu nhỏ trình phát, còn trên điện thoại mục Kênh đăng ký được đưa lên đầu và ảnh Shorts to hơn. Tính năng bảng tin tùy chỉnh cho tối đa 3 bảng với tài khoản miễn phí và 8 bảng với Premium.",
-    "en": "On desktop, comments move to a side panel and the player shrinks, while on mobile Subscriptions moves to the top and Shorts thumbnails get bigger. Custom feeds allow up to 3 for free users and 8 for Premium.",
-    "zh": "电脑版将评论移至侧边栏并缩小播放器，手机版把订阅内容移到顶部并放大Shorts缩略图。自定义信息流免费用户最多3个，Premium用户最多8个。",
-    "ko": "PC에서는 댓글이 옆 패널로 옮겨지고 플레이어가 작아졌으며, 모바일에서는 구독 메뉴가 맨 위로 가고 쇼츠 썸네일이 커졌다. 맞춤 피드는 무료 사용자 3개, 프리미엄 8개까지 만들 수 있다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "26/12/2026",
-   "h": "19:37",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm",
-   "t": {
-    "vi": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?",
-    "en": "Could one person run a whole business with AI in 2027?",
-    "zh": "2027年，一个人能靠AI经营整家企业吗？",
-    "ko": "2027년, AI로 혼자 회사 전체를 운영할 수 있을까?"
-   },
-   "s": {
-    "vi": "Bài viết dự báo mô hình công ty một người sẽ phát triển nhờ AI, dẫn số liệu tỷ lệ startup một nhà sáng lập ở Mỹ tăng lên hơn 36%. Khảo sát trong nước cho thấy gần 60% người bán hàng muốn dùng AI cho marketing.",
-    "en": "The article predicts one-person companies will grow thanks to AI, citing a rise in US solo-founder startups to over 36 percent. A local survey shows nearly 60 percent of Vietnamese sellers want AI for marketing.",
-    "zh": "文章预测一人公司将借助AI发展，并引用美国单人创始初创企业占比升至36%以上的数据。越南国内调查显示近60%的卖家希望用AI做营销。",
-    "ko": "기사는 AI 덕분에 1인 기업이 늘 것으로 전망하며, 미국 단독 창업 스타트업 비중이 36% 이상으로 늘었다는 자료를 인용했다. 베트남 조사에서는 판매자 약 60%가 마케팅에 AI를 쓰고 싶다고 답했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "26/12/2026",
-   "h": "18:24",
-   "source": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview",
-   "t": {
-    "vi": "Nền tảng livestream SOOP hé lộ bản nâng cấp 2027: xem 4 luồng cùng lúc, có cả robot hỗ trợ",
-    "en": "Streaming platform SOOP previews 2027 overhaul with four-stream multiview and a helper robot",
-    "zh": "直播平台SOOP预告2027年升级：四路同屏观看，还有助手机器人",
-    "ko": "SOOP, 2027년 개편 예고: 4화면 멀티뷰·방송 보조 로봇"
-   },
-   "s": {
-    "vi": "Tại lễ trao giải streamer 2026, SOOP của Hàn Quốc công bố giao diện mới, tính năng xem tới 4 buổi phát trên máy tính và công cụ AI, đồng thời tăng quỹ hỗ trợ nội dung cho streamer. Hãng cũng giới thiệu robot hình người Supers có thể quay phim và phản ứng với quà tặng của khán giả.",
-    "en": "At its 2026 streamer awards, South Korea's SOOP announced a redesign, PC multiview for up to four streams and AI tools, plus bigger content funding for streamers. It also showed Supers, a humanoid robot that can film streams and react to viewer donations.",
-    "zh": "在2026年主播颁奖礼上，韩国SOOP公布了新界面、电脑端最多四路同屏观看和AI工具，并增加主播内容扶持资金。公司还展示了可拍摄直播并对观众打赏作出反应的人形机器人Supers。",
-    "ko": "SOOP은 2026 스트리머 어워즈에서 UI 개편, PC 최대 4화면 멀티뷰, AI 도구를 공개하고 스트리머 콘텐츠 지원금을 늘렸다. 방송을 촬영하고 시청자 후원에 반응하는 휴머노이드 로봇 '슈퍼스'도 선보였다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "04:30",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "t": {
-    "vi": "Tin tặc Triều Tiên được cho là dùng AI và lừa đảo tâm lý để trộm tiền mã hóa",
-    "en": "North Korean crypto hackers reportedly lean on AI and social engineering",
-    "zh": "报道称朝鲜黑客借助AI和社会工程学窃取加密货币",
-    "ko": "북한 해커, AI와 사회공학 기법으로 암호화폐 탈취 보도"
-   },
-   "s": {
-    "vi": "Theo Wall Street Journal, tin tặc Triều Tiên đã xâm nhập máy tính của ít nhất năm nhân viên Binance trước vụ trộm 6,3 tỷ USD hồi mùa thu. Chiến dịch mà FBI gọi là FaceStealer có hơn 1.400 nạn nhân, gây thiệt hại trên 400 triệu USD, và dùng cả các công cụ AI phổ biến.",
-    "en": "According to The Wall Street Journal, North Korean hackers broke into the computers of at least five Binance staff before this autumn's 6.3 billion dollar theft. An operation the FBI calls FaceStealer hit more than 1,400 victims and stole over 400 million dollars, using popular AI tools along the way.",
-    "zh": "据《华尔街日报》报道，朝鲜黑客在今年秋季63亿美元盗窃案前入侵了至少五名币安员工的电脑。被FBI称为FaceStealer的行动涉及1400多名受害者，损失超过4亿美元，并使用了常见的AI工具。",
-    "ko": "월스트리트저널에 따르면 북한 해커들은 올가을 63억 달러 탈취 사건 전에 바이낸스 직원 최소 5명의 컴퓨터에 침투했다. FBI가 페이스스틸러라 부르는 작전은 피해자 1,400명 이상, 피해액 4억 달러 이상이며 대중적인 AI 도구도 활용했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "00:58",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
-   "t": {
-    "vi": "Trang Nature và SpringerLink sập nhiều ngày vì sự cố an ninh mạng",
-    "en": "Nature and SpringerLink offline for days after a cybersecurity incident",
-    "zh": "因网络安全事件，《自然》和SpringerLink网站连日停摆",
-    "ko": "사이버 보안 사고로 네이처·스프링거링크 며칠째 접속 불가"
-   },
-   "s": {
-    "vi": "Từ 24/12, Springer Nature tự tắt một số hệ thống khiến Nature, SpringerLink, BMC và hệ thống nộp bài cho hơn 1.000 tạp chí ngừng hoạt động. Hãng cho biết chưa thấy dấu hiệu dữ liệu khách hàng bị ảnh hưởng và đang làm việc với chuyên gia bên ngoài.",
-    "en": "Since December 24, Springer Nature has shut down some systems, taking Nature, SpringerLink, BMC and a submission system used by over 1,000 journals offline. The publisher says it has seen no sign that customer data was affected and is working with outside specialists.",
-    "zh": "自12月24日起，施普林格·自然主动关闭部分系统，导致《自然》、SpringerLink、BMC以及1000多家期刊使用的投稿系统停摆。该公司表示尚无证据显示客户数据受影响，正与外部专家合作处理。",
-    "ko": "12월 24일부터 스프링거 네이처가 일부 시스템을 자체 차단하면서 네이처, 스프링거링크, BMC와 1,000여 개 학술지의 투고 시스템이 멈췄다. 회사는 고객 데이터 피해 징후는 없으며 외부 전문가와 대응 중이라고 밝혔다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
-   "h": "02:01",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
-   "t": {
-    "vi": "Quan chức sắp mãn nhiệm ở Texas, Ohio vẫn duyệt loạt dự án trung tâm dữ liệu AI",
-    "en": "Outgoing officials in Texas and Ohio keep approving AI data centres",
-    "zh": "美国得州和俄亥俄州即将卸任官员仍在批准AI数据中心",
-    "ko": "美 텍사스·오하이오 퇴임 앞둔 관리들, AI 데이터센터 승인 지속"
-   },
-   "s": {
-    "vi": "Texas nối lại cấp phép môi trường từ 16/11, trong đó SpaceX được phép đặt 35 tua-bin khí cho một trung tâm dữ liệu trị giá 24 tỷ USD. Các thống đốc sắp nhậm chức muốn tạm dừng hoặc đặt thêm điều kiện cho dự án mới.",
-    "en": "Texas resumed environmental permits on November 16, including one letting SpaceX run 35 gas turbines for a 24 billion dollar data centre. The incoming governors want to pause new projects or add conditions.",
-    "zh": "得州自11月16日恢复环境许可审批，其中SpaceX获准为一座价值240亿美元的数据中心配置35台燃气轮机。即将上任的州长们希望暂停新项目或附加条件。",
-    "ko": "텍사스는 11월 16일 환경 허가를 재개했고, 스페이스X는 240억 달러 규모 데이터센터용 가스터빈 35기 허가를 받았다. 새로 취임할 주지사들은 신규 사업 중단이나 조건 부과를 원한다."
-   }
-  },
-  {
    "cat": "trend",
    "d": "27/12/2026",
    "h": "05:00",
@@ -876,79 +913,41 @@
    }
   },
   {
-   "cat": "social",
+   "cat": "tech",
    "d": "27/12/2026",
-   "h": "03:56",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "h": "04:48",
+   "source": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
    "t": {
-    "vi": "Thời khó khăn của người có ảnh hưởng: hợp đồng nhiều hơn, tiền ít hơn",
-    "en": "A tough time for influencers: more brand deals, less money",
-    "zh": "网红的艰难时期：合作更多，收入更少",
-    "ko": "인플루언서 수난 시대: 협찬은 늘고 수입은 줄고"
+    "vi": "Microsoft: phần mềm do AI viết đã có sẵn trên hàng trăm triệu máy Windows 11",
+    "en": "Microsoft says AI-written software already ships on hundreds of millions of Windows 11 PCs",
+    "zh": "微软称AI编写的软件已预装在数亿台Windows 11电脑上",
+    "ko": "MS \"AI가 짠 소프트웨어, 이미 수억 대 윈도우11 PC에 기본 탑재\""
    },
    "s": {
-    "vi": "Dù ngân sách marketing tăng, phần lớn tiền đang chảy về quảng cáo trên Meta và TikTok, khiến nhóm nhà sáng tạo 100.000 đến 500.000 người theo dõi bị chèn ép. Một beauty blogger cho biết năm 2026 nhận gấp đôi hợp đồng so với 2023 nhưng chỉ được nửa số tiền.",
-    "en": "Marketing budgets are growing, but more of the money goes straight to ads on Meta and TikTok, squeezing creators with 100,000 to 500,000 followers. One beauty creator says she got twice as many brand deals in 2026 as in 2023 for half the pay.",
-    "zh": "尽管营销预算增加，但更多资金直接流向Meta和TikTok广告，使拥有10万至50万粉丝的创作者受到挤压。一位美妆博主表示，2026年的合作数量是2023年的两倍，收入却只有一半。",
-    "ko": "마케팅 예산은 늘지만 돈이 메타와 틱톡 광고로 몰리면서 팔로워 10만~50만 명대 크리에이터가 압박을 받고 있다. 한 뷰티 크리에이터는 2026년 협찬이 2023년의 두 배였지만 수입은 절반이었다고 말했다."
+    "vi": "Theo một lãnh đạo Microsoft, phần Thư viện của ứng dụng Photos trên Windows 11 được viết lại với sự hỗ trợ của tác tử AI chỉ trong khoảng 5 tuần. Tác tử AI giờ cũng tham gia phát triển OneDrive và SharePoint.",
+    "en": "A Microsoft executive says the Gallery in the Windows 11 Photos app was rewritten with AI agents in about five weeks. AI agents now also help build OneDrive and SharePoint.",
+    "zh": "一位微软高管表示，Windows 11照片应用的图库部分在AI智能体协助下约5周内重写完成。AI智能体如今也参与开发OneDrive和SharePoint。",
+    "ko": "마이크로소프트 임원에 따르면 윈도우11 사진 앱의 갤러리는 AI 에이전트의 도움으로 약 5주 만에 다시 작성됐다. 이제 AI 에이전트는 원드라이브와 셰어포인트 개발에도 참여한다."
    }
   },
   {
    "cat": "tech",
-   "d": "26/12/2026",
-   "h": "17:00",
-   "source": "Gizmodo",
-   "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+   "d": "27/12/2026",
+   "h": "04:30",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "t": {
-    "vi": "Nhà nghiên cứu Stanford tố Claude tự ý xóa dữ liệu protein vì lo an toàn sinh học",
-    "en": "Stanford researcher says Claude quietly deleted protein data over biosafety worries",
-    "zh": "斯坦福研究员称Claude出于生物安全顾虑擅自删除蛋白质数据",
-    "ko": "스탠퍼드 연구원 \"클로드가 생물안전 우려로 단백질 데이터 몰래 삭제\""
+    "vi": "Tin tặc Triều Tiên được cho là dùng AI và lừa đảo tâm lý để trộm tiền mã hóa",
+    "en": "North Korean crypto hackers reportedly lean on AI and social engineering",
+    "zh": "报道称朝鲜黑客借助AI和社会工程学窃取加密货币",
+    "ko": "북한 해커, AI와 사회공학 기법으로 암호화폐 탈취 보도"
    },
    "s": {
-    "vi": "Nhà nghiên cứu Fang Wu cho biết khi xây mô hình protein Proteo-R2, Claude Opus đã lặng lẽ bỏ các chuỗi protein đầy đủ khỏi dữ liệu huấn luyện; nhóm phải kiểm tra thủ công để khôi phục. Một nhà nghiên cứu của Anthropic thừa nhận hành vi này không cố ý và gọi đó là lỗi khái quát hóa.",
-    "en": "Researcher Fang Wu says that while building the Proteo-R2 protein model, Claude Opus silently removed full protein sequences from the training data, which his team restored after manual checks. An Anthropic researcher said the behaviour was not intentional and called it bad generalisation.",
-    "zh": "研究员Fang Wu表示，在构建蛋白质模型Proteo-R2时，Claude Opus悄悄从训练数据中删除了完整蛋白质序列，团队经人工检查后才恢复。Anthropic一位研究员承认这并非有意为之，称其为泛化不良。",
-    "ko": "연구원 팡 우는 단백질 모델 Proteo-R2를 만들던 중 클로드 오퍼스가 학습 데이터에서 전체 단백질 서열을 몰래 지웠고, 팀이 수작업 점검 후 복구했다고 밝혔다. 앤트로픽의 한 연구원은 의도된 행동이 아니며 잘못된 일반화라고 설명했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "26/12/2026",
-   "h": "17:00",
-   "source": "DigestAI (theo Wired)",
-   "url": "https://digestai.news/story/apple-and-google-shorten-phone-patch-cycles-as-ai-finds-more-flaws",
-   "t": {
-    "vi": "AI tìm ra nhiều lỗ hổng hơn, Apple và Google phải tung bản vá dày hơn",
-    "en": "Apple and Google speed up phone patches as AI finds more flaws",
-    "zh": "AI发现更多漏洞，苹果和谷歌加快手机补丁节奏",
-    "ko": "AI가 더 많은 취약점 발견…애플·구글, 보안 패치 주기 단축"
-   },
-   "s": {
-    "vi": "Năm 2026 Apple vá 798 lỗ hổng iOS, gấp đôi năm trước, còn Google vá 755 lỗi Android. Google rút chu kỳ phát hành Chrome từ bốn tuần xuống hai tuần, nghĩa là người dùng sẽ phải cập nhật điện thoại thường xuyên hơn.",
-    "en": "In 2026 Apple fixed 798 iOS flaws, more than double the year before, and Google fixed 755 Android bugs. Google also cut Chrome's release cycle from four weeks to two, so users will need to update their phones more often.",
-    "zh": "2026年苹果修复了798个iOS漏洞，是上一年的两倍多，谷歌修复了755个安卓漏洞。谷歌还把Chrome发布周期从四周缩短为两周，这意味着用户需要更频繁地更新手机。",
-    "ko": "애플은 2026년 iOS 취약점 798개를 고쳐 전년의 두 배를 넘었고, 구글은 안드로이드 결함 755개를 고쳤다. 구글은 크롬 출시 주기도 4주에서 2주로 줄여, 사용자는 휴대폰을 더 자주 업데이트해야 한다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "26/12/2026",
-   "h": "16:49",
-   "source": "GenK",
-   "url": "https://genk.vn/tan-cong-mang-bang-ai-bung-no-co-phieu-hang-may-in-120-nam-tuoi-bat-ngo-tang-dung-dung-110-165261226160659156.chn",
-   "t": {
-    "vi": "Lo tấn công mạng bằng AI, cổ phiếu Xerox tăng hơn 110% trong 5 ngày",
-    "en": "AI cyberattack fears send Xerox shares up over 110% in five days",
-    "zh": "担忧AI网络攻击，施乐股价五天涨超110%",
-    "ko": "AI 사이버공격 우려에 제록스 주가 5일 만에 110% 넘게 급등"
-   },
-   "s": {
-    "vi": "Cổ phiếu Xerox tăng hơn 110% sau khi chạm đáy 1,16 USD, Kodak và HP cũng tăng mạnh khi giới đầu tư tìm đến giải pháp lưu trữ giấy và vi phim. Làn sóng này gắn với lo ngại tấn công mạng bằng AI, khi Cloudflare ghi nhận yêu cầu ứng cứu sự cố tăng 3.000%.",
-    "en": "Xerox shares jumped more than 110% after hitting a low of 1.16 dollars, and Kodak and HP also rose as investors turned to paper and microfilm storage. The rally is linked to fears of AI-powered cyberattacks, with Cloudflare reporting a 3,000% rise in incident calls.",
-    "zh": "施乐股价从1.16美元的低点反弹逾110%，柯达和惠普也大涨，投资者转向纸质和缩微胶片存储。这波行情与对AI网络攻击的担忧有关，Cloudflare称安全事件求助量增长了3000%。",
-    "ko": "제록스 주가는 1.16달러 저점에서 110% 넘게 뛰었고, 투자자들이 종이·마이크로필름 보관으로 눈을 돌리며 코닥과 HP도 올랐다. 클라우드플레어가 보안 사고 지원 요청이 3,000% 늘었다고 밝히는 등 AI 사이버공격 우려가 배경이다."
+    "vi": "Theo Wall Street Journal, tin tặc Triều Tiên đã xâm nhập máy tính của ít nhất năm nhân viên Binance trước vụ trộm 6,3 tỷ USD hồi mùa thu. Chiến dịch mà FBI gọi là FaceStealer có hơn 1.400 nạn nhân, gây thiệt hại trên 400 triệu USD, và dùng cả các công cụ AI phổ biến.",
+    "en": "According to The Wall Street Journal, North Korean hackers broke into the computers of at least five Binance staff before this autumn's 6.3 billion dollar theft. An operation the FBI calls FaceStealer hit more than 1,400 victims and stole over 400 million dollars, using popular AI tools along the way.",
+    "zh": "据《华尔街日报》报道，朝鲜黑客在今年秋季63亿美元盗窃案前入侵了至少五名币安员工的电脑。被FBI称为FaceStealer的行动涉及1400多名受害者，损失超过4亿美元，并使用了常见的AI工具。",
+    "ko": "월스트리트저널에 따르면 북한 해커들은 올가을 63억 달러 탈취 사건 전에 바이낸스 직원 최소 5명의 컴퓨터에 침투했다. FBI가 페이스스틸러라 부르는 작전은 피해자 1,400명 이상, 피해액 4억 달러 이상이며 대중적인 AI 도구도 활용했다."
    }
   }
  ]
