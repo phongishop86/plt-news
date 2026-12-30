@@ -1,6 +1,177 @@
 {
- "updated": "30/12/2026",
+ "updated": "31/12/2026",
  "items": [
+  {
+   "cat": "social",
+   "d": "31/12/2026",
+   "h": "05:26",
+   "source": "PPC Land",
+   "url": "https://ppc.land/florida-sues-youtube-for-up-to-50-000-per-underage-account-holder",
+   "t": {
+    "vi": "Florida kiện YouTube, đòi tới 50.000 USD cho mỗi tài khoản trẻ vị thành niên",
+    "en": "Florida sues YouTube for up to $50,000 per underage account",
+    "zh": "佛罗里达州起诉YouTube，每个未成年账户最高索赔5万美元",
+    "ko": "플로리다주, 미성년 계정당 최대 5만 달러 요구하며 유튜브 제소"
+   },
+   "s": {
+    "vi": "Bang Florida kiện YouTube và Google theo luật bảo vệ trẻ em trên mạng, đòi phạt tới 50.000 USD cho mỗi vi phạm tính theo từng trẻ. Google cho rằng các cáo buộc này không đúng.",
+    "en": "Florida has sued YouTube and Google under its child online safety law, seeking up to $50,000 per violation counted per child. Google says the claims are simply not true.",
+    "zh": "佛罗里达州依据儿童网络安全法起诉YouTube和谷歌，按每名儿童计算每项违规最高罚款5万美元。谷歌表示相关指控不属实。",
+    "ko": "플로리다주가 아동 온라인 보호법에 따라 유튜브와 구글을 제소하고 아동 1명당 위반 건마다 최대 5만 달러를 요구했습니다. 구글은 주장이 사실이 아니라고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "31/12/2026",
+   "h": "01:06",
+   "source": "AP (qua KSAT)",
+   "url": "https://www.ksat.com/business/2026/12/30/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat/",
+   "t": {
+    "vi": "Snap trả khoảng 350 triệu USD để dàn xếp vụ kiện với 39 bang Mỹ",
+    "en": "Snap to pay about $350 million to settle with 39 US states",
+    "zh": "Snap将支付约3.5亿美元与美国39个州和解",
+    "ko": "스냅, 미국 39개 주와 약 3억5천만 달러에 합의"
+   },
+   "s": {
+    "vi": "Snap đồng ý trả khoảng 350 triệu USD, có thể lên 500 triệu nếu thêm bang tham gia, để dàn xếp cáo buộc Snapchat gây nghiện cho trẻ em. Ứng dụng sẽ bổ sung bảo vệ cho thiếu niên và công cụ cho phụ huynh.",
+    "en": "Snap agreed to pay about $350 million, possibly rising to $500 million if more states join, to settle claims that Snapchat is addictive for children. The app will add teen protections and parental controls.",
+    "zh": "Snap同意支付约3.5亿美元，若更多州加入可能增至5亿美元，以和解Snapchat令儿童成瘾的指控。该应用将增加青少年保护和家长控制功能。",
+    "ko": "스냅은 스냅챗이 아동 중독을 유발한다는 주장에 대해 약 3억5천만 달러, 다른 주가 합류하면 최대 5억 달러를 지급하기로 했습니다. 앱에는 청소년 보호 기능과 보호자 도구가 추가됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "00:05",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "t": {
+    "vi": "TechCrunch điểm lại các vụ tấn công mạng tồi tệ nhất năm 2026",
+    "en": "The worst hacks and breaches of 2026, per TechCrunch",
+    "zh": "TechCrunch盘点2026年最严重的黑客攻击与数据泄露",
+    "ko": "테크크런치가 꼽은 2026년 최악의 해킹·유출 사건"
+   },
+   "s": {
+    "vi": "Bài tổng kết nêu các vụ tấn công có AI hỗ trợ, vụ trộm tiền mã hóa khoảng 6,3 tỷ USD nhắm vào Binance và vụ lộ hơn 150 triệu giấy phép lái xe. Riêng tiền mã hóa bị đánh cắp năm nay đạt kỷ lục 7,4 tỷ USD.",
+    "en": "The roundup covers AI-assisted attacks, a roughly $6.3 billion crypto heist at Binance and a leak of over 150 million driver's licenses. Crypto thefts hit a record $7.4 billion this year.",
+    "zh": "盘点涵盖AI辅助攻击、针对币安约63亿美元的加密货币盗窃，以及逾1.5亿份驾照信息泄露。今年加密货币被盗总额创下74亿美元纪录。",
+    "ko": "AI를 활용한 공격, 바이낸스 대상 약 63억 달러 암호화폐 탈취, 1억5천만 건 이상의 운전면허 정보 유출 등이 포함됐습니다. 올해 암호화폐 도난액은 사상 최대인 74억 달러입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "19:54",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/qualcomm-apple-android-chip-revenue-drop-2026.html",
+   "t": {
+    "vi": "Qualcomm có thể giảm 24% doanh thu chip Android và 21% từ Apple",
+    "en": "Qualcomm may see 24% drop in Android chip revenue, 21% from Apple",
+    "zh": "高通安卓芯片收入或降24%，苹果业务降21%",
+    "ko": "퀄컴, 안드로이드 칩 매출 24%·애플 매출 21% 감소 전망"
+   },
+   "s": {
+    "vi": "Theo dự báo của SemiAnalysis, doanh thu chip điện thoại Android của Qualcomm năm 2026 giảm 24% do thiếu bộ nhớ và cạnh tranh. Mảng Apple giảm 21% vì iPhone chuyển sang modem C2 tự làm.",
+    "en": "SemiAnalysis forecasts Qualcomm's Android phone chip revenue will fall 24% in 2026 due to memory shortages and competition. Its Apple business drops 21% as iPhones move to Apple's own C2 modem.",
+    "zh": "SemiAnalysis预测，受内存短缺和竞争影响，高通2026年安卓手机芯片收入将下降24%。由于iPhone改用苹果自研C2调制解调器，苹果业务下降21%。",
+    "ko": "세미애널리시스는 메모리 부족과 경쟁으로 퀄컴의 2026년 안드로이드 칩 매출이 24% 줄 것으로 내다봤습니다. 아이폰이 애플 자체 C2 모뎀으로 바뀌면서 애플 매출은 21% 감소합니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "16:40",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/over-half-of-brands-sold-less-online-in-2026-even-as-volumes-rose-20-unicommerce-12963420",
+   "t": {
+    "vi": "Ấn Độ: hơn nửa thương hiệu bán online kém đi dù sản lượng tăng 20%",
+    "en": "Over half of Indian brands sold less online in 2026 despite 20% volume growth",
+    "zh": "印度逾半品牌2026年线上销售下滑，尽管订单量增长20%",
+    "ko": "인도 브랜드 절반 이상, 물량 20% 늘었지만 온라인 매출 감소"
+   },
+   "s": {
+    "vi": "Báo cáo của Unicommerce cho thấy số đơn thương mại điện tử Ấn Độ tăng 20% nhưng hơn một nửa thương hiệu có doanh số online giảm. Giao hàng nhanh chiếm 16% số món nhưng chỉ 2% giá trị.",
+    "en": "A Unicommerce report shows Indian e-commerce volumes rose 20%, yet more than half of brands saw online sales fall. Quick commerce made up 16% of items but only 2% of value.",
+    "zh": "Unicommerce报告显示，印度电商订单量增长20%，但超过一半品牌线上销售额下降。即时零售占商品数量的16%，却仅占价值的2%。",
+    "ko": "유니커머스 보고서에 따르면 인도 전자상거래 물량은 20% 늘었지만 브랜드 절반 이상의 온라인 매출이 줄었습니다. 퀵커머스는 물량의 16%지만 금액은 2%에 그쳤습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "15:57",
+   "source": "GenK",
+   "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn",
+   "t": {
+    "vi": "Nhìn lại 2026: AI bùng nổ, nhiều tên tuổi công nghệ mất hàng trăm tỷ USD vốn hóa",
+    "en": "2026 in review: AI boom wipes hundreds of billions off tech names",
+    "zh": "回顾2026：AI爆发，多家科技公司市值蒸发数千亿美元",
+    "ko": "2026 결산: AI 붐에 유명 기술기업 시총 수천억 달러 증발"
+   },
+   "s": {
+    "vi": "Mười công ty như Adobe, Chegg, Fiverr, Upwork mất tổng cộng hơn 413 tỷ USD vốn hóa so với đỉnh. Phần lớn mức giảm tính từ đỉnh thời Covid, không chỉ do AI.",
+    "en": "Ten companies including Adobe, Chegg, Fiverr and Upwork have lost over $413 billion in combined market value from their peaks. Much of the drop dates from Covid-era highs, not just AI.",
+    "zh": "Adobe、Chegg、Fiverr、Upwork等十家公司市值较峰值合计蒸发逾4130亿美元。大部分跌幅是相对疫情时期高点，并非仅因AI。",
+    "ko": "어도비, 체그, 파이버, 업워크 등 10개 기업의 시가총액이 고점 대비 합계 4,130억 달러 넘게 줄었습니다. 하락분 상당 부분은 AI만이 아니라 코로나 시기 고점 대비입니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/12/2026",
+   "h": "12:00",
+   "source": "Modern Retail",
+   "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/",
+   "t": {
+    "vi": "TikTok Shop khẳng định uy tín trong năm 2026",
+    "en": "How TikTok Shop earned its credibility in 2026",
+    "zh": "TikTok Shop如何在2026年赢得信誉",
+    "ko": "틱톡숍, 2026년 신뢰를 얻은 방법"
+   },
+   "s": {
+    "vi": "Chi tiêu của người dùng trên TikTok Shop dự kiến đạt 123,5 tỷ USD cuối năm, gần gấp đôi năm 2025. Doanh số của người bán tại Mỹ dịp Black Friday tăng 84% so với năm trước.",
+    "en": "User spending on TikTok Shop is projected at $123.5 billion by year end, nearly double 2025. US seller sales over Black Friday and Cyber Monday rose 84% year over year.",
+    "zh": "预计TikTok Shop年底用户消费将达1235亿美元，接近2025年的两倍。黑色星期五和网络星期一期间美国商家销售额同比增长84%。",
+    "ko": "틱톡숍 사용자 지출은 연말까지 1,235억 달러로 2025년의 두 배 가까이 될 전망입니다. 블랙프라이데이·사이버먼데이 기간 미국 판매자 매출은 전년보다 84% 늘었습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "10:25",
+   "source": "AI Affairs (theo The Information)",
+   "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/",
+   "t": {
+    "vi": "Oracle vay tới 16 tỷ USD để mua chip AI tự thiết kế của OpenAI",
+    "en": "Oracle borrows up to $16 billion to buy OpenAI's custom chips",
+    "zh": "甲骨文借款至多160亿美元购买OpenAI定制芯片",
+    "ko": "오라클, 오픈AI 자체 칩 구매에 최대 160억 달러 차입"
+   },
+   "s": {
+    "vi": "Oracle vay tới 16 tỷ USD để mua chip trung tâm dữ liệu Jalapeño của OpenAI, phần lớn khoản vay do Broadcom hậu thuẫn. OpenAI dự kiến chi 600 tỷ USD cho chip và hạ tầng tới năm 2030.",
+    "en": "Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño data center chips, with Broadcom backing most of the financing. OpenAI plans to spend $600 billion on chips and infrastructure through 2030.",
+    "zh": "甲骨文借款至多160亿美元购买OpenAI的Jalapeño数据中心芯片，大部分融资由博通支持。OpenAI计划到2030年在芯片和基础设施上投入6000亿美元。",
+    "ko": "오라클은 오픈AI의 할라페뇨 데이터센터 칩을 사기 위해 최대 160억 달러를 빌리며, 자금 대부분은 브로드컴이 지원합니다. 오픈AI는 2030년까지 칩과 인프라에 6,000억 달러를 쓸 계획입니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/12/2026",
+   "h": "06:23",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nghien-cuu-khoa-hoc-so-huu-tri-tue-va-hop-tac-quoc-te-co-nhieu-dau-an-post1157410.vnp",
+   "t": {
+    "vi": "Khoa học Việt Nam 2026: công bố quốc tế tăng 21,1%",
+    "en": "Vietnam science in 2026: international publications up 21.1%",
+    "zh": "2026年越南科学：国际论文发表增长21.1%",
+    "ko": "2026년 베트남 과학: 국제 논문 21.1% 증가"
+   },
+   "s": {
+    "vi": "Năm 2026 Việt Nam có 30.598 bài báo khoa học quốc tế, tăng 21,1%. Trong 11 tháng đã cấp gần 85.000 văn bằng sở hữu công nghiệp, vượt xa kế hoạch.",
+    "en": "Vietnam had 30,598 international scientific papers in 2026, up 21.1%. Nearly 85,000 industrial property titles were granted in 11 months, far above plan.",
+    "zh": "2026年越南发表国际科学论文30598篇，增长21.1%。前11个月授予近8.5万份工业产权证书，远超计划。",
+    "ko": "베트남은 2026년 국제 학술 논문 30,598편으로 21.1% 늘었습니다. 11개월간 산업재산권 약 8만5천 건이 등록돼 계획을 크게 웃돌았습니다."
+   }
+  },
   {
    "cat": "trend",
    "d": "30/12/2026",
@@ -777,177 +948,6 @@
     "en": "Rajesh Sethi of PwC India says AI will cut costs and speed up dubbing and localization for streaming, gaming and publishing. He stresses quality and copyright safeguards, and says newsrooms must protect original journalism from AI summaries.",
     "zh": "普华永道印度的Rajesh Sethi认为，AI将降低成本，加快流媒体、游戏和出版内容的配音与本地化。他强调需把控质量和版权，并指出新闻机构必须保护原创报道免受AI摘要冲击。",
     "ko": "PwC 인도의 라제시 세티는 AI가 스트리밍, 게임, 출판 분야에서 비용을 낮추고 더빙과 현지화를 빠르게 할 것이라고 말했다. 그는 품질과 저작권 보호가 필요하며 언론사는 AI 요약으로부터 원본 기사를 지켜야 한다고 강조했다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/12/2026",
-   "h": "12:48",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/khai-mac-dien-dan-kinh-te-so-viet-nam-2026-post1157100.vnp",
-   "t": {
-    "vi": "Khai mạc Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng",
-    "en": "Vietnam Digital Economy Forum 2026 opens in Da Nang",
-    "zh": "2026年越南数字经济论坛在岘港开幕",
-    "ko": "2026 베트남 디지털경제 포럼, 다낭서 개막"
-   },
-   "s": {
-    "vi": "Diễn đàn do Bộ Khoa học và Công nghệ tổ chức, giải Make in Viet Nam 2026 nhận 194 sản phẩm, trong đó 37 sản phẩm về AI. Kinh tế số đang đóng góp 26,6% tăng trưởng và đặt mục tiêu chiếm 30% GDP.",
-    "en": "The forum, hosted by the Ministry of Science and Technology, saw 194 entries for the Make in Viet Nam 2026 award, 37 of them in AI. The digital economy now contributes 26.6% of growth and aims for 30% of GDP.",
-    "zh": "论坛由越南科技部主办，“越南制造2026”奖收到194件作品，其中37件为人工智能产品。数字经济目前贡献26.6%的增长，目标是占GDP的30%。",
-    "ko": "과학기술부가 주최한 이 포럼에서 'Make in Viet Nam 2026' 상에 194개 제품이 출품됐고 그중 37개가 AI 제품입니다. 디지털 경제는 성장의 26.6%를 차지하며 GDP 30%를 목표로 합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "12:41",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "t": {
-    "vi": "Nhà mạng Rogers của Canada báo lộ dữ liệu khách hàng lần thứ hai trong năm",
-    "en": "Canadian telecom Rogers reports its second data breach of 2026",
-    "zh": "加拿大电信巨头Rogers披露2026年第二起数据泄露",
-    "ko": "캐나다 통신사 로저스, 올해 두 번째 데이터 유출 공개"
-   },
-   "s": {
-    "vi": "Rogers phát hiện xâm nhập ngày 20/12 vào hệ thống phục vụ khách hàng internet và truyền hình, có thể lộ tên, email, địa chỉ, số điện thoại và số tài khoản. Công ty cho biết mật khẩu và thông tin tài chính không bị ảnh hưởng.",
-    "en": "Rogers detected an intrusion on December 20 into a system serving internet and TV customers, which may have exposed names, emails, addresses, phone numbers and account numbers. The company said passwords and financial data were not affected.",
-    "zh": "Rogers于12月20日发现服务互联网和电视客户的系统遭入侵，姓名、邮箱、地址、电话和账户号码可能外泄。公司表示密码和财务信息未受影响。",
-    "ko": "로저스는 12월 20일 인터넷·TV 고객용 시스템 침입을 발견했으며 이름, 이메일, 주소, 전화번호, 계정 번호가 노출됐을 수 있습니다. 회사는 비밀번호와 금융 정보는 영향을 받지 않았다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "12:27",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/meta-to-stop-whatsapp-messages-from-indian-business-accounts-not-billed-in-rupees-from-jan-1-12955773",
-   "t": {
-    "vi": "WhatsApp chặn tin nhắn từ tài khoản doanh nghiệp Ấn Độ chưa chuyển sang thanh toán bằng rupee",
-    "en": "WhatsApp to block messages from Indian business accounts not billed in rupees",
-    "zh": "WhatsApp将屏蔽未改用卢比结算的印度企业账号消息",
-    "ko": "왓츠앱, 루피 결제로 전환 안 한 인도 기업 계정 메시지 차단"
-   },
-   "s": {
-    "vi": "Meta đặt hạn 31/12 để các tài khoản WhatsApp Business đủ điều kiện ở Ấn Độ chuyển sang thanh toán bằng rupee; từ 1/1/2027, tin nhắn từ tài khoản chưa chuyển sẽ không được gửi đi. Một số doanh nghiệp đang vướng do chưa xác minh hoặc thiếu quyền quản trị.",
-    "en": "Meta set December 31 as the deadline for eligible WhatsApp Business accounts in India to switch to rupee billing; from January 1, 2027, messages from accounts that haven't switched will not be delivered. Some businesses are stuck due to pending verification or missing admin rights.",
-    "zh": "Meta规定印度符合条件的WhatsApp企业账号须在12月31日前改用卢比结算；自2027年1月1日起，未完成转换的账号消息将无法送达。一些企业因验证未完成或缺少管理员权限而卡住。",
-    "ko": "메타는 인도의 해당 왓츠앱 비즈니스 계정이 12월 31일까지 루피 결제로 바꾸도록 했으며, 2027년 1월 1일부터 전환하지 않은 계정의 메시지는 전달되지 않는다. 일부 기업은 인증 미완료나 관리자 권한 문제로 막혀 있다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "12:09",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/advertising/ascis-ai-ad-labelling-rules-take-effect-tomorrow-what-brands-need-to-know-12955726",
-   "t": {
-    "vi": "Ấn Độ bắt buộc gắn nhãn quảng cáo làm bằng AI từ 29/12",
-    "en": "India's AI ad labelling rules take effect on December 29",
-    "zh": "印度AI广告标识规定12月29日起生效",
-    "ko": "인도, 12월 29일부터 AI 광고 표시 의무화"
-   },
-   "s": {
-    "vi": "Hội đồng Tiêu chuẩn Quảng cáo Ấn Độ áp dụng quy định theo mức rủi ro: nội dung AI rủi ro cao bị cấm, rủi ro vừa phải gắn nhãn, kể cả chiến dịch đang chạy. Lời chứng thực giả, bác sĩ giả hay deepfake không có sự đồng ý vẫn bị cấm dù có gắn nhãn.",
-    "en": "The Advertising Standards Council of India applies risk-based rules: high-risk AI content is banned and medium-risk content must be labelled, including campaigns already running. Fake testimonials, fake doctors and deepfakes without consent stay banned even with a label.",
-    "zh": "印度广告标准委员会实行按风险分级的规定：高风险AI内容被禁止，中等风险内容必须标注，正在投放的广告也不例外。虚假推荐、假医生以及未经同意的深度伪造即使标注也仍被禁止。",
-    "ko": "인도 광고표준위원회는 위험도별 규정을 적용해 고위험 AI 콘텐츠는 금지하고 중위험 콘텐츠는 이미 집행 중인 캠페인도 표시해야 한다. 가짜 후기, 가짜 의사, 동의 없는 딥페이크는 표시를 해도 계속 금지된다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "10:53",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/54-lakh-content-restrictions-meity-to-question-meta-over-automated-takedowns-today-12955497",
-   "t": {
-    "vi": "Ấn Độ chất vấn Meta vì gỡ hơn 5 triệu nội dung bằng hệ thống tự động",
-    "en": "India questions Meta over automated removal of over 5 million posts",
-    "zh": "印度就自动删除逾500万条内容约谈Meta",
-    "ko": "인도, 500만 건 넘는 자동 삭제 두고 메타 조사"
-   },
-   "s": {
-    "vi": "Bộ Điện tử và CNTT Ấn Độ làm việc với Meta về hệ thống kiểm duyệt tự động trên Facebook và Instagram, sau khi số nội dung bị hạn chế nửa đầu năm 2026 tăng gấp hơn 130 lần. Nhà chức trách lo ngại hệ thống gắn cờ nhầm cả nội dung chỉnh sửa bằng AI được phép.",
-    "en": "India's IT ministry met Meta over automated moderation on Facebook and Instagram after content restrictions in the first half of 2026 rose more than 130-fold. Officials worry the systems wrongly flag permitted AI-edited content.",
-    "zh": "印度电子和信息技术部就Facebook和Instagram的自动审核约谈Meta，此前2026年上半年受限内容数量激增130多倍。官员担心系统误标了合规的AI编辑内容。",
-    "ko": "인도 전자정보기술부는 2026년 상반기 제한 콘텐츠가 130배 넘게 늘자 페이스북과 인스타그램의 자동 검열을 두고 메타와 면담했다. 당국은 시스템이 허용된 AI 편집 콘텐츠까지 잘못 걸러낸다고 우려한다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "10:51",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/facebook-thuong-em-gay-sot-cong-an-phat-canh-bao-post1906927.tpo",
-   "t": {
-    "vi": "Câu chuyện “Thương em” gây sốt, công an cảnh báo Facebook giả mạo kêu gọi ủng hộ",
-    "en": "Viral \"Thuong em\" story prompts police warning about fake Facebook donation pages",
-    "zh": "“疼爱弟弟”故事走红，警方提醒警惕冒名脸书募捐",
-    "ko": "'동생 사랑' 사연 화제…경찰, 가짜 페이스북 모금 경고"
-   },
-   "s": {
-    "vi": "Công an xã Đak Pơ, Gia Lai cảnh báo các tài khoản Facebook mạo danh nhân vật trong câu chuyện anh nuôi em ăn học đang kêu gọi quyên góp. Người dân nên kiểm tra kỹ danh tính trước khi chuyển tiền hoặc chia sẻ.",
-    "en": "Police in Dak Po commune, Gia Lai, warned that Facebook accounts impersonating people in a viral story about a brother raising his sibling are asking for donations. People should verify identities before sending money or sharing.",
-    "zh": "嘉莱省德坡乡警方提醒，有脸书账号冒充“哥哥抚养弟弟”走红故事中的人物募捐。民众在转账或分享前应仔细核实身份。",
-    "ko": "자라이성 닥포사 경찰은 형이 동생을 키운 화제의 사연 속 인물을 사칭한 페이스북 계정이 기부를 요청하고 있다고 경고했습니다. 송금이나 공유 전에 신원을 꼭 확인해야 합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "10:47",
-   "source": "GenK",
-   "url": "https://genk.vn/mau-iphone-sap-bien-mat-tai-viet-nam-16526122810333424.chn",
-   "t": {
-    "vi": "iPhone 16 Plus dần biến mất khỏi các cửa hàng tại Việt Nam",
-    "en": "iPhone 16 Plus is disappearing from stores in Vietnam",
-    "zh": "iPhone 16 Plus在越南门店逐渐消失",
-    "ko": "아이폰 16 플러스, 베트남 매장에서 사라지는 중"
-   },
-   "s": {
-    "vi": "Sau khi Apple ngừng bán iPhone 16 Plus từ tháng 9, nhiều đại lý ủy quyền như Di Động Việt, Hoàng Hà Mobile, CellphoneS đã hết hàng và không nhập thêm. Các cửa hàng gợi ý khách chuyển sang iPhone 17 hoặc iPhone Air.",
-    "en": "After Apple stopped selling the iPhone 16 Plus in September, authorized resellers such as Di Dong Viet, Hoang Ha Mobile and CellphoneS have run out and will not restock. Stores suggest the iPhone 17 or iPhone Air instead.",
-    "zh": "苹果自9月停售iPhone 16 Plus后，Di Dong Viet、Hoang Ha Mobile、CellphoneS等授权经销商已售罄且不再补货。门店建议顾客改选iPhone 17或iPhone Air。",
-    "ko": "애플이 9월 아이폰 16 플러스 판매를 중단한 뒤 디동비엣, 호앙하 모바일, 셀폰S 등 공인 판매점은 재고가 바닥나 더 들여오지 않는다. 매장들은 아이폰 17이나 아이폰 에어를 권하고 있다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/12/2026",
-   "h": "08:30",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-khoa-hoc-cong-nghe-5159008.html",
-   "t": {
-    "vi": "Năm 2026: nhiều thay đổi lớn về chính sách khoa học công nghệ tại Việt Nam",
-    "en": "2026: a year of major changes in Vietnam's science and tech policy",
-    "zh": "2026年：越南科技政策迎来多项重大变化",
-    "ko": "2026년, 베트남 과학기술 정책 큰 변화의 해"
-   },
-   "s": {
-    "vi": "Luật Trí tuệ nhân tạo có hiệu lực từ 1/3, phân loại hệ thống AI theo mức rủi ro, cùng Luật Công nghệ cao sửa đổi và Luật Chuyển đổi số. Việc xác thực thuê bao di động giúp xác minh 102 triệu số và cắt 13 triệu số, cả nước có hơn 68.000 trạm 5G.",
-    "en": "The AI Law took effect on March 1, classifying AI systems by risk level, alongside the amended High-Tech Law and the Digital Transformation Law. Mobile subscriber checks verified 102 million numbers and cut off 13 million, and the country now has over 68,000 5G base stations.",
-    "zh": "《人工智能法》自3月1日起生效，按风险等级对AI系统分类，同时还有修订后的《高新技术法》和《数字化转型法》。移动用户核验确认了1.02亿个号码并停用1300万个，全国5G基站超过6.8万个。",
-    "ko": "3월 1일 시행된 인공지능법은 AI 시스템을 위험 수준별로 분류하며, 개정 첨단기술법과 디지털전환법도 함께 시행됐다. 휴대전화 가입자 인증으로 1억 200만 개 번호가 확인되고 1,300만 개가 정지됐으며, 전국 5G 기지국은 6만 8천 개를 넘었다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/12/2026",
-   "h": "05:15",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "t": {
-    "vi": "Ông Trump cảnh báo dự luật siết xuất khẩu chip AI có thể dẫn tới xung đột lớn",
-    "en": "Trump warns Republicans the AI chip export bill could trigger a major conflict",
-    "zh": "特朗普警告共和党人：AI芯片出口法案可能引发重大冲突",
-    "ko": "트럼프, AI 칩 수출 규제법이 큰 충돌을 부를 수 있다고 공화당에 경고"
-   },
-   "s": {
-    "vi": "Theo Axios, một thông điệp gửi thay ông Trump cảnh báo các nghị sĩ Cộng hòa rằng luật kiểm soát xuất khẩu chip mới có thể khiến một cuộc tấn công vào Đài Loan là khó tránh. Dự luật đã được hai viện thông qua nhất trí và sẽ thành luật nếu không bị phủ quyết trước cuối năm.",
-    "en": "According to Axios, a message sent on Trump's behalf warned Republican lawmakers that the new chip export controls could make an attack on Taiwan inevitable. Both chambers passed the bill unanimously, and it becomes law unless vetoed before year end.",
-    "zh": "据Axios报道，一份代表特朗普发出的信息警告共和党议员，新的芯片出口管制可能使台湾遭受攻击变得不可避免。该法案已获参众两院一致通过，若年底前未被否决将成为法律。",
-    "ko": "악시오스에 따르면 트럼프를 대신해 전달된 메시지는 새 칩 수출 통제가 대만 공격을 피할 수 없게 만들 수 있다고 공화당 의원들에게 경고했다. 법안은 상하원을 만장일치로 통과했으며 연말 전 거부권이 행사되지 않으면 법이 된다."
    }
   }
  ]
