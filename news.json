@@ -2,6 +2,196 @@
  "updated": "30/12/2026",
  "items": [
   {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "17:47",
+   "source": "Grit Daily",
+   "url": "https://gritdaily.com/highlevel-ai-agents-small-business-limits/",
+   "t": {
+    "vi": "Trợ lý AI của HighLevel tự làm việc: doanh nghiệp nhỏ nên đặt giới hạn trước",
+    "en": "HighLevel's AI agents can act on their own; small businesses should set limits first",
+    "zh": "HighLevel的AI助理可自主行动，小企业应先设定限制",
+    "ko": "스스로 일하는 HighLevel AI 에이전트, 소기업은 먼저 한도를 정해야"
+   },
+   "s": {
+    "vi": "Bài bình luận trên Grit Daily cho biết trợ lý AI của nền tảng marketing HighLevel có thể ghi nhớ sở thích khách và tự hẹn ngày nhắn lại. Nền tảng yêu cầu chủ doanh nghiệp duyệt trước khi AI gửi biểu mẫu, thanh toán, đăng nội dung hay xuất dữ liệu.",
+    "en": "A Grit Daily opinion piece says HighLevel's marketing AI agents can remember customer preferences and schedule follow-ups days later. The platform requires owner approval before an agent submits forms, makes payments, publishes content or exports data.",
+    "zh": "Grit Daily评论文章称，营销平台HighLevel的AI助理能记住客户偏好，并在数天后自动跟进。平台规定，AI提交表单、付款、发布内容或导出数据前须经业主批准。",
+    "ko": "Grit Daily 칼럼에 따르면 마케팅 플랫폼 HighLevel의 AI 에이전트는 고객 선호를 기억하고 며칠 뒤 후속 연락도 예약합니다. 다만 양식 제출, 결제, 콘텐츠 게시, 데이터 내보내기 전에는 사업주 승인이 필요합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "17:46",
+   "source": "Newsy Today",
+   "url": "https://www.newsy-today.com/tcl-plans-p8m-c5m-tvs-real-qd-mini-led-2027/",
+   "t": {
+    "vi": "TCL chuẩn bị TV P8M và C5M dùng QD-Mini LED cho năm 2027",
+    "en": "TCL readies P8M and C5M QD-Mini LED TVs for 2027",
+    "zh": "TCL筹备2027年推出P8M和C5M量子点Mini LED电视",
+    "ko": "TCL, 2027년형 QD-미니 LED TV P8M·C5M 준비"
+   },
+   "s": {
+    "vi": "TCL dự kiến tung hai dòng TV QD-Mini LED tại Indonesia: P8M cỡ 43 đến 85 inch và C5M cỡ 55 đến 98 inch, quét tới 288Hz. Hãng chưa công bố ngày bán và giá.",
+    "en": "TCL plans two QD-Mini LED TV lines for Indonesia: the 43- to 85-inch P8M and the 55- to 98-inch C5M, with refresh rates up to 288Hz. Launch dates and prices have not been announced.",
+    "zh": "TCL计划在印度尼西亚推出两款量子点Mini LED电视：43至85英寸的P8M和55至98英寸的C5M，刷新率最高288Hz。上市日期和价格尚未公布。",
+    "ko": "TCL은 인도네시아에 QD-미니 LED TV 두 라인, 43~85인치 P8M과 55~98인치 C5M을 내놓을 계획이며 주사율은 최대 288Hz입니다. 출시일과 가격은 아직 발표되지 않았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/12/2026",
+   "h": "17:25",
+   "source": "VietnamPlus",
+   "url": "https://vietnamplus.vn/ba-co-quan-bao-chi-cua-thong-tan-xa-viet-nam-dat-muc-xuat-sac-ve-chuyen-doi-so-post1157537.vnp",
+   "t": {
+    "vi": "35 cơ quan báo chí đạt mức xuất sắc về chuyển đổi số năm 2026",
+    "en": "35 Vietnamese news outlets rated excellent in digital transformation for 2026",
+    "zh": "越南35家新闻机构获评2026年数字化转型优秀",
+    "ko": "베트남 언론사 35곳, 2026년 디지털 전환 '우수' 등급"
+   },
+   "s": {
+    "vi": "Tại Hội nghị báo chí toàn quốc ngày 30/12, Bộ Văn hóa, Thể thao và Du lịch xếp 35 cơ quan báo chí ở mức xuất sắc về chuyển đổi số. Trong đó có ba đơn vị của Thông tấn xã Việt Nam là VietnamPlus, Báo Tin tức và Dân tộc, Báo Thể thao và Văn hóa.",
+    "en": "At Vietnam's national press conference on December 30, the culture ministry rated 35 news outlets excellent in digital transformation. They include three Vietnam News Agency outlets: VietnamPlus, Tin tuc va Dan toc, and The thao va Van hoa.",
+    "zh": "在12月30日的越南全国新闻工作会议上，文化体育旅游部评定35家新闻机构数字化转型达到优秀。其中包括越通社旗下的VietnamPlus、《新闻与民族报》和《体育与文化报》。",
+    "ko": "12월 30일 베트남 전국 언론 회의에서 문화체육관광부는 언론사 35곳의 디지털 전환을 '우수'로 평가했습니다. 여기에는 베트남통신사 소속 VietnamPlus, 띤뜩 바 전똑, 테타오 바 반호아가 포함됩니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/12/2026",
+   "h": "15:17",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/dixon-technologies-shares-fall-after-hkc-joint-venture-termination",
+   "t": {
+    "vi": "Dixon của Ấn Độ hủy liên doanh màn hình với HKC, cổ phiếu giảm 5%",
+    "en": "India's Dixon ends its display joint venture with HKC; shares fall about 5%",
+    "zh": "印度Dixon终止与惠科的合资计划，股价下跌约5%",
+    "ko": "인도 딕슨, HKC와 합작 무산… 주가 약 5% 하락"
+   },
+   "s": {
+    "vi": "Nhà sản xuất điện tử Dixon Technologies cho biết các điều kiện của liên doanh với HKC khó hoàn tất trước hạn 31/12 nên đã chấm dứt thỏa thuận. Công ty nói việc này không ảnh hưởng tài chính, nhưng cổ phiếu vẫn giảm khoảng 5,1% trong phiên 30/12.",
+    "en": "Electronics maker Dixon Technologies ended its planned venture with HKC, saying the conditions were unlikely to be met by the December 31 deadline. It reported no financial impact, but its shares fell about 5.1% on December 30.",
+    "zh": "电子制造商Dixon Technologies表示，与惠科合资的条件难以在12月31日前满足，因此终止该计划。公司称对财务无影响，但其股价12月30日仍下跌约5.1%。",
+    "ko": "전자제품 제조사 딕슨 테크놀로지스는 HKC와의 합작 조건을 12월 31일 기한 내 충족하기 어려워 계획을 종료했다고 밝혔습니다. 재무 영향은 없다고 했지만 주가는 30일 약 5.1% 떨어졌습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "30/12/2026",
+   "h": "15:14",
+   "source": "The Tech Outlook",
+   "url": "https://www.thetechoutlook.com/new-release/software-apps/apple-announces-new-age-verification-requirements-for-apple-accounts-in-california/",
+   "t": {
+    "vi": "Apple áp dụng xác minh tuổi cho tài khoản Apple tại California",
+    "en": "Apple adds age verification for Apple Accounts in California",
+    "zh": "苹果在加州推出Apple账户年龄验证",
+    "ko": "애플, 캘리포니아에서 Apple 계정 연령 확인 도입"
+   },
+   "s": {
+    "vi": "Theo tài liệu hỗ trợ mới của Apple, người dưới 18 tuổi tạo tài khoản ở California cần cha mẹ xác nhận tuổi, trẻ dưới 13 tuổi phải dùng tài khoản trẻ em. Người lớn phải xác nhận đủ 18 tuổi mới tải được ứng dụng dành cho người lớn.",
+    "en": "Under a new Apple support document, anyone under 18 creating an Apple Account in California needs a parent to confirm their age, and children under 13 need a Child Account. Adults must confirm they are 18 or older to download 18+ apps.",
+    "zh": "根据苹果新的支持文档，在加州创建Apple账户的未满18岁用户需由家长确认年龄，13岁以下儿童须使用儿童账户。成年人须确认已满18岁才能下载18+应用。",
+    "ko": "애플의 새 지원 문서에 따르면 캘리포니아에서 계정을 만드는 18세 미만은 부모의 연령 확인이 필요하고, 13세 미만은 자녀 계정을 써야 합니다. 성인도 18세 이상임을 확인해야 성인용 앱을 내려받을 수 있습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "14:04",
+   "source": "Công Nghệ Việt",
+   "url": "https://congngheviet.com/intel-tong-ket-nam-2026-voi-tien-trinh-18a-ai-va-cot-moc-20-nam-tai-viet-nam/",
+   "t": {
+    "vi": "Intel tổng kết 2026: tiến trình 18A, AI và 20 năm tại Việt Nam",
+    "en": "Intel's 2026 recap: 18A process, AI and 20 years in Vietnam",
+    "zh": "英特尔2026年总结：18A制程、AI与在越南20周年",
+    "ko": "인텔 2026 결산: 18A 공정, AI, 베트남 진출 20년"
+   },
+   "s": {
+    "vi": "Intel cho biết tiến trình 18A đã vào sản xuất số lượng lớn trong năm 2026, mảng trung tâm dữ liệu tăng nhanh nhất 15 năm. Nhà máy Intel tại TP.HCM tròn 20 năm, theo hãng đảm nhận hơn một nửa sản lượng lắp ráp và kiểm định toàn cầu.",
+    "en": "Intel says its 18A process entered high-volume manufacturing in 2026 and its data center business grew at the fastest pace in 15 years. Its Ho Chi Minh City plant turns 20 and, according to Intel, handles over half of its global assembly and test output.",
+    "zh": "英特尔表示，18A制程已于2026年进入大规模量产，数据中心业务增速为15年来最快。其胡志明市工厂迎来20周年，据英特尔称承担了全球一半以上的封装测试产量。",
+    "ko": "인텔은 18A 공정이 2026년 대량 생산에 들어갔고 데이터센터 사업이 15년 만에 가장 빠르게 성장했다고 밝혔습니다. 호찌민시 공장은 20주년을 맞았으며 인텔에 따르면 전 세계 조립·테스트 물량의 절반 이상을 맡고 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "10:56",
+   "source": "VietTimes",
+   "url": "https://viettimes.vn/tin-nong-cong-nghe-3012-ra-mat-dien-thoai-2-man-hinh-gia-chi-hon-5-trieu-dong-post210255.html",
+   "t": {
+    "vi": "Honor ra mắt X6f có màn hình phụ, giá khoảng 5,2 triệu đồng",
+    "en": "Honor launches the X6f with a rear second screen for about $200",
+    "zh": "荣耀推出带副屏的X6f，售价约合1400元人民币",
+    "ko": "아너, 후면 보조 화면 탑재 X6f 출시… 약 20만 원대"
+   },
+   "s": {
+    "vi": "Honor mở bán X6f tại Kazakhstan với giá khoảng 5,2 triệu đồng, có màn hình phụ 2 inch phía sau. Máy dùng pin 7.000 mAh và sạc nhanh 45W.",
+    "en": "Honor has started selling the X6f in Kazakhstan for about 89,990 tenge, with a 2-inch secondary screen on the back. It packs a 7,000 mAh battery and 45W fast charging.",
+    "zh": "荣耀在哈萨克斯坦开售X6f，售价约89990坚戈，背部配有2英寸副屏。该机搭载7000毫安时电池，支持45瓦快充。",
+    "ko": "아너는 카자흐스탄에서 X6f를 약 8만9990텡게에 판매하기 시작했으며 후면에 2인치 보조 화면을 갖췄습니다. 7,000mAh 배터리와 45W 고속 충전을 지원합니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "30/12/2026",
+   "h": "10:01",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nam-2026-chuyen-doi-so-phuc-vu-thiet-thuc-nguoi-dan-doanh-nghiep-post1157447.vnp",
+   "t": {
+    "vi": "Chuyển đổi số 2026: 37 nền tảng số dùng chung quốc gia đã vận hành",
+    "en": "Vietnam's 2026 digital push: 37 national shared digital platforms now running",
+    "zh": "越南2026年数字化转型：37个国家共享数字平台已投入运行",
+    "ko": "베트남 2026 디지털 전환: 국가 공용 플랫폼 37개 가동"
+   },
+   "s": {
+    "vi": "Tính đến cuối tháng 11, 37 trên 79 nền tảng số dùng chung quốc gia đã đi vào hoạt động, 10 trên 12 cơ sở dữ liệu quốc gia trọng điểm đã kết nối Trung tâm Dữ liệu quốc gia. Chương trình hỗ trợ doanh nghiệp nhỏ và vừa chuyển đổi số đã triển khai ở 24 trên 34 tỉnh thành.",
+    "en": "By late November, 37 of 79 national shared digital platforms were running and 10 of 12 key national databases were linked to the National Data Center. A programme helping small firms go digital has reached 24 of 34 provinces.",
+    "zh": "截至11月底，79个国家共享数字平台中已有37个投入运行，12个重点国家数据库中有10个已接入国家数据中心。中小企业数字化转型支持计划已覆盖34个省市中的24个。",
+    "ko": "11월 말 기준 국가 공용 디지털 플랫폼 79개 중 37개가 가동됐고, 핵심 국가 데이터베이스 12개 중 10개가 국가데이터센터에 연결됐습니다. 중소기업 디지털 전환 지원 프로그램은 34개 성·시 중 24곳에서 시행 중입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "10:00",
+   "source": "CafeF (theo VTC News)",
+   "url": "https://cafef.vn/cong-nghe-30-12-canh-bao-ma-doc-android-co-the-doc-trom-otp-ngan-hang-188261230082929467.chn",
+   "t": {
+    "vi": "Cảnh báo mã độc Android giả ứng dụng quản lý tệp, có thể đọc trộm OTP",
+    "en": "Android malware posing as a file manager can read bank OTP messages",
+    "zh": "伪装成文件管理器的安卓恶意软件可窃读银行验证码",
+    "ko": "파일 관리자로 위장한 안드로이드 악성코드, 은행 OTP 문자 탈취 가능"
+   },
+   "s": {
+    "vi": "Mã độc CoreServices giả làm ứng dụng quản lý tệp, có thể đọc tin nhắn chứa mã OTP, theo dõi màn hình và truy cập camera. Chưa có bằng chứng công khai về việc nó đã lấy được tiền, nhưng người dùng chỉ nên cài ứng dụng từ nguồn chính thức.",
+    "en": "A remote-access trojan called CoreServices poses as a file manager and can read SMS messages including OTPs, watch the screen and use the camera. There is no public evidence yet of stolen funds, but users should install apps only from official stores.",
+    "zh": "名为CoreServices的远程控制木马伪装成文件管理器，可读取含验证码的短信、监视屏幕并调用摄像头。目前尚无公开证据显示已造成资金损失，但用户应只从官方商店安装应用。",
+    "ko": "CoreServices라는 원격 제어 트로이목마는 파일 관리자로 위장해 OTP가 담긴 문자를 읽고 화면을 엿보며 카메라에 접근할 수 있습니다. 아직 금전 피해의 공개 증거는 없지만 앱은 공식 스토어에서만 설치하는 것이 좋습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/12/2026",
+   "h": "21:43",
+   "source": "WAFF (Mỹ)",
+   "url": "https://waff.com/2026/12/29/new-meta-safety-rules-will-limit-teens-time-instagram-facebook",
+   "t": {
+    "vi": "Meta giới hạn thiếu niên dùng Instagram và Facebook 2 giờ mỗi ngày",
+    "en": "Meta to limit teens to two hours a day on Instagram and Facebook",
+    "zh": "Meta将限制青少年每天使用Instagram和Facebook不超过两小时",
+    "ko": "메타, 10대의 인스타그램·페이스북 이용 하루 2시간으로 제한"
+   },
+   "s": {
+    "vi": "Theo thỏa thuận dàn xếp với 47 bang của Mỹ, thiếu niên chỉ được dùng Instagram và Facebook tổng cộng 2 giờ mỗi ngày và bị hạn chế từ nửa đêm đến 6 giờ sáng. Các quy định này bắt đầu từ tháng 2 năm 2027.",
+    "en": "Under a settlement with 47 US states, teens will be limited to two hours a day combined on Instagram and Facebook, with restrictions from midnight to 6 a.m. The rules start in February 2027.",
+    "zh": "根据与美国47个州达成的和解，青少年每天使用Instagram和Facebook的总时长将限制在两小时内，午夜至早6点也将受限。新规将于2027年2月起实施。",
+    "ko": "미국 47개 주와의 합의에 따라 10대는 인스타그램과 페이스북을 합쳐 하루 2시간만 쓸 수 있고 자정부터 오전 6시까지 이용이 제한됩니다. 이 규정은 2027년 2월부터 시행됩니다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "30/12/2026",
    "h": "01:49",
@@ -758,196 +948,6 @@
     "en": "According to Axios, a message sent on Trump's behalf warned Republican lawmakers that the new chip export controls could make an attack on Taiwan inevitable. Both chambers passed the bill unanimously, and it becomes law unless vetoed before year end.",
     "zh": "据Axios报道，一份代表特朗普发出的信息警告共和党议员，新的芯片出口管制可能使台湾遭受攻击变得不可避免。该法案已获参众两院一致通过，若年底前未被否决将成为法律。",
     "ko": "악시오스에 따르면 트럼프를 대신해 전달된 메시지는 새 칩 수출 통제가 대만 공격을 피할 수 없게 만들 수 있다고 공화당 의원들에게 경고했다. 법안은 상하원을 만장일치로 통과했으며 연말 전 거부권이 행사되지 않으면 법이 된다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "04:14",
-   "source": "PPC Land",
-   "url": "https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/",
-   "t": {
-    "vi": "Salesforce: AI ảnh hưởng tới 77,5 tỷ USD doanh số mua sắm Cyber Week",
-    "en": "Salesforce: AI influenced $77.5 billion of Cyber Week online sales",
-    "zh": "Salesforce：AI影响了网购周775亿美元销售额",
-    "ko": "세일즈포스 \"AI가 사이버위크 매출 775억 달러에 영향\""
-   },
-   "s": {
-    "vi": "Salesforce cho biết AI và trợ lý ảo đã tác động tới 77,5 tỷ USD trong tổng 352,4 tỷ USD mua sắm trực tuyến toàn cầu dịp Cyber Week 2026, khoảng 22%. Tuy vậy, báo cáo không định nghĩa rõ thế nào là “có ảnh hưởng”.",
-    "en": "Salesforce says AI and agents influenced $77.5 billion of the $352.4 billion spent online worldwide during Cyber Week 2026, about 22%. However, the report does not clearly define what counts as influenced.",
-    "zh": "Salesforce称，AI和智能体影响了2026年网购周全球3524亿美元线上消费中的775亿美元，约占22%。不过报告并未明确界定何为受影响。",
-    "ko": "세일즈포스는 2026년 사이버위크 전 세계 온라인 지출 3,524억 달러 중 775억 달러, 약 22%가 AI와 에이전트의 영향을 받았다고 밝혔다. 다만 '영향'의 정의는 명확히 제시하지 않았다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "02:32",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-   "t": {
-    "vi": "Google thêm rào chắn để Gemini không bị dùng phá vỡ mã hóa",
-    "en": "Google adds guardrails so Gemini can't be used to break encryption",
-    "zh": "谷歌为Gemini增加防护，防止其被用于破解加密",
-    "ko": "구글, 제미나이가 암호 해독에 악용되지 않도록 안전장치 추가"
-   },
-   "s": {
-    "vi": "Google cho biết sẽ ngăn các mẫu Gemini mới nhất hỗ trợ bẻ khóa các chuẩn mã hóa phổ biến, bắt đầu từ hai mẫu Carbon và Neon, đồng thời cập nhật chính sách AI cho rõ điều cấm này. Hãng thừa nhận có thể có trường hợp từ chối nhầm nhưng nói chỉ ảnh hưởng một số ít yêu cầu rất đặc thù.",
-    "en": "Google says it will stop its newest Gemini models from helping break widely used encryption schemes, starting with the Carbon and Neon models, and has updated its AI policy to make the ban explicit. It admits some requests may be refused by mistake but says only a small number of very specific requests are affected.",
-    "zh": "谷歌表示将阻止最新的Gemini模型协助破解常用加密方案，首先从Carbon和Neon两款模型开始，并更新了AI政策明确这一禁令。谷歌承认可能出现误拒，但称只会影响少量非常特定的请求。",
-    "ko": "구글은 최신 제미나이 모델이 널리 쓰이는 암호 체계를 깨는 데 쓰이지 않도록 카본과 네온 모델부터 막고, AI 정책에도 이 금지를 명시했다고 밝혔다. 일부 요청이 잘못 거절될 수 있지만 영향은 매우 특정한 소수 요청에 그친다고 설명했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/12/2026",
-   "h": "23:54",
-   "source": "Business Insider (qua Yahoo)",
-   "url": "https://yahoo.com/news/science/articles/godfather-ai-says-industry-could-165440444.html",
-   "t": {
-    "vi": "“Cha đẻ AI” Geoffrey Hinton: năm 2027 có thể xảy ra sự cố AI cỡ Chernobyl",
-    "en": "'Godfather of AI' Geoffrey Hinton says 2027 could bring an AI Chernobyl moment",
-    "zh": "“AI教父”辛顿：2027年可能出现AI版“切尔诺贝利”事件",
-    "ko": "'AI 대부' 힌턴 \"2027년 AI판 체르노빌 사태 올 수도\""
-   },
-   "s": {
-    "vi": "Trên chương trình This Week của ABC, ông Hinton nói năm 2027 có thể xảy ra một sự cố AI nghiêm trọng, dù chưa chắc chắn. Ông dẫn ví dụ các vụ tấn công mạng dùng AI gia tăng mạnh trong năm qua.",
-    "en": "On ABC's This Week, Hinton said a serious AI incident could happen in 2027, though it is not certain. He pointed to the sharp rise in AI-powered cyberattacks over the past year.",
-    "zh": "辛顿在ABC节目《本周》中表示，2027年可能发生严重的AI事故，但并不确定。他以过去一年AI网络攻击大幅增加为例。",
-    "ko": "힌턴은 ABC '디스 위크'에서 2027년 심각한 AI 사고가 일어날 수 있지만 확실하지는 않다고 말했다. 그는 지난 1년간 급증한 AI 기반 사이버 공격을 예로 들었다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "27/12/2026",
-   "h": "20:47",
-   "source": "Creative Bloq",
-   "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
-   "t": {
-    "vi": "Năm 2026: quảng cáo làm bằng AI thành rủi ro truyền thông cho thương hiệu",
-    "en": "2026: the year AI-made ads became a PR risk for brands",
-    "zh": "2026年：AI广告成为品牌的公关风险",
-    "ko": "2026년, AI 광고가 브랜드의 홍보 리스크가 된 해"
-   },
-   "s": {
-    "vi": "Nhiều thương hiệu từng tự hào dùng AI làm quảng cáo nhưng năm nay lại gặp phản ứng trái chiều, như quảng cáo AI của Samsung hồi tháng 2. Từ điển Oxford chọn “Slopaganda” là từ của năm, còn Cambridge chọn chữ “human”.",
-    "en": "Brands that once boasted about AI-made ads faced backlash this year, such as Samsung's AI ads in February. Oxford chose 'Slopaganda' as its word of the year, while Cambridge picked 'human'.",
-    "zh": "许多曾以AI广告为荣的品牌今年遭遇反弹，例如三星2月的AI广告。牛津词典将“Slopaganda”选为年度词汇，剑桥词典则选了“human”。",
-    "ko": "AI 광고를 자랑하던 브랜드들이 올해는 반발에 부딪혔다. 2월 삼성의 AI 광고가 대표적이다. 옥스퍼드는 'Slopaganda'를, 케임브리지는 'human'을 올해의 단어로 선정했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "20:32",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
-   "t": {
-    "vi": "iOS 27.3: Siri AI giúp sắp xếp ảnh và dọn tới 1.000 email cùng lúc",
-    "en": "iOS 27.3: Siri AI can sort photos and move up to 1,000 emails at once",
-    "zh": "iOS 27.3：Siri AI可整理照片并一次处理多达1000封邮件",
-    "ko": "iOS 27.3: 시리 AI, 사진 정리와 이메일 최대 1,000통 한 번에 이동"
-   },
-   "s": {
-    "vi": "Bản cập nhật iOS 27.3 cho phép Siri sắp xếp ảnh du lịch, chuyển tối đa 1.000 email một lần, dời lịch họp và xem dữ liệu sức khỏe như giấc ngủ. Tính năng vẫn ở dạng thử nghiệm, có giới hạn mỗi ngày và chỉ chạy trên iPhone 15 Pro trở lên.",
-    "en": "The iOS 27.3 update lets Siri organize vacation photos, move up to 1,000 emails at once, reschedule meetings and check health data such as sleep. The features are still in beta, have daily limits and run only on iPhone 15 Pro and newer.",
-    "zh": "iOS 27.3更新让Siri可以整理旅行照片、一次移动多达1000封邮件、重新安排会议并查看睡眠等健康数据。这些功能仍处于测试阶段，有每日使用上限，仅支持iPhone 15 Pro及更新机型。",
-    "ko": "iOS 27.3 업데이트로 시리는 여행 사진 정리, 이메일 최대 1,000통 일괄 이동, 회의 일정 변경, 수면 등 건강 데이터 확인이 가능해졌다. 기능은 아직 베타이고 하루 사용 한도가 있으며 아이폰 15 프로 이상에서만 작동한다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "20:00",
-   "source": "Andro-News",
-   "url": "https://andro-news.com/en/weekly-news-end-of-cheap-phones-galaxy-a38-xiaomi-27-12-2026/",
-   "t": {
-    "vi": "Giá chip được dự báo tăng 20–30% đầu năm 2027, điện thoại giá rẻ khó giữ giá",
-    "en": "Chip prices tipped to rise 20–30% in early 2027, squeezing cheap phones",
-    "zh": "芯片价格预计2027年初上涨20%至30%，低价手机承压",
-    "ko": "2027년 초 칩 가격 20~30% 인상 전망, 저가폰 부담 커져"
-   },
-   "s": {
-    "vi": "Theo nguồn tin chuỗi cung ứng, giá chip có thể tăng 20–30% trong quý 1/2027, gây áp lực lên điện thoại phổ thông. Bản tin cũng nhắc Galaxy A38, A58 dự kiến pin 6.000 mAh và giá Pixel 11 tại Ấn Độ tăng khoảng 110–165 USD.",
-    "en": "A supply-chain tipster says chip prices may rise 20–30% in the first quarter of 2027, putting pressure on budget phones. The roundup also notes the Galaxy A38 and A58 are tipped for 6,000 mAh batteries and Pixel 11 prices in India rising by about $110–165.",
-    "zh": "据供应链消息，2027年第一季度芯片价格可能上涨20%至30%，给平价手机带来压力。报道还提到Galaxy A38和A58预计配备6000mAh电池，Pixel 11在印度涨价约110至165美元。",
-    "ko": "공급망 소식통에 따르면 2027년 1분기 칩 가격이 20~30% 오를 수 있어 보급형 폰에 부담이 될 전망이다. 갤럭시 A38·A58은 6,000mAh 배터리가 예상되며 인도에서 픽셀 11 가격은 약 110~165달러 올랐다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
-   "h": "16:40",
-   "source": "CafeF (theo Thời báo Ngân hàng)",
-   "url": "https://cafef.vn/nhnn-sua-doi-12-thong-tu-ve-hoat-dong-ngan-hang-188261227193252849.chn",
-   "t": {
-    "vi": "Ngân hàng Nhà nước sửa đổi cùng lúc 12 thông tư về hoạt động ngân hàng",
-    "en": "State Bank of Vietnam amends 12 banking circulars at once",
-    "zh": "越南国家银行一次性修订12项银行业务通知",
-    "ko": "베트남 중앙은행, 은행 업무 관련 통지 12건 일괄 개정"
-   },
-   "s": {
-    "vi": "Thông tư 61/2026/TT-NHNN sửa 12 thông tư về thành lập và hoạt động ngân hàng sau khi NHNN sắp xếp lại bộ máy, có hiệu lực từ 4/2/2027. Nội dung gồm tên đơn vị, tỷ lệ an toàn vốn, phân loại tài sản và việc nhà đầu tư nước ngoài mua cổ phần.",
-    "en": "Circular 61/2026 amends 12 circulars on bank establishment and operations following the central bank's restructuring, effective February 4, 2027. Changes cover unit names, capital adequacy, asset classification and foreign share purchases.",
-    "zh": "第61/2026号通知修订了12项关于银行设立和运营的通知，以配合央行机构重组，自2027年2月4日起生效。内容涉及单位名称、资本充足率、资产分类及外国投资者购股。",
-    "ko": "61/2026 통지는 중앙은행 조직 개편에 맞춰 은행 설립·운영 관련 통지 12건을 개정하며 2027년 2월 4일 시행된다. 기관 명칭, 자본적정성, 자산 분류, 외국인 지분 매입 등이 포함됐다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "27/12/2026",
-   "h": "16:35",
-   "source": "Hacked.com",
-   "url": "https://hacked.com/news/blackboard-lms-global-outage-security-incident",
-   "t": {
-    "vi": "Nền tảng học trực tuyến Blackboard sập toàn cầu sau sự cố bảo mật",
-    "en": "Blackboard learning platform suffers global outage after security incident",
-    "zh": "在线学习平台Blackboard因安全事件全球宕机",
-    "ko": "온라인 학습 플랫폼 블랙보드, 보안 사고로 전 세계 장애"
-   },
-   "s": {
-    "vi": "Hệ thống quản lý học tập Blackboard ngừng hoạt động trên toàn cầu từ ngày 26/12 và vẫn chưa khôi phục sang ngày 27/12. Công ty cho biết sự cố có thể ảnh hưởng một nhóm nhỏ khách hàng, chưa xác nhận dữ liệu học viên bị truy cập.",
-    "en": "The Blackboard learning management system went down worldwide on December 26 and was still not restored on December 27. The company says the issue may affect a small subset of customers and has not confirmed any access to student data.",
-    "zh": "Blackboard学习管理系统自12月26日起全球停摆，至27日仍未恢复。公司表示事件可能影响一小部分客户，尚未证实学生数据被访问。",
-    "ko": "블랙보드 학습관리시스템이 12월 26일부터 전 세계적으로 중단됐고 27일에도 복구되지 않았다. 회사는 일부 고객만 영향을 받을 수 있으며 학생 데이터 접근은 확인되지 않았다고 밝혔다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "27/12/2026",
-   "h": "15:50",
-   "source": "Malay Mail (qua Newswav)",
-   "url": "https://newswav.com/article/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-susp-A2612_6M9c3B",
-   "t": {
-    "vi": "Singapore: tội phạm nước ngoài dùng công cụ AI trong loạt vụ rò rỉ dữ liệu",
-    "en": "Singapore says overseas criminals used AI tools in recent data breaches",
-    "zh": "新加坡称境外犯罪分子在近期数据泄露中使用AI工具",
-    "ko": "싱가포르 \"해외 범죄자들, 최근 정보 유출에 AI 도구 사용\""
-   },
-   "s": {
-    "vi": "Cảnh sát và Cơ quan An ninh mạng Singapore cho biết kẻ tấn công dùng các bộ công cụ tấn công tự động bằng AI, liên quan vụ lộ dữ liệu khoảng 1,1 triệu người của NHG Health. Một số đối tượng đã được xác định và Singapore đang nhờ cảnh sát nước ngoài hỗ trợ.",
-    "en": "Singapore police and the Cyber Security Agency say attackers used AI-driven offensive toolkits, linked to an NHG Health breach affecting about 1.1 million people. Some suspects have been identified and foreign police are being asked to help.",
-    "zh": "新加坡警方和网络安全局表示，攻击者使用了AI驱动的自动化攻击工具，与约110万人信息外泄的NHG Health事件有关。部分嫌疑人已被确认，新加坡正寻求外国警方协助。",
-    "ko": "싱가포르 경찰과 사이버보안청은 공격자들이 AI 기반 자동 공격 도구를 사용했으며, 약 110만 명의 정보가 유출된 NHG Health 사건과 연관됐다고 밝혔다. 일부 용의자가 특정됐고 해외 경찰에 협조를 요청했다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "27/12/2026",
-   "h": "15:34",
-   "source": "Tiền Phong",
-   "url": "https://tienphong.vn/nhung-tu-ngu-nao-gay-sot-mang-xa-hoi-nam-2026-post1905964.tpo",
-   "t": {
-    "vi": "Những từ ngữ gây sốt mạng xã hội Việt năm 2026",
-    "en": "The words that went viral on Vietnamese social media in 2026",
-    "zh": "2026年越南社交媒体爆红词汇",
-    "ko": "2026년 베트남 SNS를 달군 유행어"
-   },
-   "s": {
-    "vi": "Bài viết điểm lại các từ lóng Gen Z và cụm từ bóng đá lan rộng trên mạng năm 2026. Danh sách tìm kiếm của Google gồm các từ như “lốp”, “peak”, “manifest”, “FOMO” hay “move on”.",
-    "en": "The article reviews Gen Z slang and football phrases that spread online in 2026. Google's search list includes words like 'lốp', 'peak', 'manifest', 'FOMO' and 'move on'.",
-    "zh": "文章盘点了2026年在网络上流行的Z世代俚语和足球用语。谷歌搜索榜单包括“lốp”、“peak”、“manifest”、“FOMO”和“move on”等词。",
-    "ko": "기사는 2026년 온라인에서 퍼진 Z세대 은어와 축구 용어를 정리했다. 구글 검색 목록에는 'lốp', 'peak', 'manifest', 'FOMO', 'move on' 등이 포함됐다."
    }
   }
  ]
