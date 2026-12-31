@@ -1,6 +1,63 @@
 {
- "updated": "31/12/2026",
+ "updated": "01/01/2027",
  "items": [
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "03:38",
+   "source": "PYMNTS (theo Financial Times)",
+   "url": "https://pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027",
+   "t": {
+    "vi": "Năm 2027 có thể là năm của thiết bị phần cứng AI",
+    "en": "2027 could be the year of AI hardware devices",
+    "zh": "2027年或将成为AI硬件设备之年",
+    "ko": "2027년은 AI 하드웨어 기기의 해가 될 수도"
+   },
+   "s": {
+    "vi": "Theo Financial Times, một làn sóng thiết bị AI sẽ ra mắt trong năm 2027, mở đầu tại CES ở Las Vegas. Apple được cho là sẽ tung kính thông minh, còn OpenAI chuẩn bị thiết bị tiêu dùng đầu tiên là loa di động không màn hình có camera.",
+    "en": "According to the Financial Times, a wave of AI devices is due in 2027, starting at CES in Las Vegas. Apple is expected to launch smart glasses, while OpenAI is preparing its first consumer device, a screenless portable speaker with cameras.",
+    "zh": "据《金融时报》报道，2027年将迎来一波AI设备，首先亮相拉斯维加斯CES。苹果预计推出智能眼镜，OpenAI则准备推出首款消费级设备——一款带摄像头的无屏便携音箱。",
+    "ko": "파이낸셜타임스에 따르면 2027년 라스베이거스 CES를 시작으로 AI 기기가 대거 출시된다. 애플은 스마트 안경을, 오픈AI는 카메라가 달린 화면 없는 휴대용 스피커를 첫 소비자 기기로 준비 중이다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "02:34",
+   "source": "WNYT (Mỹ)",
+   "url": "https://wnyt.com/top-stories/new-ny-laws-regulating-ai-social-media-for-kids-and-health-care-to-take-effect-in-2027/",
+   "t": {
+    "vi": "New York áp loạt luật mới về AI và mạng xã hội cho trẻ em từ năm 2027",
+    "en": "New York's new laws on AI and kids' social media take effect in 2027",
+    "zh": "纽约州2027年起实施AI及儿童社交媒体新法",
+    "ko": "뉴욕주, 2027년부터 AI·아동 SNS 관련 새 법 시행"
+   },
+   "s": {
+    "vi": "Bang New York yêu cầu các công ty AI lớn nhất phải đăng ký với bang từ 1/1/2027. Từ 25/1, đạo luật SAFE for Kids hạn chế nguồn tin theo thuật toán và thông báo ban đêm với người dùng dưới 18 tuổi nếu chưa có sự đồng ý của cha mẹ.",
+    "en": "New York requires the largest AI developers to register with the state from January 1, 2027. From January 25, the SAFE for Kids Act limits algorithmic feeds and overnight notifications for users under 18 without parental consent.",
+    "zh": "纽约州要求最大的AI开发商自2027年1月1日起向州政府登记。自1月25日起，《儿童安全法》限制未经父母同意向18岁以下用户推送算法信息流和夜间通知。",
+    "ko": "뉴욕주는 2027년 1월 1일부터 대형 AI 개발사에 주 등록을 의무화한다. 1월 25일부터는 SAFE for Kids 법에 따라 부모 동의 없이 18세 미만에게 알고리즘 피드와 야간 알림을 제공하는 것이 제한된다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "00:22",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/viettel-tammi-can-moc-30-trieu-nguoi-dung-sau-5-thang-20261231232541234.htm",
+   "t": {
+    "vi": "Ứng dụng Viettel Tammi đạt 30 triệu người dùng sau 5 tháng",
+    "en": "Viettel Tammi app reaches 30 million users in five months",
+    "zh": "Viettel Tammi应用上线5个月用户破3000万",
+    "ko": "비엣텔 탐미 앱, 출시 5개월 만에 사용자 3천만 명"
+   },
+   "s": {
+    "vi": "Viettel cho biết ứng dụng liên lạc Viettel Tammi đã có 30 triệu người dùng, hơn 20 triệu người dùng hằng tháng, khoảng 10% là thuê bao nhà mạng khác. Viettel đặt mục tiêu 50 triệu người dùng trong năm 2027.",
+    "en": "Viettel says its Viettel Tammi communication app has 30 million users, over 20 million monthly active, with about 10% from other carriers. Viettel aims for 50 million users in 2027.",
+    "zh": "Viettel表示，其通讯应用Viettel Tammi用户已达3000万，月活跃用户超2000万，约10%来自其他运营商。Viettel目标是2027年用户达5000万。",
+    "ko": "비엣텔은 통신 앱 비엣텔 탐미 사용자가 3천만 명, 월간 활성 사용자가 2천만 명을 넘었으며 약 10%가 타 통신사 가입자라고 밝혔다. 2027년 목표는 5천만 명이다."
+   }
+  },
   {
    "cat": "trend",
    "d": "31/12/2026",
@@ -37,6 +94,63 @@
     "en": "Accounts created before 28 September 2026 in 10 sectors, including social media, telecoms, e-commerce, livestream selling and affiliate marketing, must link to VNeID by 31 December; banking has until 30 June 2027. Thanh Nien says the rules do not require automatic locking, but platforms may demand verification before some features work.",
     "zh": "2026年9月28日前在社交网络、电信、电商、直播带货和联盟营销等10个领域创建的账户须在12月31日前绑定VNeID，银行业可延至2027年6月30日。据《青年报》，规定不强制自动封号，但平台可能要求验证后才能使用部分功能。",
     "ko": "2026년 9월 28일 이전에 SNS, 통신, 전자상거래, 라이브커머스, 제휴 마케팅 등 10개 분야에서 만든 계정은 12월 31일까지 VNeID와 연동해야 하며 은행은 2027년 6월 30일까지입니다. 타인니엔은 자동 잠금 의무는 없지만 플랫폼이 일부 기능 사용 전에 인증을 요구할 수 있다고 전했습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "15:45",
+   "source": "Techent (Malaysia)",
+   "url": "https://techent.tv/2026/12/31/asus-rog-explore-the-rog-lab-ces-2027-virtual-launch-event",
+   "t": {
+    "vi": "ASUS ROG hẹn ra mắt trực tuyến loạt sản phẩm mới cho CES 2027 ngày 6/1",
+    "en": "ASUS ROG sets CES 2027 virtual launch for January 6",
+    "zh": "华硕ROG定于1月6日举行CES 2027线上发布会",
+    "ko": "ASUS ROG, 1월 6일 CES 2027 온라인 발표회 예고"
+   },
+   "s": {
+    "vi": "ASUS ROG sẽ phát trực tuyến sự kiện Explore the ROG Lab lúc 10:00 sáng 6/1 giờ Việt Nam, giới thiệu card đồ họa, laptop Zephyrus, màn hình ROG Swift OLED, thiết bị XR và phụ kiện chơi game. Khu trưng bày tại Las Vegas mở từ 5 đến 8/1.",
+    "en": "ASUS ROG will stream its Explore the ROG Lab event on January 6, showing graphics cards, Zephyrus laptops, ROG Swift OLED monitors, XR gear and gaming peripherals. Its Las Vegas showrooms open from January 5 to 8.",
+    "zh": "华硕ROG将于1月6日直播Explore the ROG Lab发布会，展示显卡、Zephyrus笔记本、ROG Swift OLED显示器、XR设备和游戏外设。拉斯维加斯展厅于1月5日至8日开放。",
+    "ko": "ASUS ROG는 1월 6일 'Explore the ROG Lab' 행사를 생중계해 그래픽카드, 제피러스 노트북, ROG Swift OLED 모니터, XR 기기, 게이밍 주변기기를 공개한다. 라스베이거스 전시장은 1월 5~8일 운영된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "14:30",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/samsung-gioi-thieu-dong-man-hinh-gaming-odyssey-the-he-moi-tai-ces-2027-20261231140044133.htm",
+   "t": {
+    "vi": "Samsung sẽ trình làng màn hình gaming Odyssey thế hệ mới tại CES 2027",
+    "en": "Samsung to show new Odyssey gaming monitors at CES 2027",
+    "zh": "三星将在CES 2027展示新一代Odyssey电竞显示器",
+    "ko": "삼성, CES 2027서 차세대 오디세이 게이밍 모니터 공개"
+   },
+   "s": {
+    "vi": "Samsung sẽ giới thiệu loạt màn hình Odyssey mới tại CES 2027, gồm Neo G9 57 inch và các mẫu OLED G9, G8, G7, trong đó bản OLED G9 49 inch đạt tần số quét 360 Hz. Giá và ngày bán chưa được công bố.",
+    "en": "Samsung will show a new Odyssey monitor line at CES 2027, including the 57-inch Neo G9 and OLED G9, G8 and G7 models, with the 49-inch OLED G9 reaching 360 Hz. Prices and release dates are not yet announced.",
+    "zh": "三星将在CES 2027展示新款Odyssey显示器，包括57英寸Neo G9及OLED G9、G8、G7系列，其中49英寸OLED G9刷新率达360Hz。价格和上市日期尚未公布。",
+    "ko": "삼성은 CES 2027에서 57인치 네오 G9과 OLED G9·G8·G7 등 새 오디세이 모니터를 선보인다. 49인치 OLED G9은 360Hz 주사율을 지원하며 가격과 출시일은 미정이다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "31/12/2026",
+   "h": "14:29",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/cam-nhap-khau-dien-thoai-cu-va-cac-quy-dinh-cong-nghe-co-hieu-luc-tu-112027-185261231134232883.htm",
+   "t": {
+    "vi": "Từ 1/1/2027 cấm nhập khẩu điện thoại, máy tính đã qua sử dụng",
+    "en": "Vietnam bans imports of used phones and computers from January 1, 2027",
+    "zh": "越南自2027年1月1日起禁止进口二手手机和电脑",
+    "ko": "베트남, 2027년 1월 1일부터 중고 휴대폰·컴퓨터 수입 금지"
+   },
+   "s": {
+    "vi": "Thông tư 63/2026 của Bộ Khoa học và Công nghệ có hiệu lực từ 1/1/2027, cấm nhập khẩu điện thoại, laptop, máy tính, tivi đã qua sử dụng, trừ trường hợp phục vụ sản xuất và nghiên cứu. Cùng ngày, quy chuẩn mới cho thiết bị Wi-Fi băng tần 6 GHz cũng bắt đầu áp dụng.",
+    "en": "Circular 63/2026 from the Ministry of Science and Technology, effective January 1, 2027, bans imports of used phones, laptops, computers and TVs, with exemptions for production and research. A new standard for 6 GHz Wi-Fi devices also applies from the same day.",
+    "zh": "越南科技部第63/2026号通知自2027年1月1日起生效，禁止进口二手手机、笔记本、电脑和电视，生产和研发用途除外。同日，6GHz频段Wi-Fi设备新标准也开始实施。",
+    "ko": "베트남 과학기술부 통지 63/2026호가 2027년 1월 1일부터 시행돼 중고 휴대폰, 노트북, 컴퓨터, TV 수입이 금지된다(생산·연구용 예외). 같은 날 6GHz 대역 와이파이 기기 신규 기준도 적용된다."
    }
   },
   {
@@ -94,6 +208,44 @@
     "en": "Security firm iVerify found P7, data-stealing malware that hides its command server addresses inside logos of brands like Nike, Facebook and Telegram, seen in 90 countries and territories including Vietnam. Users are advised to update to iOS 27.3.1, or iOS 18.7.13 on older devices.",
     "zh": "安全公司iVerify发现窃密恶意软件P7将控制服务器地址藏在耐克、Facebook、Telegram等品牌标志中，已在包括越南在内的90个国家和地区出现。建议用户升级到iOS 27.3.1，旧机型升级到iOS 18.7.13。",
     "ko": "보안업체 iVerify는 나이키, 페이스북, 텔레그램 등 브랜드 로고에 제어 서버 주소를 숨기는 정보 탈취 악성코드 P7을 발견했으며, 베트남을 포함한 90개 국가·지역에서 확인됐습니다. iOS 27.3.1, 구형 기기는 iOS 18.7.13으로 업데이트가 권고됩니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "31/12/2026",
+   "h": "11:42",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/vindynamics-dua-robot-hinh-nguoi-dyno-vao-van-hanh-tai-trung-tam-thuong-mai-vincom-20261231111820872.htm",
+   "t": {
+    "vi": "Robot hình người Dyno bắt đầu làm việc tại trung tâm thương mại Vincom",
+    "en": "Humanoid robot Dyno starts work at Vincom shopping malls",
+    "zh": "人形机器人Dyno开始在Vincom商场工作",
+    "ko": "휴머노이드 로봇 다이노, 빈컴 쇼핑몰서 근무 시작"
+   },
+   "s": {
+    "vi": "VinDynamics đưa robot hình người Dyno vào tuần tra tại Vincom Mega Mall Times City và Royal City ở Hà Nội từ 31/12, phát hiện biển báo thoát hiểm bị tắt hoặc lệch để báo nhân viên. Tháng 1/2027 robot sẽ có thêm tính năng tìm trẻ lạc và chỉ đường bằng giọng nói tiếng Việt.",
+    "en": "VinDynamics began deploying its Dyno humanoid robot on December 31 to patrol Vincom Mega Mall Times City and Royal City in Hanoi, flagging exit signs that are off or tilted. In January 2027 it will add lost-child search and Vietnamese voice directions.",
+    "zh": "VinDynamics自12月31日起在河内Vincom Mega Mall Times City和Royal City部署人形机器人Dyno巡逻，发现熄灭或歪斜的安全出口标识并通知工作人员。2027年1月将新增寻找走失儿童和越南语语音导航功能。",
+    "ko": "빈다이내믹스는 12월 31일부터 하노이 빈컴 메가몰 타임스시티와 로열시티에 휴머노이드 로봇 다이노를 배치해 꺼지거나 기울어진 비상구 표지를 찾아 직원에게 알린다. 2027년 1월에는 미아 찾기와 베트남어 음성 안내 기능이 추가된다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "31/12/2026",
+   "h": "10:23",
+   "source": "ContentGrip",
+   "url": "https://contentgrip.com/creator-economy-funding-ai",
+   "t": {
+    "vi": "Vốn đầu tư vào kinh tế nhà sáng tạo nội dung tăng 37%, công cụ AI hút tiền nhất",
+    "en": "Creator economy funding rises 37%, led by AI tools",
+    "zh": "创作者经济融资增长37%，AI工具最受青睐",
+    "ko": "크리에이터 경제 투자 37% 증가, AI 도구가 주도"
+   },
+   "s": {
+    "vi": "Theo phân tích dữ liệu Crunchbase và PitchBook, vốn rót vào kinh tế nhà sáng tạo năm 2026 vượt 7 tỷ USD, tăng 37%, nhưng số công ty được đầu tư giảm khoảng một nửa. Công cụ sản xuất nội dung bằng AI chiếm hơn nửa số vốn, riêng Kling AI nhận gần 3 tỷ USD.",
+    "en": "Based on Crunchbase and PitchBook data, creator economy funding topped 7 billion dollars in 2026, up 37 percent, while the number of funded companies roughly halved. AI production tools took more than half, with Kling AI alone getting nearly 3 billion dollars.",
+    "zh": "根据Crunchbase和PitchBook数据，2026年创作者经济融资超70亿美元，增长37%，但获投公司数量约减半。AI内容制作工具占一半以上，仅可灵AI就获近30亿美元。",
+    "ko": "크런치베이스와 피치북 자료에 따르면 2026년 크리에이터 경제 투자액은 70억 달러를 넘어 37% 늘었지만 투자받은 기업 수는 절반가량 줄었다. AI 제작 도구가 절반 이상을 차지했고 클링 AI 한 곳이 약 30억 달러를 받았다."
    }
   },
   {
@@ -797,158 +949,6 @@
     "en": "Parent company Info Edge confirmed unauthorised access to Jeevansathi and Zwayam systems and is investigating whether user data was exposed. Neither platform stores payment or banking details.",
     "zh": "母公司Info Edge证实Jeevansathi和Zwayam的系统遭未授权访问，正调查用户数据是否外泄。两家平台均表示不存储支付或银行信息。",
     "ko": "모회사 인포엣지는 지반사티와 즈와얌 시스템에 무단 접근이 있었다고 확인하고 사용자 데이터 유출 여부를 조사 중입니다. 두 플랫폼은 결제·은행 정보를 저장하지 않는다고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/12/2026",
-   "h": "13:20",
-   "source": "TechNode",
-   "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
-   "t": {
-    "vi": "Robbyant của Ant Group gọi vốn gần 900 triệu USD làm “bộ não” AI cho robot",
-    "en": "Ant Group's Robbyant raises nearly $900 million for robot AI",
-    "zh": "蚂蚁集团旗下灵波科技完成近9亿美元A轮融资",
-    "ko": "앤트그룹 로비앤트, 로봇 AI 위해 약 9억 달러 유치"
-   },
-   "s": {
-    "vi": "Công ty robot Robbyant gọi được 6 tỷ nhân dân tệ trong vòng Series A với hơn 20 nhà đầu tư. Hãng phát triển mô hình AI nền tảng dùng chung cho nhiều loại robot.",
-    "en": "Robbyant raised 6 billion yuan in a Series A round with more than 20 investors. The company builds general-purpose AI foundation models for robots.",
-    "zh": "灵波科技在A轮融资中获得60亿元人民币，投资方超过20家。公司开发适用于多种机器人的通用AI基础模型。",
-    "ko": "로비앤트는 20곳 이상의 투자자로부터 시리즈A로 60억 위안을 유치했습니다. 이 회사는 다양한 로봇용 범용 AI 기반 모델을 개발합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/12/2026",
-   "h": "13:00",
-   "source": "AdExchanger",
-   "url": "https://adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals",
-   "t": {
-    "vi": "Năm 2026: ngành công nghệ quảng cáo bước vào mùa mua bán sáp nhập",
-    "en": "2026 was ad tech's big clearance year for deals",
-    "zh": "2026年广告科技迎来并购“清仓季”",
-    "ko": "2026년 애드테크 업계, 인수합병 ‘대방출’의 해"
-   },
-   "s": {
-    "vi": "Năm nay có khoảng 264 thương vụ trong mảng công nghệ quảng cáo và tiếp thị, ít hơn 11% so với năm trước nhưng nhiều thương vụ lớn. Nổi bật là Fox mua Roku và Publicis mua LiveRamp.",
-    "en": "About 264 ad tech and martech deals closed this year, 11% fewer than last year but with several big-ticket buys. Highlights include Fox buying Roku and Publicis acquiring LiveRamp.",
-    "zh": "今年广告和营销科技领域约有264笔交易，比去年减少11%，但不乏大额并购。其中包括福克斯收购Roku、阳狮收购LiveRamp。",
-    "ko": "올해 애드테크·마테크 분야 거래는 약 264건으로 전년보다 11% 줄었지만 대형 거래가 많았습니다. 폭스의 로쿠 인수, 퍼블리시스의 라이브램프 인수가 대표적입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/12/2026",
-   "h": "12:01",
-   "source": "Digiday",
-   "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026",
-   "t": {
-    "vi": "Những dấu mốc AI lớn nhất với ngành báo chí năm 2026",
-    "en": "The biggest AI moments for publishers in 2026",
-    "zh": "2026年出版业最重要的AI时刻",
-    "ko": "2026년 언론·출판업계를 뒤흔든 AI 사건들"
-   },
-   "s": {
-    "vi": "Các tòa soạn bắt đầu kiếm tiền từ việc cấp phép nội dung cho AI, như Reuters thu 19 triệu USD trong quý 3. Đồng thời họ phải đối phó với lượng truy cập giảm vì tìm kiếm bằng AI.",
-    "en": "Publishers began earning from licensing content to AI firms, with Reuters reporting 19 million dollars in the third quarter. At the same time they battled falling traffic from AI search.",
-    "zh": "出版商开始通过向AI公司授权内容获利，路透社第三季度此类收入达1900万美元。同时它们也在应对AI搜索导致的流量下滑。",
-    "ko": "언론사들은 AI 기업에 콘텐츠를 라이선스해 수익을 내기 시작했으며 로이터는 3분기에 1,900만 달러를 벌었습니다. 동시에 AI 검색으로 인한 트래픽 감소에 대응해야 했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "11:50",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/canh-giac-thu-doan-lua-dao-danh-cap-thong-tin-the-dip-cuoi-nam-post1157276.vnp",
-   "t": {
-    "vi": "Ngân hàng cảnh báo thủ đoạn đánh cắp thông tin thẻ dịp cuối năm",
-    "en": "Banks warn of card-data theft scams at year end",
-    "zh": "银行提醒年末谨防盗取银行卡信息的骗局",
-    "ko": "은행들, 연말 카드 정보 탈취 사기 경고"
-   },
-   "s": {
-    "vi": "VIB, Agribank, VPBank và MSB cảnh báo tin nhắn giả mạo ngân hàng, chiếm đoạt tài khoản mạng xã hội và mã độc đánh cắp OTP. Người dùng không nên cung cấp mã OTP hay bấm vào đường link lạ.",
-    "en": "VIB, Agribank, VPBank and MSB warn of fake bank messages, social media account takeovers and malware that steals OTP codes. Users should never share OTPs or tap unknown links.",
-    "zh": "VIB、Agribank、VPBank和MSB提醒用户警惕冒充银行的短信、社交账号被盗以及窃取OTP验证码的恶意软件。用户切勿提供OTP或点击陌生链接。",
-    "ko": "VIB, 아그리뱅크, VP뱅크, MSB는 가짜 은행 문자, SNS 계정 탈취, OTP 탈취 악성코드를 경고했습니다. OTP를 알려주거나 낯선 링크를 누르지 말아야 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/12/2026",
-   "h": "10:17",
-   "source": "Saostar",
-   "url": "https://www.saostar.vn/sac-mau-cuoc-song/mot-thu-doan-lua-dao-moi-dip-tet-vua-duoc-cong-an-ha-noi-canh-bao-202612291017596969.html",
-   "t": {
-    "vi": "Công an Hà Nội cảnh báo lừa đổi tiền mới dịp Tết trên Facebook, Zalo, TikTok",
-    "en": "Hanoi police warn of Tết new-banknote exchange scams on Facebook, Zalo and TikTok",
-    "zh": "河内警方提醒春节期间脸书、Zalo、TikTok上的换新钞骗局",
-    "ko": "하노이 경찰, 설 앞두고 페이스북·잘로·틱톡 신권 교환 사기 경고"
-   },
-   "s": {
-    "vi": "Kẻ gian rao đổi tiền mới trên mạng xã hội, yêu cầu đặt cọc 20 đến 50% rồi chặn liên lạc hoặc gửi đường link lấy mã OTP. Công an khuyên chỉ đổi tiền tại ngân hàng được cấp phép.",
-    "en": "Scammers advertise new banknotes on social media, ask for a 20 to 50 percent deposit, then block victims or send OTP-phishing links. Police advise exchanging money only at licensed banks.",
-    "zh": "骗子在社交网络上发布换新钞信息，要求先付20%至50%订金，随后拉黑受害者或发送窃取OTP的链接。警方建议只在正规银行换钱。",
-    "ko": "사기범들은 SNS에 신권 교환 광고를 올려 20~50%의 선금을 요구한 뒤 연락을 끊거나 OTP 탈취 링크를 보냅니다. 경찰은 인가된 은행에서만 환전하라고 당부했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "09:13",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/bo-khoa-hoc-va-cong-nghe-cong-bo-8-su-kien-tieu-bieu-trong-nam-2026-post1157244.vnp",
-   "t": {
-    "vi": "Bộ Khoa học và Công nghệ công bố 8 sự kiện tiêu biểu năm 2026",
-    "en": "Vietnam's science ministry names 8 landmark tech events of 2026",
-    "zh": "越南科技部公布2026年八大科技事件",
-    "ko": "베트남 과학기술부, 2026년 8대 과학기술 사건 발표"
-   },
-   "s": {
-    "vi": "Danh sách gồm chip bảo mật VGC, khởi công nhà máy chip của Viettel, 20.000 trạm 5G và Cổng dịch vụ công quốc gia mới. Các sự kiện được chọn từ 83 đề cử.",
-    "en": "The list includes the VGC security chip, Viettel's chip fab groundbreaking, 20,000 5G base stations and the new National Public Service Portal, chosen from 83 nominations.",
-    "zh": "名单包括VGC安全芯片、Viettel芯片厂动工、2万个5G基站以及新版国家公共服务门户，从83项提名中选出。",
-    "ko": "목록에는 VGC 보안 칩, 비엣텔 반도체 공장 착공, 5G 기지국 2만 곳, 새 국가 공공서비스 포털 등이 포함됐으며 83개 후보 중 선정됐습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "02:07",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan",
-   "t": {
-    "vi": "Trung Quốc phản đối các luật Mỹ siết xuất khẩu chip và AI",
-    "en": "China objects to new US laws tightening chip and AI exports",
-    "zh": "中国反对美国收紧芯片和人工智能出口的新法律",
-    "ko": "중국, 미국의 반도체·AI 수출 통제 강화법에 반발"
-   },
-   "s": {
-    "vi": "Ông Trump cho biết sẽ không ký nhưng cũng không phủ quyết ba dự luật về kiểm soát chip và AI, nên các luật này vẫn có hiệu lực. Bộ Ngoại giao Trung Quốc cảnh báo sẽ có biện pháp đáp trả nếu luật được thực thi.",
-    "en": "Mr Trump said he would neither sign nor veto three bills on chip and AI export controls, so they will still take effect. China's Foreign Ministry warned of countermeasures if the laws are enforced.",
-    "zh": "特朗普表示既不签署也不否决三项芯片和人工智能出口管制法案，因此这些法律仍将生效。中国外交部警告，如果法律付诸实施，将采取反制措施。",
-    "ko": "트럼프 대통령은 반도체·AI 수출 통제 법안 3건에 서명도 거부권도 행사하지 않겠다고 밝혀 법안은 그대로 발효됩니다. 중국 외교부는 법이 시행되면 대응 조치를 하겠다고 경고했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/12/2026",
-   "h": "00:26",
-   "source": "TIME",
-   "url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions",
-   "t": {
-    "vi": "TIME chấm điểm 5 dự đoán về AI năm 2026",
-    "en": "TIME grades its five AI predictions for 2026",
-    "zh": "《时代》周刊为2026年五项人工智能预测打分",
-    "ko": "타임지, 2026년 AI 예측 5가지 성적 매겨"
-   },
-   "s": {
-    "vi": "Dự đoán AI giúp tấn công mạng đạt điểm cao nhất, còn mua sắm bằng trợ lý AI chỉ được điểm trung bình vì lượng đơn đặt qua trợ lý vẫn nhỏ. Bạn đồng hành AI bị chấm điểm thấp nhất.",
-    "en": "The prediction that AI would power cyberattacks scored highest, while AI shopping assistants got only a middling grade because few orders went through them. AI companions received the lowest mark.",
-    "zh": "“人工智能助长网络攻击”的预测得分最高，而AI购物助手因实际下单量仍小只获得中等分数。AI陪伴应用得分最低。",
-    "ko": "AI가 사이버 공격을 키울 것이란 예측이 최고점을 받았고, AI 쇼핑 비서는 실제 주문이 적어 중간 점수에 그쳤습니다. AI 동반자 앱은 가장 낮은 점수를 받았습니다."
    }
   }
  ]
