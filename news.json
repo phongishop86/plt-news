@@ -2,6 +2,177 @@
  "updated": "31/12/2026",
  "items": [
   {
+   "cat": "trend",
+   "d": "31/12/2026",
+   "h": "16:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/grab-trien-khai-nen-tang-dao-tao-ky-nang-so-ai-cho-cong-dong-5162184.html",
+   "t": {
+    "vi": "Grab đưa nền tảng đào tạo kỹ năng số và AI GrabAcademy về Việt Nam",
+    "en": "Grab brings its GrabAcademy digital and AI skills platform to Vietnam",
+    "zh": "Grab将数字与AI技能培训平台GrabAcademy引入越南",
+    "ko": "그랩, 디지털·AI 역량 교육 플랫폼 그랩아카데미 베트남 도입"
+   },
+   "s": {
+    "vi": "Grab Việt Nam ký hợp tác với Trung tâm Phát triển thương mại điện tử của Bộ Công Thương để xây dựng GrabAcademy, gồm chuẩn kỹ năng, chứng chỉ, đào tạo diện rộng và kết nối việc làm. Nền tảng này đã đào tạo hơn 100.000 đối tác ở Singapore, Indonesia và Thái Lan.",
+    "en": "Grab Vietnam signed a deal with the trade ministry's e-commerce development centre to build GrabAcademy, covering skills standards, certification, mass training and job matching. The platform has already trained over 100,000 partners in Singapore, Indonesia and Thailand.",
+    "zh": "Grab越南与越南工贸部电子商务发展中心签约，共建GrabAcademy，涵盖技能标准、认证、大规模培训和就业对接。该平台已在新加坡、印尼和泰国培训超过10万名合作伙伴。",
+    "ko": "그랩 베트남이 산업무역부 전자상거래개발센터와 협약을 맺고 역량 기준, 인증, 대규모 교육, 일자리 연결을 포함한 그랩아카데미를 구축합니다. 이 플랫폼은 싱가포르, 인도네시아, 태국에서 이미 10만 명 넘는 파트너를 교육했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "31/12/2026",
+   "h": "15:57",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/chua-lien-ket-tai-khoan-voi-vneid-truoc-ngay-3112-co-bi-phat-khoa-tai-khoan-185261231151312081.htm",
+   "t": {
+    "vi": "Hôm nay hết hạn liên kết VNeID: tài khoản mạng xã hội chưa liên kết có bị khóa?",
+    "en": "VNeID linking deadline is today: will unlinked social media accounts be locked?",
+    "zh": "今天是VNeID绑定截止日：未绑定的社交账号会被封吗？",
+    "ko": "오늘 VNeID 연동 마감: 미연동 SNS 계정은 잠기나?"
+   },
+   "s": {
+    "vi": "Tài khoản tạo trước 28/9/2026 ở 10 lĩnh vực như mạng xã hội, viễn thông, thương mại điện tử, livestream bán hàng và affiliate phải liên kết VNeID trước 31/12; ngân hàng được đến 30/6/2027. Theo Thanh Niên, quy định không bắt buộc tự động khóa tài khoản chưa liên kết, nhưng nền tảng có thể yêu cầu xác thực trước khi dùng một số tính năng.",
+    "en": "Accounts created before 28 September 2026 in 10 sectors, including social media, telecoms, e-commerce, livestream selling and affiliate marketing, must link to VNeID by 31 December; banking has until 30 June 2027. Thanh Nien says the rules do not require automatic locking, but platforms may demand verification before some features work.",
+    "zh": "2026年9月28日前在社交网络、电信、电商、直播带货和联盟营销等10个领域创建的账户须在12月31日前绑定VNeID，银行业可延至2027年6月30日。据《青年报》，规定不强制自动封号，但平台可能要求验证后才能使用部分功能。",
+    "ko": "2026년 9월 28일 이전에 SNS, 통신, 전자상거래, 라이브커머스, 제휴 마케팅 등 10개 분야에서 만든 계정은 12월 31일까지 VNeID와 연동해야 하며 은행은 2027년 6월 30일까지입니다. 타인니엔은 자동 잠금 의무는 없지만 플랫폼이 일부 기능 사용 전에 인증을 요구할 수 있다고 전했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "31/12/2026",
+   "h": "14:13",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nam-boi-thu-cua-spacex-5162271.html",
+   "t": {
+    "vi": "Năm bội thu của SpaceX: niêm yết Nasdaq, Starlink vượt 10.000 vệ tinh",
+    "en": "SpaceX's banner year: Nasdaq listing and over 10,000 Starlink satellites",
+    "zh": "SpaceX丰收之年：登陆纳斯达克，星链卫星超1万颗",
+    "ko": "스페이스X의 풍작의 해: 나스닥 상장, 스타링크 위성 1만 기 돌파"
+   },
+   "s": {
+    "vi": "VnExpress tổng kết năm 2026 của SpaceX: lên sàn Nasdaq ngày 12/6 trong thương vụ IPO được xem là lớn nhất lịch sử, Starlink vượt 10.000 vệ tinh hoạt động và chuyến bay Starship thứ 16 bắt được tầng đẩy bằng tháp. Mảng AI đóng góp khoảng 7,5 tỷ USD trong 14,58 tỷ USD doanh thu quý III.",
+    "en": "VnExpress reviews SpaceX's 2026: a Nasdaq listing on 12 June described as the largest IPO ever, more than 10,000 active Starlink satellites, and a booster caught by the tower on Starship's 16th flight. AI brought in about $7.5 billion of $14.58 billion in third-quarter revenue.",
+    "zh": "VnExpress盘点SpaceX的2026年：6月12日登陆纳斯达克，被视为史上最大IPO；星链在轨卫星超过1万颗；星舰第16次试飞用发射塔捕获助推器。第三季度145.8亿美元营收中AI业务贡献约75亿美元。",
+    "ko": "VnExpress가 스페이스X의 2026년을 정리했습니다. 6월 12일 사상 최대 규모로 평가되는 나스닥 상장, 스타링크 위성 1만 기 이상 운용, 스타십 16차 비행의 부스터 타워 포획 등입니다. 3분기 매출 145억 8천만 달러 중 AI가 약 75억 달러를 차지했습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "31/12/2026",
+   "h": "11:57",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/ba-me-con-linh-an-trong-duong-day-ban-4-000-tai-khoan-ngan-hang-cho-toi-pham-5162220.html",
+   "t": {
+    "vi": "Ba mẹ con lĩnh án vì bán hơn 4.000 tài khoản ngân hàng cho tội phạm",
+    "en": "Mother and two daughters jailed for selling over 4,000 bank accounts to criminals",
+    "zh": "母女三人因向犯罪团伙出售4000多个银行账户获刑",
+    "ko": "은행 계좌 4천여 개를 범죄조직에 판 세 모녀 실형"
+   },
+   "s": {
+    "vi": "Tòa án TP.HCM tuyên hai chị em mỗi người 14 năm tù và người mẹ 2 năm 6 tháng tù vì mua bán trái phép thông tin tài khoản ngân hàng và rửa tiền. Đường dây đã bán, cho thuê hơn 4.000 tài khoản cho đường dây cờ bạc trực tuyến ở Campuchia, thu lợi bất chính hơn 11,5 tỷ đồng.",
+    "en": "A Ho Chi Minh City court sentenced two sisters to 14 years each and their mother to two and a half years for illegally trading bank account data and money laundering. The ring sold or rented over 4,000 accounts to an online gambling operation in Cambodia, earning more than 11.5 billion dong.",
+    "zh": "胡志明市法院以非法买卖银行账户信息和洗钱罪，判处两姐妹各14年徒刑，母亲2年6个月。该团伙向柬埔寨网络赌博集团出售或出租4000多个账户，非法获利逾115亿越南盾。",
+    "ko": "호찌민시 법원이 은행 계좌 정보 불법 거래와 자금 세탁 혐의로 두 자매에게 각각 징역 14년, 어머니에게 2년 6개월을 선고했습니다. 이들은 캄보디아 온라인 도박 조직에 계좌 4천여 개를 팔거나 빌려줘 115억 동 이상을 챙겼습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "11:50",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/hang-nghin-iphone-dinh-ma-doc-an-tren-logo-5162142.html",
+   "t": {
+    "vi": "Hàng nghìn iPhone nhiễm mã độc giấu địa chỉ máy chủ trong logo",
+    "en": "Thousands of iPhones hit by malware hiding server addresses in logos",
+    "zh": "数千部iPhone感染将服务器地址藏在标志图片中的恶意软件",
+    "ko": "서버 주소를 로고에 숨긴 악성코드, 아이폰 수천 대 감염"
+   },
+   "s": {
+    "vi": "Hãng bảo mật iVerify phát hiện mã độc đánh cắp dữ liệu P7 giấu địa chỉ máy chủ điều khiển trong logo các thương hiệu như Nike, Facebook, Telegram, đã xuất hiện ở 90 quốc gia và vùng lãnh thổ, có cả Việt Nam. Người dùng được khuyên cập nhật iOS 27.3.1, hoặc iOS 18.7.13 với máy đời cũ.",
+    "en": "Security firm iVerify found P7, data-stealing malware that hides its command server addresses inside logos of brands like Nike, Facebook and Telegram, seen in 90 countries and territories including Vietnam. Users are advised to update to iOS 27.3.1, or iOS 18.7.13 on older devices.",
+    "zh": "安全公司iVerify发现窃密恶意软件P7将控制服务器地址藏在耐克、Facebook、Telegram等品牌标志中，已在包括越南在内的90个国家和地区出现。建议用户升级到iOS 27.3.1，旧机型升级到iOS 18.7.13。",
+    "ko": "보안업체 iVerify는 나이키, 페이스북, 텔레그램 등 브랜드 로고에 제어 서버 주소를 숨기는 정보 탈취 악성코드 P7을 발견했으며, 베트남을 포함한 90개 국가·지역에서 확인됐습니다. iOS 27.3.1, 구형 기기는 iOS 18.7.13으로 업데이트가 권고됩니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "10:04",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/galaxy-unpacked-2027-date-leaks-hinting-the-s27-wont-keep-fans-waiting-like-the-s26/",
+   "t": {
+    "vi": "Lộ ngày Galaxy Unpacked 2027: Galaxy S27 có thể ra mắt 17/2",
+    "en": "Galaxy Unpacked 2027 date leaks: Galaxy S27 may launch February 17",
+    "zh": "Galaxy Unpacked 2027日期泄露：Galaxy S27或于2月17日发布",
+    "ko": "갤럭시 언팩 2027 날짜 유출: 갤럭시 S27, 2월 17일 공개 가능성"
+   },
+   "s": {
+    "vi": "Một người chuyên tiết lộ thông tin trên X cho biết Samsung sẽ tổ chức Galaxy Unpacked ngày 17/2/2027 để giới thiệu dòng Galaxy S27, sớm hơn lịch ra mắt S26 năm nay. Samsung chưa xác nhận thông tin này.",
+    "en": "A tipster on X says Samsung will hold Galaxy Unpacked on February 17, 2027 to unveil the Galaxy S27 series, earlier than this year's S26 launch. Samsung has not confirmed the date.",
+    "zh": "一名X平台爆料人称，三星将于2027年2月17日举办Galaxy Unpacked发布Galaxy S27系列，早于今年S26的发布时间。三星尚未证实。",
+    "ko": "X의 한 정보 유출자는 삼성이 2027년 2월 17일 갤럭시 언팩을 열고 갤럭시 S27 시리즈를 공개한다고 전했습니다. 올해 S26보다 이른 일정이며 삼성은 아직 확인하지 않았습니다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "31/12/2026",
+   "h": "08:15",
+   "source": "CafeF",
+   "url": "https://cafef.vn/viettel-thu-nghiem-thanh-cong-may-bay-truc-thang-vt-h1-188261231073852972.chn",
+   "t": {
+    "vi": "Trực thăng VT-H1 do Viettel chế tạo bay thử thành công lần đầu",
+    "en": "Viettel-built VT-H1 helicopter completes its first test flight",
+    "zh": "Viettel自主研制的VT-H1直升机首飞成功",
+    "ko": "비엣텔이 만든 VT-H1 헬기 첫 시험비행 성공"
+   },
+   "s": {
+    "vi": "Sáng 30/12, trực thăng VT-H1 do Trung tâm Công nghệ hàng không của Viettel phát triển đã bay thử lần đầu, chuyển dự án từ thử nghiệm mặt đất sang thử nghiệm bay. Thứ trưởng Bộ Quốc phòng Phạm Hoài Nam yêu cầu đánh giá kỹ chuyến bay và hoàn thiện thiết kế trước các lần thử tiếp theo.",
+    "en": "On the morning of 30 December, the VT-H1 helicopter developed by Viettel's aviation technology centre made its first flight, moving the project from ground tests to flight tests. Deputy Defence Minister Pham Hoai Nam asked for a thorough review and design improvements before further tests.",
+    "zh": "12月30日上午，Viettel航空技术中心研制的VT-H1直升机完成首飞，项目由地面测试转入飞行测试阶段。越南国防部副部长范怀南要求全面评估本次飞行并完善设计后再安排后续试飞。",
+    "ko": "12월 30일 오전 비엣텔 항공기술센터가 개발한 VT-H1 헬기가 첫 비행에 성공해 지상 시험에서 비행 시험 단계로 넘어갔습니다. 팜호아이남 국방차관은 비행을 꼼꼼히 평가하고 설계를 보완한 뒤 다음 시험을 진행하라고 주문했습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "31/12/2026",
+   "h": "07:21",
+   "source": "Reuters (qua The Star)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law",
+   "t": {
+    "vi": "Tòa Mỹ bác yêu cầu của Google, Meta, TikTok chặn luật mạng xã hội cho trẻ ở California",
+    "en": "US judge rejects Google, Meta and TikTok bid to block California youth social media law",
+    "zh": "美国法官驳回谷歌、Meta、TikTok阻止加州青少年社交媒体法的请求",
+    "ko": "미국 법원, 구글·메타·틱톡의 캘리포니아 청소년 SNS법 차단 요청 기각"
+   },
+   "s": {
+    "vi": "Thẩm phán liên bang Edward Davila từ chối chặn luật AB 1709 của California, luật hạn chế các tính năng khiến trẻ dưới 16 tuổi dùng mạng xã hội quá mức, và luật có hiệu lực từ thứ Sáu. Google và Meta cho biết sẽ kháng cáo.",
+    "en": "Federal judge Edward Davila refused to block California's AB 1709, which limits features that can drive compulsive social media use by children under 16, letting it take effect on Friday. Google and Meta plan to appeal.",
+    "zh": "联邦法官爱德华·达维拉拒绝阻止加州AB 1709法案生效，该法限制可能使16岁以下儿童沉迷社交媒体的功能，将于周五生效。谷歌和Meta表示将上诉。",
+    "ko": "에드워드 다빌라 연방판사가 16세 미만 아동의 SNS 과몰입을 유발할 수 있는 기능을 제한하는 캘리포니아 AB 1709 법의 시행 중지를 거부해 법이 금요일부터 시행됩니다. 구글과 메타는 항소할 계획입니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "31/12/2026",
+   "h": "06:04",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+   "t": {
+    "vi": "CES 2027: các hãng TV đua nhau giới thiệu công nghệ Micro RGB",
+    "en": "CES 2027: TV makers race to show off Micro RGB technology",
+    "zh": "CES 2027：电视厂商竞相推出Micro RGB技术",
+    "ko": "CES 2027: TV 업체들, 마이크로 RGB 기술 경쟁"
+   },
+   "s": {
+    "vi": "Trước thềm CES 2027 khai mạc ngày 6/1, LG công bố TV Micro RGB 116 inch tần số quét tới 180Hz, còn Hisense, TCL và Samsung Display cũng hé lộ màn hình mới, trong đó có tấm QD-OLED 83 inch sáng tới 5.200 nit. Micro RGB đang là xu hướng chính của năm.",
+    "en": "Ahead of CES 2027 opening on 6 January, LG announced a 116-inch Micro RGB TV with up to 180Hz refresh, while Hisense, TCL and Samsung Display teased new screens, including an 83-inch QD-OLED panel reaching 5,200 nits. Micro RGB is the big theme this year.",
+    "zh": "在1月6日开幕的CES 2027前夕，LG发布116英寸、刷新率最高180Hz的Micro RGB电视，海信、TCL和三星显示也预告新屏幕，其中包括亮度达5200尼特的83英寸QD-OLED面板。Micro RGB成为今年的主旋律。",
+    "ko": "1월 6일 개막하는 CES 2027을 앞두고 LG는 최대 180Hz 주사율의 116인치 마이크로 RGB TV를 발표했고, 하이센스, TCL, 삼성디스플레이도 5,200니트 밝기의 83인치 QD-OLED 패널 등 신제품을 예고했습니다. 마이크로 RGB가 올해의 핵심 흐름입니다."
+   }
+  },
+  {
    "cat": "social",
    "d": "31/12/2026",
    "h": "05:26",
@@ -59,6 +230,44 @@
    }
   },
   {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "21:35",
+   "source": "Brand Innovators",
+   "url": "https://brand-innovators.com/marketers-expect-to-shift-ai-conversation-from-possibilities-to-real-world-impact-at-ces-2027/",
+   "t": {
+    "vi": "Giới marketing kỳ vọng CES 2027 bàn về hiệu quả thực của AI",
+    "en": "Marketers expect CES 2027 to focus on AI's real-world impact",
+    "zh": "营销人士期待CES 2027聚焦AI的实际成效",
+    "ko": "마케터들, CES 2027에서 AI의 실질적 성과 논의 기대"
+   },
+   "s": {
+    "vi": "Trước CES 2027, lãnh đạo marketing của Yahoo và Lenovo cho rằng câu chuyện AI sẽ chuyển từ những khả năng hứa hẹn sang kết quả đo được trong kinh doanh. Sự kiện có bài phát biểu của lãnh đạo Waymo, Lenovo, Qualcomm và WPP.",
+    "en": "Ahead of CES 2027, marketing chiefs at Yahoo and Lenovo say the AI conversation will shift from promise to measurable business results. The show features keynotes from the heads of Waymo, Lenovo, Qualcomm and WPP.",
+    "zh": "CES 2027前夕，雅虎和联想的营销负责人表示，AI话题将从前景描绘转向可衡量的商业成果。本届展会有Waymo、联想、高通和WPP掌门人的主题演讲。",
+    "ko": "CES 2027을 앞두고 야후와 레노버의 마케팅 책임자들은 AI 논의가 가능성에서 측정 가능한 사업 성과로 옮겨갈 것이라고 말했습니다. 행사에는 웨이모, 레노버, 퀄컴, WPP 수장들의 기조연설이 예정돼 있습니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "20:54",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report",
+   "t": {
+    "vi": "Apple chấp nhận trả Samsung giá chip nhớ di động cao hơn khoảng 30%",
+    "en": "Apple agrees to pay Samsung about 30% more for mobile memory chips",
+    "zh": "苹果同意向三星支付高出约30%的移动内存芯片价格",
+    "ko": "애플, 삼성 모바일 메모리 칩에 약 30% 더 지불하기로"
+   },
+   "s": {
+    "vi": "Theo báo Seoul Economic Daily dẫn hãng nghiên cứu Sigmaintell, Apple đồng ý trả Samsung giá DRAM di động cao hơn khoảng 30% khi nguồn cung khan hiếm do các hãng chip dồn sức cho bộ nhớ máy chủ AI. Giá chip nhớ điện thoại được dự báo còn tăng sang năm 2027.",
+    "en": "Citing research firm Sigmaintell, the Seoul Economic Daily reports Apple agreed to pay Samsung about 30% more for mobile DRAM as chipmakers shift capacity to AI server memory. Phone memory prices are expected to keep rising into 2027.",
+    "zh": "据《首尔经济日报》援引研究机构Sigmaintell报道，由于芯片厂商将产能转向AI服务器内存，苹果同意向三星支付高出约30%的移动DRAM价格。手机内存价格预计将持续上涨至2027年。",
+    "ko": "서울경제는 시장조사업체 시그마인텔을 인용해 반도체 업체들이 AI 서버 메모리로 생산을 돌리면서 애플이 삼성에 모바일 D램 가격을 약 30% 더 지불하기로 했다고 보도했습니다. 스마트폰 메모리 가격은 2027년까지 오를 전망입니다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "30/12/2026",
    "h": "19:54",
@@ -75,101 +284,6 @@
     "en": "SemiAnalysis forecasts Qualcomm's Android phone chip revenue will fall 24% in 2026 due to memory shortages and competition. Its Apple business drops 21% as iPhones move to Apple's own C2 modem.",
     "zh": "SemiAnalysis预测，受内存短缺和竞争影响，高通2026年安卓手机芯片收入将下降24%。由于iPhone改用苹果自研C2调制解调器，苹果业务下降21%。",
     "ko": "세미애널리시스는 메모리 부족과 경쟁으로 퀄컴의 2026년 안드로이드 칩 매출이 24% 줄 것으로 내다봤습니다. 아이폰이 애플 자체 C2 모뎀으로 바뀌면서 애플 매출은 21% 감소합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "16:40",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/over-half-of-brands-sold-less-online-in-2026-even-as-volumes-rose-20-unicommerce-12963420",
-   "t": {
-    "vi": "Ấn Độ: hơn nửa thương hiệu bán online kém đi dù sản lượng tăng 20%",
-    "en": "Over half of Indian brands sold less online in 2026 despite 20% volume growth",
-    "zh": "印度逾半品牌2026年线上销售下滑，尽管订单量增长20%",
-    "ko": "인도 브랜드 절반 이상, 물량 20% 늘었지만 온라인 매출 감소"
-   },
-   "s": {
-    "vi": "Báo cáo của Unicommerce cho thấy số đơn thương mại điện tử Ấn Độ tăng 20% nhưng hơn một nửa thương hiệu có doanh số online giảm. Giao hàng nhanh chiếm 16% số món nhưng chỉ 2% giá trị.",
-    "en": "A Unicommerce report shows Indian e-commerce volumes rose 20%, yet more than half of brands saw online sales fall. Quick commerce made up 16% of items but only 2% of value.",
-    "zh": "Unicommerce报告显示，印度电商订单量增长20%，但超过一半品牌线上销售额下降。即时零售占商品数量的16%，却仅占价值的2%。",
-    "ko": "유니커머스 보고서에 따르면 인도 전자상거래 물량은 20% 늘었지만 브랜드 절반 이상의 온라인 매출이 줄었습니다. 퀵커머스는 물량의 16%지만 금액은 2%에 그쳤습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "15:57",
-   "source": "GenK",
-   "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn",
-   "t": {
-    "vi": "Nhìn lại 2026: AI bùng nổ, nhiều tên tuổi công nghệ mất hàng trăm tỷ USD vốn hóa",
-    "en": "2026 in review: AI boom wipes hundreds of billions off tech names",
-    "zh": "回顾2026：AI爆发，多家科技公司市值蒸发数千亿美元",
-    "ko": "2026 결산: AI 붐에 유명 기술기업 시총 수천억 달러 증발"
-   },
-   "s": {
-    "vi": "Mười công ty như Adobe, Chegg, Fiverr, Upwork mất tổng cộng hơn 413 tỷ USD vốn hóa so với đỉnh. Phần lớn mức giảm tính từ đỉnh thời Covid, không chỉ do AI.",
-    "en": "Ten companies including Adobe, Chegg, Fiverr and Upwork have lost over $413 billion in combined market value from their peaks. Much of the drop dates from Covid-era highs, not just AI.",
-    "zh": "Adobe、Chegg、Fiverr、Upwork等十家公司市值较峰值合计蒸发逾4130亿美元。大部分跌幅是相对疫情时期高点，并非仅因AI。",
-    "ko": "어도비, 체그, 파이버, 업워크 등 10개 기업의 시가총액이 고점 대비 합계 4,130억 달러 넘게 줄었습니다. 하락분 상당 부분은 AI만이 아니라 코로나 시기 고점 대비입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/12/2026",
-   "h": "12:00",
-   "source": "Modern Retail",
-   "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/",
-   "t": {
-    "vi": "TikTok Shop khẳng định uy tín trong năm 2026",
-    "en": "How TikTok Shop earned its credibility in 2026",
-    "zh": "TikTok Shop如何在2026年赢得信誉",
-    "ko": "틱톡숍, 2026년 신뢰를 얻은 방법"
-   },
-   "s": {
-    "vi": "Chi tiêu của người dùng trên TikTok Shop dự kiến đạt 123,5 tỷ USD cuối năm, gần gấp đôi năm 2025. Doanh số của người bán tại Mỹ dịp Black Friday tăng 84% so với năm trước.",
-    "en": "User spending on TikTok Shop is projected at $123.5 billion by year end, nearly double 2025. US seller sales over Black Friday and Cyber Monday rose 84% year over year.",
-    "zh": "预计TikTok Shop年底用户消费将达1235亿美元，接近2025年的两倍。黑色星期五和网络星期一期间美国商家销售额同比增长84%。",
-    "ko": "틱톡숍 사용자 지출은 연말까지 1,235억 달러로 2025년의 두 배 가까이 될 전망입니다. 블랙프라이데이·사이버먼데이 기간 미국 판매자 매출은 전년보다 84% 늘었습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "10:25",
-   "source": "AI Affairs (theo The Information)",
-   "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/",
-   "t": {
-    "vi": "Oracle vay tới 16 tỷ USD để mua chip AI tự thiết kế của OpenAI",
-    "en": "Oracle borrows up to $16 billion to buy OpenAI's custom chips",
-    "zh": "甲骨文借款至多160亿美元购买OpenAI定制芯片",
-    "ko": "오라클, 오픈AI 자체 칩 구매에 최대 160억 달러 차입"
-   },
-   "s": {
-    "vi": "Oracle vay tới 16 tỷ USD để mua chip trung tâm dữ liệu Jalapeño của OpenAI, phần lớn khoản vay do Broadcom hậu thuẫn. OpenAI dự kiến chi 600 tỷ USD cho chip và hạ tầng tới năm 2030.",
-    "en": "Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño data center chips, with Broadcom backing most of the financing. OpenAI plans to spend $600 billion on chips and infrastructure through 2030.",
-    "zh": "甲骨文借款至多160亿美元购买OpenAI的Jalapeño数据中心芯片，大部分融资由博通支持。OpenAI计划到2030年在芯片和基础设施上投入6000亿美元。",
-    "ko": "오라클은 오픈AI의 할라페뇨 데이터센터 칩을 사기 위해 최대 160억 달러를 빌리며, 자금 대부분은 브로드컴이 지원합니다. 오픈AI는 2030년까지 칩과 인프라에 6,000억 달러를 쓸 계획입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/12/2026",
-   "h": "06:23",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nghien-cuu-khoa-hoc-so-huu-tri-tue-va-hop-tac-quoc-te-co-nhieu-dau-an-post1157410.vnp",
-   "t": {
-    "vi": "Khoa học Việt Nam 2026: công bố quốc tế tăng 21,1%",
-    "en": "Vietnam science in 2026: international publications up 21.1%",
-    "zh": "2026年越南科学：国际论文发表增长21.1%",
-    "ko": "2026년 베트남 과학: 국제 논문 21.1% 증가"
-   },
-   "s": {
-    "vi": "Năm 2026 Việt Nam có 30.598 bài báo khoa học quốc tế, tăng 21,1%. Trong 11 tháng đã cấp gần 85.000 văn bằng sở hữu công nghiệp, vượt xa kế hoạch.",
-    "en": "Vietnam had 30,598 international scientific papers in 2026, up 21.1%. Nearly 85,000 industrial property titles were granted in 11 months, far above plan.",
-    "zh": "2026年越南发表国际科学论文30598篇，增长21.1%。前11个月授予近8.5万份工业产权证书，远超计划。",
-    "ko": "베트남은 2026년 국제 학술 논문 30,598편으로 21.1% 늘었습니다. 11개월간 산업재산권 약 8만5천 건이 등록돼 계획을 크게 웃돌았습니다."
    }
   },
   {
@@ -230,6 +344,44 @@
    }
   },
   {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "16:40",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/over-half-of-brands-sold-less-online-in-2026-even-as-volumes-rose-20-unicommerce-12963420",
+   "t": {
+    "vi": "Ấn Độ: hơn nửa thương hiệu bán online kém đi dù sản lượng tăng 20%",
+    "en": "Over half of Indian brands sold less online in 2026 despite 20% volume growth",
+    "zh": "印度逾半品牌2026年线上销售下滑，尽管订单量增长20%",
+    "ko": "인도 브랜드 절반 이상, 물량 20% 늘었지만 온라인 매출 감소"
+   },
+   "s": {
+    "vi": "Báo cáo của Unicommerce cho thấy số đơn thương mại điện tử Ấn Độ tăng 20% nhưng hơn một nửa thương hiệu có doanh số online giảm. Giao hàng nhanh chiếm 16% số món nhưng chỉ 2% giá trị.",
+    "en": "A Unicommerce report shows Indian e-commerce volumes rose 20%, yet more than half of brands saw online sales fall. Quick commerce made up 16% of items but only 2% of value.",
+    "zh": "Unicommerce报告显示，印度电商订单量增长20%，但超过一半品牌线上销售额下降。即时零售占商品数量的16%，却仅占价值的2%。",
+    "ko": "유니커머스 보고서에 따르면 인도 전자상거래 물량은 20% 늘었지만 브랜드 절반 이상의 온라인 매출이 줄었습니다. 퀵커머스는 물량의 16%지만 금액은 2%에 그쳤습니다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "30/12/2026",
+   "h": "15:57",
+   "source": "GenK",
+   "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn",
+   "t": {
+    "vi": "Nhìn lại 2026: AI bùng nổ, nhiều tên tuổi công nghệ mất hàng trăm tỷ USD vốn hóa",
+    "en": "2026 in review: AI boom wipes hundreds of billions off tech names",
+    "zh": "回顾2026：AI爆发，多家科技公司市值蒸发数千亿美元",
+    "ko": "2026 결산: AI 붐에 유명 기술기업 시총 수천억 달러 증발"
+   },
+   "s": {
+    "vi": "Mười công ty như Adobe, Chegg, Fiverr, Upwork mất tổng cộng hơn 413 tỷ USD vốn hóa so với đỉnh. Phần lớn mức giảm tính từ đỉnh thời Covid, không chỉ do AI.",
+    "en": "Ten companies including Adobe, Chegg, Fiverr and Upwork have lost over $413 billion in combined market value from their peaks. Much of the drop dates from Covid-era highs, not just AI.",
+    "zh": "Adobe、Chegg、Fiverr、Upwork等十家公司市值较峰值合计蒸发逾4130亿美元。大部分跌幅是相对疫情时期高点，并非仅因AI。",
+    "ko": "어도비, 체그, 파이버, 업워크 등 10개 기업의 시가총액이 고점 대비 합계 4,130억 달러 넘게 줄었습니다. 하락분 상당 부분은 AI만이 아니라 코로나 시기 고점 대비입니다."
+   }
+  },
+  {
    "cat": "news",
    "d": "30/12/2026",
    "h": "15:17",
@@ -287,6 +439,25 @@
    }
   },
   {
+   "cat": "social",
+   "d": "30/12/2026",
+   "h": "12:00",
+   "source": "Modern Retail",
+   "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/",
+   "t": {
+    "vi": "TikTok Shop khẳng định uy tín trong năm 2026",
+    "en": "How TikTok Shop earned its credibility in 2026",
+    "zh": "TikTok Shop如何在2026年赢得信誉",
+    "ko": "틱톡숍, 2026년 신뢰를 얻은 방법"
+   },
+   "s": {
+    "vi": "Chi tiêu của người dùng trên TikTok Shop dự kiến đạt 123,5 tỷ USD cuối năm, gần gấp đôi năm 2025. Doanh số của người bán tại Mỹ dịp Black Friday tăng 84% so với năm trước.",
+    "en": "User spending on TikTok Shop is projected at $123.5 billion by year end, nearly double 2025. US seller sales over Black Friday and Cyber Monday rose 84% year over year.",
+    "zh": "预计TikTok Shop年底用户消费将达1235亿美元，接近2025年的两倍。黑色星期五和网络星期一期间美国商家销售额同比增长84%。",
+    "ko": "틱톡숍 사용자 지출은 연말까지 1,235억 달러로 2025년의 두 배 가까이 될 전망입니다. 블랙프라이데이·사이버먼데이 기간 미국 판매자 매출은 전년보다 84% 늘었습니다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "30/12/2026",
    "h": "10:56",
@@ -303,6 +474,25 @@
     "en": "Honor has started selling the X6f in Kazakhstan for about 89,990 tenge, with a 2-inch secondary screen on the back. It packs a 7,000 mAh battery and 45W fast charging.",
     "zh": "荣耀在哈萨克斯坦开售X6f，售价约89990坚戈，背部配有2英寸副屏。该机搭载7000毫安时电池，支持45瓦快充。",
     "ko": "아너는 카자흐스탄에서 X6f를 약 8만9990텡게에 판매하기 시작했으며 후면에 2인치 보조 화면을 갖췄습니다. 7,000mAh 배터리와 45W 고속 충전을 지원합니다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "30/12/2026",
+   "h": "10:25",
+   "source": "AI Affairs (theo The Information)",
+   "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/",
+   "t": {
+    "vi": "Oracle vay tới 16 tỷ USD để mua chip AI tự thiết kế của OpenAI",
+    "en": "Oracle borrows up to $16 billion to buy OpenAI's custom chips",
+    "zh": "甲骨文借款至多160亿美元购买OpenAI定制芯片",
+    "ko": "오라클, 오픈AI 자체 칩 구매에 최대 160억 달러 차입"
+   },
+   "s": {
+    "vi": "Oracle vay tới 16 tỷ USD để mua chip trung tâm dữ liệu Jalapeño của OpenAI, phần lớn khoản vay do Broadcom hậu thuẫn. OpenAI dự kiến chi 600 tỷ USD cho chip và hạ tầng tới năm 2030.",
+    "en": "Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño data center chips, with Broadcom backing most of the financing. OpenAI plans to spend $600 billion on chips and infrastructure through 2030.",
+    "zh": "甲骨文借款至多160亿美元购买OpenAI的Jalapeño数据中心芯片，大部分融资由博通支持。OpenAI计划到2030年在芯片和基础设施上投入6000亿美元。",
+    "ko": "오라클은 오픈AI의 할라페뇨 데이터센터 칩을 사기 위해 최대 160억 달러를 빌리며, 자금 대부분은 브로드컴이 지원합니다. 오픈AI는 2030년까지 칩과 인프라에 6,000억 달러를 쓸 계획입니다."
    }
   },
   {
@@ -344,22 +534,22 @@
    }
   },
   {
-   "cat": "social",
-   "d": "29/12/2026",
-   "h": "21:43",
-   "source": "WAFF (Mỹ)",
-   "url": "https://waff.com/2026/12/29/new-meta-safety-rules-will-limit-teens-time-instagram-facebook",
+   "cat": "news",
+   "d": "30/12/2026",
+   "h": "06:23",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nghien-cuu-khoa-hoc-so-huu-tri-tue-va-hop-tac-quoc-te-co-nhieu-dau-an-post1157410.vnp",
    "t": {
-    "vi": "Meta giới hạn thiếu niên dùng Instagram và Facebook 2 giờ mỗi ngày",
-    "en": "Meta to limit teens to two hours a day on Instagram and Facebook",
-    "zh": "Meta将限制青少年每天使用Instagram和Facebook不超过两小时",
-    "ko": "메타, 10대의 인스타그램·페이스북 이용 하루 2시간으로 제한"
+    "vi": "Khoa học Việt Nam 2026: công bố quốc tế tăng 21,1%",
+    "en": "Vietnam science in 2026: international publications up 21.1%",
+    "zh": "2026年越南科学：国际论文发表增长21.1%",
+    "ko": "2026년 베트남 과학: 국제 논문 21.1% 증가"
    },
    "s": {
-    "vi": "Theo thỏa thuận dàn xếp với 47 bang của Mỹ, thiếu niên chỉ được dùng Instagram và Facebook tổng cộng 2 giờ mỗi ngày và bị hạn chế từ nửa đêm đến 6 giờ sáng. Các quy định này bắt đầu từ tháng 2 năm 2027.",
-    "en": "Under a settlement with 47 US states, teens will be limited to two hours a day combined on Instagram and Facebook, with restrictions from midnight to 6 a.m. The rules start in February 2027.",
-    "zh": "根据与美国47个州达成的和解，青少年每天使用Instagram和Facebook的总时长将限制在两小时内，午夜至早6点也将受限。新规将于2027年2月起实施。",
-    "ko": "미국 47개 주와의 합의에 따라 10대는 인스타그램과 페이스북을 합쳐 하루 2시간만 쓸 수 있고 자정부터 오전 6시까지 이용이 제한됩니다. 이 규정은 2027년 2월부터 시행됩니다."
+    "vi": "Năm 2026 Việt Nam có 30.598 bài báo khoa học quốc tế, tăng 21,1%. Trong 11 tháng đã cấp gần 85.000 văn bằng sở hữu công nghiệp, vượt xa kế hoạch.",
+    "en": "Vietnam had 30,598 international scientific papers in 2026, up 21.1%. Nearly 85,000 industrial property titles were granted in 11 months, far above plan.",
+    "zh": "2026年越南发表国际科学论文30598篇，增长21.1%。前11个月授予近8.5万份工业产权证书，远超计划。",
+    "ko": "베트남은 2026년 국제 학술 논문 30,598편으로 21.1% 늘었습니다. 11개월간 산업재산권 약 8만5천 건이 등록돼 계획을 크게 웃돌았습니다."
    }
   },
   {
@@ -436,6 +626,25 @@
     "en": "The attacker used an employee's credential to reach a cloud testing environment over Christmas. Google says it sees no sign that customer data was accessed and is working with law enforcement.",
     "zh": "攻击者在圣诞期间利用一名员工的登录凭证进入云端测试环境。谷歌表示未发现客户数据被访问的迹象，正与执法部门合作。",
     "ko": "공격자는 성탄절 연휴에 직원의 로그인 정보를 이용해 클라우드 테스트 환경에 접근했습니다. 구글은 고객 데이터 접근 흔적은 없으며 수사 당국과 협력 중이라고 밝혔습니다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "29/12/2026",
+   "h": "21:43",
+   "source": "WAFF (Mỹ)",
+   "url": "https://waff.com/2026/12/29/new-meta-safety-rules-will-limit-teens-time-instagram-facebook",
+   "t": {
+    "vi": "Meta giới hạn thiếu niên dùng Instagram và Facebook 2 giờ mỗi ngày",
+    "en": "Meta to limit teens to two hours a day on Instagram and Facebook",
+    "zh": "Meta将限制青少年每天使用Instagram和Facebook不超过两小时",
+    "ko": "메타, 10대의 인스타그램·페이스북 이용 하루 2시간으로 제한"
+   },
+   "s": {
+    "vi": "Theo thỏa thuận dàn xếp với 47 bang của Mỹ, thiếu niên chỉ được dùng Instagram và Facebook tổng cộng 2 giờ mỗi ngày và bị hạn chế từ nửa đêm đến 6 giờ sáng. Các quy định này bắt đầu từ tháng 2 năm 2027.",
+    "en": "Under a settlement with 47 US states, teens will be limited to two hours a day combined on Instagram and Facebook, with restrictions from midnight to 6 a.m. The rules start in February 2027.",
+    "zh": "根据与美国47个州达成的和解，青少年每天使用Instagram和Facebook的总时长将限制在两小时内，午夜至早6点也将受限。新规将于2027年2月起实施。",
+    "ko": "미국 47개 주와의 합의에 따라 10대는 인스타그램과 페이스북을 합쳐 하루 2시간만 쓸 수 있고 자정부터 오전 6시까지 이용이 제한됩니다. 이 규정은 2027년 2월부터 시행됩니다."
    }
   },
   {
@@ -740,214 +949,6 @@
     "en": "The prediction that AI would power cyberattacks scored highest, while AI shopping assistants got only a middling grade because few orders went through them. AI companions received the lowest mark.",
     "zh": "“人工智能助长网络攻击”的预测得分最高，而AI购物助手因实际下单量仍小只获得中等分数。AI陪伴应用得分最低。",
     "ko": "AI가 사이버 공격을 키울 것이란 예측이 최고점을 받았고, AI 쇼핑 비서는 실제 주문이 적어 중간 점수에 그쳤습니다. AI 동반자 앱은 가장 낮은 점수를 받았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
-   "t": {
-    "vi": "OpenAI lại đặt lại giới hạn dùng ChatGPT và Codex ngày 29/12",
-    "en": "OpenAI resets ChatGPT and Codex usage limits again on December 29",
-    "zh": "OpenAI于12月29日再次重置ChatGPT和Codex使用额度",
-    "ko": "오픈AI, 12월 29일 챗GPT·코덱스 사용 한도 다시 초기화"
-   },
-   "s": {
-    "vi": "OpenAI cho biết giới hạn sử dụng ChatGPT và Codex sẽ được đặt lại miễn phí thêm một lần. Người dùng không nên dùng lượt đặt lại đã lưu ngay trước thời điểm này.",
-    "en": "OpenAI says ChatGPT and Codex usage limits will be reset for free once more. Users are advised not to spend a saved reset just before it happens.",
-    "zh": "OpenAI表示将再次免费重置ChatGPT和Codex的使用额度。建议用户不要在此之前使用已保存的重置机会。",
-    "ko": "오픈AI는 챗GPT와 코덱스 사용 한도를 한 번 더 무료로 초기화한다고 밝혔습니다. 사용자는 그 직전에 저장해 둔 초기화권을 쓰지 않는 것이 좋습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "22:00",
-   "source": "Social Media Strategies Summit",
-   "url": "https://blog.socialmediastrategiessummit.com/december-2026-social-media-roundup/",
-   "t": {
-    "vi": "Tháng 12: TikTok công bố thương hiệu tăng trưởng nhanh, X bỏ lượt xem trên bảng tin",
-    "en": "December roundup: TikTok names fast-growing brands, X hides view counts",
-    "zh": "12月盘点：TikTok公布高增长品牌，X隐藏浏览量",
-    "ko": "12월 정리: 틱톡 고성장 브랜드 발표, X는 조회수 숨겨"
-   },
-   "s": {
-    "vi": "TikTok ra danh sách 30 thương hiệu tăng trưởng nhanh và thử cho tìm kiếm bình luận nổi bật, YouTube thêm hiệu ứng AI cho Shorts. X bỏ hiển thị lượt xem trên bảng tin chính, còn LinkedIn ra gói trả phí cho trang doanh nghiệp.",
-    "en": "TikTok released a list of 30 fast-growing brands and is testing searchable top comments, while YouTube added AI effects to Shorts. X removed view counts from the main feed, and LinkedIn launched paid plans for company pages.",
-    "zh": "TikTok发布30个高增长品牌名单并测试可搜索热门评论，YouTube为Shorts增加AI特效。X在主信息流中取消浏览量显示，领英推出企业主页付费套餐。",
-    "ko": "틱톡은 고성장 브랜드 30곳 명단을 내고 인기 댓글 검색을 시험 중이며, 유튜브는 쇼츠에 AI 효과를 추가했습니다. X는 메인 피드에서 조회수를 없앴고 링크드인은 기업 페이지 유료 요금제를 내놓았습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "21:04",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-   "t": {
-    "vi": "Lưu trữ năng lượng bùng nổ năm 2026, năm 2027 còn tăng mạnh hơn",
-    "en": "Energy storage boomed in 2026, with more growth ahead in 2027",
-    "zh": "储能2026年迎来爆发，2027年有望继续增长",
-    "ko": "에너지 저장장치 2026년 급성장, 2027년 더 커질 전망"
-   },
-   "s": {
-    "vi": "Lượng pin lưu trữ lắp đặt năm 2026 ước khoảng 500 GWh và có thể lên gần 640 GWh năm 2027. Pin lithium-ion vẫn chiếm hơn 90%, nhưng pin natri và pin sắt-không khí đang thu hút vốn lớn.",
-    "en": "About 500 GWh of storage was installed in 2026, and the figure could reach nearly 640 GWh in 2027. Lithium-ion still holds over 90% of capacity, but sodium-ion and iron-air batteries are drawing big investments.",
-    "zh": "2026年储能装机量约500吉瓦时，2027年可能接近640吉瓦时。锂离子电池仍占九成以上，但钠离子和铁空气电池正吸引大量投资。",
-    "ko": "2026년 설치된 에너지 저장 용량은 약 500GWh이며 2027년에는 640GWh에 육박할 전망입니다. 리튬이온이 여전히 90% 이상이지만 나트륨이온과 철-공기 배터리에 큰 투자가 몰리고 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "21:00",
-   "source": "Fast Company",
-   "url": "https://fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
-   "t": {
-    "vi": "Trào lưu TikTok: tìm “bài hát tiễn năm 2026” của riêng bạn",
-    "en": "TikTok trend: users find their personal ‘2026 exit song’",
-    "zh": "TikTok新潮流：寻找属于你的“2026告别曲”",
-    "ko": "틱톡 유행: 나만의 ‘2026 엑시트 송’ 찾기"
-   },
-   "s": {
-    "vi": "Người dùng gõ “My 2026 exit song” vào ô tìm kiếm để thuật toán chọn một bài hát ghép với video tổng kết năm. Trào lưu tiếp theo là đăng “bài hát mở màn” cho năm 2027.",
-    "en": "Users type 'My 2026 exit song' into search and let the algorithm pick a track for their year-in-review video. A follow-up trend has them posting an intro song for 2027.",
-    "zh": "用户在搜索框输入“My 2026 exit song”，由算法为年度回顾视频挑选歌曲。随后又兴起为2027年发布“开场曲”的潮流。",
-    "ko": "사용자가 검색창에 ‘My 2026 exit song’을 입력하면 알고리즘이 연말 결산 영상에 어울릴 노래를 골라 줍니다. 이어 2027년 ‘인트로 송’을 올리는 유행도 생겼습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "20:21",
-   "source": "GenK",
-   "url": "https://genk.vn/4-cu-sac-nho-xiu-nhung-cong-suat-toi-75w-can-tu-laptop-den-smartphone-di-dau-cung-nhan-165261228163250818.chn",
-   "t": {
-    "vi": "4 củ sạc nhỏ gọn tới 75W, sạc được cả laptop lẫn điện thoại",
-    "en": "Four compact chargers up to 75W for both laptops and phones",
-    "zh": "四款小巧充电器最高75W，笔记本和手机都能充",
-    "ko": "노트북·스마트폰 모두 충전하는 최대 75W 소형 충전기 4종"
-   },
-   "s": {
-    "vi": "Bài điểm qua các mẫu sạc GaN của Belkin, Anker, Ugreen và Baseus, giá khoảng 530.000 đến 810.000 đồng. Lưu ý khi cắm nhiều thiết bị cùng lúc, công suất sẽ được chia giữa các cổng.",
-    "en": "The article reviews GaN chargers from Belkin, Anker, Ugreen and Baseus priced at about 530,000 to 810,000 dong. When several devices are plugged in, power is shared between the ports.",
-    "zh": "文章介绍了贝尔金、安克、绿联和倍思的氮化镓充电器，价格约53万至81万越南盾。同时连接多台设备时，功率会在各端口之间分配。",
-    "ko": "벨킨, 앤커, 유그린, 베이스어스의 GaN 충전기를 소개하며 가격은 약 53만~81만 동입니다. 여러 기기를 동시에 연결하면 출력이 포트별로 나뉜다는 점에 유의해야 합니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "28/12/2026",
-   "h": "20:00",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
-   "t": {
-    "vi": "Năm 2026: các mạng xã hội bắt đầu thua kiện thật sự",
-    "en": "2026: the year social media companies started losing in court",
-    "zh": "2026年：社交媒体公司开始真正在法庭上败诉",
-    "ko": "2026년, 소셜미디어 기업들 법정에서 본격 패소"
-   },
-   "s": {
-    "vi": "Meta, YouTube, TikTok và Snap đối mặt hàng nghìn vụ kiện về tác hại với người dùng trẻ. Một bồi thẩm đoàn ở Los Angeles buộc Meta và YouTube bồi thường 6 triệu USD, còn tòa ở New Mexico phạt Meta 375 triệu USD; Meta đã kháng cáo.",
-    "en": "Meta, YouTube, TikTok and Snap face thousands of lawsuits over harm to young users. A Los Angeles jury ordered Meta and YouTube to pay 6 million dollars, and a New Mexico court fined Meta 375 million dollars; Meta has appealed.",
-    "zh": "Meta、YouTube、TikTok和Snap因对年轻用户造成伤害面临数千起诉讼。洛杉矶陪审团判Meta和YouTube赔偿600万美元，新墨西哥州法院对Meta罚款3.75亿美元，Meta已提出上诉。",
-    "ko": "메타, 유튜브, 틱톡, 스냅은 청소년 피해 관련 소송 수천 건에 직면해 있습니다. LA 배심원단은 메타와 유튜브에 600만 달러 배상을, 뉴멕시코 법원은 메타에 3억 7,500만 달러 벌금을 명령했고 메타는 항소했습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "18:38",
-   "source": "VnEconomy",
-   "url": "https://vneconomy.vn/dau-tu-ai-tai-viet-nam-nam-2026-dat-1575-trieu-usd-qua-4-thuong-vu.htm",
-   "t": {
-    "vi": "Đầu tư vào AI tại Việt Nam năm 2026 đạt 15,75 triệu USD qua 4 thương vụ",
-    "en": "AI investment in Vietnam reached 15.75 million dollars across four deals in 2026",
-    "zh": "2026年越南人工智能投资通过4笔交易达1575万美元",
-    "ko": "2026년 베트남 AI 투자, 4건에 1,575만 달러"
-   },
-   "s": {
-    "vi": "Theo báo cáo của VinVentures, lĩnh vực AI ở Việt Nam có 4 thương vụ năm 2026, lớn nhất là AI Hay, NamiTech và Drylab AI. Các quỹ đầu tư mạo hiểm góp khoảng 70% tổng vốn.",
-    "en": "According to a VinVentures report, Vietnam's AI sector saw four deals in 2026, led by AI Hay, NamiTech and Drylab AI. Venture capital funds supplied about 70% of the total.",
-    "zh": "据VinVentures报告，2026年越南人工智能领域共有4笔交易，规模最大的是AI Hay、NamiTech和Drylab AI。风险投资基金提供了约70%的资金。",
-    "ko": "빈벤처스 보고서에 따르면 2026년 베트남 AI 분야 투자는 4건으로, AI Hay, NamiTech, Drylab AI가 가장 컸습니다. 벤처캐피털이 전체의 약 70%를 차지했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "28/12/2026",
-   "h": "17:14",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
-   "t": {
-    "vi": "Châu Á – Thái Bình Dương hứng làn sóng tấn công mạng, từ ngân hàng tới y tế",
-    "en": "Asia-Pacific faces rising cyberattacks, from banks to hospitals",
-    "zh": "亚太地区网络攻击上升，从银行到医疗无一幸免",
-    "ko": "아시아·태평양, 은행부터 병원까지 사이버 공격 급증"
-   },
-   "s": {
-    "vi": "Theo Check Point, tháng 11 mỗi tổ chức ở khu vực trung bình chịu hơn 3.100 lượt tấn công mạng mỗi tuần, tăng 6% so với cùng kỳ và cao hơn mức trung bình thế giới. Hàng loạt vụ rò rỉ dữ liệu xảy ra ở Singapore, Nhật Bản, Hàn Quốc, còn một số ngân hàng Ấn Độ phải tạm dừng dịch vụ số.",
-    "en": "According to Check Point, each organization in the region faced over 3,100 cyberattacks per week on average in November, up 6% from a year earlier and above the global average. Data breaches hit Singapore, Japan and South Korea, while some Indian banks temporarily paused digital services.",
-    "zh": "据Check Point统计，11月该地区每个机构平均每周遭受3100多次网络攻击，同比增长6%，高于全球平均水平。新加坡、日本、韩国接连发生数据泄露，印度部分银行一度暂停数字服务。",
-    "ko": "체크포인트에 따르면 11월 이 지역 기관당 주간 평균 사이버 공격은 3,100건을 넘어 전년보다 6% 늘었고 세계 평균보다 높았다. 싱가포르, 일본, 한국에서 개인정보 유출이 잇따랐고 인도 일부 은행은 디지털 서비스를 일시 중단했다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "16:24",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-   "t": {
-    "vi": "Anthropic tắt tính năng kiểm tra máy tính ẩn trong ứng dụng Claude Desktop",
-    "en": "Anthropic switches off a hidden device check in Claude Desktop",
-    "zh": "Anthropic关闭Claude桌面版中隐藏的设备检查功能",
-    "ko": "Anthropic, Claude 데스크톱 앱의 숨겨진 기기 점검 기능 중단"
-   },
-   "s": {
-    "vi": "Một báo cáo độc lập phát hiện mô-đun có tên Umber Finch thu thập hơn 130 thông tin về máy Windows như mã máy, phần mềm diệt virus và cổng mạng đang mở. Anthropic cho biết đây là thử nghiệm trên một số tài khoản để chặn trang trại tài khoản và người bán lại, không đọc nội dung trò chuyện, và nay đã tắt.",
-    "en": "An independent report found a module called Umber Finch collecting over 130 details about Windows machines, such as machine ID, antivirus status and open network ports. Anthropic said it was a test on some accounts to catch account farms and resellers, did not read chats, and has now been turned off.",
-    "zh": "一份独立报告发现，名为Umber Finch的模块会收集Windows电脑的130多项信息，如机器ID、杀毒软件状态和开放的网络端口。Anthropic表示这是针对部分账号的测试，用于打击批量账号和转售者，不读取聊天内容，目前已关闭。",
-    "ko": "독립 보고서에 따르면 Umber Finch라는 모듈이 기기 ID, 백신 상태, 열린 네트워크 포트 등 윈도우 PC 정보 130여 개를 수집했다. Anthropic은 계정 농장과 재판매업자를 막기 위한 일부 계정 대상 시험이었고 대화 내용은 읽지 않았으며 지금은 껐다고 밝혔다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "28/12/2026",
-   "h": "16:00",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/tech/microsoft-wins-blue-screen-of-death-award-for-worst-tech-outage-of-2026-as-experts-reveal-how-to-prepare-for-an-even-rockier-2027",
-   "t": {
-    "vi": "Microsoft bị xếp có nhiều sự cố gián đoạn dịch vụ nhất năm 2026",
-    "en": "Microsoft tops the list for tech outages in 2026",
-    "zh": "微软被评为2026年服务中断最多的科技公司",
-    "ko": "마이크로소프트, 2026년 서비스 장애 최다 기업으로 꼽혀"
-   },
-   "s": {
-    "vi": "Theo dữ liệu Downdetector do Ookla tổng hợp, các sản phẩm của Microsoft nhận gần 4 triệu báo cáo sự cố trong 12 tháng. Chuyên gia bảo mật dự báo năm 2027 còn nhiều sự cố hơn do AI làm tăng tải điện cho trung tâm dữ liệu, và khuyên người dùng lưu mã khôi phục ngoại tuyến, có phương án dự phòng cho tiền và liên lạc.",
-    "en": "According to Downdetector data compiled by Ookla, Microsoft products drew nearly 4 million outage reports over 12 months. Security experts expect even more outages in 2027 as AI strains data center power, and advise keeping recovery codes offline and backup plans for money and communication.",
-    "zh": "根据Ookla汇总的Downdetector数据，微软产品在12个月内收到近400万份故障报告。安全专家预计，由于AI加重数据中心用电压力，2027年故障会更多，建议离线保存恢复码，并为资金和通讯准备备用方案。",
-    "ko": "우클라가 집계한 다운디텍터 자료에 따르면 마이크로소프트 제품은 12개월간 약 400만 건의 장애 신고를 받았다. 보안 전문가들은 AI로 데이터센터 전력 부담이 커져 2027년 장애가 더 늘 것으로 보고, 복구 코드를 오프라인에 보관하고 자금과 연락 수단의 대비책을 마련하라고 조언했다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "28/12/2026",
-   "h": "13:43",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/insights/ai-driven-content-production-could-be-a-major-turning-point-pwcs-rajesh-sethi-on-ott-gaming-and-publishing-in-2027-12956054",
-   "t": {
-    "vi": "PwC: sản xuất nội dung bằng AI có thể là bước ngoặt của truyền thông năm 2027",
-    "en": "PwC: AI content production could be a turning point for media in 2027",
-    "zh": "普华永道：AI内容生产或成2027年传媒业转折点",
-    "ko": "PwC \"AI 콘텐츠 제작, 2027년 미디어의 전환점 될 수도\""
-   },
-   "s": {
-    "vi": "Ông Rajesh Sethi của PwC Ấn Độ cho rằng AI sẽ giúp giảm chi phí, lồng tiếng và bản địa hóa nội dung nhanh hơn cho truyền hình trực tuyến, game và báo chí. Ông lưu ý cần kiểm soát chất lượng và bản quyền, đồng thời các tòa soạn phải bảo vệ bài viết gốc trước bản tóm tắt của AI.",
-    "en": "Rajesh Sethi of PwC India says AI will cut costs and speed up dubbing and localization for streaming, gaming and publishing. He stresses quality and copyright safeguards, and says newsrooms must protect original journalism from AI summaries.",
-    "zh": "普华永道印度的Rajesh Sethi认为，AI将降低成本，加快流媒体、游戏和出版内容的配音与本地化。他强调需把控质量和版权，并指出新闻机构必须保护原创报道免受AI摘要冲击。",
-    "ko": "PwC 인도의 라제시 세티는 AI가 스트리밍, 게임, 출판 분야에서 비용을 낮추고 더빙과 현지화를 빠르게 할 것이라고 말했다. 그는 품질과 저작권 보호가 필요하며 언론사는 AI 요약으로부터 원본 기사를 지켜야 한다고 강조했다."
    }
   }
  ]
