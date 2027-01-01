@@ -2,6 +2,177 @@
  "updated": "01/01/2027",
  "items": [
   {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "17:10",
+   "source": "TechStory",
+   "url": "https://techstory.in/european-banks-shut-off-online-services-as-cyberattacks-surge",
+   "t": {
+    "vi": "Nhiều ngân hàng châu Âu tạm hạn chế dịch vụ trực tuyến vì tấn công mạng gia tăng",
+    "en": "Several European banks limit online services as cyberattacks rise",
+    "zh": "多家欧洲银行因网络攻击增多暂时限制线上服务",
+    "ko": "유럽 여러 은행, 사이버 공격 증가로 온라인 서비스 일시 제한"
+   },
+   "s": {
+    "vi": "Một số ngân hàng châu Âu đã tạm giới hạn ngân hàng số sau khi phát hiện hoạt động đáng ngờ dịp cuối năm. Các rủi ro chính được nêu là tấn công từ chối dịch vụ, mã độc tống tiền và lừa đảo giả mạo.",
+    "en": "Some European banks have temporarily restricted digital banking after spotting suspicious activity over the year-end period. The main risks cited are denial-of-service attacks, ransomware and phishing.",
+    "zh": "部分欧洲银行在年末期间发现可疑活动后，暂时限制了数字银行服务。文章指出的主要风险是拒绝服务攻击、勒索软件和网络钓鱼。",
+    "ko": "일부 유럽 은행이 연말 의심스러운 활동을 감지한 뒤 디지털 뱅킹을 일시 제한했다. 주요 위험으로는 서비스 거부 공격, 랜섬웨어, 피싱이 꼽혔다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "17:05",
+   "source": "Newswav (theo Media Selangor)",
+   "url": "https://newswav.com/article/age-verification-on-facebook-instagram-tiktok-youtube-starts-today-A2701_so7kQF",
+   "t": {
+    "vi": "Malaysia bắt đầu xác minh tuổi trên Facebook, Instagram, TikTok, YouTube",
+    "en": "Malaysia starts age verification on Facebook, Instagram, TikTok and YouTube",
+    "zh": "马来西亚开始在Facebook、Instagram、TikTok和YouTube上验证年龄",
+    "ko": "말레이시아, 페이스북·인스타그램·틱톡·유튜브 연령 확인 시작"
+   },
+   "s": {
+    "vi": "Từ hôm nay, giai đoạn đầu của cơ chế xác minh tuổi nhiều lớp tại Malaysia có hiệu lực, trẻ dưới 16 tuổi không thể đăng ký tài khoản mới. Tài khoản cũ sẽ được xác minh dần, dự kiến xong trước ngày 31 tháng 3.",
+    "en": "From today, the first phase of Malaysia's multi-layer age verification takes effect, and children under 16 can no longer register new accounts. Existing accounts will be checked in stages, with completion targeted by March 31.",
+    "zh": "从今天起，马来西亚多层年龄验证机制第一阶段生效，16岁以下儿童无法再注册新账户。现有账户将分阶段核查，目标在3月31日前完成。",
+    "ko": "오늘부터 말레이시아의 다층 연령 확인 제도 1단계가 시행돼 16세 미만은 새 계정을 만들 수 없다. 기존 계정은 단계적으로 확인되며 3월 31일까지 완료가 목표다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "16:16",
+   "source": "Greek City Times",
+   "url": "https://greekcitytimes.com/2027/01/01/meta-tiktok-deactivate-under-15-accounts-greece-february",
+   "t": {
+    "vi": "Meta và TikTok cam kết khóa tài khoản trẻ dưới 15 tuổi ở Hy Lạp trước tháng 3",
+    "en": "Meta and TikTok pledge to deactivate under-15 accounts in Greece by end of February",
+    "zh": "Meta和TikTok承诺2月底前停用希腊15岁以下用户账户",
+    "ko": "메타·틱톡, 2월 말까지 그리스 15세 미만 계정 비활성화 약속"
+   },
+   "s": {
+    "vi": "Luật cấm trẻ dưới 15 tuổi dùng mạng xã hội ở Hy Lạp có hiệu lực từ 1/1/2027, và Meta cùng TikTok hứa khóa các tài khoản này trước cuối tháng 2. Các nền tảng phải báo cáo hai tuần một lần và có thể bị phạt tới 6% doanh thu toàn cầu.",
+    "en": "Greece's ban on social media for under-15s took effect on January 1, 2027, and Meta and TikTok promised to deactivate such accounts by the end of February. Platforms must report every two weeks and face fines of up to 6% of global turnover.",
+    "zh": "希腊禁止15岁以下儿童使用社交媒体的法律于2027年1月1日生效，Meta和TikTok承诺在2月底前停用相关账户。平台须每两周报告一次，违规最高可被罚全球营业额的6%。",
+    "ko": "그리스의 15세 미만 소셜미디어 금지법이 2027년 1월 1일 시행됐고, 메타와 틱톡은 2월 말까지 해당 계정을 비활성화하겠다고 약속했다. 플랫폼은 2주마다 보고해야 하며 위반 시 전 세계 매출의 최대 6%를 벌금으로 낼 수 있다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "15:08",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/loat-thay-doi-lon-ve-doi-song-so-nguoi-viet-can-biet-trong-nam-2027-185270101104114864.htm",
+   "t": {
+    "vi": "Từ 2027, người bán hàng online và livestream phải được xác thực danh tính",
+    "en": "From 2027, online and livestream sellers in Vietnam must verify their identity",
+    "zh": "2027年起，越南网店和直播卖家须进行身份验证",
+    "ko": "2027년부터 베트남 온라인·라이브커머스 판매자 신원 인증 의무화"
+   },
+   "s": {
+    "vi": "Từ 1/1/2027, người bán trên sàn thương mại điện tử và qua livestream phải được xác thực danh tính. Thời gian miễn phí tên miền .vn cho người dùng cũng được kéo dài từ 2 lên 3 năm.",
+    "en": "From January 1, 2027, sellers on e-commerce platforms and via livestream in Vietnam must have their identity verified. The free period for eligible .vn domains is also extended from two to three years.",
+    "zh": "从2027年1月1日起，越南电商平台和直播卖家必须完成身份验证。符合条件的.vn域名免费期也从两年延长至三年。",
+    "ko": "2027년 1월 1일부터 베트남 전자상거래 플랫폼과 라이브 방송 판매자는 신원 인증을 받아야 한다. 대상 .vn 도메인의 무료 기간도 2년에서 3년으로 늘었다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "13:29",
+   "source": "GenK",
+   "url": "https://genk.vn/sep-microsoft-mot-tham-hoa-nam-2027-se-buoc-the-gioi-tam-dung-ai-165270101094421397.chn",
+   "t": {
+    "vi": "Sếp AI của Microsoft dự đoán một sự cố năm 2027 có thể khiến thế giới tạm dừng AI",
+    "en": "Microsoft AI chief predicts a 2027 disaster could push the world to pause AI",
+    "zh": "微软AI负责人预测2027年的一场灾难或促使全球暂停AI",
+    "ko": "마이크로소프트 AI 수장 \"2027년 재난이 AI 개발 중단 이끌 수도\""
+   },
+   "s": {
+    "vi": "Trong danh sách 15 dự đoán về AI năm 2027, Mustafa Suleyman cho rằng một thảm họa có thể buộc các nhà lãnh đạo đồng ý tạm dừng phát triển AI. Ông không nói rõ thảm họa đó là gì, và đây là quan điểm cá nhân, không phải chính sách của Microsoft.",
+    "en": "In a list of 15 AI predictions for 2027, Mustafa Suleyman said a disaster could force leaders to agree to pause AI development. He did not say what the disaster would be, and it is his personal view, not Microsoft policy.",
+    "zh": "穆斯塔法·苏莱曼在关于2027年AI的15条预测中表示，一场灾难可能迫使各国领导人同意暂停AI开发。他没有说明是什么灾难，这只是个人观点，并非微软政策。",
+    "ko": "무스타파 술레이만은 2027년 AI 전망 15가지에서 재난이 지도자들로 하여금 AI 개발 중단에 합의하게 만들 수 있다고 했다. 어떤 재난인지는 밝히지 않았으며 마이크로소프트의 정책이 아닌 개인 견해다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "12:18",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html",
+   "t": {
+    "vi": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đợt đăng ký đầu tiên",
+    "en": "Vietnam's global AI expert network opens its first call for proposals",
+    "zh": "越南全球AI专家网络开放首轮申请",
+    "ko": "베트남 글로벌 AI 전문가 네트워크, 첫 활동 신청 접수"
+   },
+   "s": {
+    "vi": "Mạng lưới VGAIN mời chuyên gia người Việt trong và ngoài nước đăng ký dạy AI, hướng dẫn nghiên cứu sinh và làm nhiệm vụ nghiên cứu chiến lược. Hạn đợt đầu là ngày 14 tháng 3, các hoạt động được duyệt bắt đầu từ tháng 5.",
+    "en": "The VGAIN network invites Vietnamese experts at home and abroad to apply to teach AI, supervise PhD students and carry out strategic research. The first-round deadline is March 14, with approved activities starting in May.",
+    "zh": "VGAIN网络邀请国内外越南专家申请讲授AI课程、指导博士生及承担战略研究任务。首轮截止日期为3月14日，获批项目将于5月启动。",
+    "ko": "VGAIN 네트워크는 국내외 베트남 전문가들에게 AI 강의, 박사과정 지도, 전략 연구 과제 신청을 받는다. 1차 마감은 3월 14일이며 승인된 활동은 5월부터 시작된다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/01/2027",
+   "h": "10:39",
+   "source": "Dân Trí",
+   "url": "https://dantri.com.vn/cong-nghe/nguoi-dung-viet-co-them-lua-chon-ung-dung-ban-do-so-20270101103014009.htm",
+   "t": {
+    "vi": "Cốc Cốc ra mắt bản thử nghiệm ứng dụng bản đồ số Cốc Cốc Maps",
+    "en": "Coc Coc launches a trial version of its Coc Coc Maps app",
+    "zh": "Cốc Cốc推出数字地图应用Cốc Cốc Maps测试版",
+    "ko": "꼭꼭, 디지털 지도 앱 '꼭꼭 맵스' 시험판 출시"
+   },
+   "s": {
+    "vi": "Ứng dụng bản đồ miễn phí này có tìm địa điểm, dẫn đường và cảnh báo giao thông dựa trên dữ liệu Việt Nam. Trong tháng 1, Cốc Cốc sẽ thu thập thông tin địa điểm, hình ảnh và góp ý từ người dùng.",
+    "en": "The free map app offers place search, navigation and traffic alerts based on Vietnamese data. During January, Coc Coc will collect place information, photos and feedback from users.",
+    "zh": "这款免费地图应用基于越南数据，提供地点搜索、导航和交通提醒。1月期间，Cốc Cốc将收集用户提供的地点信息、照片和反馈。",
+    "ko": "이 무료 지도 앱은 베트남 데이터를 바탕으로 장소 검색, 길 안내, 교통 알림을 제공한다. 1월 동안 꼭꼭은 사용자로부터 장소 정보, 사진, 의견을 수집한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "10:00",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2027/01/01/ais-next-frontier-in-2027-predicting-customer-behavior",
+   "t": {
+    "vi": "AI dự đoán hành vi khách hàng được xem là xu hướng mới năm 2027",
+    "en": "AI that predicts customer behavior seen as a new 2027 trend",
+    "zh": "AI预测客户行为被视为2027年新趋势",
+    "ko": "고객 행동 예측 AI, 2027년 새 흐름으로 부상"
+   },
+   "s": {
+    "vi": "Doanh nghiệp bắt đầu dùng AI mô phỏng xã hội để đoán trước khách hàng phản ứng ra sao, chẳng hạn khi tăng giá. Startup Hàn Quốc Dalpha vừa gọi được 47 tỷ won vòng Series A cho hướng đi này.",
+    "en": "Companies are starting to use AI that simulates society to forecast how customers will react, for example to a price rise. South Korean startup Dalpha recently raised 47 billion won in Series A funding for this approach.",
+    "zh": "企业开始使用模拟社会的AI来预测客户的反应，例如面对涨价时的表现。韩国初创公司Dalpha近期为此完成470亿韩元A轮融资。",
+    "ko": "기업들이 가격 인상 같은 상황에서 고객 반응을 미리 예측하기 위해 사회를 모사하는 AI를 쓰기 시작했다. 한국 스타트업 달파는 이 분야로 시리즈A 470억 원을 유치했다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "07:27",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "t": {
+    "vi": "Cục Hàng không Mỹ nhận quyền mua tới 10% cổ phần startup AI điều hành bay",
+    "en": "US FAA secures option on up to 10% of an AI air-traffic startup",
+    "zh": "美国联邦航空局获得AI空管初创公司最多10%股份的认购权",
+    "ko": "미 연방항공청, AI 항공관제 스타트업 지분 최대 10% 인수권 확보"
+   },
+   "s": {
+    "vi": "FAA nhận chứng quyền mua tới 10% cổ phần của Air Space Intelligence mà không phải trả tiền trước. Công ty này đang có hợp đồng khoảng 875 triệu USD trong 12 năm với FAA và được định giá 3 tỷ USD.",
+    "en": "The FAA received a warrant for up to 10% of Air Space Intelligence at no upfront cost. The company holds an FAA contract worth about 875 million dollars over 12 years and is valued at 3 billion dollars.",
+    "zh": "美国联邦航空局无需预付费用即获得Air Space Intelligence最多10%股份的认股权证。该公司与FAA签有12年约8.75亿美元的合同，估值30亿美元。",
+    "ko": "FAA는 선지급 없이 에어스페이스 인텔리전스 지분 최대 10%에 대한 워런트를 받았다. 이 회사는 FAA와 12년간 약 8억7500만 달러 규모 계약을 맺고 있으며 기업가치는 30억 달러다."
+   }
+  },
+  {
    "cat": "trend",
    "d": "01/01/2027",
    "h": "03:38",
@@ -40,6 +211,25 @@
    }
   },
   {
+   "cat": "tech",
+   "d": "01/01/2027",
+   "h": "01:30",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+   "t": {
+    "vi": "Danh sách các dự án và startup AI đã đóng cửa hoặc thất bại",
+    "en": "The AI graveyard: projects and startups that didn't make it",
+    "zh": "AI墓地：未能成功的项目和初创公司清单",
+    "ko": "AI 무덤: 실패하거나 문을 닫은 프로젝트와 스타트업 목록"
+   },
+   "s": {
+    "vi": "TechCrunch tổng hợp các sản phẩm AI bị khai tử hoặc chuyển hướng, như Mem đóng cửa ngày 15/1/2027 và Google Opal ngừng từ tháng 11/2026. Bài cũng nhắc số liệu 42% doanh nghiệp bỏ phần lớn dự án AI trước khi đưa vào dùng.",
+    "en": "TechCrunch lists AI products that were shut down or pivoted, such as Mem closing on January 15, 2027 and Google Opal discontinued in November 2026. It also cites a figure that 42% of companies abandon most AI projects before production.",
+    "zh": "TechCrunch汇总了被关闭或转型的AI产品，例如Mem将于2027年1月15日关闭，谷歌Opal已于2026年11月停用。文章还引用数据称42%的企业在投产前放弃了大部分AI项目。",
+    "ko": "테크크런치는 2027년 1월 15일 종료하는 Mem, 2026년 11월 중단된 구글 Opal 등 문을 닫거나 방향을 바꾼 AI 제품을 정리했다. 기업의 42%가 AI 프로젝트 대부분을 실제 도입 전에 포기한다는 수치도 소개했다."
+   }
+  },
+  {
    "cat": "news",
    "d": "01/01/2027",
    "h": "00:22",
@@ -56,6 +246,44 @@
     "en": "Viettel says its Viettel Tammi communication app has 30 million users, over 20 million monthly active, with about 10% from other carriers. Viettel aims for 50 million users in 2027.",
     "zh": "Viettel表示，其通讯应用Viettel Tammi用户已达3000万，月活跃用户超2000万，约10%来自其他运营商。Viettel目标是2027年用户达5000万。",
     "ko": "비엣텔은 통신 앱 비엣텔 탐미 사용자가 3천만 명, 월간 활성 사용자가 2천만 명을 넘었으며 약 10%가 타 통신사 가입자라고 밝혔다. 2027년 목표는 5천만 명이다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "00:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/the-gioi-cong-nghe-se-thay-doi-ra-sao-nam-2027-5161887.html",
+   "t": {
+    "vi": "Thế giới công nghệ năm 2027: tác tử AI làm việc theo nhóm",
+    "en": "Tech in 2027: AI agents working in teams",
+    "zh": "2027年科技世界：AI智能体协同工作",
+    "ko": "2027년 기술 세계: 팀으로 일하는 AI 에이전트"
+   },
+   "s": {
+    "vi": "Gartner dự báo một phần ba hệ thống AI tác tử triển khai năm 2027 sẽ kết hợp nhiều tác tử. ARK Invest cho rằng tìm kiếm bằng AI có thể chiếm 25% lưu lượng tìm kiếm toàn cầu, tăng từ 16% năm 2026.",
+    "en": "Gartner expects one third of agentic AI systems deployed in 2027 to combine multiple agents. ARK Invest forecasts AI search could reach 25% of global search traffic, up from 16% in 2026.",
+    "zh": "Gartner预计2027年部署的智能体AI系统中有三分之一将组合多个智能体。ARK Invest预测AI搜索可能占全球搜索流量的25%，高于2026年的16%。",
+    "ko": "가트너는 2027년 도입되는 에이전트 AI 시스템의 3분의 1이 여러 에이전트를 결합할 것으로 본다. ARK 인베스트는 AI 검색이 전 세계 검색 트래픽의 25%까지 늘 것으로 예측했다. 2026년은 16%였다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "31/12/2026",
+   "h": "23:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+   "t": {
+    "vi": "Gần 190 startup Mỹ thành kỳ lân trong năm 2026",
+    "en": "Nearly 190 new US unicorns were minted in 2026",
+    "zh": "2026年美国新增近190家独角兽企业",
+    "ko": "2026년 미국서 새 유니콘 약 190곳 탄생"
+   },
+   "s": {
+    "vi": "TechCrunch liệt kê các startup Mỹ được định giá từ 1 tỷ USD trở lên trong năm 2026 theo từng tháng, dựa trên dữ liệu Crunchbase và PitchBook. Nhiều cái tên mới thuộc lĩnh vực AI.",
+    "en": "TechCrunch lists, month by month, the US startups that reached a valuation of 1 billion dollars or more in 2026, using Crunchbase and PitchBook data. Many of the newcomers are in AI.",
+    "zh": "TechCrunch根据Crunchbase和PitchBook数据，按月列出2026年估值达到10亿美元以上的美国初创公司，其中许多新成员属于AI领域。",
+    "ko": "테크크런치는 크런치베이스와 피치북 자료를 바탕으로 2026년 기업가치 10억 달러 이상에 오른 미국 스타트업을 월별로 정리했다. 새 이름 가운데 상당수가 AI 분야다."
    }
   },
   {
@@ -721,234 +949,6 @@
     "en": "Reuters reports that big customers are more open to rival chips, with Google expanding sales of its TPUs. Nvidia still expects revenue to grow about 75% next fiscal year.",
     "zh": "路透社报道，大客户更愿意考虑竞争对手的芯片，谷歌正扩大TPU芯片销售。英伟达仍预计下一财年营收增长约75%。",
     "ko": "로이터에 따르면 대형 고객들이 경쟁사 칩을 더 적극 검토하고 있으며 구글은 TPU 판매를 확대하고 있습니다. 엔비디아는 다음 회계연도 매출이 약 75% 늘 것으로 여전히 예상합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "29/12/2026",
-   "h": "23:17",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-   "t": {
-    "vi": "Startup hạt nhân đang làm lò phản ứng mô-đun nhỏ ngày càng to",
-    "en": "Why nuclear startups are supersizing their small modular reactors",
-    "zh": "核能初创公司为何把小型模块化反应堆越做越大",
-    "ko": "원자력 스타트업들이 소형 모듈 원자로를 키우는 이유"
-   },
-   "s": {
-    "vi": "Các công ty như Oklo, Holtec, NuScale và X-energy đều tăng công suất thiết kế lò mô-đun nhỏ để đáp ứng nhu cầu điện lớn. Bài viết cho rằng vẫn chưa rõ cách làm này có rẻ hơn nhà máy truyền thống hay không.",
-    "en": "Companies such as Oklo, Holtec, NuScale and X-energy have all scaled up their small modular reactor designs to meet big power demand. It is still unclear whether this will beat conventional plants on cost.",
-    "zh": "Oklo、Holtec、NuScale和X-energy等公司都在扩大小型模块化反应堆的设计规模，以满足巨大的电力需求。这种做法能否比传统核电站更便宜仍不明朗。",
-    "ko": "Oklo, Holtec, NuScale, X-energy 등은 큰 전력 수요에 맞춰 소형 모듈 원자로 설계를 키우고 있습니다. 이 방식이 기존 원전보다 저렴할지는 아직 불확실합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "h": "23:14",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck",
-   "t": {
-    "vi": "Slate Auto do Jeff Bezos hậu thuẫn bắt đầu sản xuất bán tải điện giá 24.950 USD",
-    "en": "Bezos-backed Slate Auto starts building its $24,950 electric pickup",
-    "zh": "贝佐斯支持的Slate Auto开始生产售价24950美元的电动皮卡",
-    "ko": "베이조스 후원 슬레이트 오토, 2만4950달러 전기 픽업 생산 시작"
-   },
-   "s": {
-    "vi": "Slate Auto cho biết đã bắt đầu sản xuất mẫu bán tải điện hai chỗ tại nhà máy ở bang Indiana, Mỹ. Khách đặt trước có thể nhận xe sớm nhất vào tháng 7/2027.",
-    "en": "Slate Auto says it has started producing its two-seat electric pickup at its factory in Indiana. Preorder customers could get a truck as early as July 2027.",
-    "zh": "Slate Auto表示已在美国印第安纳州工厂开始生产双座电动皮卡。预订客户最早可在2027年7月提车。",
-    "ko": "슬레이트 오토는 미국 인디애나 공장에서 2인승 전기 픽업 생산을 시작했다고 밝혔습니다. 사전 예약 고객은 빠르면 2027년 7월에 차량을 받을 수 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "h": "23:10",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-   "t": {
-    "vi": "Google xác nhận tin tặc đánh cắp mã của hai mô hình Gemini AI",
-    "en": "Google says a hacker stole code from two Gemini AI models",
-    "zh": "谷歌称黑客窃取了两款Gemini AI模型的代码",
-    "ko": "구글 \"해커가 제미나이 AI 모델 2종의 코드 탈취\""
-   },
-   "s": {
-    "vi": "Kẻ tấn công dùng thông tin đăng nhập của một nhân viên để vào môi trường thử nghiệm trên đám mây trong dịp Giáng sinh. Google cho biết chưa thấy dấu hiệu dữ liệu khách hàng bị truy cập và đang phối hợp với cơ quan chức năng.",
-    "en": "The attacker used an employee's credential to reach a cloud testing environment over Christmas. Google says it sees no sign that customer data was accessed and is working with law enforcement.",
-    "zh": "攻击者在圣诞期间利用一名员工的登录凭证进入云端测试环境。谷歌表示未发现客户数据被访问的迹象，正与执法部门合作。",
-    "ko": "공격자는 성탄절 연휴에 직원의 로그인 정보를 이용해 클라우드 테스트 환경에 접근했습니다. 구글은 고객 데이터 접근 흔적은 없으며 수사 당국과 협력 중이라고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/12/2026",
-   "h": "21:43",
-   "source": "WAFF (Mỹ)",
-   "url": "https://waff.com/2026/12/29/new-meta-safety-rules-will-limit-teens-time-instagram-facebook",
-   "t": {
-    "vi": "Meta giới hạn thiếu niên dùng Instagram và Facebook 2 giờ mỗi ngày",
-    "en": "Meta to limit teens to two hours a day on Instagram and Facebook",
-    "zh": "Meta将限制青少年每天使用Instagram和Facebook不超过两小时",
-    "ko": "메타, 10대의 인스타그램·페이스북 이용 하루 2시간으로 제한"
-   },
-   "s": {
-    "vi": "Theo thỏa thuận dàn xếp với 47 bang của Mỹ, thiếu niên chỉ được dùng Instagram và Facebook tổng cộng 2 giờ mỗi ngày và bị hạn chế từ nửa đêm đến 6 giờ sáng. Các quy định này bắt đầu từ tháng 2 năm 2027.",
-    "en": "Under a settlement with 47 US states, teens will be limited to two hours a day combined on Instagram and Facebook, with restrictions from midnight to 6 a.m. The rules start in February 2027.",
-    "zh": "根据与美国47个州达成的和解，青少年每天使用Instagram和Facebook的总时长将限制在两小时内，午夜至早6点也将受限。新规将于2027年2月起实施。",
-    "ko": "미국 47개 주와의 합의에 따라 10대는 인스타그램과 페이스북을 합쳐 하루 2시간만 쓸 수 있고 자정부터 오전 6시까지 이용이 제한됩니다. 이 규정은 2027년 2월부터 시행됩니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "20:58",
-   "source": "Báo Tin tức (TTXVN)",
-   "url": "https://baotintuc.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-29122026-post1414911.html",
-   "t": {
-    "vi": "Công suất trung tâm dữ liệu của Việt Nam có thể tăng gần 2,7 lần",
-    "en": "Vietnam's data center capacity could grow almost 2.7 times",
-    "zh": "越南数据中心容量有望增长近2.7倍",
-    "ko": "베트남 데이터센터 용량 약 2.7배 증가 전망"
-   },
-   "s": {
-    "vi": "Theo báo cáo của Cushman & Wakefield, tổng công suất trung tâm dữ liệu tại Việt Nam có thể đạt khoảng 202 MW vào năm 2030. Nhu cầu điện toán đám mây và AI là động lực chính.",
-    "en": "According to Cushman & Wakefield, Vietnam's total data center capacity could reach about 202 MW by 2030. Demand for cloud computing and AI is the main driver.",
-    "zh": "据高纬环球报告，到2030年越南数据中心总容量可能达到约202兆瓦，云计算和AI需求是主要动力。",
-    "ko": "쿠시먼앤드웨이크필드에 따르면 베트남 데이터센터 총용량은 2030년까지 약 202MW에 이를 수 있습니다. 클라우드와 AI 수요가 주요 원동력입니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/12/2026",
-   "h": "17:30",
-   "source": "CafeF (theo VTV)",
-   "url": "https://cafef.vn/canh-bao-lo-thong-tin-ca-nhan-khi-xem-livestream-ban-hang-188261229140251276.chn",
-   "t": {
-    "vi": "Cảnh báo lộ thông tin cá nhân khi xem livestream bán hàng",
-    "en": "Warning: watching sales livestreams can expose your personal data",
-    "zh": "警惕观看直播带货时泄露个人信息",
-    "ko": "라이브커머스 시청 중 개인정보 유출 주의보"
-   },
-   "s": {
-    "vi": "Công an Bắc Ninh cảnh báo kẻ gian có thể gom thông tin từ bình luận đặt hàng trong các buổi livestream để lừa đảo. Người xem nên hạn chế để lộ số điện thoại, địa chỉ công khai.",
-    "en": "Police in Bac Ninh warn that scammers can harvest personal details from order comments on sales livestreams. Viewers are advised not to post phone numbers or addresses publicly.",
-    "zh": "北宁警方提醒，骗子可能从直播带货的下单评论中收集个人信息用于诈骗。观众应避免公开留下电话号码和地址。",
-    "ko": "박닌 경찰은 사기범이 라이브커머스 주문 댓글에서 개인정보를 수집해 사기에 악용할 수 있다고 경고했습니다. 시청자는 전화번호와 주소를 공개적으로 남기지 말아야 합니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "17:22",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/the-gioi/ben-trong-mang-luoi-lua-dao-truc-tuyen-o-ukraine-20261229161447018.htm",
-   "t": {
-    "vi": "Bên trong ngành lừa đảo qua điện thoại ở Ukraine",
-    "en": "Inside Ukraine's phone-scam industry",
-    "zh": "揭秘乌克兰的电话诈骗产业",
-    "ko": "우크라이나 전화 사기 산업의 내부"
-   },
-   "s": {
-    "vi": "Dựa trên điều tra của Financial Times, ngành lừa đảo qua điện thoại ở Ukraine ước tính trị giá khoảng 12 tỷ USD với hàng nghìn trung tâm gọi điện. Cảnh sát Ukraine đã đóng cửa 94 trung tâm trong một đợt truy quét hồi tháng 8.",
-    "en": "Based on a Financial Times investigation, Ukraine's phone-scam industry is estimated at about 12 billion US dollars, with thousands of call centers. Ukrainian police shut 94 centers in one August crackdown.",
-    "zh": "根据《金融时报》调查，乌克兰电话诈骗产业规模估计约120亿美元，拥有数千个呼叫中心。乌克兰警方在8月的一次行动中关闭了94个中心。",
-    "ko": "파이낸셜타임스 조사에 따르면 우크라이나 전화 사기 산업 규모는 약 120억 달러로 추정되며 콜센터가 수천 곳에 이릅니다. 우크라이나 경찰은 8월 단속에서 94곳을 폐쇄했습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "29/12/2026",
-   "h": "17:00",
-   "source": "Znews",
-   "url": "https://znews.vn/4-san-pham-tu-zalo-vao-top-10-giai-thuong-cua-bo-khoa-hoc-va-cong-nghe-post1706707.html",
-   "t": {
-    "vi": "4 sản phẩm của Zalo lọt top 10 giải thưởng Make in Viet Nam 2026",
-    "en": "Four Zalo products make the Top 10 at Make in Viet Nam 2026 awards",
-    "zh": "Zalo四款产品入选2026年“越南制造”奖前十",
-    "ko": "잘로 4개 제품, 2026 메이크 인 베트남 어워드 톱10 선정"
-   },
-   "s": {
-    "vi": "Các sản phẩm gồm Zalo OA và Mini App cho y tế, giáo dục, nông nghiệp, trợ lý AI Trợ lý Công dân số và giải pháp Zalo cho doanh nghiệp. Zalo hiện có khoảng 82,6 triệu người dùng hằng tháng.",
-    "en": "They include Zalo OA and Mini Apps for health, education and agriculture, the Digital Citizen AI assistant, and Zalo Business Solutions. Zalo has about 82.6 million monthly users.",
-    "zh": "入选产品包括面向医疗、教育和农业的Zalo官方账号与小程序、“数字公民助手”AI以及Zalo企业解决方案。Zalo目前月活用户约8260万。",
-    "ko": "의료·교육·농업용 잘로 OA와 미니앱, AI '디지털 시민 비서', 잘로 비즈니스 솔루션이 포함됐습니다. 잘로의 월간 이용자는 약 8,260만 명입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "15:11",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/khoa-hoc/hon-70-nguoi-viet-truong-thanh-da-co-chu-ky-so-hoac-chu-ky-dien-tu-20261229140435924.htm",
-   "t": {
-    "vi": "Hơn 70% người Việt trưởng thành đã có chữ ký số hoặc chữ ký điện tử",
-    "en": "Over 70% of Vietnamese adults now have a digital or electronic signature",
-    "zh": "越南逾七成成年人已拥有数字签名或电子签名",
-    "ko": "베트남 성인 70% 이상, 디지털·전자서명 보유"
-   },
-   "s": {
-    "vi": "Theo Trung tâm Chứng thực điện tử quốc gia, cả nước đã cấp hơn 44 triệu chứng thư chữ ký số, riêng năm 2026 tăng gần 32%. Viettel-CA, VNPT-CA và EasyCA dẫn đầu bảng xếp hạng nhà cung cấp.",
-    "en": "Vietnam's national e-certification centre says more than 44 million digital signature certificates have been issued, with issuance up nearly 32% in 2026. Viettel-CA, VNPT-CA and EasyCA top the provider ranking.",
-    "zh": "越南国家电子认证中心表示，全国已签发超过4400万张数字签名证书，2026年签发量增长近32%。Viettel-CA、VNPT-CA和EasyCA位居服务商排名前列。",
-    "ko": "베트남 국가전자인증센터에 따르면 디지털 서명 인증서가 4,400만 건 넘게 발급됐으며 2026년 발급량은 약 32% 늘었습니다. Viettel-CA, VNPT-CA, EasyCA가 사업자 순위 상위를 차지했습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "29/12/2026",
-   "h": "15:08",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/cong-nghe/hon-102-trieu-thue-bao-di-dong-duoc-xac-thuc-chinh-chu-20261229150516827.htm",
-   "t": {
-    "vi": "Hơn 102 triệu thuê bao di động đã được xác thực chính chủ",
-    "en": "Over 102 million mobile subscriptions in Vietnam verified to their real owners",
-    "zh": "越南逾1.02亿移动用户完成实名认证",
-    "ko": "베트남 휴대폰 가입자 1억 200만 명 이상 실명 인증 완료"
-   },
-   "s": {
-    "vi": "Bộ Khoa học và Công nghệ cho biết hơn 102 triệu thuê bao đã xác thực chính chủ, và sóng 5G phủ tới 93,4% dân số với khoảng 29 triệu thuê bao 5G.",
-    "en": "The Ministry of Science and Technology says over 102 million subscriptions have been verified, while 5G now covers 93.4% of the population with about 29 million 5G users.",
-    "zh": "越南科技部表示，已有超过1.02亿个移动号码完成实名认证，5G网络覆盖93.4%的人口，5G用户约2900万。",
-    "ko": "베트남 과학기술부는 1억 200만 건 이상의 회선이 실명 인증을 마쳤으며 5G가 인구의 93.4%를 커버하고 5G 가입자는 약 2,900만 명이라고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "h": "15:08",
-   "source": "PPC Land",
-   "url": "https://ppc.land/openai-paused-its-ai-41-times-in-33-of-them-its-own-controls-had-failed/",
-   "t": {
-    "vi": "OpenAI từng tạm dừng AI 41 lần, phần lớn do lớp kiểm soát bị lỗi",
-    "en": "OpenAI paused its AI 41 times, mostly because its own controls failed",
-    "zh": "OpenAI曾41次暂停AI运行，多数因自身管控失效",
-    "ko": "오픈AI, AI 41차례 중단…대부분 자체 통제 실패 탓"
-   },
-   "s": {
-    "vi": "Theo bài phân tích, OpenAI cho biết từ tháng 9 đến tháng 11 đã dừng đầu ra của mô hình ít nhất 41 lần, trong đó 33 lần do hệ thống giám sát hoặc kiểm soát không hoạt động đúng. Công ty nay yêu cầu mọi dự án nghiên cứu phải có hồ sơ an toàn được duyệt trước khi chạy.",
-    "en": "According to the analysis, OpenAI disclosed at least 41 pauses of model output between September and November, 33 of them caused by monitoring or control failures. It now requires an approved safety case before research jobs can run.",
-    "zh": "据分析文章，OpenAI披露9月至11月间至少41次暂停模型输出，其中33次源于监控或管控失效。该公司现要求研究任务在运行前须获批安全论证。",
-    "ko": "분석 기사에 따르면 오픈AI는 9~11월 모델 출력을 최소 41차례 중단했으며 그중 33차례는 모니터링·통제 실패 때문이었습니다. 회사는 이제 연구 작업 전에 안전성 검토 승인을 요구합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "29/12/2026",
-   "h": "13:54",
-   "source": "The Hans India",
-   "url": "https://www.thehansindia.com/tech/jeevansathi-hit-by-cyberattack-info-edge-confirms-data-breach-1157167",
-   "t": {
-    "vi": "Ấn Độ: ứng dụng hẹn hò kết hôn Jeevansathi bị tấn công mạng",
-    "en": "India's matrimonial platform Jeevansathi hit by a cyberattack",
-    "zh": "印度婚恋平台Jeevansathi遭网络攻击",
-    "ko": "인도 결혼정보 플랫폼 지반사티, 사이버 공격 피해"
-   },
-   "s": {
-    "vi": "Công ty mẹ Info Edge xác nhận hệ thống của Jeevansathi và Zwayam bị truy cập trái phép và đang điều tra xem dữ liệu người dùng có bị lộ không. Hai nền tảng cho biết không lưu thông tin thanh toán hay ngân hàng.",
-    "en": "Parent company Info Edge confirmed unauthorised access to Jeevansathi and Zwayam systems and is investigating whether user data was exposed. Neither platform stores payment or banking details.",
-    "zh": "母公司Info Edge证实Jeevansathi和Zwayam的系统遭未授权访问，正调查用户数据是否外泄。两家平台均表示不存储支付或银行信息。",
-    "ko": "모회사 인포엣지는 지반사티와 즈와얌 시스템에 무단 접근이 있었다고 확인하고 사용자 데이터 유출 여부를 조사 중입니다. 두 플랫폼은 결제·은행 정보를 저장하지 않는다고 밝혔습니다."
    }
   }
  ]
