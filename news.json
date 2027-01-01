@@ -1,6 +1,158 @@
 {
- "updated": "01/01/2027",
+ "updated": "02/01/2027",
  "items": [
+  {
+   "cat": "tech",
+   "d": "02/01/2027",
+   "h": "03:58",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2027/01/01/nvidias-free-ai-models-could-challenge-anthropic-and-openai-as-chip-sales-take-priority-in-2027/",
+   "t": {
+    "vi": "Nvidia có thể phát miễn phí mô hình AI để bán thêm chip",
+    "en": "Nvidia could give away AI models to sell more chips",
+    "zh": "英伟达或免费提供AI模型以带动芯片销售",
+    "ko": "엔비디아, AI 모델 무료 공개로 칩 판매 늘릴 수도"
+   },
+   "s": {
+    "vi": "Nhà phân tích Ed Yardeni cho rằng Nvidia có thể tặng miễn phí mô hình AI mạnh và thu tiền từ chip cần để chạy chúng, gây sức ép lên OpenAI và Anthropic. Mô hình Nemotron 4 Super dự kiến ra đầu năm 2027 sẽ là phép thử.",
+    "en": "Analyst Ed Yardeni says Nvidia could hand out powerful AI models for free and earn from the chips needed to run them, pressuring OpenAI and Anthropic. Its Nemotron 4 Super model, expected in early 2027, may be the test.",
+    "zh": "分析师埃德·亚德尼认为，英伟达可能免费提供强大的AI模型，再通过运行模型所需的芯片赚钱，这将给OpenAI和Anthropic带来压力。预计2027年初推出的Nemotron 4 Super或成试金石。",
+    "ko": "분석가 에드 야데니는 엔비디아가 고성능 AI 모델을 무료로 풀고 이를 돌리는 칩으로 수익을 낼 수 있어 OpenAI와 앤트로픽에 부담이 될 것이라고 봤다. 2027년 초 나올 Nemotron 4 Super가 시험대가 될 전망이다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/01/2027",
+   "h": "03:33",
+   "source": "TheStreet",
+   "url": "https://www.thestreet.com/technology/samsung-ai-enhanced-refrigerator",
+   "t": {
+    "vi": "Samsung mang tủ lạnh AI nhận diện thực phẩm đến CES 2027",
+    "en": "Samsung brings food-tracking AI fridge to CES 2027",
+    "zh": "三星将在CES 2027展示可识别食物的AI冰箱",
+    "ko": "삼성, 식품 인식 AI 냉장고 CES 2027서 공개"
+   },
+   "s": {
+    "vi": "Samsung sẽ giới thiệu tủ lạnh Bespoke AI có camera bên trong để theo dõi thực phẩm, giúp giảm lãng phí đồ ăn. Một số tủ lạnh Family Hub đời 2021 đến 2025 cũng sẽ được cập nhật tính năng nhận diện thực phẩm qua đám mây.",
+    "en": "Samsung will show a Bespoke AI refrigerator with an inside camera that tracks food to help cut waste. Some Family Hub fridges from 2021 to 2025 will also get cloud-based food recognition.",
+    "zh": "三星将展示一款内置摄像头、可追踪食物的Bespoke AI冰箱，帮助减少食物浪费。部分2021至2025年款Family Hub冰箱也将获得云端食物识别功能。",
+    "ko": "삼성은 내부 카메라로 식품을 추적해 음식 낭비를 줄이는 비스포크 AI 냉장고를 선보인다. 2021~2025년형 일부 패밀리허브 냉장고도 클라우드 기반 식품 인식 기능을 받는다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "23:30",
+   "source": "Social Day",
+   "url": "https://socialday.live/features/social-media-news-this-week-snapchats-teen-safety-deal-tiktoks-age-change-and-youtube-collaborations",
+   "t": {
+    "vi": "YouTube hiển thị video hợp tác trên kênh theo mặc định từ tháng 1",
+    "en": "YouTube shows collaboration videos on channels by default from January",
+    "zh": "YouTube自1月起默认在频道展示合作视频",
+    "ko": "유튜브, 1월부터 협업 영상 채널에 기본 표시"
+   },
+   "s": {
+    "vi": "Từ tháng 1, các video hợp tác đủ điều kiện sẽ tự hiện trên kênh của những nhà sáng tạo tham gia. Cùng tuần, Snapchat đồng ý thêm giới hạn thời gian dùng và giờ yên lặng cho thiếu niên ở Mỹ.",
+    "en": "From January, eligible collaboration videos will appear by default on the channels of every creator involved. The same week, Snapchat agreed to add default time limits and quiet hours for US teens.",
+    "zh": "从1月起，符合条件的合作视频将默认出现在所有参与创作者的频道上。同一周，Snapchat同意为美国青少年增加默认使用时长限制和安静时段。",
+    "ko": "1월부터 요건을 갖춘 협업 영상이 참여한 모든 크리에이터 채널에 기본으로 표시된다. 같은 주 스냅챗은 미국 10대에게 기본 사용 시간 제한과 조용한 시간을 도입하기로 했다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "22:30",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+   "t": {
+    "vi": "Năm 2027 có thể là năm làn sóng phản đối AI dâng cao",
+    "en": "2027 may be the year of the AI backlash",
+    "zh": "2027年或将迎来AI反弹潮",
+    "ko": "2027년, AI 반발의 해 될 수도"
+   },
+   "s": {
+    "vi": "Bài phân tích cho rằng lo ngại của công chúng và cả giới công nghệ về tác hại của AI đang tăng. Quốc hội Mỹ đã mời các CEO AI hàng đầu điều trần về quản lý AI vào ngày 9/2.",
+    "en": "The column argues that public and industry worries about AI's harms are growing. The US Congress has asked top AI CEOs to testify on AI regulation on February 9.",
+    "zh": "该专栏认为，公众和业界对AI危害的担忧正在上升。美国国会已邀请顶级AI公司CEO于2月9日就AI监管作证。",
+    "ko": "이 칼럼은 AI 부작용에 대한 대중과 업계의 우려가 커지고 있다고 본다. 미 의회는 2월 9일 AI 규제 청문회에 주요 AI 기업 CEO들을 불렀다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "21:18",
+   "source": "CafeF",
+   "url": "https://cafef.vn/khoi-to-chu-kenh-tiktok-hot-nhat-cao-bang-188270101205206442.chn",
+   "t": {
+    "vi": "Khởi tố chủ kênh TikTok đăng tin sai để ép học sinh nộp tiền",
+    "en": "TikTok channel owner charged for extorting students with false posts",
+    "zh": "TikTok账号主因发布虚假内容勒索学生被起诉",
+    "ko": "허위 게시물로 학생 협박한 틱톡 운영자 기소"
+   },
+   "s": {
+    "vi": "Công an Cao Bằng khởi tố một người vận hành hai tài khoản TikTok đăng nội dung sai sự thật về 27 học sinh, thanh niên. Người này đòi tiền qua thẻ cào và tài khoản ngân hàng để gỡ bài.",
+    "en": "Cao Bang police charged a person who ran two TikTok accounts posting false content about 27 students and young people. The suspect demanded money via phone cards and bank accounts to remove the posts.",
+    "zh": "高平省警方起诉了一名运营两个TikTok账号的人，其发布有关27名学生和青年的虚假内容，并通过充值卡和银行账户索要钱财才肯删帖。",
+    "ko": "까오방 경찰은 틱톡 계정 두 개로 학생·청년 27명에 대한 허위 글을 올린 운영자를 기소했다. 그는 글 삭제 대가로 선불카드와 은행 계좌로 돈을 요구했다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/01/2027",
+   "h": "21:15",
+   "source": "Business Recorder (theo Reuters)",
+   "url": "https://www.brecorder.com/news/40456355/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+   "t": {
+    "vi": "Anthropic rà soát cách thu thập dữ liệu sau sự cố quyền riêng tư",
+    "en": "Anthropic to audit data practices after privacy incidents",
+    "zh": "Anthropic在隐私事件后审查数据做法",
+    "ko": "앤트로픽, 개인정보 사고 후 데이터 관행 점검"
+   },
+   "s": {
+    "vi": "Anthropic cho biết sẽ kiểm tra lại cách thu thập dữ liệu và quan hệ với nhà cung cấp sau hai sự cố trong tuần qua. Tiêu đề cuộc trò chuyện từng bị chia sẻ nhầm cho một đối tác chống gian lận, nhưng nội dung trò chuyện không bị lộ.",
+    "en": "Anthropic says it will review its data collection and vendor ties after two incidents in the past week. Chat titles were mistakenly shared with a fraud-prevention vendor, but full conversations were not.",
+    "zh": "Anthropic表示，将在过去一周发生两起事件后审查其数据收集和供应商关系。聊天标题曾被误分享给一家反欺诈供应商，但完整对话未被泄露。",
+    "ko": "앤트로픽은 지난주 두 건의 사고 이후 데이터 수집과 협력사 관계를 점검하겠다고 밝혔다. 대화 제목이 사기 방지 업체에 잘못 공유됐지만 대화 전체 내용은 공유되지 않았다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
+   "h": "20:11",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027",
+   "t": {
+    "vi": "Bảy dự đoán của chuyên gia về AI năm 2027",
+    "en": "Seven expert predictions for AI in 2027",
+    "zh": "专家对2027年AI的七大预测",
+    "ko": "전문가들이 본 2027년 AI 7대 전망"
+   },
+   "s": {
+    "vi": "Các dự đoán gồm AI làm được phần lớn việc văn phòng trên máy tính và hơn 100.000 robot hình người được xuất xưởng. Tuy vậy, hơn nửa số nhà kinh tế được hỏi cho rằng AI ít làm thay đổi tổng số việc làm trong năm nay.",
+    "en": "Predictions include AI handling most computer-based office work and over 100,000 humanoid robots shipped. Yet more than half of surveyed economists expect little net change in jobs from AI this year.",
+    "zh": "预测包括AI承担大部分电脑办公工作，以及人形机器人出货量超过10万台。不过，超过一半受访经济学家认为今年AI对总就业影响不大。",
+    "ko": "AI가 컴퓨터 기반 사무 업무 대부분을 맡고 휴머노이드 로봇이 10만 대 넘게 출하된다는 전망이 나왔다. 다만 설문에 응한 경제학자 절반 이상은 올해 AI로 인한 전체 고용 변화는 작을 것으로 봤다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "17:16",
+   "source": "VietnamPlus",
+   "url": "https://www.vietnamplus.vn/nhieu-ngan-hang-tang-phi-thong-bao-bien-dong-so-du-tu-ngay-11-post1157899.vnp",
+   "t": {
+    "vi": "Nhiều ngân hàng tăng phí báo biến động số dư từ 1/1",
+    "en": "Several Vietnamese banks raise balance alert fees from January 1",
+    "zh": "越南多家银行自1月1日起上调余额变动通知费",
+    "ko": "베트남 여러 은행, 1월 1일부터 잔액 알림 수수료 인상"
+   },
+   "s": {
+    "vi": "Vietcombank, VietinBank và SeABank áp dụng biểu phí mới cho SMS Banking và thông báo qua ứng dụng. Ví dụ, khách cá nhân Vietcombank nhận dưới 20 tin mỗi tháng nay trả 18.000 đồng mỗi số điện thoại.",
+    "en": "Vietcombank, VietinBank and SeABank now apply new fees for SMS Banking and app alerts. For example, Vietcombank individual customers receiving under 20 messages a month now pay 18,000 dong per phone number.",
+    "zh": "Vietcombank、VietinBank和SeABank对短信银行和应用通知实行新收费标准。例如，每月接收不足20条短信的Vietcombank个人客户，现在每个号码需付1.8万越南盾。",
+    "ko": "비엣콤은행, 비엣띤은행, 씨에이뱅크가 SMS 뱅킹과 앱 알림에 새 요금을 적용한다. 예를 들어 월 20건 미만을 받는 비엣콤은행 개인 고객은 전화번호당 1만8천 동을 낸다."
+   }
+  },
   {
    "cat": "news",
    "d": "01/01/2027",
@@ -137,6 +289,25 @@
   {
    "cat": "trend",
    "d": "01/01/2027",
+   "h": "10:30",
+   "source": "Znews",
+   "url": "https://znews.vn/buc-tranh-cong-nghe-2027-post1707283.html",
+   "t": {
+    "vi": "Bức tranh công nghệ 2027: tác tử AI, robot và xe tự lái",
+    "en": "Tech in 2027: AI agents, robots and self-driving cars",
+    "zh": "2027科技图景：AI智能体、机器人与自动驾驶",
+    "ko": "2027 기술 지형: AI 에이전트, 로봇, 자율주행"
+   },
+   "s": {
+    "vi": "Năm 2027 được dự báo sẽ có quản lý chặt hơn với các hãng công nghệ Mỹ và nhiều vụ tấn công mạng dùng AI. Tác tử AI, robot hình người và xe tự lái sẽ đi vào đời sống rộng hơn.",
+    "en": "2027 is expected to bring tighter rules for US tech firms and more AI-driven cyberattacks. AI agents, humanoid robots and self-driving cars will reach everyday life more widely.",
+    "zh": "预计2027年美国科技公司将面临更严格监管，AI驱动的网络攻击也会增多。AI智能体、人形机器人和自动驾驶汽车将更广泛进入日常生活。",
+    "ko": "2027년에는 미국 빅테크 규제가 강화되고 AI를 이용한 사이버 공격이 늘 것으로 예상된다. AI 에이전트, 휴머노이드 로봇, 자율주행차는 일상에 더 널리 들어올 전망이다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "01/01/2027",
    "h": "10:00",
    "source": "Seoul Economic Daily",
    "url": "https://en.sedaily.com/business/2027/01/01/ais-next-frontier-in-2027-predicting-customer-behavior",
@@ -151,6 +322,44 @@
     "en": "Companies are starting to use AI that simulates society to forecast how customers will react, for example to a price rise. South Korean startup Dalpha recently raised 47 billion won in Series A funding for this approach.",
     "zh": "企业开始使用模拟社会的AI来预测客户的反应，例如面对涨价时的表现。韩国初创公司Dalpha近期为此完成470亿韩元A轮融资。",
     "ko": "기업들이 가격 인상 같은 상황에서 고객 반응을 미리 예측하기 위해 사회를 모사하는 AI를 쓰기 시작했다. 한국 스타트업 달파는 이 분야로 시리즈A 470억 원을 유치했다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "01/01/2027",
+   "h": "09:23",
+   "source": "The Printlines (theo WABetaInfo)",
+   "url": "https://www.theprintlines.com/technology/whatsapp-whatsapp-update-whatsapp-new-features-new-year-2027-whatsapp-chat-themes-android-beta-531853",
+   "t": {
+    "vi": "WhatsApp thử nghiệm giao diện trò chuyện mừng năm mới 2027",
+    "en": "WhatsApp tests New Year 2027 chat themes",
+    "zh": "WhatsApp测试2027新年聊天主题",
+    "ko": "왓츠앱, 2027 새해 채팅 테마 시험"
+   },
+   "s": {
+    "vi": "Một số người dùng bản beta WhatsApp trên Android đã nhận giao diện trò chuyện chủ đề năm mới 2027. Tính năng đang được mở dần và chưa có ngày ra bản chính thức.",
+    "en": "Some WhatsApp beta users on Android have received New Year 2027 chat themes. The feature is rolling out gradually, with no date yet for the stable release.",
+    "zh": "部分安卓版WhatsApp测试用户已获得2027新年聊天主题。该功能正在逐步推出，正式版上线时间尚未公布。",
+    "ko": "안드로이드 왓츠앱 베타 일부 사용자가 2027 새해 채팅 테마를 받았다. 기능은 순차 배포 중이며 정식 버전 출시일은 아직 없다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "01/01/2027",
+   "h": "08:56",
+   "source": "AI Weekly (theo Semafor)",
+   "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and",
+   "t": {
+    "vi": "Nhà Trắng: 8 hãng AI lớn đã kịp lập cơ chế kiểm định an toàn độc lập",
+    "en": "White House says 8 big AI firms met AI-safety auditor deadline",
+    "zh": "白宫称8家大型AI公司如期设立独立安全审查",
+    "ko": "백악관 \"8개 AI 대기업, 안전 감사 기한 맞춰\""
+   },
+   "s": {
+    "vi": "OpenAI, Anthropic, Google, Meta, Nvidia, Amazon, Microsoft và SpaceX đã thuê đơn vị kiểm định bên ngoài và lập ủy ban an toàn trước hạn 31/12. Đây là cam kết tự nguyện, và Quốc hội Mỹ dự kiến điều trần các CEO AI trong tháng 1.",
+    "en": "OpenAI, Anthropic, Google, Meta, Nvidia, Amazon, Microsoft and SpaceX hired outside auditors and set up safety committees before the December 31 deadline. The pledge is voluntary, and Congress plans hearings with AI CEOs in January.",
+    "zh": "OpenAI、Anthropic、谷歌、Meta、英伟达、亚马逊、微软和SpaceX已在12月31日截止前聘请外部审查机构并设立安全委员会。该承诺属自愿性质，美国国会计划1月举行AI公司CEO听证会。",
+    "ko": "OpenAI, 앤트로픽, 구글, 메타, 엔비디아, 아마존, 마이크로소프트, 스페이스X가 12월 31일 기한 전에 외부 감사 기관을 두고 안전위원회를 꾸렸다. 자율 약속이며 미 의회는 1월 AI CEO 청문회를 열 계획이다."
    }
   },
   {
@@ -740,215 +949,6 @@
     "en": "A Unicommerce report shows Indian e-commerce volumes rose 20%, yet more than half of brands saw online sales fall. Quick commerce made up 16% of items but only 2% of value.",
     "zh": "Unicommerce报告显示，印度电商订单量增长20%，但超过一半品牌线上销售额下降。即时零售占商品数量的16%，却仅占价值的2%。",
     "ko": "유니커머스 보고서에 따르면 인도 전자상거래 물량은 20% 늘었지만 브랜드 절반 이상의 온라인 매출이 줄었습니다. 퀵커머스는 물량의 16%지만 금액은 2%에 그쳤습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "15:57",
-   "source": "GenK",
-   "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn",
-   "t": {
-    "vi": "Nhìn lại 2026: AI bùng nổ, nhiều tên tuổi công nghệ mất hàng trăm tỷ USD vốn hóa",
-    "en": "2026 in review: AI boom wipes hundreds of billions off tech names",
-    "zh": "回顾2026：AI爆发，多家科技公司市值蒸发数千亿美元",
-    "ko": "2026 결산: AI 붐에 유명 기술기업 시총 수천억 달러 증발"
-   },
-   "s": {
-    "vi": "Mười công ty như Adobe, Chegg, Fiverr, Upwork mất tổng cộng hơn 413 tỷ USD vốn hóa so với đỉnh. Phần lớn mức giảm tính từ đỉnh thời Covid, không chỉ do AI.",
-    "en": "Ten companies including Adobe, Chegg, Fiverr and Upwork have lost over $413 billion in combined market value from their peaks. Much of the drop dates from Covid-era highs, not just AI.",
-    "zh": "Adobe、Chegg、Fiverr、Upwork等十家公司市值较峰值合计蒸发逾4130亿美元。大部分跌幅是相对疫情时期高点，并非仅因AI。",
-    "ko": "어도비, 체그, 파이버, 업워크 등 10개 기업의 시가총액이 고점 대비 합계 4,130억 달러 넘게 줄었습니다. 하락분 상당 부분은 AI만이 아니라 코로나 시기 고점 대비입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/12/2026",
-   "h": "15:17",
-   "source": "HDFC Sky",
-   "url": "https://hdfcsky.com/news/dixon-technologies-shares-fall-after-hkc-joint-venture-termination",
-   "t": {
-    "vi": "Dixon của Ấn Độ hủy liên doanh màn hình với HKC, cổ phiếu giảm 5%",
-    "en": "India's Dixon ends its display joint venture with HKC; shares fall about 5%",
-    "zh": "印度Dixon终止与惠科的合资计划，股价下跌约5%",
-    "ko": "인도 딕슨, HKC와 합작 무산… 주가 약 5% 하락"
-   },
-   "s": {
-    "vi": "Nhà sản xuất điện tử Dixon Technologies cho biết các điều kiện của liên doanh với HKC khó hoàn tất trước hạn 31/12 nên đã chấm dứt thỏa thuận. Công ty nói việc này không ảnh hưởng tài chính, nhưng cổ phiếu vẫn giảm khoảng 5,1% trong phiên 30/12.",
-    "en": "Electronics maker Dixon Technologies ended its planned venture with HKC, saying the conditions were unlikely to be met by the December 31 deadline. It reported no financial impact, but its shares fell about 5.1% on December 30.",
-    "zh": "电子制造商Dixon Technologies表示，与惠科合资的条件难以在12月31日前满足，因此终止该计划。公司称对财务无影响，但其股价12月30日仍下跌约5.1%。",
-    "ko": "전자제품 제조사 딕슨 테크놀로지스는 HKC와의 합작 조건을 12월 31일 기한 내 충족하기 어려워 계획을 종료했다고 밝혔습니다. 재무 영향은 없다고 했지만 주가는 30일 약 5.1% 떨어졌습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/12/2026",
-   "h": "15:14",
-   "source": "The Tech Outlook",
-   "url": "https://www.thetechoutlook.com/new-release/software-apps/apple-announces-new-age-verification-requirements-for-apple-accounts-in-california/",
-   "t": {
-    "vi": "Apple áp dụng xác minh tuổi cho tài khoản Apple tại California",
-    "en": "Apple adds age verification for Apple Accounts in California",
-    "zh": "苹果在加州推出Apple账户年龄验证",
-    "ko": "애플, 캘리포니아에서 Apple 계정 연령 확인 도입"
-   },
-   "s": {
-    "vi": "Theo tài liệu hỗ trợ mới của Apple, người dưới 18 tuổi tạo tài khoản ở California cần cha mẹ xác nhận tuổi, trẻ dưới 13 tuổi phải dùng tài khoản trẻ em. Người lớn phải xác nhận đủ 18 tuổi mới tải được ứng dụng dành cho người lớn.",
-    "en": "Under a new Apple support document, anyone under 18 creating an Apple Account in California needs a parent to confirm their age, and children under 13 need a Child Account. Adults must confirm they are 18 or older to download 18+ apps.",
-    "zh": "根据苹果新的支持文档，在加州创建Apple账户的未满18岁用户需由家长确认年龄，13岁以下儿童须使用儿童账户。成年人须确认已满18岁才能下载18+应用。",
-    "ko": "애플의 새 지원 문서에 따르면 캘리포니아에서 계정을 만드는 18세 미만은 부모의 연령 확인이 필요하고, 13세 미만은 자녀 계정을 써야 합니다. 성인도 18세 이상임을 확인해야 성인용 앱을 내려받을 수 있습니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "14:04",
-   "source": "Công Nghệ Việt",
-   "url": "https://congngheviet.com/intel-tong-ket-nam-2026-voi-tien-trinh-18a-ai-va-cot-moc-20-nam-tai-viet-nam/",
-   "t": {
-    "vi": "Intel tổng kết 2026: tiến trình 18A, AI và 20 năm tại Việt Nam",
-    "en": "Intel's 2026 recap: 18A process, AI and 20 years in Vietnam",
-    "zh": "英特尔2026年总结：18A制程、AI与在越南20周年",
-    "ko": "인텔 2026 결산: 18A 공정, AI, 베트남 진출 20년"
-   },
-   "s": {
-    "vi": "Intel cho biết tiến trình 18A đã vào sản xuất số lượng lớn trong năm 2026, mảng trung tâm dữ liệu tăng nhanh nhất 15 năm. Nhà máy Intel tại TP.HCM tròn 20 năm, theo hãng đảm nhận hơn một nửa sản lượng lắp ráp và kiểm định toàn cầu.",
-    "en": "Intel says its 18A process entered high-volume manufacturing in 2026 and its data center business grew at the fastest pace in 15 years. Its Ho Chi Minh City plant turns 20 and, according to Intel, handles over half of its global assembly and test output.",
-    "zh": "英特尔表示，18A制程已于2026年进入大规模量产，数据中心业务增速为15年来最快。其胡志明市工厂迎来20周年，据英特尔称承担了全球一半以上的封装测试产量。",
-    "ko": "인텔은 18A 공정이 2026년 대량 생산에 들어갔고 데이터센터 사업이 15년 만에 가장 빠르게 성장했다고 밝혔습니다. 호찌민시 공장은 20주년을 맞았으며 인텔에 따르면 전 세계 조립·테스트 물량의 절반 이상을 맡고 있습니다."
-   }
-  },
-  {
-   "cat": "social",
-   "d": "30/12/2026",
-   "h": "12:00",
-   "source": "Modern Retail",
-   "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/",
-   "t": {
-    "vi": "TikTok Shop khẳng định uy tín trong năm 2026",
-    "en": "How TikTok Shop earned its credibility in 2026",
-    "zh": "TikTok Shop如何在2026年赢得信誉",
-    "ko": "틱톡숍, 2026년 신뢰를 얻은 방법"
-   },
-   "s": {
-    "vi": "Chi tiêu của người dùng trên TikTok Shop dự kiến đạt 123,5 tỷ USD cuối năm, gần gấp đôi năm 2025. Doanh số của người bán tại Mỹ dịp Black Friday tăng 84% so với năm trước.",
-    "en": "User spending on TikTok Shop is projected at $123.5 billion by year end, nearly double 2025. US seller sales over Black Friday and Cyber Monday rose 84% year over year.",
-    "zh": "预计TikTok Shop年底用户消费将达1235亿美元，接近2025年的两倍。黑色星期五和网络星期一期间美国商家销售额同比增长84%。",
-    "ko": "틱톡숍 사용자 지출은 연말까지 1,235억 달러로 2025년의 두 배 가까이 될 전망입니다. 블랙프라이데이·사이버먼데이 기간 미국 판매자 매출은 전년보다 84% 늘었습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "10:56",
-   "source": "VietTimes",
-   "url": "https://viettimes.vn/tin-nong-cong-nghe-3012-ra-mat-dien-thoai-2-man-hinh-gia-chi-hon-5-trieu-dong-post210255.html",
-   "t": {
-    "vi": "Honor ra mắt X6f có màn hình phụ, giá khoảng 5,2 triệu đồng",
-    "en": "Honor launches the X6f with a rear second screen for about $200",
-    "zh": "荣耀推出带副屏的X6f，售价约合1400元人民币",
-    "ko": "아너, 후면 보조 화면 탑재 X6f 출시… 약 20만 원대"
-   },
-   "s": {
-    "vi": "Honor mở bán X6f tại Kazakhstan với giá khoảng 5,2 triệu đồng, có màn hình phụ 2 inch phía sau. Máy dùng pin 7.000 mAh và sạc nhanh 45W.",
-    "en": "Honor has started selling the X6f in Kazakhstan for about 89,990 tenge, with a 2-inch secondary screen on the back. It packs a 7,000 mAh battery and 45W fast charging.",
-    "zh": "荣耀在哈萨克斯坦开售X6f，售价约89990坚戈，背部配有2英寸副屏。该机搭载7000毫安时电池，支持45瓦快充。",
-    "ko": "아너는 카자흐스탄에서 X6f를 약 8만9990텡게에 판매하기 시작했으며 후면에 2인치 보조 화면을 갖췄습니다. 7,000mAh 배터리와 45W 고속 충전을 지원합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "10:25",
-   "source": "AI Affairs (theo The Information)",
-   "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/",
-   "t": {
-    "vi": "Oracle vay tới 16 tỷ USD để mua chip AI tự thiết kế của OpenAI",
-    "en": "Oracle borrows up to $16 billion to buy OpenAI's custom chips",
-    "zh": "甲骨文借款至多160亿美元购买OpenAI定制芯片",
-    "ko": "오라클, 오픈AI 자체 칩 구매에 최대 160억 달러 차입"
-   },
-   "s": {
-    "vi": "Oracle vay tới 16 tỷ USD để mua chip trung tâm dữ liệu Jalapeño của OpenAI, phần lớn khoản vay do Broadcom hậu thuẫn. OpenAI dự kiến chi 600 tỷ USD cho chip và hạ tầng tới năm 2030.",
-    "en": "Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño data center chips, with Broadcom backing most of the financing. OpenAI plans to spend $600 billion on chips and infrastructure through 2030.",
-    "zh": "甲骨文借款至多160亿美元购买OpenAI的Jalapeño数据中心芯片，大部分融资由博通支持。OpenAI计划到2030年在芯片和基础设施上投入6000亿美元。",
-    "ko": "오라클은 오픈AI의 할라페뇨 데이터센터 칩을 사기 위해 최대 160억 달러를 빌리며, 자금 대부분은 브로드컴이 지원합니다. 오픈AI는 2030년까지 칩과 인프라에 6,000억 달러를 쓸 계획입니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/12/2026",
-   "h": "10:01",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nam-2026-chuyen-doi-so-phuc-vu-thiet-thuc-nguoi-dan-doanh-nghiep-post1157447.vnp",
-   "t": {
-    "vi": "Chuyển đổi số 2026: 37 nền tảng số dùng chung quốc gia đã vận hành",
-    "en": "Vietnam's 2026 digital push: 37 national shared digital platforms now running",
-    "zh": "越南2026年数字化转型：37个国家共享数字平台已投入运行",
-    "ko": "베트남 2026 디지털 전환: 국가 공용 플랫폼 37개 가동"
-   },
-   "s": {
-    "vi": "Tính đến cuối tháng 11, 37 trên 79 nền tảng số dùng chung quốc gia đã đi vào hoạt động, 10 trên 12 cơ sở dữ liệu quốc gia trọng điểm đã kết nối Trung tâm Dữ liệu quốc gia. Chương trình hỗ trợ doanh nghiệp nhỏ và vừa chuyển đổi số đã triển khai ở 24 trên 34 tỉnh thành.",
-    "en": "By late November, 37 of 79 national shared digital platforms were running and 10 of 12 key national databases were linked to the National Data Center. A programme helping small firms go digital has reached 24 of 34 provinces.",
-    "zh": "截至11月底，79个国家共享数字平台中已有37个投入运行，12个重点国家数据库中有10个已接入国家数据中心。中小企业数字化转型支持计划已覆盖34个省市中的24个。",
-    "ko": "11월 말 기준 국가 공용 디지털 플랫폼 79개 중 37개가 가동됐고, 핵심 국가 데이터베이스 12개 중 10개가 국가데이터센터에 연결됐습니다. 중소기업 디지털 전환 지원 프로그램은 34개 성·시 중 24곳에서 시행 중입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "10:00",
-   "source": "CafeF (theo VTC News)",
-   "url": "https://cafef.vn/cong-nghe-30-12-canh-bao-ma-doc-android-co-the-doc-trom-otp-ngan-hang-188261230082929467.chn",
-   "t": {
-    "vi": "Cảnh báo mã độc Android giả ứng dụng quản lý tệp, có thể đọc trộm OTP",
-    "en": "Android malware posing as a file manager can read bank OTP messages",
-    "zh": "伪装成文件管理器的安卓恶意软件可窃读银行验证码",
-    "ko": "파일 관리자로 위장한 안드로이드 악성코드, 은행 OTP 문자 탈취 가능"
-   },
-   "s": {
-    "vi": "Mã độc CoreServices giả làm ứng dụng quản lý tệp, có thể đọc tin nhắn chứa mã OTP, theo dõi màn hình và truy cập camera. Chưa có bằng chứng công khai về việc nó đã lấy được tiền, nhưng người dùng chỉ nên cài ứng dụng từ nguồn chính thức.",
-    "en": "A remote-access trojan called CoreServices poses as a file manager and can read SMS messages including OTPs, watch the screen and use the camera. There is no public evidence yet of stolen funds, but users should install apps only from official stores.",
-    "zh": "名为CoreServices的远程控制木马伪装成文件管理器，可读取含验证码的短信、监视屏幕并调用摄像头。目前尚无公开证据显示已造成资金损失，但用户应只从官方商店安装应用。",
-    "ko": "CoreServices라는 원격 제어 트로이목마는 파일 관리자로 위장해 OTP가 담긴 문자를 읽고 화면을 엿보며 카메라에 접근할 수 있습니다. 아직 금전 피해의 공개 증거는 없지만 앱은 공식 스토어에서만 설치하는 것이 좋습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/12/2026",
-   "h": "06:23",
-   "source": "VietnamPlus",
-   "url": "https://www.vietnamplus.vn/nghien-cuu-khoa-hoc-so-huu-tri-tue-va-hop-tac-quoc-te-co-nhieu-dau-an-post1157410.vnp",
-   "t": {
-    "vi": "Khoa học Việt Nam 2026: công bố quốc tế tăng 21,1%",
-    "en": "Vietnam science in 2026: international publications up 21.1%",
-    "zh": "2026年越南科学：国际论文发表增长21.1%",
-    "ko": "2026년 베트남 과학: 국제 논문 21.1% 증가"
-   },
-   "s": {
-    "vi": "Năm 2026 Việt Nam có 30.598 bài báo khoa học quốc tế, tăng 21,1%. Trong 11 tháng đã cấp gần 85.000 văn bằng sở hữu công nghiệp, vượt xa kế hoạch.",
-    "en": "Vietnam had 30,598 international scientific papers in 2026, up 21.1%. Nearly 85,000 industrial property titles were granted in 11 months, far above plan.",
-    "zh": "2026年越南发表国际科学论文30598篇，增长21.1%。前11个月授予近8.5万份工业产权证书，远超计划。",
-    "ko": "베트남은 2026년 국제 학술 논문 30,598편으로 21.1% 늘었습니다. 11개월간 산업재산권 약 8만5천 건이 등록돼 계획을 크게 웃돌았습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "01:49",
-   "source": "Reuters (qua BNN Bloomberg)",
-   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
-   "t": {
-    "vi": "Nvidia dần mất thế độc tôn trên thị trường chip AI",
-    "en": "Nvidia's grip on the AI chip market is loosening",
-    "zh": "英伟达在AI芯片市场的主导地位正在松动",
-    "ko": "엔비디아의 AI 칩 시장 장악력 약화"
-   },
-   "s": {
-    "vi": "Theo Reuters, nhiều khách hàng lớn đang cân nhắc chip của đối thủ, trong đó Google đẩy mạnh bán chip TPU. Nvidia vẫn dự báo doanh thu năm tài chính tới tăng khoảng 75%.",
-    "en": "Reuters reports that big customers are more open to rival chips, with Google expanding sales of its TPUs. Nvidia still expects revenue to grow about 75% next fiscal year.",
-    "zh": "路透社报道，大客户更愿意考虑竞争对手的芯片，谷歌正扩大TPU芯片销售。英伟达仍预计下一财年营收增长约75%。",
-    "ko": "로이터에 따르면 대형 고객들이 경쟁사 칩을 더 적극 검토하고 있으며 구글은 TPU 판매를 확대하고 있습니다. 엔비디아는 다음 회계연도 매출이 약 75% 늘 것으로 여전히 예상합니다."
    }
   }
  ]
