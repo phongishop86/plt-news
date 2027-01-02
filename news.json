@@ -2,6 +2,120 @@
  "updated": "02/01/2027",
  "items": [
   {
+   "cat": "trend",
+   "d": "02/01/2027",
+   "h": "17:31",
+   "source": "1thegioi.vn",
+   "url": "https://1thegioi.vn/nganh-robot-trung-quoc-ki-vong-dat-buoc-dot-pha-kieu-chatgpt-vao-nam-2027-264258.html",
+   "t": {
+    "vi": "Ngành robot Trung Quốc kỳ vọng bước ngoặt lớn trong năm 2027",
+    "en": "China's robot industry eyes a breakthrough year in 2027",
+    "zh": "中国机器人产业期待2027年迎来突破",
+    "ko": "중국 로봇 업계, 2027년 도약 기대"
+   },
+   "s": {
+    "vi": "Unitree, AgiBot và nhiều hãng đặt mục tiêu đưa khoảng 100.000 robot hình người ra thị trường Trung Quốc năm 2027. Unitree dành khoảng 2 tỷ nhân dân tệ cho nghiên cứu mô hình AI, còn XPeng dự kiến sản xuất hàng loạt robot IRON từ tháng 1.",
+    "en": "Unitree, AgiBot and others aim to ship about 100,000 humanoid robots in China in 2027. Unitree is putting around 2 billion yuan into AI model research, and XPeng plans mass production of its IRON robot from January.",
+    "zh": "宇树、智元等企业目标是2027年在中国交付约10万台人形机器人。宇树将投入约20亿元用于AI模型研发，小鹏计划从1月起量产IRON机器人。",
+    "ko": "유니트리, 애지봇 등은 2027년 중국에서 휴머노이드 로봇 약 10만 대 출하를 목표로 한다. 유니트리는 AI 모델 연구에 약 20억 위안을 투입하고, 샤오펑은 1월부터 IRON 로봇 양산에 나선다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/01/2027",
+   "h": "17:01",
+   "source": "N Global News (theo IDC)",
+   "url": "https://nglobenews.com/fa/article/idc-2027-semiconductor-market-2-9-trillion-asic-overtake-gpu-2027-01-02",
+   "t": {
+    "vi": "IDC dự báo thị trường chip năm 2027 đạt 2.900 tỷ USD",
+    "en": "IDC forecasts a $2.9 trillion chip market in 2027",
+    "zh": "IDC预测2027年芯片市场规模达2.9万亿美元",
+    "ko": "IDC, 2027년 반도체 시장 2조9천억 달러 전망"
+   },
+   "s": {
+    "vi": "IDC dự báo doanh thu bán dẫn toàn cầu năm 2027 tăng 65%, riêng chip nhớ tăng gần gấp đôi. Chip AI tùy biến (ASIC) lần đầu được dự báo vượt GPU về số lượng, chiếm khoảng 59% bộ tăng tốc AI.",
+    "en": "IDC expects global chip revenue to jump 65% in 2027, with memory nearly doubling. Custom AI chips (ASICs) are forecast to outship GPUs for the first time, making up about 59% of AI accelerators.",
+    "zh": "IDC预计2027年全球半导体收入增长65%，其中存储芯片几乎翻倍。定制AI芯片（ASIC）出货量预计首次超过GPU，约占AI加速器的59%。",
+    "ko": "IDC는 2027년 세계 반도체 매출이 65% 늘고 메모리는 거의 두 배가 될 것으로 본다. 맞춤형 AI 칩(ASIC)이 처음으로 GPU 출하량을 넘어 AI 가속기의 약 59%를 차지할 전망이다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "02/01/2027",
+   "h": "16:02",
+   "source": "N Global News",
+   "url": "https://nglobenews.com/fa/article/us-ces-2027-preview-vertical-ai-robots-camera-earbuds-2027-01-02",
+   "t": {
+    "vi": "CES 2027: thiết bị AI chuyên dụng, màn hình siêu sáng và tai nghe có camera",
+    "en": "CES 2027 preview: dedicated AI gadgets, ultra-bright panels and camera earbuds",
+    "zh": "CES 2027前瞻：专用AI设备、超亮面板和带摄像头耳机",
+    "ko": "CES 2027 미리보기: 전용 AI 기기, 초고휘도 패널, 카메라 이어버드"
+   },
+   "s": {
+    "vi": "Triển lãm CES 2027 ở Las Vegas dự kiến có hơn 4.000 đơn vị tham gia, nổi bật là các thiết bị AI làm một việc chuyên biệt. Samsung Display sẽ giới thiệu tấm nền QD-OLED 83 inch sáng tới 5.200 nit, cùng kính thông minh và tai nghe tích hợp camera.",
+    "en": "CES 2027 in Las Vegas is expected to draw more than 4,000 exhibitors, with single-purpose AI gadgets in the spotlight. Samsung Display will show an 83-inch QD-OLED panel reaching 5,200 nits, alongside smart glasses and camera earbuds.",
+    "zh": "拉斯维加斯CES 2027预计有4000多家参展商，专注单一用途的AI设备成为焦点。三星显示将展出亮度达5200尼特的83英寸QD-OLED面板，还有智能眼镜和带摄像头的耳机。",
+    "ko": "라스베이거스 CES 2027에는 4천 곳 이상이 참가할 예정이며, 한 가지 용도에 특화된 AI 기기가 주목받는다. 삼성디스플레이는 5,200니트 밝기의 83인치 QD-OLED 패널을 선보이고, 스마트 안경과 카메라 이어버드도 등장한다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/01/2027",
+   "h": "15:04",
+   "source": "Tiền Phong",
+   "url": "https://tienphong.vn/ai-giup-toi-pham-do-lo-hong-an-ninh-tan-cong-mang-nhu-the-nao-post1908490.tpo",
+   "t": {
+    "vi": "AI giúp tội phạm dò lỗ hổng, tấn công ngân hàng nhanh hơn",
+    "en": "AI helps criminals find flaws and attack banks faster",
+    "zh": "AI帮助犯罪分子更快寻找漏洞、攻击银行",
+    "ko": "AI로 취약점 찾는 범죄자, 은행 공격 빨라져"
+   },
+   "s": {
+    "vi": "Chuyên gia cảnh báo AI giúp kẻ gian tự động dò lỗ hổng và tấn công hệ thống ngân hàng. Đến 20/12/2026, hệ thống SIMO của Ngân hàng Nhà nước đã gửi hơn 8,9 triệu cảnh báo và chặn hơn 11.900 tỷ đồng giao dịch đáng ngờ.",
+    "en": "Experts warn AI lets attackers automatically probe and hit banking systems. By 20 December 2026, the State Bank of Vietnam's SIMO system had sent over 8.9 million alerts and blocked more than 11.9 trillion dong in suspicious transfers.",
+    "zh": "专家警告，AI让攻击者能自动探测并攻击银行系统。截至2026年12月20日，越南国家银行SIMO系统已发出890多万次警告，拦截可疑交易超过11.9万亿越南盾。",
+    "ko": "전문가들은 AI가 공격자의 은행 시스템 취약점 탐색과 공격을 자동화한다고 경고했다. 2026년 12월 20일까지 베트남 중앙은행 SIMO 시스템은 890만 건 넘는 경보를 보내고 11조9천억 동 이상의 의심 거래를 막았다."
+   }
+  },
+  {
+   "cat": "news",
+   "d": "02/01/2027",
+   "h": "15:00",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/ngan-hang-so-mo-rong-tien-ich-ho-tro-ho-kinh-doanh-post1415786.html",
+   "t": {
+    "vi": "Ngân hàng số mở rộng tiện ích cho hộ kinh doanh",
+    "en": "Digital banks expand tools for household businesses",
+    "zh": "数字银行为个体工商户扩展服务",
+    "ko": "디지털 은행, 자영업 가구 지원 서비스 확대"
+   },
+   "s": {
+    "vi": "Nhiều ngân hàng bổ sung công cụ số giúp hộ kinh doanh thanh toán, theo dõi doanh thu, khai thuế và vay vốn. Có gói thấu chi tới 400 triệu đồng duyệt hoàn toàn trên ứng dụng, không cần hồ sơ giấy.",
+    "en": "Banks are adding digital tools that help household businesses take payments, track revenue, file taxes and borrow. One offers an overdraft of up to 400 million dong approved entirely in its app, with no paperwork.",
+    "zh": "多家银行推出数字工具，帮助个体工商户收款、跟踪营收、报税和贷款。其中一款透支产品额度最高4亿越南盾，全程在App内办理，无需纸质材料。",
+    "ko": "여러 은행이 자영업 가구의 결제, 매출 관리, 세금 신고, 대출을 돕는 디지털 도구를 늘리고 있다. 최대 4억 동 한도의 마이너스 통장을 종이 서류 없이 앱에서 바로 승인받을 수 있는 상품도 나왔다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/01/2027",
+   "h": "08:34",
+   "source": "Báo Tin tức (TTXVN)",
+   "url": "https://baotintuc.vn/tin-ban-trai-quen-qua-tiktok-co-gai-bi-lua-hon-100-trieu-dong-post1415711.html",
+   "t": {
+    "vi": "Tin bạn trai quen qua TikTok, cô gái bị lừa hơn 100 triệu đồng",
+    "en": "Woman loses over 100 million dong to a man she met on TikTok",
+    "zh": "女子轻信TikTok上结识的男友，被骗逾1亿越南盾",
+    "ko": "틱톡에서 만난 남자친구 믿었다가 1억 동 넘게 사기당해"
+   },
+   "s": {
+    "vi": "Công an Hà Nội khởi tố một thanh niên quen một cô gái qua TikTok rồi dụ đầu tư chứng khoán qua ví điện tử. Cô gái vay tiền trực tuyến, cầm cố tài sản và chuyển tổng cộng hơn 108 triệu đồng.",
+    "en": "Hanoi police charged a young man who met a woman on TikTok and lured her into a fake stock investment via an e-wallet. She took online loans, pawned belongings and sent him more than 108 million dong.",
+    "zh": "河内警方起诉一名男子，他在TikTok上结识一名女子后，诱骗其通过电子钱包投资股票。女子网贷、典当财物，共转账逾1.08亿越南盾。",
+    "ko": "하노이 경찰은 틱톡에서 만난 여성에게 전자지갑을 통한 주식 투자를 권해 돈을 가로챈 남성을 기소했다. 피해 여성은 온라인 대출과 물건 담보로 1억800만 동 넘게 송금했다."
+   }
+  },
+  {
    "cat": "tech",
    "d": "02/01/2027",
    "h": "03:58",
@@ -37,6 +151,44 @@
     "en": "Samsung will show a Bespoke AI refrigerator with an inside camera that tracks food to help cut waste. Some Family Hub fridges from 2021 to 2025 will also get cloud-based food recognition.",
     "zh": "三星将展示一款内置摄像头、可追踪食物的Bespoke AI冰箱，帮助减少食物浪费。部分2021至2025年款Family Hub冰箱也将获得云端食物识别功能。",
     "ko": "삼성은 내부 카메라로 식품을 추적해 음식 낭비를 줄이는 비스포크 AI 냉장고를 선보인다. 2021~2025년형 일부 패밀리허브 냉장고도 클라우드 기반 식품 인식 기능을 받는다."
+   }
+  },
+  {
+   "cat": "social",
+   "d": "02/01/2027",
+   "h": "01:06",
+   "source": "Tafs (theo TechCrunch)",
+   "url": "https://tafs.uz/en/2027/01/01/threads-instagram-tiktok-and-bluesky-give-users-tools-to-tune-their-feed-algorithms",
+   "t": {
+    "vi": "Threads, Instagram, TikTok, Bluesky cho người dùng tự chỉnh bảng tin",
+    "en": "Threads, Instagram, TikTok and Bluesky let users tune their feeds",
+    "zh": "Threads、Instagram、TikTok和Bluesky让用户自行调整信息流",
+    "ko": "스레드·인스타그램·틱톡·블루스카이, 사용자가 피드 직접 조정"
+   },
+   "s": {
+    "vi": "Các mạng xã hội lớn đang trao thêm quyền cho người dùng điều chỉnh thuật toán gợi ý. Threads cho đặt chủ đề muốn xem trong 1, 3 hoặc 7 ngày, Instagram mở rộng tính năng Your Algorithm ra toàn bảng tin, còn TikTok có bộ lọc từ khóa bằng AI.",
+    "en": "Major social apps are giving users more say over their recommendation algorithms. Threads lets people request topics for 1, 3 or 7 days, Instagram has expanded Your Algorithm to the whole feed, and TikTok offers AI keyword filters.",
+    "zh": "各大社交平台正让用户更多掌控推荐算法。Threads可设置1、3或7天内想看的话题，Instagram把Your Algorithm扩展到整个信息流，TikTok则提供AI关键词过滤。",
+    "ko": "주요 소셜 앱들이 추천 알고리즘 조정 권한을 사용자에게 넓히고 있다. 스레드는 1·3·7일 동안 보고 싶은 주제를 정할 수 있고, 인스타그램은 'Your Algorithm'을 피드 전체로 확대했으며, 틱톡은 AI 키워드 필터를 제공한다."
+   }
+  },
+  {
+   "cat": "trend",
+   "d": "02/01/2027",
+   "h": "00:00",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nhung-dot-pha-khoa-hoc-dang-cho-doi-nam-2027-5157997.html",
+   "t": {
+    "vi": "Những đột phá khoa học đáng chờ đợi năm 2027",
+    "en": "Science breakthroughs to watch in 2027",
+    "zh": "2027年值得期待的科学突破",
+    "ko": "2027년 기대되는 과학 혁신"
+   },
+   "s": {
+    "vi": "Năm 2027 hứa hẹn AI giải những bài toán khó, nhiều liệu pháp gen chờ cơ quan Mỹ phê duyệt và loạt sứ mệnh lên Mặt Trăng. Lò phản ứng nhiệt hạch SPARC cũng dự kiến được khởi động trong năm nay.",
+    "en": "2027 could bring AI cracking hard math problems, key US decisions on gene therapies and several Moon missions. The SPARC fusion reactor is also expected to switch on this year.",
+    "zh": "2027年有望见证AI攻克数学难题、美国对多项基因疗法作出审批决定以及多次登月任务。SPARC核聚变反应堆也预计在今年启动。",
+    "ko": "2027년에는 AI의 난제 수학 문제 해결, 미국의 유전자 치료제 승인 결정, 여러 달 탐사 임무가 기대된다. SPARC 핵융합로도 올해 가동될 예정이다."
    }
   },
   {
@@ -132,6 +284,25 @@
     "en": "Predictions include AI handling most computer-based office work and over 100,000 humanoid robots shipped. Yet more than half of surveyed economists expect little net change in jobs from AI this year.",
     "zh": "预测包括AI承担大部分电脑办公工作，以及人形机器人出货量超过10万台。不过，超过一半受访经济学家认为今年AI对总就业影响不大。",
     "ko": "AI가 컴퓨터 기반 사무 업무 대부분을 맡고 휴머노이드 로봇이 10만 대 넘게 출하된다는 전망이 나왔다. 다만 설문에 응한 경제학자 절반 이상은 올해 AI로 인한 전체 고용 변화는 작을 것으로 봤다."
+   }
+  },
+  {
+   "cat": "tech",
+   "d": "01/01/2027",
+   "h": "18:00",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/live-updates-ces-2027-2000841018",
+   "t": {
+    "vi": "Gizmodo tường thuật CES 2027: Sony lần đầu vắng mặt sau gần 60 năm",
+    "en": "Gizmodo's CES 2027 live blog: Sony skips the show for the first time since 1967",
+    "zh": "Gizmodo直播CES 2027：索尼自1967年以来首次缺席",
+    "ko": "기즈모도 CES 2027 생중계: 소니, 1967년 이후 첫 불참"
+   },
+   "s": {
+    "vi": "Gizmodo mở trang cập nhật liên tục về CES 2027 tại Las Vegas. Điểm đáng chú ý là Sony lần đầu không tham gia kể từ năm 1967, trong khi Motorola, Lenovo và LG được chờ đợi ra mắt điện thoại gập, máy chơi game cầm tay và màn hình AI.",
+    "en": "Gizmodo launched a live blog for CES 2027 in Las Vegas. Notably, Sony is not exhibiting for the first time since 1967, while Motorola, Lenovo and LG are expected to show foldables, handheld gaming PCs and AI monitors.",
+    "zh": "Gizmodo开设了拉斯维加斯CES 2027直播页面。值得注意的是，索尼自1967年以来首次不参展，而摩托罗拉、联想和LG预计将展示折叠屏手机、掌机和AI显示器。",
+    "ko": "기즈모도가 라스베이거스 CES 2027 실시간 블로그를 열었다. 소니가 1967년 이후 처음으로 불참하며, 모토로라·레노버·LG는 폴더블폰, 휴대용 게임기, AI 모니터를 선보일 것으로 예상된다."
    }
   },
   {
@@ -778,177 +949,6 @@
     "en": "Florida has sued YouTube and Google under its child online safety law, seeking up to $50,000 per violation counted per child. Google says the claims are simply not true.",
     "zh": "佛罗里达州依据儿童网络安全法起诉YouTube和谷歌，按每名儿童计算每项违规最高罚款5万美元。谷歌表示相关指控不属实。",
     "ko": "플로리다주가 아동 온라인 보호법에 따라 유튜브와 구글을 제소하고 아동 1명당 위반 건마다 최대 5만 달러를 요구했습니다. 구글은 주장이 사실이 아니라고 밝혔습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "31/12/2026",
-   "h": "01:06",
-   "source": "AP (qua KSAT)",
-   "url": "https://www.ksat.com/business/2026/12/30/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat/",
-   "t": {
-    "vi": "Snap trả khoảng 350 triệu USD để dàn xếp vụ kiện với 39 bang Mỹ",
-    "en": "Snap to pay about $350 million to settle with 39 US states",
-    "zh": "Snap将支付约3.5亿美元与美国39个州和解",
-    "ko": "스냅, 미국 39개 주와 약 3억5천만 달러에 합의"
-   },
-   "s": {
-    "vi": "Snap đồng ý trả khoảng 350 triệu USD, có thể lên 500 triệu nếu thêm bang tham gia, để dàn xếp cáo buộc Snapchat gây nghiện cho trẻ em. Ứng dụng sẽ bổ sung bảo vệ cho thiếu niên và công cụ cho phụ huynh.",
-    "en": "Snap agreed to pay about $350 million, possibly rising to $500 million if more states join, to settle claims that Snapchat is addictive for children. The app will add teen protections and parental controls.",
-    "zh": "Snap同意支付约3.5亿美元，若更多州加入可能增至5亿美元，以和解Snapchat令儿童成瘾的指控。该应用将增加青少年保护和家长控制功能。",
-    "ko": "스냅은 스냅챗이 아동 중독을 유발한다는 주장에 대해 약 3억5천만 달러, 다른 주가 합류하면 최대 5억 달러를 지급하기로 했습니다. 앱에는 청소년 보호 기능과 보호자 도구가 추가됩니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "31/12/2026",
-   "h": "00:05",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-   "t": {
-    "vi": "TechCrunch điểm lại các vụ tấn công mạng tồi tệ nhất năm 2026",
-    "en": "The worst hacks and breaches of 2026, per TechCrunch",
-    "zh": "TechCrunch盘点2026年最严重的黑客攻击与数据泄露",
-    "ko": "테크크런치가 꼽은 2026년 최악의 해킹·유출 사건"
-   },
-   "s": {
-    "vi": "Bài tổng kết nêu các vụ tấn công có AI hỗ trợ, vụ trộm tiền mã hóa khoảng 6,3 tỷ USD nhắm vào Binance và vụ lộ hơn 150 triệu giấy phép lái xe. Riêng tiền mã hóa bị đánh cắp năm nay đạt kỷ lục 7,4 tỷ USD.",
-    "en": "The roundup covers AI-assisted attacks, a roughly $6.3 billion crypto heist at Binance and a leak of over 150 million driver's licenses. Crypto thefts hit a record $7.4 billion this year.",
-    "zh": "盘点涵盖AI辅助攻击、针对币安约63亿美元的加密货币盗窃，以及逾1.5亿份驾照信息泄露。今年加密货币被盗总额创下74亿美元纪录。",
-    "ko": "AI를 활용한 공격, 바이낸스 대상 약 63억 달러 암호화폐 탈취, 1억5천만 건 이상의 운전면허 정보 유출 등이 포함됐습니다. 올해 암호화폐 도난액은 사상 최대인 74억 달러입니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "21:35",
-   "source": "Brand Innovators",
-   "url": "https://brand-innovators.com/marketers-expect-to-shift-ai-conversation-from-possibilities-to-real-world-impact-at-ces-2027/",
-   "t": {
-    "vi": "Giới marketing kỳ vọng CES 2027 bàn về hiệu quả thực của AI",
-    "en": "Marketers expect CES 2027 to focus on AI's real-world impact",
-    "zh": "营销人士期待CES 2027聚焦AI的实际成效",
-    "ko": "마케터들, CES 2027에서 AI의 실질적 성과 논의 기대"
-   },
-   "s": {
-    "vi": "Trước CES 2027, lãnh đạo marketing của Yahoo và Lenovo cho rằng câu chuyện AI sẽ chuyển từ những khả năng hứa hẹn sang kết quả đo được trong kinh doanh. Sự kiện có bài phát biểu của lãnh đạo Waymo, Lenovo, Qualcomm và WPP.",
-    "en": "Ahead of CES 2027, marketing chiefs at Yahoo and Lenovo say the AI conversation will shift from promise to measurable business results. The show features keynotes from the heads of Waymo, Lenovo, Qualcomm and WPP.",
-    "zh": "CES 2027前夕，雅虎和联想的营销负责人表示，AI话题将从前景描绘转向可衡量的商业成果。本届展会有Waymo、联想、高通和WPP掌门人的主题演讲。",
-    "ko": "CES 2027을 앞두고 야후와 레노버의 마케팅 책임자들은 AI 논의가 가능성에서 측정 가능한 사업 성과로 옮겨갈 것이라고 말했습니다. 행사에는 웨이모, 레노버, 퀄컴, WPP 수장들의 기조연설이 예정돼 있습니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "20:54",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report",
-   "t": {
-    "vi": "Apple chấp nhận trả Samsung giá chip nhớ di động cao hơn khoảng 30%",
-    "en": "Apple agrees to pay Samsung about 30% more for mobile memory chips",
-    "zh": "苹果同意向三星支付高出约30%的移动内存芯片价格",
-    "ko": "애플, 삼성 모바일 메모리 칩에 약 30% 더 지불하기로"
-   },
-   "s": {
-    "vi": "Theo báo Seoul Economic Daily dẫn hãng nghiên cứu Sigmaintell, Apple đồng ý trả Samsung giá DRAM di động cao hơn khoảng 30% khi nguồn cung khan hiếm do các hãng chip dồn sức cho bộ nhớ máy chủ AI. Giá chip nhớ điện thoại được dự báo còn tăng sang năm 2027.",
-    "en": "Citing research firm Sigmaintell, the Seoul Economic Daily reports Apple agreed to pay Samsung about 30% more for mobile DRAM as chipmakers shift capacity to AI server memory. Phone memory prices are expected to keep rising into 2027.",
-    "zh": "据《首尔经济日报》援引研究机构Sigmaintell报道，由于芯片厂商将产能转向AI服务器内存，苹果同意向三星支付高出约30%的移动DRAM价格。手机内存价格预计将持续上涨至2027年。",
-    "ko": "서울경제는 시장조사업체 시그마인텔을 인용해 반도체 업체들이 AI 서버 메모리로 생산을 돌리면서 애플이 삼성에 모바일 D램 가격을 약 30% 더 지불하기로 했다고 보도했습니다. 스마트폰 메모리 가격은 2027년까지 오를 전망입니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "19:54",
-   "source": "Android Headlines",
-   "url": "https://www.androidheadlines.com/2026/12/qualcomm-apple-android-chip-revenue-drop-2026.html",
-   "t": {
-    "vi": "Qualcomm có thể giảm 24% doanh thu chip Android và 21% từ Apple",
-    "en": "Qualcomm may see 24% drop in Android chip revenue, 21% from Apple",
-    "zh": "高通安卓芯片收入或降24%，苹果业务降21%",
-    "ko": "퀄컴, 안드로이드 칩 매출 24%·애플 매출 21% 감소 전망"
-   },
-   "s": {
-    "vi": "Theo dự báo của SemiAnalysis, doanh thu chip điện thoại Android của Qualcomm năm 2026 giảm 24% do thiếu bộ nhớ và cạnh tranh. Mảng Apple giảm 21% vì iPhone chuyển sang modem C2 tự làm.",
-    "en": "SemiAnalysis forecasts Qualcomm's Android phone chip revenue will fall 24% in 2026 due to memory shortages and competition. Its Apple business drops 21% as iPhones move to Apple's own C2 modem.",
-    "zh": "SemiAnalysis预测，受内存短缺和竞争影响，高通2026年安卓手机芯片收入将下降24%。由于iPhone改用苹果自研C2调制解调器，苹果业务下降21%。",
-    "ko": "세미애널리시스는 메모리 부족과 경쟁으로 퀄컴의 2026년 안드로이드 칩 매출이 24% 줄 것으로 내다봤습니다. 아이폰이 애플 자체 C2 모뎀으로 바뀌면서 애플 매출은 21% 감소합니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "17:47",
-   "source": "Grit Daily",
-   "url": "https://gritdaily.com/highlevel-ai-agents-small-business-limits/",
-   "t": {
-    "vi": "Trợ lý AI của HighLevel tự làm việc: doanh nghiệp nhỏ nên đặt giới hạn trước",
-    "en": "HighLevel's AI agents can act on their own; small businesses should set limits first",
-    "zh": "HighLevel的AI助理可自主行动，小企业应先设定限制",
-    "ko": "스스로 일하는 HighLevel AI 에이전트, 소기업은 먼저 한도를 정해야"
-   },
-   "s": {
-    "vi": "Bài bình luận trên Grit Daily cho biết trợ lý AI của nền tảng marketing HighLevel có thể ghi nhớ sở thích khách và tự hẹn ngày nhắn lại. Nền tảng yêu cầu chủ doanh nghiệp duyệt trước khi AI gửi biểu mẫu, thanh toán, đăng nội dung hay xuất dữ liệu.",
-    "en": "A Grit Daily opinion piece says HighLevel's marketing AI agents can remember customer preferences and schedule follow-ups days later. The platform requires owner approval before an agent submits forms, makes payments, publishes content or exports data.",
-    "zh": "Grit Daily评论文章称，营销平台HighLevel的AI助理能记住客户偏好，并在数天后自动跟进。平台规定，AI提交表单、付款、发布内容或导出数据前须经业主批准。",
-    "ko": "Grit Daily 칼럼에 따르면 마케팅 플랫폼 HighLevel의 AI 에이전트는 고객 선호를 기억하고 며칠 뒤 후속 연락도 예약합니다. 다만 양식 제출, 결제, 콘텐츠 게시, 데이터 내보내기 전에는 사업주 승인이 필요합니다."
-   }
-  },
-  {
-   "cat": "tech",
-   "d": "30/12/2026",
-   "h": "17:46",
-   "source": "Newsy Today",
-   "url": "https://www.newsy-today.com/tcl-plans-p8m-c5m-tvs-real-qd-mini-led-2027/",
-   "t": {
-    "vi": "TCL chuẩn bị TV P8M và C5M dùng QD-Mini LED cho năm 2027",
-    "en": "TCL readies P8M and C5M QD-Mini LED TVs for 2027",
-    "zh": "TCL筹备2027年推出P8M和C5M量子点Mini LED电视",
-    "ko": "TCL, 2027년형 QD-미니 LED TV P8M·C5M 준비"
-   },
-   "s": {
-    "vi": "TCL dự kiến tung hai dòng TV QD-Mini LED tại Indonesia: P8M cỡ 43 đến 85 inch và C5M cỡ 55 đến 98 inch, quét tới 288Hz. Hãng chưa công bố ngày bán và giá.",
-    "en": "TCL plans two QD-Mini LED TV lines for Indonesia: the 43- to 85-inch P8M and the 55- to 98-inch C5M, with refresh rates up to 288Hz. Launch dates and prices have not been announced.",
-    "zh": "TCL计划在印度尼西亚推出两款量子点Mini LED电视：43至85英寸的P8M和55至98英寸的C5M，刷新率最高288Hz。上市日期和价格尚未公布。",
-    "ko": "TCL은 인도네시아에 QD-미니 LED TV 두 라인, 43~85인치 P8M과 55~98인치 C5M을 내놓을 계획이며 주사율은 최대 288Hz입니다. 출시일과 가격은 아직 발표되지 않았습니다."
-   }
-  },
-  {
-   "cat": "news",
-   "d": "30/12/2026",
-   "h": "17:25",
-   "source": "VietnamPlus",
-   "url": "https://vietnamplus.vn/ba-co-quan-bao-chi-cua-thong-tan-xa-viet-nam-dat-muc-xuat-sac-ve-chuyen-doi-so-post1157537.vnp",
-   "t": {
-    "vi": "35 cơ quan báo chí đạt mức xuất sắc về chuyển đổi số năm 2026",
-    "en": "35 Vietnamese news outlets rated excellent in digital transformation for 2026",
-    "zh": "越南35家新闻机构获评2026年数字化转型优秀",
-    "ko": "베트남 언론사 35곳, 2026년 디지털 전환 '우수' 등급"
-   },
-   "s": {
-    "vi": "Tại Hội nghị báo chí toàn quốc ngày 30/12, Bộ Văn hóa, Thể thao và Du lịch xếp 35 cơ quan báo chí ở mức xuất sắc về chuyển đổi số. Trong đó có ba đơn vị của Thông tấn xã Việt Nam là VietnamPlus, Báo Tin tức và Dân tộc, Báo Thể thao và Văn hóa.",
-    "en": "At Vietnam's national press conference on December 30, the culture ministry rated 35 news outlets excellent in digital transformation. They include three Vietnam News Agency outlets: VietnamPlus, Tin tuc va Dan toc, and The thao va Van hoa.",
-    "zh": "在12月30日的越南全国新闻工作会议上，文化体育旅游部评定35家新闻机构数字化转型达到优秀。其中包括越通社旗下的VietnamPlus、《新闻与民族报》和《体育与文化报》。",
-    "ko": "12월 30일 베트남 전국 언론 회의에서 문화체육관광부는 언론사 35곳의 디지털 전환을 '우수'로 평가했습니다. 여기에는 베트남통신사 소속 VietnamPlus, 띤뜩 바 전똑, 테타오 바 반호아가 포함됩니다."
-   }
-  },
-  {
-   "cat": "trend",
-   "d": "30/12/2026",
-   "h": "16:40",
-   "source": "BestMediaInfo",
-   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/over-half-of-brands-sold-less-online-in-2026-even-as-volumes-rose-20-unicommerce-12963420",
-   "t": {
-    "vi": "Ấn Độ: hơn nửa thương hiệu bán online kém đi dù sản lượng tăng 20%",
-    "en": "Over half of Indian brands sold less online in 2026 despite 20% volume growth",
-    "zh": "印度逾半品牌2026年线上销售下滑，尽管订单量增长20%",
-    "ko": "인도 브랜드 절반 이상, 물량 20% 늘었지만 온라인 매출 감소"
-   },
-   "s": {
-    "vi": "Báo cáo của Unicommerce cho thấy số đơn thương mại điện tử Ấn Độ tăng 20% nhưng hơn một nửa thương hiệu có doanh số online giảm. Giao hàng nhanh chiếm 16% số món nhưng chỉ 2% giá trị.",
-    "en": "A Unicommerce report shows Indian e-commerce volumes rose 20%, yet more than half of brands saw online sales fall. Quick commerce made up 16% of items but only 2% of value.",
-    "zh": "Unicommerce报告显示，印度电商订单量增长20%，但超过一半品牌线上销售额下降。即时零售占商品数量的16%，却仅占价值的2%。",
-    "ko": "유니커머스 보고서에 따르면 인도 전자상거래 물량은 20% 늘었지만 브랜드 절반 이상의 온라인 매출이 줄었습니다. 퀵커머스는 물량의 16%지만 금액은 2%에 그쳤습니다."
    }
   }
  ]
